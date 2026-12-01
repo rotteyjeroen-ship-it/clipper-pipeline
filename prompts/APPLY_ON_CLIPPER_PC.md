@@ -35,4 +35,10 @@ captions.py (section 4) and the discovery focus (section 0b). Only if its prompt
 find_moments/candidates/render_clip code or caption templates: replace those parts with
 "follow the gta-clip-maker skill (sections 2-4)".
 
+## 5. YouTube volume (Jeroen, 1 Dec 2026: "post more Shorts on YouTube")
+leonidadashcam123 may post up to 3 YouTube Shorts per day (max 2 through Buffer, the rest through the Chrome poster /
+YouTube Studio), and YouTube now comes first when a cap forces a choice. In every clipping task prompt, change any
+YouTube cap below 3 for leonidadashcam123 (e.g. "max 2 YouTube uploads per day") to 3 and any "favour Instagram" /
+"Instagram first" wording to "YouTube first, then Instagram". The Live clip maker and Chrome poster already allow 3.
+
 When done, reply with one line per task: changed / unchanged / failed (why).
