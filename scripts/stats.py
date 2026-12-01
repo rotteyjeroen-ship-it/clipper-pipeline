@@ -15,9 +15,9 @@ BXL = ZoneInfo("Europe/Brussels")
 IG_FIELDS = ["timestamp", "media_permalink", "media_caption", "media_views", "media_reach", "media_like_count",
              "media_comments_count", "media_shares", "media_saved", "media_reel_skip_rate",
              "media_reel_avg_watch_time", "media_type", "account_name"]
-YT_FIELDS = ["video", "video_title", "published_at", "views", "likes", "comments", "shares",
-             "average_view_percentage", "average_view_duration", "subscribers_gained", "creator_content_type",
-             "account_name"]
+# lifetime counts from the YouTube Data API (the Analytics "views" field lags 2-3 days and missed most Shorts)
+YT_FIELDS = ["video", "video_title", "published_at", "video_view_count", "video_like_count",
+             "video_comment_count", "channel_title"]
 STREAMERS = ["Boeshi", "Kai Cenat", "KreekCraft", "Dom", "Dylan Page", "CaseOh"]
 
 
@@ -78,8 +78,6 @@ def main():
                       "skip_rate": r.get("media_reel_skip_rate"),
                       "avg_watch_s": round((r.get("media_reel_avg_watch_time") or 0) / 1000, 1)})
     for r in yt:
-        if r.get("creator_content_type") not in ("shorts", None, "SHORTS"):
-            continue
         pa = r.get("published_at") or ""
         try:
             dt = datetime.fromisoformat(pa.replace("Z", "+00:00"))
@@ -88,21 +86,18 @@ def main():
         except ValueError:
             continue
         title = r.get("video_title") or ""
-        posts.append({"platform": "youtube", "account": r.get("account_name"),
+        if re.search(r"moments this week|compilation", title, re.I):
+            continue  # the weekly long-form compilation isn't a Short
+        posts.append({"platform": "youtube", "account": r.get("channel_title"),
                       "url": f"https://youtube.com/shorts/{r.get('video')}", "posted_utc": dt.isoformat(),
                       "slot": slot_of(dt) if "T" in pa else None, "age_d": round((now - dt).total_seconds() / 86400, 1),
-                      "line1": title[:110], "streamer": streamer_of(title), "views": int(r.get("views") or 0),
-                      "likes": int(r.get("likes") or 0), "comments": int(r.get("comments") or 0),
-                      "shares": int(r.get("shares") or 0), "subs": int(r.get("subscribers_gained") or 0),
-                      "avg_view_pct": r.get("average_view_percentage"), "avg_watch_s": r.get("average_view_duration")})
-    # merge duplicate youtube rows (one per date) into one per video
+                      "line1": title[:110], "streamer": streamer_of(title),
+                      "views": int(r.get("video_view_count") or 0), "likes": int(r.get("video_like_count") or 0),
+                      "comments": int(r.get("video_comment_count") or 0), "shares": 0})
     merged = {}
-    for p in posts:
+    for p in posts:  # one row per post; keep the highest count if a source repeats a post
         k = p["url"]
-        if k in merged and p["platform"] == "youtube":
-            for f in ("views", "likes", "comments", "shares", "subs"):
-                merged[k][f] = merged[k].get(f, 0) + p.get(f, 0)
-        else:
+        if k not in merged or p["views"] > merged[k]["views"]:
             merged[k] = p
     posts = sorted(merged.values(), key=lambda p: p["posted_utc"], reverse=True)
 
