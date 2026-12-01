@@ -1,5 +1,9 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+**STATUS: ALL APPLIED on 1 Dec 2026 (10:00-10:10 Brussels) from a chat on the clipper PC. Nothing left to do.**
+The live task prompts are the source of truth; this file is kept as a record. Section 5 was changed after
+applying (Jeroen: "let's do both for now"), see below.
+
 Written 1 Dec 2026. Scheduled tasks that require the clipper PC accept prompt changes only from a chat
 linked to that PC. Jeroen: open a chat on the clipper PC and say
 "apply the prompt changes in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
@@ -39,9 +43,10 @@ find_moments/candidates/render_clip code or caption templates: replace those par
 
 ## 5. YouTube volume (Jeroen, 1 Dec 2026: "post more Shorts on YouTube")
 leonidadashcam123 may post up to 3 YouTube Shorts per day (max 2 through Buffer, the rest through the Chrome poster /
-YouTube Studio), and YouTube now comes first when a cap forces a choice. In every clipping task prompt, change any
-YouTube cap below 3 for leonidadashcam123 (e.g. "max 2 YouTube uploads per day") to 3 and any "favour Instagram" /
-"Instagram first" wording to "YouTube first, then Instagram". The Live clip maker and Chrome poster already allow 3.
+YouTube Studio). Instagram and YouTube count EQUALLY (Jeroen, 1 Dec 2026: "let's do both for now", don't drop
+Instagram, especially while the second channel is being built): every clip goes to both where the caps allow; when a
+cap blocks one platform, the clip still goes out on the other. There is NO "YouTube first" rule (an earlier version of
+this section said so; it was reverted the same morning). Applied in the daily clip batch, Chrome poster and daily check.
 
 ## 6. Paid-promotion settings (Jeroen, 1 Dec 2026: keep #ad)
 Content Rewards' FTC terms require "#Ad" at or near the START of the caption and the platform's paid-partnership tool
@@ -51,6 +56,8 @@ Studio, under Show more / Paid promotion, tick 'My video contains paid promotion
 partnership label' if the share screen offers it (if not offered, the #ad in the caption is enough; note 'no pp label')."
 
 ## 7. German YouTube lane (Jeroen, 1 Dec 2026: "German on YouTube")
+Channel: "Vice City Clips DE HQ", handle @ViceCityClipsDE-HQ, https://www.youtube.com/@ViceCityClipsDE-HQ (given by
+Jeroen on 1 Dec 2026; applied).
 Only after Jeroen has created the channel and given its name/handle in the clipper-PC chat:
 - Chrome poster ACCOUNTS: add account "gta_de" (lane lang_de): YouTube channel <name> (<handle>) only, no Instagram,
   no TikTok, max 1 Short per day, no Content Rewards submission (growth-only: write the "not eligible" record).
