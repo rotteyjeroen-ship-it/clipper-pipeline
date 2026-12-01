@@ -1,0 +1,45 @@
+{
+ "_note": "Edit this list to add/remove streamers. lane: gta | streamer_irl. title_filter: regex the VOD title must match (empty = any). enabled false = skip. min_minutes: ignore shorter VODs.",
+ "streamers": [
+  {
+   "name": "Boeshi",
+   "platform": "twitch",
+   "channel": "darealboeshi",
+   "lane": "gta",
+   "campaign": "boeshi-gta6",
+   "title_filter": "gta",
+   "enabled": true,
+   "min_minutes": 20
+  },
+  {
+   "name": "CaseOh",
+   "platform": "twitch",
+   "channel": "caseoh_",
+   "lane": "streamer_irl",
+   "campaign": null,
+   "title_filter": "",
+   "enabled": true,
+   "min_minutes": 30
+  },
+  {
+   "name": "Kai Cenat",
+   "platform": "twitch",
+   "channel": "kaicenat",
+   "lane": "gta",
+   "campaign": null,
+   "title_filter": "",
+   "enabled": false,
+   "min_minutes": 30
+  },
+  {
+   "name": "dasgasd3m",
+   "platform": "kick",
+   "channel": "dasgasd3m",
+   "lane": "gta",
+   "campaign": null,
+   "title_filter": "",
+   "enabled": false,
+   "min_minutes": 30
+  }
+ ]
+}

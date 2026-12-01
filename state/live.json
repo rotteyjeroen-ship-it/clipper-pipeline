@@ -1,0 +1,20 @@
+{
+ "Boeshi": {
+  "live": true,
+  "title": "darealboeshi (live) 2026-12-01 08:19",
+  "lane": "gta",
+  "campaign": "boeshi-gta6",
+  "live_since": "2026-12-01T07:19:02+00:00",
+  "last_vod": "2945981026",
+  "checked_at": "2026-12-01T07:19:18+00:00"
+ },
+ "CaseOh": {
+  "live": false,
+  "title": "🟨LOSING MY MIND🟨",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "live_since": null,
+  "last_vod": "2944963551",
+  "checked_at": "2026-12-01T07:19:20+00:00"
+ }
+}

@@ -1,0 +1,44 @@
+{
+  "_note": "Caption pieces per campaign. credit is mandatory and must stay exact (the link submitter matches on it). disclosure is added on paid-campaign posts; set to \"\" if a campaign's brief forbids it. youtube_tags go at the end of the YouTube title.",
+  "campaigns": {
+    "boeshi-gta6": {
+      "streamer": "Boeshi",
+      "credit": "Full stream at twitch.tv/darealboeshi #Boeshi #GTA6",
+      "youtube_tags": "#gta6 #Boeshi",
+      "disclosure": "#ad",
+      "platforms": ["instagram", "youtube", "tiktok"]
+    },
+    "kai-cenat-gta6": {
+      "streamer": "Kai Cenat",
+      "credit": "🎥 Kai Cenat (live on YouTube & Twitch)\n#KaiCenat #GTA6 #gtavi",
+      "youtube_tags": "#gta6 #KaiCenat",
+      "disclosure": "#ad",
+      "platforms": ["instagram", "youtube", "tiktok"]
+    },
+    "dasgasd3m-ruckus": {
+      "streamer": "Dom",
+      "credit": "Watch Dom live on kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "youtube_tags": "#gta6 #dasgasdom3",
+      "disclosure": "#ad",
+      "platforms": ["instagram", "youtube", "tiktok"]
+    },
+    "kreekcraft-gta6": {
+      "streamer": "KreekCraft",
+      "credit": "Watch KreekCraft on YouTube and Twitch #GTA6 #KreekCraft #GrandTheftAutoVI",
+      "youtube_tags": "#gta6 #KreekCraft",
+      "disclosure": "#ad",
+      "platforms": ["instagram", "youtube", "tiktok"]
+    }
+  },
+  "growth_only": {
+    "_note": "No campaign: credit the streamer anyway (good manners, and avoids reuploads looking stolen).",
+    "credit_template": "🎥 {streamer} (live on {platform_name}: {channel_url})",
+    "youtube_tags": "#shorts #{streamer_tag}",
+    "lane_tags": {
+      "gta": "#GTA6 #gtavi",
+      "streamer_irl": "#streamer #clips",
+      "film_tv_music": "",
+      "lang_test": ""
+    }
+  }
+}
