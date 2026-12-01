@@ -1,34 +1,35 @@
-# Clip stats 2026-12-01 12:21 Brussels (last 21 days, from Windsor)
+# Clip stats 2026-12-01 17:12 Brussels (last 21 days, from Windsor)
 
-## instagram: 31 posts, 14-day median views 129, total views 3587
-- median skip rate (left in first 3 s) 34%, median avg watch 8.6 s
-- engagement (likes+comments+shares / views) 0.28% (campaigns want 0.8%+)
+## instagram: 32 posts, 14-day median views 130, total views 3695
+- median skip rate (left in first 3 s) 34%, median avg watch 8.5 s
+- engagement (likes+comments+shares / views) 0.27% (campaigns want 0.8%+)
 - DEAD (0 views after 12 h+): 6: 2026-11-30 slot 23:00, 2026-11-28 slot 02:00, 2026-11-26 slot 23:00, 2026-11-26 slot 18:00, 2026-11-25 slot 23:00, 2026-11-19 slot 18:00
 - repost candidates (3-10 d old, >=2x median and >=500): none
-- by slot (median views of live posts, n): 18:00 163 (n=8); 12:00 154 (n=1); 21:00 138 (n=8); 02:00 127 (n=1); 14:00 124 (n=2); 23:00 122 (n=2)
-- by streamer (median views of live posts, n): Kai Cenat 172 (n=3); KreekCraft 168 (n=4); Dom 131 (n=1); Boeshi 127 (n=13); Dylan Page 124 (n=1)
+- by slot (median views of live posts, n): 18:00 163 (n=8); 12:00 154 (n=1); 16:00 141 (n=1); 21:00 138 (n=8); 02:00 127 (n=1); 14:00 124 (n=2); 23:00 122 (n=2)
+- by streamer (median views of live posts, n): Kai Cenat 172 (n=3); KreekCraft 168 (n=4); Dom 131 (n=1); Boeshi 128 (n=14); Dylan Page 124 (n=1)
 - top 3: 219 views: One overtake too many. GTA 6 crash physics are something else. | 193 views: Watch KreekCraft on YouTube and Twitch #GTA6 #KreekCraft #GrandTheftAu | 176 views: KreekCraft tries the GTA 6 money glitch and it actually works 😱
 
-## youtube: 23 posts, 14-day median views 1, total views 3569
-- engagement (likes+comments+shares / views) 0.70% (campaigns want 0.8%+)
+## youtube: 23 posts, 14-day median views 2, total views 4331
+- engagement (likes+comments+shares / views) 0.62% (campaigns want 0.8%+)
 - DEAD (0 views after 12 h+): 9: 2026-11-28 slot 21:00, 2026-11-27 slot 23:00, 2026-11-27 slot 21:00, 2026-11-27 slot 18:00, 2026-11-24 slot 18:00, 2026-11-24 slot 12:00, 2026-11-22 slot 18:00, 2026-11-22 slot 12:00, 2026-11-21 slot 12:00
 - repost candidates (3-10 d old, >=2x median and >=500): none
-- by slot (median views of live posts, n): 21:00 12 (n=4); 18:00 8 (n=4); 02:00 7 (n=1); 14:00 4 (n=2)
-- by streamer (median views of live posts, n): KreekCraft 8 (n=1); other 8 (n=3); Boeshi 6 (n=6); Dom 5 (n=1)
-- top 3: 1083 views: Chat says Boeshi sounds like Lucia in GTA 6, so he flexes 💪 #gta6 #Boe | 927 views: Boeshi's GTA 6 dirt bike crash right after saying he drives amazingly  | 729 views: Boeshi can't delete Lucia's personal trainer pic on her GTA 6 phone 😭 
+- by slot (median views of live posts, n): 16:00 675 (n=1); 21:00 12 (n=4); 18:00 8 (n=4); 02:00 7 (n=1); 14:00 4 (n=2)
+- by streamer (median views of live posts, n): KreekCraft 8 (n=1); other 8 (n=3); Boeshi 7 (n=7); Dom 5 (n=1)
+- top 3: 1232 views: Chat says Boeshi sounds like Lucia in GTA 6, so he flexes 💪 #gta6 #Boe | 951 views: Boeshi's GTA 6 dirt bike crash right after saying he drives amazingly  | 932 views: Boeshi can't delete Lucia's personal trainer pic on her GTA 6 phone 😭 
 
 Posts (newest first): date Brussels | platform | views | skip | watch s | likes/comm | line 1
-12-01 02:02 | in | 162 | 33% | 8.6 | 0/0 | Boeshi finds Lucia's pic with her personal trainer on her GTA 6 phone and he can
-12-01 02:01 | yo | 729 | - | - | 1/1 | Boeshi can't delete Lucia's personal trainer pic on her GTA 6 phone 😭 #gta6 #Boe
-11-30 23:02 | in | 0 | 0% | - | 0/0 | Boeshi gets wasted and learns you lose your stash when you die in GTA 6 💀
-11-30 23:01 | yo | 274 | - | - | 1/0 | Boeshi learns you lose your stash when you die in GTA 6 💀 #gta6 #Boeshi
+12-01 16:00 | in | 107 | 27% | 7.6 | 0/0 | #ad Boeshi steals a car and the GTA 6 cops instantly know it was him 😭
+12-01 02:02 | in | 163 | 33% | 8.7 | 0/0 | Boeshi finds Lucia's pic with her personal trainer on her GTA 6 phone and he can
+12-01 02:01 | yo | 932 | - | - | 1/1 | Boeshi can't delete Lucia's personal trainer pic on her GTA 6 phone 😭 #gta6 #Boe
+11-30 23:02 | in | 0 | 0% | 7.4 | 0/0 | Boeshi gets wasted and learns you lose your stash when you die in GTA 6 💀
+11-30 23:01 | yo | 483 | - | - | 2/0 | Boeshi learns you lose your stash when you die in GTA 6 💀 #gta6 #Boeshi
 11-30 21:04 | in | 124 | 31% | 9.4 | 1/0 | Boeshi roasts bikers for risking their lives in GTA 6… then lane splits into a t
-11-30 16:26 | yo | 499 | - | - | 2/0 | Boeshi says GTA 6 NPCs have the strength of 10 grown men 💀 gta 6 npcs #Boeshi #G
+11-30 16:26 | yo | 675 | - | - | 3/0 | Boeshi says GTA 6 NPCs have the strength of 10 grown men 💀 gta 6 npcs #Boeshi #G
 11-30 16:24 | in | 141 | 27% | 6.6 | 1/0 | Boeshi hits an NPC in GTA 6, there's blood everywhere… and he just gets back up 
-11-29 21:04 | yo | 1083 | - | - | 12/0 | Chat says Boeshi sounds like Lucia in GTA 6, so he flexes 💪 #gta6 #Boeshi
+11-29 21:04 | yo | 1232 | - | - | 12/0 | Chat says Boeshi sounds like Lucia in GTA 6, so he flexes 💪 #gta6 #Boeshi
 11-29 21:03 | in | 149 | 34% | 8.5 | 0/0 | Chat says Boeshi sounds like Lucia in GTA 6, so he flexes on them 💪😭 gta 6 jason
 11-29 18:03 | in | 129 | 34% | 7.2 | 0/0 | Boeshi says he finally drives amazingly in GTA 6… seconds later his dirt bike is
-11-29 18:02 | yo | 927 | - | - | 7/0 | Boeshi's GTA 6 dirt bike crash right after saying he drives amazingly 😭 #gta6 #B
+11-29 18:02 | yo | 951 | - | - | 7/0 | Boeshi's GTA 6 dirt bike crash right after saying he drives amazingly 😭 #gta6 #B
 11-29 14:23 | yo | 5 | - | - | 0/0 | Dom steals a jumbo jet in GTA 6 and gets chased by fighter jets #gta6 #dasgasdom
 11-29 14:22 | in | 131 | 34% | 10.4 | 0/0 | Dom steals a jumbo jet in GTA 6, gets chased by fighter jets at 6 stars… then fo
 11-29 02:03 | in | 127 | 40% | 7.1 | 0/0 | Boeshi pulls a guy out of a burning car in GTA 6, "we were a good Samaritan toda
@@ -57,4 +58,3 @@ Posts (newest first): date Brussels | platform | views | skip | watch s | likes/
 11-24 21:02 | in | 103 | 54% | 4.3 | 0/0 | Boeshi goes full action hero in a 4-star GTA 6 police shootout 🔥
 11-24 18:06 | in | 117 | 46% | 4.6 | 0/0 | Boeshi brags about his aim, then the GTA 6 pistol needs 5 shots to drop one guy 
 11-24 18:05 | yo | 0 | - | - | 0/0 | KreekCraft tries the GTA 6 money glitch and it actually works #GTA6 #KreekCraft 
-11-24 12:02 | yo | 0 | - | - | 0/0 | Dom can't find the GTA 6 safe code until his chat solves it #gta6 #dasgasdom3
