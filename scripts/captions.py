@@ -40,7 +40,10 @@ def main():
         g = cfg["growth_only"]
         url = spec.get("channel_url", "")
         pname = "Kick" if "kick.com" in url else "YouTube" if "youtube" in url else "Twitch"
-        credit = g["credit_template"].format(streamer=spec["streamer"], platform_name=pname, channel_url=url)
+        tmpl = g["credit_template"]
+        if spec.get("language") == "de":
+            tmpl = tmpl.replace("live on", "live auf")
+        credit = tmpl.format(streamer=spec["streamer"], platform_name=pname, channel_url=url)
         lt = g["lane_tags"].get(spec.get("lane", ""), "")
         if lt:
             credit += "\n" + lt
@@ -50,8 +53,9 @@ def main():
         if not url:
             warn.append("growth-only clip without channel_url: credit line has no link")
 
-    body = line1 + ("\n" + line2 if line2 else "")
-    cap = body + "\n\n" + credit + (f"\n{disc}" if disc else "")  # own line: keeps the credit line exact
+    # Content Rewards' FTC terms: "#Ad" at or near the BEGINNING of the caption, not buried in hashtags
+    body = (f"{disc} " if disc else "") + line1 + ("\n" + line2 if line2 else "")
+    cap = body + "\n\n" + credit
 
     title = spec.get("youtube_title") or line1
     title = re.sub(r"\s+", " ", title).strip()
@@ -65,7 +69,7 @@ def main():
         warn.append("youtube title should start with the streamer name")
 
     out = {"instagram": cap, "tiktok": cap, "facebook": cap, "youtube_title": full,
-           "youtube_description": cap, "credit": credit, "disclosure": disc or None,
+           "youtube_description": cap, "credit": credit, "disclosure": disc or None, "paid_promotion_toggle": bool(disc),
            "warnings": warn}
     if spec.get("language"):
         out["note"] = f"language test ({spec['language']}): line1/line2 should be written in that language"

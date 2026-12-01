@@ -1,44 +1,61 @@
 {
-  "_note": "Caption pieces per campaign. credit is mandatory and must stay exact (the link submitter matches on it). disclosure is added on paid-campaign posts; set to \"\" if a campaign's brief forbids it. youtube_tags go at the end of the YouTube title.",
-  "campaigns": {
-    "boeshi-gta6": {
-      "streamer": "Boeshi",
-      "credit": "Full stream at twitch.tv/darealboeshi #Boeshi #GTA6",
-      "youtube_tags": "#gta6 #Boeshi",
-      "disclosure": "#ad",
-      "platforms": ["instagram", "youtube", "tiktok"]
-    },
-    "kai-cenat-gta6": {
-      "streamer": "Kai Cenat",
-      "credit": "🎥 Kai Cenat (live on YouTube & Twitch)\n#KaiCenat #GTA6 #gtavi",
-      "youtube_tags": "#gta6 #KaiCenat",
-      "disclosure": "#ad",
-      "platforms": ["instagram", "youtube", "tiktok"]
-    },
-    "dasgasd3m-ruckus": {
-      "streamer": "Dom",
-      "credit": "Watch Dom live on kick.com/dasgasd3m #dasgasdom3 #GTA6",
-      "youtube_tags": "#gta6 #dasgasdom3",
-      "disclosure": "#ad",
-      "platforms": ["instagram", "youtube", "tiktok"]
-    },
-    "kreekcraft-gta6": {
-      "streamer": "KreekCraft",
-      "credit": "Watch KreekCraft on YouTube and Twitch #GTA6 #KreekCraft #GrandTheftAutoVI",
-      "youtube_tags": "#gta6 #KreekCraft",
-      "disclosure": "#ad",
-      "platforms": ["instagram", "youtube", "tiktok"]
-    }
+ "_note": "Caption pieces per campaign. credit is mandatory and must stay exact (the link submitter matches on it). disclosure (\"#ad\") goes at the START of the caption on paid-campaign posts (Content Rewards FTC terms, checked 1 Dec 2026); posters also switch on the platform paid-promotion setting where offered. youtube_tags go at the end of the YouTube title.",
+ "campaigns": {
+  "boeshi-gta6": {
+   "streamer": "Boeshi",
+   "credit": "Full stream at twitch.tv/darealboeshi #Boeshi #GTA6",
+   "youtube_tags": "#gta6 #Boeshi",
+   "disclosure": "#ad",
+   "platforms": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ]
   },
-  "growth_only": {
-    "_note": "No campaign: credit the streamer anyway (good manners, and avoids reuploads looking stolen).",
-    "credit_template": "🎥 {streamer} (live on {platform_name}: {channel_url})",
-    "youtube_tags": "#shorts #{streamer_tag}",
-    "lane_tags": {
-      "gta": "#GTA6 #gtavi",
-      "streamer_irl": "#streamer #clips",
-      "film_tv_music": "",
-      "lang_test": ""
-    }
+  "kai-cenat-gta6": {
+   "streamer": "Kai Cenat",
+   "credit": "🎥 Kai Cenat (live on YouTube & Twitch)\n#KaiCenat #GTA6 #gtavi",
+   "youtube_tags": "#gta6 #KaiCenat",
+   "disclosure": "#ad",
+   "platforms": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ]
+  },
+  "dasgasd3m-ruckus": {
+   "streamer": "Dom",
+   "credit": "Watch Dom live on kick.com/dasgasd3m #dasgasdom3 #GTA6",
+   "youtube_tags": "#gta6 #dasgasdom3",
+   "disclosure": "#ad",
+   "platforms": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ]
+  },
+  "kreekcraft-gta6": {
+   "streamer": "KreekCraft",
+   "credit": "Watch KreekCraft on YouTube and Twitch #GTA6 #KreekCraft #GrandTheftAutoVI",
+   "youtube_tags": "#gta6 #KreekCraft",
+   "disclosure": "#ad",
+   "platforms": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ]
   }
+ },
+ "growth_only": {
+  "_note": "No campaign: credit the streamer anyway (good manners, and avoids reuploads looking stolen). lang_de = German YouTube channel (growth-only, captions in German).",
+  "credit_template": "🎥 {streamer} (live on {platform_name}: {channel_url})",
+  "youtube_tags": "#shorts #{streamer_tag}",
+  "lane_tags": {
+   "gta": "#GTA6 #gtavi",
+   "streamer_irl": "#streamer #clips",
+   "film_tv_music": "",
+   "lang_test": "",
+   "lang_de": "#GTA6 #GTA6Deutsch #Streamer"
+  }
+ }
 }

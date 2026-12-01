@@ -24,10 +24,12 @@ If the summary is more than 12 h old, the stats job failed: pull Windsor directl
 ('clip-stats job on GitHub is failing, check the WINDSOR_API_KEY secret')."
 
 ## 3. Content Rewards campaign scout + auto-join, and Vyro new-campaign check
-Add: "Film / TV / music campaigns (labels, studios, TV shows) are a lane of their own since 1 Dec 2026
-(lane "film_tv_music"). Don't drop them as off-niche: record them with payout per 1K, budget left, platforms, end date
-and whether source files are provided, and include them in your push to Jeroen as 'film/TV/music option'.
-Never join one on your own and never hand one to the join check: it needs its own account, which Jeroen decides on."
+Add: "Film / TV / music campaigns (labels, studios, TV shows) are lane "film_tv_music" since 1 Dec 2026 (Jeroen chose
+'alert only'). Record every one in data/cr/scouted (or data/vyro/seen) with payout per 1K, budget left, platforms, end date
+and whether source files are provided. Push Jeroen ONLY for one that clears ALL of: at least $1 per 1K views, at least
+$1,000 budget left, source files provided (or Twitch/Kick footage), YouTube allowed, at least 10 days left. Push text:
+'Film/TV/music campaign worth a channel: <name>, $X/1K, $Y left, ends in Z days, files provided. Say "start film lane"
+in chat to set it up.' Never join one on your own and never hand one to the join check."
 
 ## 4. Daily clip batch + Buffer scheduling
 No prompt change needed: it follows the gta-clip-maker skill, which now covers the pipeline (section 2),
@@ -40,5 +42,23 @@ leonidadashcam123 may post up to 3 YouTube Shorts per day (max 2 through Buffer,
 YouTube Studio), and YouTube now comes first when a cap forces a choice. In every clipping task prompt, change any
 YouTube cap below 3 for leonidadashcam123 (e.g. "max 2 YouTube uploads per day") to 3 and any "favour Instagram" /
 "Instagram first" wording to "YouTube first, then Instagram". The Live clip maker and Chrome poster already allow 3.
+
+## 6. Paid-promotion settings (Jeroen, 1 Dec 2026: keep #ad)
+Content Rewards' FTC terms require "#Ad" at or near the START of the caption and the platform's paid-partnership tool
+where available. captions.py now puts "#ad" first on paid-campaign posts and returns paid_promotion_toggle true.
+In the Chrome poster's and Live clip maker's posting steps add: "If the item's caption starts with '#ad': on YouTube
+Studio, under Show more / Paid promotion, tick 'My video contains paid promotion'; on Instagram, switch on 'Add paid
+partnership label' if the share screen offers it (if not offered, the #ad in the caption is enough; note 'no pp label')."
+
+## 7. German YouTube lane (Jeroen, 1 Dec 2026: "German on YouTube")
+Only after Jeroen has created the channel and given its name/handle in the clipper-PC chat:
+- Chrome poster ACCOUNTS: add account "gta_de" (lane lang_de): YouTube channel <name> (<handle>) only, no Instagram,
+  no TikTok, max 1 Short per day, no Content Rewards submission (growth-only: write the "not eligible" record).
+  Switch to it in YouTube Studio like the other channels and confirm the handle before uploading.
+- Daily clip batch: add a step after the GTA clips: "Take the day's best GTA clip, render a German version with the
+  gta-clip-maker skill section 0b (German hooks and translated captions via render_clip.py 'captions', captions.py with
+  lane lang_de and language de), and queue it in data/queue/chrome for account gta_de, YouTube only, slot 18:00 Brussels,
+  status queued. Record it in data/clips/used with id '<clip id>#de', lane lang_de, account gta_de, translation_of."
+  The first gta_de item gets status needs_ok (first-post gate).
 
 When done, reply with one line per task: changed / unchanged / failed (why).
