@@ -65,9 +65,9 @@ def score(a, b):
     s = (min(f["react"], 8) * 0.6 + f["opinion"] * 1.2 + f["disc"] * 1.5 + min(f["q"], 4) * 0.5
          - f["bad"] * 3 + min(words / WIN, 3.5) * 0.8)
     if lane == "gta":
-        s += min(f["game"], 6) * 1.0
         if f["game"] == 0:
-            s -= 2
+            return -1, f  # GTA lane: chat banter without any game words is never a GTA 6 clip
+        s += min(f["game"], 6) * 1.0
     else:
         s += min(f["irl"], 6) * 0.6 + min(f["game"], 4) * 0.3
     s += 0.3 * float(loud[a:b].max()) if b <= len(loud) else 0
@@ -117,8 +117,13 @@ lines = [f"# {len(picked)} candidates from {ts(end)} of VOD, lane {lane} (window
          "Pick from these; open transcript.txt only around a time if you need more."]
 lines += block("# Candidates", picked)[1:]
 if disc:
-    lines += ["", f"# D-list: {len(disc)} discovery moments (\"you can / did you know\"), for the discovery series"]
-    lines += block("# Discoveries", disc)[1:]
+    # discoveries already in the C-list are only referenced, so nothing is printed twice
+    cpos = {a: i for i, (_, a, _) in enumerate(picked, 1)}
+    same = [f"C{cpos[a]}" for _, a, _ in disc if a in cpos]
+    new = [d for d in disc if d[1] not in cpos]
+    lines += ["", f"# D-list: discovery moments (\"you can / did you know\") for the discovery series. "
+              f"Already above: {', '.join(same) or 'none'}. New ones:"]
+    lines += block("# Discoveries", new)[1:]
 open(os.path.join(out, "candidates.txt"), "w").write("\n".join(lines) + "\n")
 tw = sum(len(s["t"].split()) for s in segs)
 cw = sum(len(l.split()) for l in lines)

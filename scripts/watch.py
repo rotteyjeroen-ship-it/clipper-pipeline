@@ -108,8 +108,10 @@ def process(s, v, budget_s):
     t0 = time.time()
     url = vod_url(s, vid)
     print(f"  processing {s['name']} {vid} ({(v.get('duration') or 0) / 3600:.1f} h) {url}", flush=True)
-    r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "find_moments.py"), url, work],
-                       timeout=budget_s)
+    cmd = [sys.executable, os.path.join(ROOT, "scripts", "find_moments.py"), url, work]
+    if s.get("last_hours"):
+        cmd += ["-", str(s["last_hours"])]
+    r = subprocess.run(cmd, timeout=budget_s)
     if r.returncode:
         return False, "find_moments failed"
     r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "candidates.py"), work, "--lane", s["lane"]],
@@ -124,7 +126,7 @@ def process(s, v, budget_s):
     meta = {"vod_id": vid, "streamer": s["name"], "platform": s["platform"], "lane": s["lane"],
             "campaign": s.get("campaign"), "url": url, "title": v.get("title"), "duration_s": v.get("duration"),
             "stream_start_utc": v.get("start_utc"), "processed_at": now().isoformat(timespec="seconds"),
-            "processing_s": int(time.time() - t0),
+            "processing_s": int(time.time() - t0), "transcribed_last_hours": s.get("last_hours"),
             "path": os.path.relpath(out, ROOT)}
     save(os.path.join(out, "meta.json"), meta)
     shutil.rmtree(work, ignore_errors=True)
@@ -168,6 +170,8 @@ def main():
             print("  could not list VODs")
             continue
         newest_live = False
+        # a streamer seen for the first time: existing VODs count as old (only new streams get clipped)
+        first_time = not any(k.startswith(name + "/") for k in seen)
         for i, v in enumerate(vods):
             key = f"{name}/{v['id']}"
             st = seen.get(key, {})
@@ -187,7 +191,7 @@ def main():
             if vod_live:
                 seen[key] = {"status": "live", "since": st.get("since") or now().isoformat(timespec="seconds")}
                 continue
-            if baseline and not only and st.get("status") != "live":
+            if (baseline or first_time) and not only and st.get("status") != "live":
                 seen[key] = {"status": "old"}
                 continue
             if s.get("title_filter") and not re.search(s["title_filter"], v.get("title") or "", re.I):

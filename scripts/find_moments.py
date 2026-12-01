@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""find_moments.py <vod_url> <out_dir> [model]
+"""find_moments.py <vod_url> <out_dir> [model] [last_hours]
+last_hours: transcribe only the last N hours (timestamps stay absolute).
 Downloads the VOD at 160p, transcribes it with faster-whisper in 15-minute chunks
 (memory-safe for 10 h VODs), writes transcript.txt (m:ss text), segs.jsonl and loud.txt.
 Safe to re-run: skips steps whose output already exists."""
@@ -17,7 +18,8 @@ def ts(x):
 
 def main():
     url, out = sys.argv[1], sys.argv[2]
-    model_name = sys.argv[3] if len(sys.argv) > 3 else "base.en"
+    model_name = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] != "-" else "base.en"
+    last_h = float(sys.argv[4]) if len(sys.argv) > 4 else 0
     os.makedirs(out, exist_ok=True)
     vid, wav = os.path.join(out, "vod160.mp4"), os.path.join(out, "audio.wav")
     if not os.path.exists(wav):
@@ -57,6 +59,10 @@ def main():
     with wave.open(wav) as w, open(os.path.join(out, "segs.jsonl"), "w") as fj, \
             open(os.path.join(out, "transcript.txt"), "w") as ft:
         off = 0
+        if last_h and total > last_h * 3600 * SR:
+            off = int(total - last_h * 3600 * SR)
+            w.setpos(off)
+            print(f"  only the last {last_h:g} h: from {ts(off / SR)}", flush=True)
         while off < total:
             buf = w.readframes(SR * CHUNK_S)
             if not buf:

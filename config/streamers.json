@@ -1,5 +1,5 @@
 {
- "_note": "Edit this list to add/remove streamers. lane: gta | streamer_irl. title_filter: regex the VOD title must match (empty = any). enabled false = skip. min_minutes: ignore shorter VODs.",
+ "_note": "Edit this list to add/remove streamers. lane: gta | streamer_irl. title_filter: regex the VOD title must match (empty = any). enabled false = skip. min_minutes: ignore shorter VODs. last_hours: transcribe only the last N hours of a VOD (growth lane needs 1 clip/day).",
  "streamers": [
   {
    "name": "Boeshi",
@@ -19,17 +19,41 @@
    "campaign": null,
    "title_filter": "",
    "enabled": true,
-   "min_minutes": 30
+   "min_minutes": 30,
+   "last_hours": 4
+  },
+  {
+   "name": "Jynxzi",
+   "platform": "twitch",
+   "channel": "jynxzi",
+   "lane": "streamer_irl",
+   "campaign": null,
+   "title_filter": "",
+   "enabled": true,
+   "min_minutes": 30,
+   "last_hours": 4
+  },
+  {
+   "name": "xQc",
+   "platform": "kick",
+   "channel": "xqc",
+   "lane": "streamer_irl",
+   "campaign": null,
+   "title_filter": "",
+   "enabled": true,
+   "min_minutes": 30,
+   "last_hours": 4
   },
   {
    "name": "Kai Cenat",
    "platform": "twitch",
    "channel": "kaicenat",
-   "lane": "gta",
+   "lane": "streamer_irl",
    "campaign": null,
    "title_filter": "",
-   "enabled": false,
-   "min_minutes": 30
+   "enabled": true,
+   "min_minutes": 30,
+   "last_hours": 4
   },
   {
    "name": "dasgasd3m",
