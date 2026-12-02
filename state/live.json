@@ -1,21 +1,21 @@
 {
  "Boeshi": {
-  "live": false,
-  "title": "Streaming GTA 6 (gone wrong)",
+  "live": true,
+  "title": "Streaming GTA 6 (gone wrong) 2026-12-02 09:38",
   "lane": "gta",
   "campaign": "boeshi-gta6",
-  "live_since": null,
-  "last_vod": "2945981026",
-  "checked_at": "2026-12-02T06:16:15+00:00"
+  "live_since": "2026-12-02T09:34:28+00:00",
+  "last_vod": "2946899875",
+  "checked_at": "2026-12-02T09:38:04+00:00"
  },
  "CaseOh": {
-  "live": true,
+  "live": false,
   "title": "🟨LOSING MY MIND🟨",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-02T03:21:49+00:00",
-  "last_vod": "2945860555",
-  "checked_at": "2026-12-02T06:16:16+00:00"
+  "live_since": null,
+  "last_vod": "2946779841",
+  "checked_at": "2026-12-02T09:38:06+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,24 +24,24 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2946214158",
-  "checked_at": "2026-12-02T06:16:18+00:00"
+  "checked_at": "2026-12-02T09:38:08+00:00"
  },
  "xQc": {
   "live": true,
-  "title": "🐺LIVE🐺CLICK🐺HERE🐺LOCK IN🐺DRAMA🐺NEWS🐺VIDEOS🐺GAMES🐺REACTS🐺DOING STUFF🐺IDK🐺JUST LOCK IN LITTLE BUDDY🐺 2026-12-02 06:16",
+  "title": "🐺LIVE🐺CLICK🐺HERE🐺LOCK IN🐺DRAMA🐺NEWS🐺VIDEOS🐺GAMES🐺REACTS🐺DOING STUFF🐺IDK🐺JUST LOCK IN LITTLE BUDDY🐺 2026-12-02 09:38",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": "2026-12-02T00:40:21+00:00",
   "last_vod": "01a233fe-0840-76cf-9492-50c3ae1dc676",
-  "checked_at": "2026-12-02T06:16:19+00:00"
+  "checked_at": "2026-12-02T09:38:09+00:00"
  },
  "Kai Cenat": {
   "live": false,
-  "title": "Offline !socials !reddit !discord",
+  "title": null,
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": null,
-  "last_vod": "2945762113",
-  "checked_at": "2026-12-02T06:16:20+00:00"
+  "last_vod": null,
+  "checked_at": "2026-12-02T09:38:10+00:00"
  }
 }
