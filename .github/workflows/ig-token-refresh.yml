@@ -1,0 +1,35 @@
+name: ig-token-refresh
+
+# Instagram long-lived tokens expire after 60 days unless refreshed. This refreshes them weekly and
+# saves them back into the IG_TOKENS secret. Needs the secret GH_SECRETS_PAT: a fine-grained GitHub token
+# for this repo only, with "Secrets: Read and write" permission.
+on:
+  schedule:
+    - cron: "20 6 * * 1"    # Mondays 07:20 Brussels (winter)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh tokens
+        env:
+          IG_TOKENS: ${{ secrets.IG_TOKENS }}
+        run: python scripts/refresh_ig_tokens.py "$RUNNER_TEMP/ig_tokens.json"
+      - name: Save them back into the IG_TOKENS secret
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_SECRETS_PAT }}
+        run: |
+          test -s "$RUNNER_TEMP/ig_tokens.json" || exit 0
+          if [ -z "$GH_TOKEN" ]; then echo "No GH_SECRETS_PAT secret: tokens refreshed on Instagram's side but not saved"; exit 1; fi
+          gh secret set IG_TOKENS --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/ig_tokens.json"
+          rm -f "$RUNNER_TEMP/ig_tokens.json"

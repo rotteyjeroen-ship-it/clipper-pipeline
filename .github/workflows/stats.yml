@@ -21,8 +21,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Pull stats from Windsor
+      - name: Pull stats (YouTube Data API, Instagram API, Windsor as fallback)
         env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          IG_TOKENS: ${{ secrets.IG_TOKENS }}
           WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
         run: python scripts/stats.py --days 21
       - name: Commit

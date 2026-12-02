@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """stats.py [--days 21] [--from-json ig.json yt.json]
-Pulls per-post stats from Windsor.ai (env WINDSOR_API_KEY) for Instagram and YouTube and writes
-  state/stats.json        every post with its numbers
+Pulls per-post stats for the accounts in config/accounts.json and writes
+  state/stats.json        every post with its numbers, plus followers per account
   state/stats_summary.md  a short report the Clipping HQ check reads instead of pulling data itself:
-                          medians, winners (repost candidates), dead posts, slot and streamer comparison,
-                          hook-retention signals (skip rate, avg watch time).
---from-json: use saved Windsor answers ({"data": [...]}) instead of the API (for testing)."""
-import sys, os, json, statistics, urllib.request, urllib.parse, re
+                          per account and platform: medians, winners (repost candidates), dead posts,
+                          slot and streamer comparison, hook-retention signals (skip rate, avg watch time).
+Sources (all free):
+  YouTube   YouTube Data API v3, secret YT_API_KEY (public counts: views, likes, comments).
+  Instagram Instagram API with Instagram Login, secret IG_TOKENS = JSON {"<username>": "<token>"}.
+            An Instagram account without a token falls back to Windsor.ai (secret WINDSOR_API_KEY).
+--from-json: use saved answers ({"data": [...]}, Windsor field names) instead of the APIs (for testing).
+A source that fails is reported in the summary and skipped; the rest still gets written."""
+import sys, os, json, statistics, urllib.request, urllib.error, urllib.parse, re
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 
@@ -18,17 +23,193 @@ IG_FIELDS = ["timestamp", "media_permalink", "media_caption", "media_views", "me
 # lifetime counts from the YouTube Data API (the Analytics "views" field lags 2-3 days and missed most Shorts)
 YT_FIELDS = ["video", "video_title", "published_at", "video_view_count", "video_like_count",
              "video_comment_count", "channel_title"]
-STREAMERS = ["Boeshi", "Kai Cenat", "KreekCraft", "Dom", "Dylan Page", "CaseOh"]
+STREAMERS = ["Boeshi", "Kai Cenat", "KreekCraft", "Dom", "Dylan Page", "CaseOh", "Jynxzi", "xQc"]
+
+
+
+def get_json(url, timeout=120):
+    req = urllib.request.Request(url, headers={"User-Agent": "clipper-pipeline-stats"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")[:300]
+        raise RuntimeError(f"HTTP {e.code}: {body}") from None
 
 
 def windsor(connector, fields, days):
     key = os.environ.get("WINDSOR_API_KEY")
     if not key:
-        sys.exit("stats: set WINDSOR_API_KEY (GitHub secret) or use --from-json")
+        raise RuntimeError("no WINDSOR_API_KEY")
     q = urllib.parse.urlencode({"api_key": key, "date_preset": f"last_{days}dT", "fields": ",".join(fields)})
-    with urllib.request.urlopen(f"https://connectors.windsor.ai/{connector}?{q}", timeout=300) as r:
-        d = json.load(r)
+    d = get_json(f"https://connectors.windsor.ai/{connector}?{q}", timeout=300)
     return d.get("data", d if isinstance(d, list) else [])
+
+
+# ---------- YouTube Data API (free key, ~3-5 quota units per channel per run of the 10,000/day) ----------
+YT = "https://www.googleapis.com/youtube/v3/"
+
+
+def yt_channel(acc, key):
+    q = {"part": "snippet,statistics,contentDetails", "key": key}
+    if acc.get("channel_id"):
+        q["id"] = acc["channel_id"]
+    else:
+        q["forHandle"] = acc["handle"]
+    items = get_json(YT + "channels?" + urllib.parse.urlencode(q)).get("items", [])
+    if not items:
+        raise RuntimeError(f"YouTube channel not found: {acc.get('handle') or acc.get('channel_id')}")
+    return items[0]
+
+
+def youtube_rows(acc, key, days):
+    ch = yt_channel(acc, key)
+    uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+    ids, token = [], None
+    while True:  # uploads playlist is newest first; stop once past the window
+        q = {"part": "contentDetails", "playlistId": uploads, "maxResults": 50, "key": key}
+        if token:
+            q["pageToken"] = token
+        d = get_json(YT + "playlistItems?" + urllib.parse.urlencode(q))
+        old = False
+        for it in d.get("items", []):
+            pub = it["contentDetails"].get("videoPublishedAt")
+            if pub and datetime.fromisoformat(pub.replace("Z", "+00:00")) < cutoff:
+                old = True
+                continue
+            ids.append(it["contentDetails"]["videoId"])
+        token = d.get("nextPageToken")
+        if old or not token:
+            break
+    rows = []
+    for i in range(0, len(ids), 50):
+        q = {"part": "snippet,statistics", "id": ",".join(ids[i:i + 50]), "key": key}
+        for v in get_json(YT + "videos?" + urllib.parse.urlencode(q)).get("items", []):
+            s, sn = v.get("statistics", {}), v.get("snippet", {})
+            rows.append({"video": v["id"], "video_title": sn.get("title"), "published_at": sn.get("publishedAt"),
+                         "video_view_count": s.get("viewCount"), "video_like_count": s.get("likeCount"),
+                         "video_comment_count": s.get("commentCount"), "channel_title": acc["name"]})
+    st = ch.get("statistics", {})
+    info = {"subscribers": None if st.get("hiddenSubscriberCount") else int(st.get("subscriberCount", 0)),
+            "total_views": int(st.get("viewCount", 0)), "videos": int(st.get("videoCount", 0))}
+    return rows, info
+
+
+# ---------- Instagram API with Instagram Login (free; token per account, refreshed by refresh_ig_tokens.py) ----------
+IG = os.environ.get("IG_API_BASE", "https://graph.instagram.com/")
+# tried in this order; a metric the API rejects is dropped and the call retried
+IG_METRICS = ["views", "reach", "saved", "shares", "ig_reels_avg_watch_time", "reels_skip_rate"]
+
+
+def ig_insights(media_id, token, metrics):
+    while metrics:
+        q = urllib.parse.urlencode({"metric": ",".join(metrics), "access_token": token})
+        try:
+            d = get_json(f"{IG}{media_id}/insights?{q}")
+            out = {}
+            for m in d.get("data", []):
+                vals = m.get("values") or [{}]
+                out[m["name"]] = m.get("total_value", {}).get("value", vals[0].get("value"))
+            return out, metrics
+        except RuntimeError as e:
+            bad = [m for m in metrics if m in str(e)]
+            if not bad:
+                if len(metrics) == 1:
+                    return {}, []
+                bad = [metrics[-1]]  # unknown complaint: drop the least important metric
+            metrics = [m for m in metrics if m not in bad]
+    return {}, []
+
+
+def instagram_rows(acc, token, days):
+    me = get_json(f"{IG}me?" + urllib.parse.urlencode(
+        {"fields": "user_id,username,followers_count,media_count", "access_token": token}))
+    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+    url = f"{IG}me/media?" + urllib.parse.urlencode(
+        {"fields": "id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count",
+         "limit": 50, "access_token": token})
+    rows, metrics = [], list(IG_METRICS)
+    while url:
+        d = get_json(url)
+        old = False
+        for m in d.get("data", []):
+            dt = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+            if dt < cutoff:
+                old = True
+                continue
+            if m.get("media_type") != "VIDEO" and m.get("media_product_type") != "REELS":
+                continue
+            ins, metrics = ig_insights(m["id"], token, metrics)
+            rows.append({"timestamp": m["timestamp"], "media_permalink": m.get("permalink"),
+                         "media_caption": m.get("caption"), "media_type": "REELS",
+                         "media_views": ins.get("views"), "media_reach": ins.get("reach"),
+                         "media_like_count": m.get("like_count"), "media_comments_count": m.get("comments_count"),
+                         "media_shares": ins.get("shares"), "media_saved": ins.get("saved"),
+                         "media_reel_skip_rate": ins.get("reels_skip_rate"),
+                         "media_reel_avg_watch_time": ins.get("ig_reels_avg_watch_time"),
+                         "account_name": me.get("username") or acc["name"]})
+        url = None if old else d.get("paging", {}).get("next")
+    return rows, {"followers": me.get("followers_count"), "media_count": me.get("media_count")}
+
+
+def load_accounts():
+    return json.load(open(os.path.join(ROOT, "config", "accounts.json")))
+
+
+def pull(days):
+    """Returns ig rows, yt rows, per-account info, and a list of problems."""
+    cfg, ig, yt, info, problems = load_accounts(), [], [], {}, []
+    key = os.environ.get("YT_API_KEY")
+    for acc in cfg.get("youtube", []):
+        if not key:  # until the key is set, keep using Windsor for YouTube
+            try:
+                yt += windsor("youtube", YT_FIELDS, days)
+                problems.append("YouTube: no YT_API_KEY secret yet, used Windsor (only the channel connected there)")
+            except Exception as e:
+                problems.append(f"YouTube: no YT_API_KEY secret and Windsor failed ({e})")
+            break
+        try:
+            rows, i = youtube_rows(acc, key, days)
+            yt += rows
+            info[f"youtube/{acc['name']}"] = i
+        except Exception as e:
+            problems.append(f"YouTube {acc['name']}: {e}")
+    try:
+        tokens = json.loads(os.environ.get("IG_TOKENS") or "{}")
+    except ValueError:
+        tokens, _ = {}, problems.append("Instagram: IG_TOKENS secret is not valid JSON")
+    need_windsor = []
+    for acc in cfg.get("instagram", []):
+        tok = tokens.get(acc["name"])
+        if not tok:
+            need_windsor.append(acc["name"])
+            continue
+        try:
+            rows, i = instagram_rows(acc, tok, days)
+            ig += rows
+            info[f"instagram/{acc['name']}"] = i
+        except Exception as e:
+            problems.append(f"Instagram {acc['name']}: {e}")
+    if need_windsor:
+        try:
+            got = [r for r in windsor("instagram", IG_FIELDS, days) if r.get("account_name") in need_windsor]
+            ig += got
+            seen = {r.get("account_name") for r in got}
+            for n in need_windsor:
+                if n not in seen:
+                    problems.append(f"Instagram {n}: no token in IG_TOKENS and not in Windsor")
+        except Exception as e:
+            problems.append(f"Instagram {', '.join(need_windsor)}: no token in IG_TOKENS, Windsor fallback failed ({e})")
+    return ig, yt, info, problems
+
+
+def skip_frac(v):
+    """Skip rate as a fraction (Windsor and the API may give 0.34 or 34)."""
+    if v in (None, ""):
+        return None
+    v = float(v)
+    return v / 100 if v > 1 else v
 
 
 def streamer_of(text):
@@ -51,17 +232,13 @@ def med(xs):
 
 def main():
     days = int(sys.argv[sys.argv.index("--days") + 1]) if "--days" in sys.argv else 21
+    info, problems = {}, []
     if "--from-json" in sys.argv:
         i = sys.argv.index("--from-json")
         ig = json.load(open(sys.argv[i + 1])).get("data", [])
         yt = json.load(open(sys.argv[i + 2])).get("data", []) if len(sys.argv) > i + 2 else []
     else:
-        ig = windsor("instagram", IG_FIELDS, days)
-        try:
-            yt = windsor("youtube", YT_FIELDS, days)
-        except Exception as e:  # YouTube pulls sometimes time out; Instagram is the priority
-            print(f"youtube pull failed: {e}")
-            yt = []
+        ig, yt, info, problems = pull(days)
     now = datetime.now(timezone.utc)
     posts = []
     for r in ig:
@@ -75,7 +252,7 @@ def main():
                       "views": int(r.get("media_views") or 0), "reach": int(r.get("media_reach") or 0),
                       "likes": int(r.get("media_like_count") or 0), "comments": int(r.get("media_comments_count") or 0),
                       "shares": int(r.get("media_shares") or 0), "saves": int(r.get("media_saved") or 0),
-                      "skip_rate": r.get("media_reel_skip_rate"),
+                      "skip_rate": skip_frac(r.get("media_reel_skip_rate")),
                       "avg_watch_s": round((r.get("media_reel_avg_watch_time") or 0) / 1000, 1)})
     for r in yt:
         pa = r.get("published_at") or ""
@@ -101,15 +278,22 @@ def main():
             merged[k] = p
     posts = sorted(merged.values(), key=lambda p: p["posted_utc"], reverse=True)
 
-    lines = [f"# Clip stats {now.astimezone(BXL):%Y-%m-%d %H:%M} Brussels (last {days} days, from Windsor)", ""]
-    for plat in ("instagram", "youtube"):
-        ps = [p for p in posts if p["platform"] == plat]
+    lines = [f"# Clip stats {now.astimezone(BXL):%Y-%m-%d %H:%M} Brussels (last {days} days; YouTube Data API, Instagram API)", ""]
+    if problems:
+        lines += ["PROBLEMS (stats below are incomplete):"] + [f"- {x}" for x in problems] + [""]
+    if info:
+        lines.append("Accounts: " + "; ".join(
+            f"{k} " + ", ".join(f"{a} {b}" for a, b in v.items() if b is not None) for k, v in sorted(info.items())))
+        lines.append("")
+    groups = sorted({(p["platform"], p.get("account") or "?") for p in posts})
+    for plat, acct in groups or [("instagram", "-"), ("youtube", "-")]:
+        ps = [p for p in posts if p["platform"] == plat and (p.get("account") or "?") == acct]
         if not ps:
             lines += [f"## {plat}: no data", ""]
             continue
         recent = [p for p in ps if p["age_d"] <= 14 and p["age_d"] >= 1]
         m = med([p["views"] for p in recent]) or 1
-        lines.append(f"## {plat}: {len(ps)} posts, 14-day median views {m:.0f}, total views {sum(p['views'] for p in ps)}")
+        lines.append(f"## {plat} {acct}: {len(ps)} posts, 14-day median views {m:.0f}, total views {sum(p['views'] for p in ps)}")
         if plat == "instagram":
             sk = [p["skip_rate"] for p in recent if p.get("skip_rate")]
             aw = [p["avg_watch_s"] for p in recent if p.get("avg_watch_s") and p["avg_watch_s"] < 120]
@@ -136,14 +320,14 @@ def main():
         top = sorted(ps, key=lambda p: -p["views"])[:3]
         lines.append("- top 3: " + " | ".join(f"{p['views']} views: {p['line1'][:70]}" for p in top))
         lines.append("")
-    lines.append("Posts (newest first): date Brussels | platform | views | skip | watch s | likes/comm | line 1")
+    lines.append("Posts (newest first): date Brussels | platform | account | views | skip | watch s | likes/comm | line 1")
     for p in posts[:40]:
         d = datetime.fromisoformat(p["posted_utc"]).astimezone(BXL)
         sk = f"{p['skip_rate']:.0%}" if p.get("skip_rate") is not None and p["platform"] == "instagram" else "-"
-        lines.append(f"{d:%m-%d %H:%M} | {p['platform'][:2]} | {p['views']} | {sk} | {p.get('avg_watch_s') or '-'} | "
+        lines.append(f"{d:%m-%d %H:%M} | {p['platform'][:2]} | {(p.get('account') or '?')[:12]} | {p['views']} | {sk} | {p.get('avg_watch_s') or '-'} | "
                      f"{p['likes']}/{p['comments']} | {p['line1'][:80]}")
     os.makedirs(os.path.join(ROOT, "state"), exist_ok=True)
-    json.dump({"generated_utc": now.isoformat(timespec="seconds"), "posts": posts},
+    json.dump({"generated_utc": now.isoformat(timespec="seconds"), "accounts": info, "problems": problems, "posts": posts},
               open(os.path.join(ROOT, "state", "stats.json"), "w"), indent=1, ensure_ascii=False)
     open(os.path.join(ROOT, "state", "stats_summary.md"), "w").write("\n".join(lines) + "\n")
     print("\n".join(lines[:20]))
