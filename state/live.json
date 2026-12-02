@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2945981026",
-  "checked_at": "2026-12-01T22:44:12+00:00"
+  "checked_at": "2026-12-02T00:40:16+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,25 +15,25 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2945860555",
-  "checked_at": "2026-12-01T22:44:13+00:00"
+  "checked_at": "2026-12-02T00:40:17+00:00"
  },
  "Jynxzi": {
   "live": true,
-  "title": "Jynxzi (live) 2026-12-01 22:44",
+  "title": "[692/730] 🟡 NEW SEASON OF RAINBOW SIX SIEGE 🟡 NEW RANKED DUO MODE w/ STOMPN 🟡 BING CHILLIN 🟡 OPENING 200 ALPHA PACKS TOMORROW 🟡 2026-12-02 00:40",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": "2026-12-01T16:08:26+00:00",
-  "last_vod": null,
-  "checked_at": "2026-12-01T22:44:15+00:00"
+  "last_vod": "2946214158",
+  "checked_at": "2026-12-02T00:40:20+00:00"
  },
  "xQc": {
-  "live": false,
-  "title": "🐈LIVE🐈CLICK🐈HERE🐈LOCK IN🐈DRAMA🐈NEWS🐈VIDEOS🐈REACTS🐈BEST GAMER 2026🐈BEST STREAMER IN THE W O R L D 🐈",
+  "live": true,
+  "title": "🐺LIVE🐺CLICK🐺HERE🐺LOCK IN🐺DRAMA🐺NEWS🐺VIDEOS🐺GAMES🐺REACTS🐺DOING STUFF🐺IDK🐺JUST LOCK IN LITTLE BUDDY🐺 2026-12-02 00:40",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "01a22e69-2b30-77b4-bd96-cf08a2bb583a",
-  "checked_at": "2026-12-01T22:44:15+00:00"
+  "live_since": "2026-12-02T00:40:21+00:00",
+  "last_vod": "01a233fe-0840-76cf-9492-50c3ae1dc676",
+  "checked_at": "2026-12-02T00:40:21+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,6 +42,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2945762113",
-  "checked_at": "2026-12-01T22:44:16+00:00"
+  "checked_at": "2026-12-02T00:40:22+00:00"
  }
 }
