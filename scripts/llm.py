@@ -25,10 +25,27 @@ def _post(url, body, headers, timeout=180):
 
 
 def _gemini(system, user, max_tokens):
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
+    """Busy (503) or rate-limited (429): wait and retry, then try the lighter Flash-Lite model."""
+    if not os.environ.get("GEMINI_API_KEY"):
         return None
-    model = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+    models = [os.environ.get("GEMINI_MODEL", "gemini-flash-latest"),
+              os.environ.get("GEMINI_FALLBACK_MODEL", "gemini-flash-lite-latest")]
+    last = None
+    for model in models:
+        for wait in (0, 30, 90):
+            time.sleep(wait)
+            try:
+                return _gemini_once(model, system, user, max_tokens)
+            except urllib.error.HTTPError as e:
+                if e.code not in (429, 500, 503):
+                    raise
+                last = e
+                print(f"  gemini/{model}: HTTP {e.code}, retrying", flush=True)
+    raise last
+
+
+def _gemini_once(model, system, user, max_tokens):
+    key = os.environ["GEMINI_API_KEY"]
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {"systemInstruction": {"parts": [{"text": system}]},
             "contents": [{"role": "user", "parts": [{"text": user}]}],
