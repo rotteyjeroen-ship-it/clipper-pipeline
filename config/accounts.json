@@ -1,7 +1,7 @@
 {
  "_note": "Accounts scripts/stats.py pulls. YouTube: public stats via the free YouTube Data API (secret YT_API_KEY); give a handle or a channel id. Instagram: Instagram API with Instagram Login (secret IG_TOKENS = JSON {\"<username>\": \"<long-lived token>\"}); an Instagram account here without a token falls back to Windsor (secret WINDSOR_API_KEY) if that has it.",
  "youtube": [
-  {"name": "leonidadashcam123", "handle": "@leonidadashcam123", "lane": "gta"},
+  {"name": "leonidadashcam123", "channel_id": "UCW58SKjFfMux8tFnkxEjo7g", "lane": "gta", "_why": "the handle @leonidadashcam123 points to another channel (freddyfan6, no public videos); this id is the channel Buffer posts to"},
   {"name": "dailystreamdosehq", "channel_id": "UCLiqDHMsRrLpR9cwIsPpLjg", "lane": "streamer_irl"},
   {"name": "Vice City Clips DE HQ", "handle": "@ViceCityClipsDE-HQ", "lane": "gta_de"}
  ],
