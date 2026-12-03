@@ -49,7 +49,7 @@ def save(path, obj):
 
 class Twitch:
     def __init__(self):
-        cid, sec = os.environ.get("TWITCH_CLIENT_ID"), os.environ.get("TWITCH_CLIENT_SECRET")
+        cid, sec = (os.environ.get("TWITCH_CLIENT_ID") or "").strip(), (os.environ.get("TWITCH_CLIENT_SECRET") or "").strip()
         if not cid or not sec:
             sys.exit("TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET secrets missing")
         tok = http("https://id.twitch.tv/oauth2/token", data=urllib.parse.urlencode(

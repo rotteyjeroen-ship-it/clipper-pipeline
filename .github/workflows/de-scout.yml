@@ -45,6 +45,7 @@ jobs:
         run: |
           git config user.name "clipper-bot"
           git config user.email "clipper-bot@users.noreply.github.com"
+          [ -d state/de_scout ] || exit 0
           git add state/de_scout
           if git diff --cached --quiet; then exit 0; fi
           git commit -q -m "de-scout: $(date -u +%Y-%m-%dT%H:%MZ)"
