@@ -1,0 +1,51 @@
+name: de-scout
+
+# German GTA 6 streamer scout: hourly sample of German GTA 6 streams on Twitch, weekly shortlist.
+on:
+  schedule:
+    - cron: "35 * * * *"      # hourly at :35 UTC (away from watch-streams at :05)
+    - cron: "50 5 * * 1"      # Mondays 06:50 Brussels (winter): weekly shortlist
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "collect or score"
+        required: false
+        default: "collect"
+
+concurrency:
+  group: de-scout
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run
+        env:
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "50 5 * * 1" ] || [ "${{ github.event.inputs.mode }}" = "score" ]; then
+            python scripts/de_scout.py --collect || true
+            python scripts/de_scout.py --score
+          else
+            python scripts/de_scout.py --collect
+          fi
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "clipper-bot"
+          git config user.email "clipper-bot@users.noreply.github.com"
+          git add state/de_scout
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "de-scout: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase -X ours && git push -q && break; sleep 5; done
