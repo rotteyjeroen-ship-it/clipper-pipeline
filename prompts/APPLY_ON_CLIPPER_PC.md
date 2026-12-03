@@ -1,6 +1,6 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
-## BATCH 3: written 3 Dec 2026 22:30, STATUS: TO APPLY (cut tokens: Clipping HQ check + Clip link submitter)
+## BATCH 3: written 3 Dec 2026 22:30, STATUS: APPLIED on 3 Dec 2026 (22:23 Brussels) from a chat on the clipper PC (cut tokens: Clipping HQ check + Clip link submitter)
 
 Jeroen (3 Dec 2026): "cut it now". Jeroen: open a chat on the clipper PC and say
 "apply batch 3 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
