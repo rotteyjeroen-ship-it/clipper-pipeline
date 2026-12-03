@@ -1,0 +1,63 @@
+name: shortlist
+
+# Manual (re)run of the pre-digest step: Actions -> shortlist -> Run workflow.
+# The hourly watch-streams job already shortlists every new VOD; use this to redo one, or to test a backend.
+on:
+  workflow_dispatch:
+    inputs:
+      vod:
+        description: "VOD id to redo (empty = every ready VOD without a shortlist)"
+        required: false
+        default: ""
+      backends:
+        description: "Backend order, e.g. gemini,groq,local or just local"
+        required: false
+        default: "gemini,groq,local"
+
+concurrency:
+  group: watch          # same group as watch-streams, so the two never push at the same time
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  shortlist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache local model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/clipper-models
+          key: local-llm-qwen35-4b-q4km-v1
+
+      - name: Shortlist
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          LLM_BACKENDS: ${{ github.event.inputs.backends }}
+        run: |
+          if [ -n "${{ github.event.inputs.vod }}" ]; then
+            d=$(python -c "import json,sys;r=[m['path'] for m in json.load(open('state/ready.json')) if m['vod_id']=='${{ github.event.inputs.vod }}'];print(r[0] if r else '')")
+            [ -z "$d" ] && { echo "VOD not in state/ready.json"; exit 1; }
+            python scripts/shortlist.py "$d" --force
+          else
+            python scripts/shortlist.py --missing
+          fi
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "clipper-bot"
+          git config user.email "clipper-bot@users.noreply.github.com"
+          git add -A vods
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "shortlist: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase -X ours && git push -q && break; sleep 5; done

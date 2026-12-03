@@ -61,6 +61,23 @@ jobs:
             python scripts/watch.py --max-hours 5
           fi
 
+      # Local fallback model (Qwen3.5 4B, ~3 GB). Only downloaded when no free API answered; cached after that.
+      - name: Cache local model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/clipper-models
+          key: local-llm-qwen35-4b-q4km-v1
+
+      # Pre-digest: a free model picks the top 5 clips per new VOD -> shortlist.md (what Claude's tasks read).
+      # Runs every hour but only does work for ready VODs without a shortlist yet; never fails the job.
+      - name: Shortlist new VODs
+        timeout-minutes: 60
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python scripts/shortlist.py --missing || true
+
       - name: Commit results
         if: always()
         run: |

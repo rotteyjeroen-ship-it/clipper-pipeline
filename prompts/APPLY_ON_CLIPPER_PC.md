@@ -1,7 +1,50 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
-**STATUS: ALL APPLIED on 1 Dec 2026 (10:00-10:10 Brussels) from a chat on the clipper PC. Nothing left to do.**
-The live task prompts are the source of truth; this file is kept as a record. Section 5 was changed after
+## BATCH 2: written 3 Dec 2026, STATUS: TO APPLY (pre-digest / token saving)
+
+Jeroen (3 Dec 2026): "We will follow those recommendations, construct all". A free model on GitHub Actions now picks
+the top 5 clips of every new VOD and writes `shortlist.md` next to `candidates.txt` (~1K tokens instead of ~6K).
+Backends, in order: Gemini free tier (secret GEMINI_API_KEY), Groq free tier (GROQ_API_KEY), Qwen3.5 4B on the
+runner's CPU (no key, always there), and as a last resort the 5 best heuristic windows. See README "Pre-digest".
+
+Jeroen: open a chat on the clipper PC and say
+"apply batch 2 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
+Claude in that chat: fetch this file with
+`curl -s https://raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/prompts/APPLY_ON_CLIPPER_PC.md`,
+use list_triggers to read each current prompt, change only what is listed (update_trigger, prompt only, no schedule
+or model changes), keep everything else word for word, and reply with one line per task: changed / unchanged / failed (why).
+
+### B1. Live check (trig_017GpmDvt2omeXT8q3MmfHJm)
+Replace the whole prompt with the current text of `prompts/live_check.txt` (fetch it with curl). Only change versus
+the 1 Dec version: the pending doc now carries `shortlist_url` and the message says "shortlist <url>".
+
+### B2. Live clip maker and Daily clip batch
+Add this paragraph where the prompt says how to find moments (or at the start of its method part if it only says
+"follow the gta-clip-maker skill"):
+"SHORTLIST FIRST (since 3 Dec 2026, token saving). For a VOD in the pipeline's ready.json, read
+https://raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/<path>/shortlist.md first (the pending
+doc's message has it as 'shortlist <url>'). It holds the 5 best picks (a free model's choice, best first) with
+tightened start/end, a reason and two draft hooks, plus only those picks' transcript lines. Pick from it, judge the
+hooks yourself (they are drafts) and render. Open candidates.txt only when no pick is usable or the header says
+'by heuristic' and the picks look weak; open transcript.txt only for a narrow time range. Never read a whole
+transcript."
+If the prompt has its own sentence telling it to read candidates.txt first, replace that sentence with the paragraph.
+
+### B3. Chrome poster (both accounts): Instagram through the API. DO NOT APPLY YET.
+Apply only after Jeroen says the Instagram tokens have the publish permission AND one test post through the
+publish-ig workflow worked (see README "Instagram publishing without Chrome"). Then add to the Instagram step:
+"Instagram goes through the API instead of Chrome when the item's account has a token with publish permission
+(listed in https://raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/state/publish_ready.json):
+put <item id>.mp4 (the chosen variant) and <item id>.json {id, account, caption, trial, share_to_feed: true} in
+outbox/ on the repo's outbox branch and push; the publish-ig workflow publishes it within a few minutes and writes
+state/published/<item id>.json {ok, permalink, error}. Read that file on the next run (or after 10 min) and use the
+permalink for the Content Rewards submission. ok false: fall back to the Chrome flow for that item and note the error.
+Trial reels (trial true) only work this way, not on instagram.com. YouTube stays on YouTube Studio / Buffer (the
+YouTube API locks uploads from unaudited projects to private)."
+
+---
+
+## BATCH 1 (record): STATUS: ALL APPLIED on 1 Dec 2026 (10:00-10:10 Brussels) from a chat on the clipper PC.
 applying (Jeroen: "let's do both for now"), see below.
 
 Written 1 Dec 2026. Scheduled tasks that require the clipper PC accept prompt changes only from a chat

@@ -27,11 +27,16 @@ jobs:
           IG_TOKENS: ${{ secrets.IG_TOKENS }}
           WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
         run: python scripts/stats.py --days 21
+      - name: Which Instagram tokens can publish (state/publish_ready.json)
+        continue-on-error: true
+        env:
+          IG_TOKENS: ${{ secrets.IG_TOKENS }}
+        run: python scripts/check_ig_publish.py
       - name: Commit
         run: |
           git config user.name "clipper-bot"
           git config user.email "clipper-bot@users.noreply.github.com"
-          git add state/stats.json state/stats_summary.md
+          git add state/stats.json state/stats_summary.md; [ -f state/publish_ready.json ] && git add state/publish_ready.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -q -m "stats: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull -q --rebase -X ours && git push -q && break; sleep 5; done

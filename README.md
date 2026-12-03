@@ -9,12 +9,16 @@ Claude's scheduled tasks only read the results and make the creative decisions.
 | `watch-streams` | every hour at :05 UTC | Checks whether the streamers in `config/streamers.json` are live (`state/live.json`). When a VOD has ended, it downloads 160p, transcribes it (faster-whisper base.en, in 15-minute chunks) and ranks moments. Results go to `vods/<streamer>/<vod id>/` and the newest-first index `state/ready.json`. A short check with nothing to do takes about 30 s. |
 | `clip-stats` | 10:10 and 15:10 Brussels | Pulls post stats for every account in `config/accounts.json` → `state/stats_summary.md` (per account: medians, dead posts, slots, streamers, skip rate, repost candidates, followers). YouTube from the free YouTube Data API (secret `YT_API_KEY`), Instagram from the Instagram API with Instagram Login (secret `IG_TOKENS` = `{"<username>": "<token>"}`). Windsor.ai (`WINDSOR_API_KEY`) is only a fallback for an account without a key/token. |
 | `ig-token-refresh` | Mondays 07:20 Brussels | Refreshes the Instagram tokens (they expire after 60 days otherwise) and saves them back into `IG_TOKENS`. Needs `GH_SECRETS_PAT` (fine-grained token, this repo only, Secrets: read and write). |
+| `shortlist` | inside `watch-streams` (every hour, only for VODs without one); manual rerun via Actions → shortlist | **Pre-digest**: a free model picks the top 5 clips of each ready VOD, tightens start/end and drafts two hooks → `vods/<streamer>/<vod>/shortlist.md` (+ `.json`), ~1K tokens instead of candidates.txt's ~6K. See "Pre-digest" below. |
+| `publish-ig` | on every push to the `outbox` branch | Publishes Instagram Reels through the Instagram API (no Chrome), results in `state/published/<id>.json`, then empties the outbox branch. See "Instagram publishing without Chrome". |
 | `de-scout` | hourly at :35 UTC; shortlist Mondays 06:50 Brussels | Samples every German-language GTA 6 stream on Twitch (viewers, daily follower totals) → `state/de_scout/daily/`. Mondays it ranks streamers with 30–1,000 avg viewers on growth, consistency and competition (other YouTube channels already posting their GTA 6 clips) → `state/de_scout/shortlist.md`. Secrets `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET` (Twitch dev app "ViceCityClipsDEHQ"), `YT_API_KEY`. For the German lane / collab outreach. |
 
 ## For Claude's tasks (read-only, plain HTTPS, no login needed)
 - Who is live: `https://raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/state/live.json`
-- VODs ready to clip: `.../main/state/ready.json` → each entry has `path`; read `.../main/<path>/candidates.txt`
-  (ranked windows plus a D-list of discovery moments). Open `transcript.txt` only around a timestamp.
+- VODs ready to clip: `.../main/state/ready.json` → each entry has `path`; read `.../main/<path>/shortlist.md` first
+  (top 5 picks with draft hooks). Fall back to `.../main/<path>/candidates.txt` (ranked windows plus a D-list of
+  discovery moments) only if no pick fits. Open `transcript.txt` only around a timestamp.
+- Which Instagram accounts can publish through the API: `.../main/state/publish_ready.json`
 - Stats: `.../main/state/stats_summary.md`
 - German streamer scout: `.../main/state/de_scout/shortlist.md`
 
@@ -31,3 +35,27 @@ Claude's scheduled tasks only read the results and make the creative decisions.
 - New campaign: add its credit line to `config/campaigns.json`.
 - New social account to track: add it to `config/accounts.json` (Instagram also needs its token in `IG_TOKENS`).
 - Re-process one VOD: Actions → watch-streams → Run workflow → VOD id.
+
+## Pre-digest (since 3 Dec 2026, token saving)
+`scripts/shortlist.py` sends a VOD's candidates.txt to a free model and writes shortlist.md / shortlist.json.
+`scripts/llm.py` tries, in order:
+1. **Gemini** free tier (Google AI Studio). Secret `GEMINI_API_KEY`; optional repo variable/env `GEMINI_MODEL`
+   (default `gemini-flash-latest`). Best quality. Free-tier prompts may be used by Google; fine for public streams.
+2. **Groq** free tier. Secret `GROQ_API_KEY`; optional `GROQ_MODEL` (default `llama-3.3-70b-versatile`).
+3. **Local**: Qwen3.5 4B (Q4_K_M, ~3 GB, `ggml-org/Qwen3.5-4B-GGUF`) on the runner's 4 CPUs through
+   llama-cpp-python. Needs no key; installed and downloaded on first use, then cached. Gets a compact prompt
+   (12 best windows, in-window lines only). Slower (minutes per VOD) and weaker, but free and always there.
+4. **Heuristic**: if every model fails, the 5 best windows by candidates.py score, no hooks (header says "by heuristic").
+A missing key just skips that backend, so it works with no secrets at all (local only).
+Test one backend: Actions → shortlist → Run workflow → backends `local` (or `gemini`), VOD id.
+
+## Instagram publishing without Chrome (built 3 Dec 2026, inactive until the tokens can publish)
+1. Jeroen: in the Meta app used for the stats tokens, add the permission `instagram_business_content_publish`,
+   log in again for each account with that scope and put the new long-lived tokens in `IG_TOKENS` (same JSON).
+2. The clip-stats job then writes `state/publish_ready.json` (ready true per account).
+3. A task (or a chat) pushes `outbox/<id>.mp4` + `outbox/<id>.json` {id, account, caption, trial, share_to_feed}
+   to the `outbox` branch. publish-ig publishes it, writes `state/published/<id>.json` {ok, permalink | error} on
+   main and wipes the outbox branch. Trial reels work this way (not on instagram.com). The `#ad` stays first in the
+   caption for paid campaigns.
+4. Do one test post, then apply batch 2 / B3 in prompts/APPLY_ON_CLIPPER_PC.md.
+YouTube is not done through the API on purpose: uploads from unaudited API projects are locked to private.
