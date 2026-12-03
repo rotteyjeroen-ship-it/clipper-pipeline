@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2947333912",
+  "streamer": "Jynxzi",
+  "platform": "twitch",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://www.twitch.tv/videos/2947333912",
+  "title": "[693/730] 🟡 OPENING 200 ALPHA PACKS @ 3:30 PM ET 🟡 NEW PACKS NEW SEASON 🟡 FLYIN TO VEGAS TMR 🟡",
+  "duration_s": 18202,
+  "stream_start_utc": "2026-12-02T19:38:36+00:00",
+  "processed_at": "2026-12-03T02:22:38+00:00",
+  "processing_s": 417,
+  "transcribed_last_hours": 4,
+  "path": "vods/Jynxzi/2947333912"
+ },
+ {
   "vod_id": "01a233fe-0840-76cf-9492-50c3ae1dc676",
   "streamer": "xQc",
   "platform": "kick",

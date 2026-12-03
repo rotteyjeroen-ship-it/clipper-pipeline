@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2946899875",
-  "checked_at": "2026-12-02T23:52:45+00:00"
+  "checked_at": "2026-12-03T02:15:35+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2946779841",
-  "checked_at": "2026-12-02T23:52:46+00:00"
+  "checked_at": "2026-12-03T02:15:36+00:00"
  },
  "Jynxzi": {
-  "live": true,
-  "title": "Jynxzi (live) 2026-12-02 23:52",
+  "live": false,
+  "title": "[693/730] 🟡 OPENING 200 ALPHA PACKS @ 3:30 PM ET 🟡 NEW PACKS NEW SEASON 🟡 FLYIN TO VEGAS TMR 🟡",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-02T19:55:14+00:00",
-  "last_vod": null,
-  "checked_at": "2026-12-02T23:52:47+00:00"
+  "live_since": null,
+  "last_vod": "2947333912",
+  "checked_at": "2026-12-03T02:15:39+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a233fe-0840-76cf-9492-50c3ae1dc676",
-  "checked_at": "2026-12-02T23:52:47+00:00"
+  "checked_at": "2026-12-03T02:15:39+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,6 +42,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2945762113",
-  "checked_at": "2026-12-02T23:52:48+00:00"
+  "checked_at": "2026-12-03T02:15:40+00:00"
  }
 }
