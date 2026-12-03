@@ -1,4 +1,4 @@
-# Clip stats 2026-12-03 12:27 Brussels (last 21 days; YouTube Data API, Instagram API)
+# Clip stats 2026-12-03 17:33 Brussels (last 21 days; YouTube Data API, Instagram API)
 
 PROBLEMS (stats below are incomplete):
 - YouTube leonidadashcam123: HTTP 404: {
@@ -15,30 +15,32 @@ Accounts: youtube/Vice City Clips DE HQ subscribers 0, total_views 1127, videos 
 ## instagram leonidadashcam123: 37 posts, 14-day median views 125, total views 3952
 - median skip rate (left in first 3 s) 34%, median avg watch 8.5 s
 - engagement (likes+comments+shares / views) 0.25% (campaigns want 0.8%+)
-- DEAD (0 views after 12 h+): 8: 2026-12-02 slot 02:00, 2026-12-01 slot 23:00, 2026-11-30 slot 23:00, 2026-11-28 slot 02:00, 2026-11-26 slot 23:00, 2026-11-26 slot 18:00, 2026-11-25 slot 23:00, 2026-11-19 slot 18:00
+- DEAD (0 views after 12 h+): 9: 2026-12-03 slot 02:00, 2026-12-02 slot 02:00, 2026-12-01 slot 23:00, 2026-11-30 slot 23:00, 2026-11-28 slot 02:00, 2026-11-26 slot 23:00, 2026-11-26 slot 18:00, 2026-11-25 slot 23:00, 2026-11-19 slot 18:00
 - repost candidates (3-10 d old, >=2x median and >=500): none
 - by slot (median views of live posts, n): 18:00 163 (n=8); 12:00 154 (n=1); 02:00 145 (n=2); 21:00 128 (n=10); 16:00 126 (n=2); 14:00 124 (n=2); 23:00 122 (n=2)
 - by streamer (median views of live posts, n): Kai Cenat 172 (n=3); KreekCraft 168 (n=4); Dom 131 (n=1); Boeshi 126 (n=18); Dylan Page 124 (n=1)
 - top 3: 219 views: One overtake too many. GTA 6 crash physics are something else. | 193 views: Watch KreekCraft on YouTube and Twitch #GTA6 #KreekCraft #GrandTheftAu | 176 views: KreekCraft tries the GTA 6 money glitch and it actually works 😱
 
-## youtube Vice City Clips DE HQ: 1 posts, 14-day median views 1, total views 1167
+## youtube Vice City Clips DE HQ: 1 posts, 14-day median views 1168, total views 1168
 - engagement (likes+comments+shares / views) 0.60% (campaigns want 0.8%+)
 - repost candidates (3-10 d old, >=2x median and >=500): none
-- top 3: 1167 views: Dom lehnt den GTA 6 Geld-Glitch ab und grindet lieber 💀 #shorts #Dom
+- by slot (median views of live posts, n): 18:00 1168 (n=1)
+- by streamer (median views of live posts, n): Dom 1168 (n=1)
+- top 3: 1168 views: Dom lehnt den GTA 6 Geld-Glitch ab und grindet lieber 💀 #shorts #Dom
 
-## youtube dailystreamdosehq: 3 posts, 14-day median views 1425, total views 3455
-- engagement (likes+comments+shares / views) 1.19% (campaigns want 0.8%+)
+## youtube dailystreamdosehq: 3 posts, 14-day median views 1444, total views 4233
+- engagement (likes+comments+shares / views) 0.97% (campaigns want 0.8%+)
 - repost candidates (3-10 d old, >=2x median and >=500): none
-- by slot (median views of live posts, n): 02:00 1425 (n=2)
-- by streamer (median views of live posts, n): Jynxzi 1603 (n=1); CaseOh 1247 (n=1)
-- top 3: 1603 views: Jynxzi catches his own pro player vaping mid-match 😭 #jynxzi #shorts | 1247 views: CaseOh gets chased by giant donuts and still thinks they look good 🍩 # | 605 views: Jynxzi finds out his duo was secretly engaged for 2 months 😭 #jynxzi #
+- by slot (median views of live posts, n): 02:00 1444 (n=2)
+- by streamer (median views of live posts, n): Jynxzi 1642 (n=1); CaseOh 1247 (n=1)
+- top 3: 1642 views: Jynxzi catches his own pro player vaping mid-match 😭 #jynxzi #shorts | 1344 views: Jynxzi finds out his duo was secretly engaged for 2 months 😭 #jynxzi # | 1247 views: CaseOh gets chased by giant donuts and still thinks they look good 🍩 #
 
 Posts (newest first): date Brussels | platform | account | views | skip | watch s | likes/comm | line 1
-12-03 02:07 | yo | dailystreamd | 605 | - | - | 18/0 | Jynxzi finds out his duo was secretly engaged for 2 months 😭 #jynxzi #shorts
+12-03 02:07 | yo | dailystreamd | 1344 | - | - | 18/0 | Jynxzi finds out his duo was secretly engaged for 2 months 😭 #jynxzi #shorts
 12-03 02:02 | in | leonidadashc | 0 | 0% | - | 0/0 | #ad Dom refuses the GTA 6 money glitch: "I'd rather hard work for it" 💀 gta 6 mo
 12-02 21:03 | in | leonidadashc | 140 | 29% | 10.0 | 0/0 | #ad Dom robs a GTA 6 jewelry store while Jason just stands there doing nothing 😭
-12-02 18:04 | yo | Vice City Cl | 1167 | - | - | 7/0 | Dom lehnt den GTA 6 Geld-Glitch ab und grindet lieber 💀 #shorts #Dom
-12-02 02:05 | yo | dailystreamd | 1603 | - | - | 8/0 | Jynxzi catches his own pro player vaping mid-match 😭 #jynxzi #shorts
+12-02 18:04 | yo | Vice City Cl | 1168 | - | - | 7/0 | Dom lehnt den GTA 6 Geld-Glitch ab und grindet lieber 💀 #shorts #Dom
+12-02 02:05 | yo | dailystreamd | 1642 | - | - | 8/0 | Jynxzi catches his own pro player vaping mid-match 😭 #jynxzi #shorts
 12-02 02:02 | in | leonidadashc | 0 | 0% | - | 0/0 | Boeshi robs a GTA 6 store and turns $250 into $880 in seconds 💰 gta 6 store robb
 12-01 23:02 | in | leonidadashc | 0 | 0% | - | 0/0 | Boeshi gets busted mid fist fight in GTA 6 and can't believe the cops came for h
 12-01 21:03 | in | leonidadashc | 113 | 27% | 7.5 | 0/0 | #ad Boeshi's Jason goes limp mid boat chase, a GTA 6 glitch nobody expected 😭
