@@ -1,6 +1,6 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
-## BATCH 2: written 3 Dec 2026, STATUS: TO APPLY (pre-digest / token saving)
+## BATCH 2: written 3 Dec 2026, STATUS: B1 + B2 APPLIED by Jeroen on 3 Dec 2026 (evening); B3 waits for the Instagram API (blocked: phone-number issue)
 
 Jeroen (3 Dec 2026): "We will follow those recommendations, construct all". A free model on GitHub Actions now picks
 the top 5 clips of every new VOD and writes `shortlist.md` next to `candidates.txt` (~1K tokens instead of ~6K).

@@ -32,9 +32,24 @@ def _gemini(system, user, max_tokens):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {"systemInstruction": {"parts": [{"text": system}]},
             "contents": [{"role": "user", "parts": [{"text": user}]}],
-            "generationConfig": {"temperature": 0.3, "maxOutputTokens": max_tokens,
-                                 "responseMimeType": "application/json"}}
-    d = _post(url, body, {"x-goog-api-key": key})
+            "generationConfig": {"temperature": 0.3, "maxOutputTokens": max_tokens + 4096,
+                                 "responseMimeType": "application/json",
+                                 # keep "thinking" short: it made the first live call time out (3 Dec 2026)
+                                 "thinkingConfig": {"thinkingLevel": "low"}}}
+    try:
+        d = _post(url, body, {"x-goog-api-key": key}, timeout=420)
+    except urllib.error.HTTPError as e:
+        if e.code != 400:
+            raise
+        # older Flash models don't know thinkingLevel: retry with a small thinking budget, then without
+        body["generationConfig"]["thinkingConfig"] = {"thinkingBudget": 512}
+        try:
+            d = _post(url, body, {"x-goog-api-key": key}, timeout=420)
+        except urllib.error.HTTPError as e2:
+            if e2.code != 400:
+                raise
+            body["generationConfig"].pop("thinkingConfig")
+            d = _post(url, body, {"x-goog-api-key": key}, timeout=420)
     parts = d["candidates"][0]["content"]["parts"]
     return "".join(p.get("text", "") for p in parts if not p.get("thought")), f"gemini/{model}"
 
