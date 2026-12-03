@@ -1,5 +1,32 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 3: written 3 Dec 2026 22:30, STATUS: TO APPLY (cut tokens: Clipping HQ check + Clip link submitter)
+
+Jeroen (3 Dec 2026): "cut it now". Jeroen: open a chat on the clipper PC and say
+"apply batch 3 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
+Claude in that chat: fetch this file with curl. For C1 you don't need the old prompt: don't page list_triggers for it.
+Reply one line per task: changed / unchanged / failed (why).
+
+### C1. Clipping HQ check (trig_016g7L4HcSYtbDN8XrbzdDSc): replace the whole prompt
+New prompt = the exact text of
+https://raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/prompts/clipping_hq_check.txt
+(update_trigger with prompt only; schedule and model stay). ~1.1K tokens instead of ~4.5K, and per run: no Windsor,
+no vidIQ, no comment-reply drafts (every post has 0 comments), Content Rewards in Chrome on Mondays only instead of
+every run, stats only from the GitHub stats summary.
+
+### C2. Clip link submitter: stop before Chrome when there is nothing to submit
+Find it with list_triggers (name contains "link submitter"). Insert this paragraph at the very top of its prompt,
+keep everything else word for word:
+"GATE FIRST (Jeroen, 3 Dec 2026, token saving): before loading any Chrome tool, find what could need submitting:
+posts that went out in the last 45 minutes (Buffer list_posts sent, sort dueAt desc, first 20, no metrics; plus
+clip records in data/clips/used posted by the Chrome poster in the last 45 minutes) whose caption or record belongs
+to an APPROVED campaign that still takes clips (data/cr/campaigns status not Ended/Paused/Submissions closed/Clip
+limit reached/out of budget) and that have no data/cr/submissions record yet. Growth-lane (dailystreamdosehq) and
+German (Vice City Clips DE HQ) posts never need submitting. Nothing found → reply 'nothing to submit' and stop:
+no Chrome, no screenshots, no other checks."
+
+---
+
 ## BATCH 2: written 3 Dec 2026, STATUS: B1 + B2 APPLIED by Jeroen on 3 Dec 2026 (evening); B3 waits for the Instagram API (blocked: phone-number issue)
 
 Jeroen (3 Dec 2026): "We will follow those recommendations, construct all". A free model on GitHub Actions now picks
