@@ -1,0 +1,84 @@
+name: publish-ig
+
+# Instagram Reels without Chrome. A Claude task pushes <id>.mp4 + <id>.json to the "outbox" branch
+# (folder outbox/); this job publishes every job through the Instagram API, writes the result to
+# state/published/<id>.json on main, and then wipes the outbox branch so the videos don't stay in the repo.
+# Job json: {"id", "account" (instagram username), "caption", "trial" (bool), "share_to_feed" (bool)}
+# Needs secret IG_TOKENS with tokens that include instagram_business_content_publish.
+on:
+  push:
+    branches: [outbox]
+
+concurrency:
+  group: publish-ig
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: outbox
+          path: outbox-branch
+
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Publish
+        env:
+          IG_TOKENS: ${{ secrets.IG_TOKENS }}
+        run: |
+          mkdir -p main/state/published
+          sha=$(git -C outbox-branch rev-parse HEAD)
+          shopt -s nullglob
+          for job in outbox-branch/outbox/*.json; do
+            id=$(basename "$job" .json)
+            [ -f "main/state/published/$id.json" ] && { echo "$id already published, skipping"; continue; }
+            [ -f "outbox-branch/outbox/$id.mp4" ] || { echo "$id: no $id.mp4 next to the job"; continue; }
+            url="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${sha}/outbox/$id.mp4"
+            RESULT_FILE="main/state/published/$id.json" python main/scripts/publish_ig.py "$job" "$url" || true
+          done
+
+      - name: Save results on main
+        run: |
+          cd main
+          git config user.name "clipper-bot"
+          git config user.email "clipper-bot@users.noreply.github.com"
+          git add -A state/published
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -q -m "publish-ig: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase -X ours && git push -q && break; sleep 5; done
+
+      # Leave the outbox branch empty again (one fresh commit, no history), so videos never pile up.
+      # Only if nobody pushed a new job while this ran (then the next run handles both).
+      - name: Empty the outbox branch
+        run: |
+          cd outbox-branch
+          git fetch -q origin outbox
+          if [ "$(git rev-parse origin/outbox)" != "$(git rev-parse HEAD)" ]; then
+            echo "new jobs arrived meanwhile; leaving the branch for the next run"; exit 0
+          fi
+          git config user.name "clipper-bot"
+          git config user.email "clipper-bot@users.noreply.github.com"
+          # The branch must keep this workflow file (a push runs the workflow from the pushed branch).
+          git checkout -q --orphan fresh
+          git rm -rq --cached outbox
+          rm -f outbox/*.mp4 outbox/*.json
+          git add -A outbox .github && git commit -q -m "outbox emptied"
+          git push -q --force origin fresh:outbox || {
+            echo "force push refused; deleting the files with a normal commit instead"
+            git checkout -q -B outbox origin/outbox
+            git rm -q --ignore-unmatch outbox/*.mp4 outbox/*.json
+            git commit -q -m "outbox emptied" && git push -q origin outbox
+          }
