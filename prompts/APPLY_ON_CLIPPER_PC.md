@@ -1,5 +1,36 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 4: written 4 Dec 2026, STATUS: TO APPLY (cut Chrome posting)
+
+Jeroen (4 Dec 2026): "cut there too", chose: swap the dead TikTok in Buffer for dailystreamdosehq Instagram, plus
+Chrome efficiency rules. Kept as they are: the 3rd leonidadashcam123 YouTube Short via Chrome, the Facebook Page
+reshare, one Chrome run per account.
+
+### D0. Jeroen, by hand in Buffer (do this first, ~2 min)
+Buffer → Settings → Channels: disconnect TikTok "leonidadashcam123" (paused since 24 Nov), then connect Instagram
+"dailystreamdosehq" (must be a Business/Creator account, the same kind as leonidadashcam123). The free plan holds 3.
+
+### D1. Every task that uploads dailystreamdosehq Instagram reels through Chrome (Chrome poster / Live clip maker /
+Daily clip batch: whichever prompt has that step)
+Claude in the clipper-PC chat: first call Buffer list_channels (org 6afef8e4668f7d3c7badb0ee) and take the id of the
+instagram channel named dailystreamdosehq; if it isn't there, D0 isn't done: stop and tell Jeroen. Then replace
+that Chrome upload step with:
+"dailystreamdosehq Instagram goes through Buffer (channel <id>, connected 4 Dec 2026), exactly like
+leonidadashcam123 Instagram: create_post with the same media, caption, time and options you use for
+leonidadashcam123's Instagram posts (addToQueue false, the slot time). No Chrome for it. Buffer's free plan holds max 10
+scheduled posts per channel. Trial Reels for this account are dropped (Buffer can't make them)."
+Also add the channel id to the Buffer channel list in the Clipping HQ check prompt (one line after the Buffer line).
+
+### D2. Chrome efficiency rules: add to every task that uses Claude in Chrome (paragraph at the top)
+"CHROME, CHEAP (Jeroen, 4 Dec 2026): read pages as text (find / read_page / get_page_text); take a screenshot only
+when the text can't tell you what you need, and at most one check after each upload. Don't reload a page to
+re-check something you already read. Load all Chrome tools in one ToolSearch. If a step fails twice, stop that item,
+write it down (escalation doc / note as the prompt says) and go on; never loop. Close the tabs you opened."
+
+Reply one line per task: changed / unchanged / failed (why).
+
+---
+
 ## BATCH 3: written 3 Dec 2026 22:30, STATUS: APPLIED on 3 Dec 2026 (22:23 Brussels) from a chat on the clipper PC (cut tokens: Clipping HQ check + Clip link submitter)
 
 Jeroen (3 Dec 2026): "cut it now". Jeroen: open a chat on the clipper PC and say
