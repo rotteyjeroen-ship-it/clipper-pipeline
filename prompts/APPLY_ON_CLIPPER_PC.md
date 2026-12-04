@@ -1,5 +1,51 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 6: written 4 Dec 2026 15:20, STATUS: TO APPLY (Live clip maker once a day, Daily clip batch only fills gaps)
+
+Jeroen (4 Dec 2026 15:15): "Only run live clip maker at 23:37 and let it check all new streams from the day, keep
+daily clip batch to fill the gaps if no new interesting streams came up."
+Already done from the work-laptop chat: Live clip maker schedule = 23:37 daily (trig_019SSZwSgPTBRWdnTadLQCNJ,
+renamed "Live clip maker (1x/day 23:37, all of the day's streams)"). Jeroen: open a chat on the clipper PC and say
+"apply batch 6 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md". Reply one line per item.
+
+### F1. Live check (trig_017GpmDvt2omeXT8q3MmfHJm): schedule + prompt
+- Schedule: once a day at 23:27 Brussels (cron "CRON_TZ=Europe/Brussels 27 23 * * *"), name
+  "Live check (1x/day 23:27, small model)". It must run before the Live clip maker (23:37).
+- Prompt edits (keep the rest word for word):
+  - First paragraph: replace the run times with "Runs once a day at 23:27 Brussels; the Live clip maker runs at 23:37
+    and clips all of the day's ended streams in one run (Jeroen, 4 Dec 2026)."
+  - Step 2a: "processed_at is less than 12 hours ago" → "processed_at is less than 26 hours ago".
+  - Step 2b (LIVE event): delete it; ENDED events only (a once-a-day clip run can't post mid-stream clips in time).
+    Also drop the LIVE bullet of step 3.
+  - Step 3: "at most 2 per run" → "at most 6 per run".
+
+### F2. Live clip maker (trig_019SSZwSgPTBRWdnTadLQCNJ): prompt
+- First paragraph: replace the schedule text with "You run once a day at 23:37 Brussels (Jeroen, 4 Dec 2026: one run
+  that checks all of the day's new streams), 10 minutes after the Live check (23:27)."
+- STEP 0: replace "pick ONE doc ... Other pending docs wait for the next run." with: "Work through ALL pending ENDED
+  docs in this one run (there is no later run today): approved-campaign docs first, then growth lane, oldest first
+  within each. Set any "live" doc to status "expired". Take each doc (status "taken" with ifVersion), do steps 1-6 for
+  it, mark it done/failed, then the next. The CAPS and SLOTS still apply across the whole run (count what you queued
+  earlier in this run). Stop when the caps or free slots run out; leave the remaining docs "pending" with note
+  "no slots, for the daily batch" and write data/live/covered/<vod id> {full false, clips_made 0, note "no free
+  slots"} for them so the Daily clip batch can use those VODs. Load the skill, Chrome tools and the Buffer upload
+  page once and reuse them for all docs."
+- TWO MODES: LIVE mode is no longer used (the Live check writes ENDED docs only since 4 Dec 2026); keep the text
+  for old docs but treat any "live" doc as expired.
+
+### F3. Daily clip batch (trig_012g8WoZ94gbiLVqNkcMsSEf): gap filler (schedule stays: 07:09 every 2nd day)
+Insert at the very top of the prompt:
+"GAP FILLER FIRST (Jeroen, 4 Dec 2026: the Live clip maker now clips all of each day's streams at 23:37; this batch
+only fills the gaps when no new interesting streams came up). Before loading the skill or any Chrome tool: count, for
+leonidadashcam123 Instagram, the posts due in the next 36 h (Buffer list_posts status scheduled on channel
+6afef955ece6dfde5f1e9729, plus data/queue/chrome items for leonidadashcam123 with status queued/needs_ok/posting
+that list instagram). If that is 4 or more, reply 'queue filled by the Live clip maker' and stop: no clips, no repost,
+no German version, no Chrome, no push. Otherwise fill only the free slots in the next 36 h, preferring VODs the Live
+clip maker left over (data/live/covered with full false) and reposts of winners; the German version (6e) only if
+gta_de has nothing queued for the next 36 h."
+
+---
+
 ## BATCH 5: written 4 Dec 2026 13:15, STATUS: APPLIED on 4 Dec 2026 (13:19-13:24 Brussels) from a chat on the clipper PC (drop the 3rd leonidadashcam123 YouTube Short)
 
 Applied: Daily clip batch (step 5: max 2 leonidadashcam123 YouTube Shorts/day, both via Buffer, Chrome-queue YouTube items
