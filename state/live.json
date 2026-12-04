@@ -1,12 +1,12 @@
 {
  "Boeshi": {
-  "live": true,
-  "title": "Streaming GTA 6 (gone wrong) 2026-12-04 09:06",
+  "live": false,
+  "title": "Streaming GTA 6 (gone wrong)",
   "lane": "gta",
   "campaign": "boeshi-gta6",
-  "live_since": "2026-12-04T07:16:05+00:00",
+  "live_since": null,
   "last_vod": "2948712868",
-  "checked_at": "2026-12-04T09:06:47+00:00"
+  "checked_at": "2026-12-04T10:58:27+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2948595916",
-  "checked_at": "2026-12-04T09:06:48+00:00"
+  "checked_at": "2026-12-04T10:58:28+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2948173299",
-  "checked_at": "2026-12-04T09:06:50+00:00"
+  "checked_at": "2026-12-04T10:58:30+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a23dec-9ab0-7c76-8848-3eebb6d3ec5f",
-  "checked_at": "2026-12-04T09:06:52+00:00"
+  "checked_at": "2026-12-04T10:58:30+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,6 +42,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2945762113",
-  "checked_at": "2026-12-04T09:06:53+00:00"
+  "checked_at": "2026-12-04T10:58:31+00:00"
  }
 }
