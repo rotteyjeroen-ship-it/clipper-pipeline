@@ -1,6 +1,8 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
-## BATCH 4: written 4 Dec 2026, STATUS: TO APPLY (cut Chrome posting)
+## BATCH 4: written 4 Dec 2026, STATUS: APPLIED on 4 Dec 2026 (11:36-11:43 Brussels) from a chat on the clipper PC (cut Chrome posting)
+
+Applied: D0 done by Jeroen (Buffer channel dailystreamdosehq instagram 6b12972a8541f09ecb411a79). D1 in Chrome poster (Buffer create_post for dailystreamdosehq Instagram, dueAt = run time + 2 min since the slot has just passed; Buffer limit widened for that; FB reshare not possible via Buffer, noted 'fb share not via Buffer') and Clipping HQ check (channel id). Live clip maker unchanged for D1 (growth lane always queues to the poster). D2 added to Chrome poster, Live clip maker, Daily clip batch, Clip link submitter (below its GATE FIRST), Clipping HQ check, Clipping Opus fallback, Facebook-views one-off. Not touched: disabled Vyro checks + evening check, Live check, Kodak weekly report.
 
 Jeroen (4 Dec 2026): "cut there too", chose: swap the dead TikTok in Buffer for dailystreamdosehq Instagram, plus
 Chrome efficiency rules. Kept as they are: the 3rd leonidadashcam123 YouTube Short via Chrome, the Facebook Page
