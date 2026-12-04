@@ -1,6 +1,14 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
-## BATCH 5: written 4 Dec 2026 13:15, STATUS: TO APPLY (drop the 3rd leonidadashcam123 YouTube Short)
+## BATCH 5: written 4 Dec 2026 13:15, STATUS: APPLIED on 4 Dec 2026 (13:19-13:24 Brussels) from a chat on the clipper PC (drop the 3rd leonidadashcam123 YouTube Short)
+
+Applied: Daily clip batch (step 5: max 2 leonidadashcam123 YouTube Shorts/day, both via Buffer, Chrome-queue YouTube items
+count toward the 2, repost uses one of them). Chrome poster (ACCOUNTS + LIMITS updated; new step-4 bullet: leonidadashcam123
+YouTube via Buffer create_post, dueAt now + 2 min, skipped when Buffer already has 2 YouTube posts within 24 h; Clip link
+submitter submits those; YouTube Studio step kept only for dailystreamdosehq and gta_de). Live clip maker (YouTube cap 3 -> 2;
+"post now" leonidadashcam123 YouTube via Buffer, waits for sent, submits externalLink itself and records it under the Buffer
+post id). Unchanged: Clipping HQ check, Clip link submitter, Opus fallback, Live check, Facebook one-off, disabled tasks.
+All three still use Chrome for other uploads, so none of them can drop Chrome / the clipper PC.
 
 Jeroen (4 Dec 2026 13:14): "we drop the 3rd video". Jeroen: open a chat on the clipper PC and say
 "apply batch 5 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md". Chrome runs stay separate per account
