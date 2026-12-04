@@ -1,13 +1,30 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 5: written 4 Dec 2026 13:15, STATUS: TO APPLY (drop the 3rd leonidadashcam123 YouTube Short)
+
+Jeroen (4 Dec 2026 13:14): "we drop the 3rd video". Jeroen: open a chat on the clipper PC and say
+"apply batch 5 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md". Chrome runs stay separate per account
+(different slots), unless two runs turn out to upload within the same hour: then merge them into one run.
+
+### E1. Drop the 3rd leonidadashcam123 YouTube Short (Jeroen, 4 Dec 2026)
+Wherever a prompt allows leonidadashcam123 "up to 3 YouTube Shorts per day" or uploads its YouTube Shorts through
+YouTube Studio in Chrome: change it to "max 2 YouTube Shorts per day, both through Buffer (free plan: max 2 per
+rolling 24 h). No YouTube Studio uploads for leonidadashcam123. When a repost of a winner is due, it uses one of
+these 2 slots." Remove the Chrome YouTube Studio step for this account. (Clipping HQ check: its lean prompt has no
+such rule; nothing to change there.) If a task's only Chrome work was this upload, tell Jeroen it may no longer
+need Chrome or the clipper PC.
+
+Reply one line per task: changed / unchanged / failed (why).
+
+---
+
 ## BATCH 4: written 4 Dec 2026, STATUS: APPLIED on 4 Dec 2026 (11:36-11:43 Brussels) from a chat on the clipper PC (cut Chrome posting)
 
 Applied: D0 done by Jeroen (Buffer channel dailystreamdosehq instagram 6b12972a8541f09ecb411a79). D1 in Chrome poster (Buffer create_post for dailystreamdosehq Instagram, dueAt = run time + 2 min since the slot has just passed; Buffer limit widened for that; FB reshare not possible via Buffer: since 12:58 the poster pushes Jeroen 'Share to FB: ...' and he shares it from his phone for now; revisit automation later if FB turns out to matter) and Clipping HQ check (channel id). Live clip maker unchanged for D1 (growth lane always queues to the poster). D2 added to Chrome poster, Live clip maker, Daily clip batch, Clip link submitter (below its GATE FIRST), Clipping HQ check, Clipping Opus fallback, Facebook-views one-off. Not touched: disabled Vyro checks + evening check, Live check, Kodak weekly report.
 
 Jeroen (4 Dec 2026): "cut there too", chose: swap the dead TikTok in Buffer for dailystreamdosehq Instagram, plus
-Chrome efficiency rules. 4 Dec 13:14 he added: drop the 3rd leonidadashcam123 YouTube Short (D3). The Facebook
-Page reshare he changed himself. Chrome runs stay separate per account (different slots), unless two runs turn out
-to upload within the same hour: then merge them into one run.
+Chrome efficiency rules. Kept as they are: the 3rd leonidadashcam123 YouTube Short via Chrome (dropped later, see
+batch 5), the Facebook Page reshare, one Chrome run per account.
 
 ### D0. Jeroen, by hand in Buffer (do this first, ~2 min)
 Buffer → Settings → Channels: disconnect TikTok "leonidadashcam123" (paused since 24 Nov), then connect Instagram
@@ -29,14 +46,6 @@ Also add the channel id to the Buffer channel list in the Clipping HQ check prom
 when the text can't tell you what you need, and at most one check after each upload. Don't reload a page to
 re-check something you already read. Load all Chrome tools in one ToolSearch. If a step fails twice, stop that item,
 write it down (escalation doc / note as the prompt says) and go on; never loop. Close the tabs you opened."
-
-### D3. Drop the 3rd leonidadashcam123 YouTube Short (Jeroen, 4 Dec 2026)
-Wherever a prompt allows leonidadashcam123 "up to 3 YouTube Shorts per day" or uploads its YouTube Shorts through
-YouTube Studio in Chrome: change it to "max 2 YouTube Shorts per day, both through Buffer (free plan: max 2 per
-rolling 24 h). No YouTube Studio uploads for leonidadashcam123. When a repost of a winner is due, it uses one of
-these 2 slots." Remove the Chrome YouTube Studio step for this account. (Clipping HQ check: its lean prompt has no
-such rule; nothing to change there.) If a task's only Chrome work was this upload, tell Jeroen it may no longer
-need Chrome or the clipper PC.
 
 Reply one line per task: changed / unchanged / failed (why).
 
