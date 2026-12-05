@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2948712868",
-  "checked_at": "2026-12-04T23:53:44+00:00"
+  "checked_at": "2026-12-05T01:19:32+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2948595916",
-  "checked_at": "2026-12-04T23:53:45+00:00"
+  "checked_at": "2026-12-05T01:19:33+00:00"
  },
  "Jynxzi": {
-  "live": false,
-  "title": "[694/730] 🚨 EARLY STREAM 🚨 NEW RAINBOW 6 SIEGE SEASON DAY 3 🚨 FLYING TO VEGAS LATER TONIGHT 🚨",
+  "live": true,
+  "title": "[695/730] ⭐️ LAS VEGAS IRL STREAM ⭐️ DAY 1 of 2 ⭐️ 2026-12-05 01:19",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "2948173299",
-  "checked_at": "2026-12-04T23:53:47+00:00"
+  "live_since": "2026-12-05T01:19:35+00:00",
+  "last_vod": "2949384961",
+  "checked_at": "2026-12-05T01:19:35+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a23dec-9ab0-7c76-8848-3eebb6d3ec5f",
-  "checked_at": "2026-12-04T23:53:47+00:00"
+  "checked_at": "2026-12-05T01:19:36+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,6 +42,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2945762113",
-  "checked_at": "2026-12-04T23:53:48+00:00"
+  "checked_at": "2026-12-05T01:19:37+00:00"
  }
 }
