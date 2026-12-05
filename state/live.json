@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2949717602",
-  "checked_at": "2026-12-05T17:46:24+00:00"
+  "checked_at": "2026-12-05T18:49:57+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2949540970",
-  "checked_at": "2026-12-05T17:46:25+00:00"
+  "checked_at": "2026-12-05T18:49:58+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2949384961",
-  "checked_at": "2026-12-05T17:46:26+00:00"
+  "checked_at": "2026-12-05T18:49:59+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,15 +33,15 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a23dec-9ab0-7c76-8848-3eebb6d3ec5f",
-  "checked_at": "2026-12-05T17:46:27+00:00"
+  "checked_at": "2026-12-05T18:49:59+00:00"
  },
  "Kai Cenat": {
-  "live": false,
-  "title": null,
+  "live": true,
+  "title": "🎄BEAUTIFUL SATURDAY🎄CLICK HERE🎄 2026-12-05 18:50",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": null,
-  "checked_at": "2026-12-05T17:46:28+00:00"
+  "live_since": "2026-12-05T18:50:01+00:00",
+  "last_vod": "2950148853",
+  "checked_at": "2026-12-05T18:50:01+00:00"
  }
 }
