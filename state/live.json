@@ -6,25 +6,25 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": null,
-  "checked_at": "2026-12-05T02:56:47+00:00"
+  "checked_at": "2026-12-05T03:59:00+00:00"
  },
  "CaseOh": {
-  "live": false,
-  "title": null,
+  "live": true,
+  "title": "🟨LOSING MY MIND🟨",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": null,
-  "checked_at": "2026-12-05T02:56:48+00:00"
+  "live_since": "2026-12-05T03:59:01+00:00",
+  "last_vod": "2948595916",
+  "checked_at": "2026-12-05T03:59:01+00:00"
  },
  "Jynxzi": {
   "live": true,
-  "title": "[695/730] ⭐️ LAS VEGAS IRL STREAM ⭐️ DAY 1 of 2 ⭐️ 2026-12-05 02:56",
+  "title": "[695/730] ⭐️ LAS VEGAS IRL STREAM ⭐️ DAY 1 of 2 ⭐️ 2026-12-05 03:59",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": "2026-12-05T01:19:35+00:00",
   "last_vod": "2949384961",
-  "checked_at": "2026-12-05T02:56:50+00:00"
+  "checked_at": "2026-12-05T03:59:03+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,15 +33,15 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a23dec-9ab0-7c76-8848-3eebb6d3ec5f",
-  "checked_at": "2026-12-05T02:56:51+00:00"
+  "checked_at": "2026-12-05T03:59:04+00:00"
  },
  "Kai Cenat": {
   "live": false,
-  "title": null,
+  "title": "Offline !socials !reddit !discord",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": null,
-  "last_vod": null,
-  "checked_at": "2026-12-05T02:56:52+00:00"
+  "last_vod": "2945762113",
+  "checked_at": "2026-12-05T03:59:05+00:00"
  }
 }
