@@ -1,21 +1,21 @@
 {
  "Boeshi": {
-  "live": false,
-  "title": null,
+  "live": true,
+  "title": "Streaming GTA 6 (Going To Aldi 6) 2026-12-05 08:50",
   "lane": "gta",
   "campaign": "boeshi-gta6",
-  "live_since": null,
-  "last_vod": null,
-  "checked_at": "2026-12-05T07:06:48+00:00"
+  "live_since": "2026-12-05T08:50:15+00:00",
+  "last_vod": "2949717602",
+  "checked_at": "2026-12-05T08:50:49+00:00"
  },
  "CaseOh": {
   "live": false,
-  "title": null,
+  "title": "🟨LOSING MY MIND🟨",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": null,
-  "last_vod": null,
-  "checked_at": "2026-12-05T07:06:49+00:00"
+  "last_vod": "2949540970",
+  "checked_at": "2026-12-05T08:50:52+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": null,
-  "checked_at": "2026-12-05T07:06:50+00:00"
+  "checked_at": "2026-12-05T08:50:54+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a23dec-9ab0-7c76-8848-3eebb6d3ec5f",
-  "checked_at": "2026-12-05T07:06:50+00:00"
+  "checked_at": "2026-12-05T08:50:54+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,6 +42,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2945762113",
-  "checked_at": "2026-12-05T07:06:51+00:00"
+  "checked_at": "2026-12-05T08:50:56+00:00"
  }
 }

@@ -1,0 +1,108 @@
+{
+ "vod_id": "2949540970",
+ "streamer": "CaseOh",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2949540970",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "CaseOh delivers top tier comedy reacting to chat comments and absurd gameplay moments.",
+ "made_at": "2026-12-05T09:00:26+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C16",
+   "start": "2:49:49",
+   "end": "2:50:22",
+   "start_s": 10189,
+   "end_s": 10222,
+   "dur_s": 33,
+   "score": 9,
+   "type": "funny",
+   "why": "CaseOh gets outraged at chat asking him to save Jynxzi while he is in rural Arkansas.",
+   "hook_a": "can yall stop saying jynxzi needs help",
+   "hook_b": "what do you think i am superman",
+   "heuristic": 15.3,
+   "lines": [
+    "2:49:38 is the I'm dead serious. This is the most confusing game ever",
+    "2:49:49 invented in human history. Yo, can y'all stop saying jinxy needs",
+    "2:49:55 help? I am in rural Arkansas. What are you talking about? Bro,",
+    "2:50:00 there's nothing I could do to help whatever's going on with",
+    "2:50:02 jinxy. Stop. I am in Arkansas. What do you think I am? Superman?",
+    "2:50:11 Lord have mercy. What y'all talking about? Dude, I'm over here"
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C1",
+   "start": "5:15",
+   "end": "5:57",
+   "start_s": 315,
+   "end_s": 357,
+   "dur_s": 42,
+   "score": 8,
+   "type": "opinion",
+   "why": "CaseOh roasts his chat for being unemployed and threatens to make a job application emote.",
+   "hook_a": "the word job is considered bad here",
+   "hook_b": "we need a job application emote",
+   "heuristic": 14.7,
+   "lines": [
+    "5:15 That's a good thing.",
+    "5:18 Unless it's y'all, of course.",
+    "5:20 A lot of y'all, you know, ain't got no job.",
+    "5:22 Matter of fact, the word job is considered",
+    "5:25 a bad thing to say in here.",
+    "5:27 Job!",
+    "5:35 You know what we need?",
+    "5:39 We need a job application emote for y'all.",
+    "5:42 Would y'all put that one in there?",
+    "5:45 If we had a job application emote, are you using it?",
+    "5:54 I see a lot of no's, sorry,",
+    "5:55 we ain't gonna do it then, my bad."
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C20",
+   "start": "3:14:36",
+   "end": "3:15:08",
+   "start_s": 11676,
+   "end_s": 11708,
+   "dur_s": 32,
+   "score": 7,
+   "type": "funny",
+   "why": "CaseOh deadpan claims the game developers 3D-scanned him to model a character.",
+   "hook_a": "they modeled this character after me",
+   "hook_b": "i let them 3d scan me",
+   "heuristic": 13.1,
+   "lines": [
+    "3:14:36 Or be or a farm. That's crazy. They modeled this food after me. They did a full by case.",
+    "3:14:45 I didn't know. I'll go ahead and come out with it. They was like, man, we really need somebody to",
+    "3:14:49 model this character in this game. So I said, you know what? I let them 3D scan me and all that. And",
+    "3:14:55 they and they use me for the modeling again. There you go. I'll leave. Why y'all saying cat, man?"
+   ]
+  },
+  {
+   "rank": 4,
+   "candidate": "D1",
+   "start": "43:01",
+   "end": "43:27",
+   "start_s": 2581,
+   "end_s": 2607,
+   "dur_s": 26,
+   "score": 7,
+   "type": "opinion",
+   "why": "CaseOh pitches that all cars need proximity voice chat so drivers can scream at each other.",
+   "hook_a": "all cars should have proximity chat",
+   "hook_b": "every car needs an intercom",
+   "heuristic": 6.0,
+   "lines": [
+    "42:56 cuz I was about to step in you haven't seen now he can't get out because everybody",
+    "43:01 else is being somebody else we need to get out you know what all cars should have",
+    "43:10 low-key intercoms like proximity chat every car should have like one of those",
+    "43:14 radios that the cops have so you can like yell at everybody when you go by they",
+    "43:18 should all come stock with that be like proximity chat this guy trying to take",
+    "43:23 your spot now he is he came from behind me he's moving so you can go out yeah"
+   ]
+  }
+ ]
+}
