@@ -1,9 +1,9 @@
-# Clip stats 2026-12-06 10:59 Brussels (last 21 days; YouTube Data API, Instagram API)
+# Clip stats 2026-12-06 15:56 Brussels (last 21 days; YouTube Data API, Instagram API)
 
 PROBLEMS (stats below are incomplete):
 - Instagram dailystreamdosehq: no token in IG_TOKENS and not in Windsor
 
-Accounts: youtube/Vice City Clips DE HQ subscribers 0, total_views 2355, videos 3; youtube/dailystreamdosehq subscribers 0, total_views 5565, videos 4; youtube/leonidadashcam123 subscribers 4, total_views 12555, videos 34
+Accounts: youtube/Vice City Clips DE HQ subscribers 0, total_views 2355, videos 3; youtube/dailystreamdosehq subscribers 1, total_views 5565, videos 4; youtube/leonidadashcam123 subscribers 4, total_views 12555, videos 34
 
 ## instagram leonidadashcam123: 39 posts, 14-day median views 124, total views 4261
 - median skip rate (left in first 3 s) 33%, median avg watch 8.5 s
@@ -21,14 +21,14 @@ Accounts: youtube/Vice City Clips DE HQ subscribers 0, total_views 2355, videos 
 - by streamer (median views of live posts, n): Dom 645 (n=2)
 - top 3: 1287 views: Dom lehnt den GTA 6 Geld-Glitch ab und grindet lieber 💀 #shorts #Dom | 1067 views: Boeshi merkt: In GTA 6 kann man NPCs bedrohen 😭 gta 6 npc bedrohen #sh | 3 views: Dom merkt: Seekühe sind in GTA 6 unsterblich 😭 gta 6 seekuh #shorts #D
 
-## youtube dailystreamdosehq: 4 posts, 14-day median views 2019, total views 6761
-- engagement (likes+comments+shares / views) 0.77% (campaigns want 0.8%+)
+## youtube dailystreamdosehq: 4 posts, 14-day median views 2019, total views 6808
+- engagement (likes+comments+shares / views) 0.76% (campaigns want 0.8%+)
 - repost candidates (3-10 d old, >=2x median and >=500): none
 - by slot (median views of live posts, n): 02:00 2019 (n=3)
-- by streamer (median views of live posts, n): Jynxzi 2166 (n=2); CaseOh 1252 (n=1)
-- top 3: 2314 views: Jynxzi finds out his duo was secretly engaged for 2 months 😭 #jynxzi # | 2019 views: Jynxzi catches his own pro player vaping mid-match 😭 #jynxzi #shorts | 1252 views: CaseOh gets chased by giant donuts and still thinks they look good 🍩 #
+- by streamer (median views of live posts, n): Jynxzi 2180 (n=2); CaseOh 1252 (n=1)
+- top 3: 2340 views: Jynxzi finds out his duo was secretly engaged for 2 months 😭 #jynxzi # | 2019 views: Jynxzi catches his own pro player vaping mid-match 😭 #jynxzi #shorts | 1252 views: CaseOh gets chased by giant donuts and still thinks they look good 🍩 #
 
-## youtube leonidadashcam123: 33 posts, 14-day median views 194, total views 12545
+## youtube leonidadashcam123: 33 posts, 14-day median views 381, total views 12545
 - engagement (likes+comments+shares / views) 0.66% (campaigns want 0.8%+)
 - DEAD (0 views after 12 h+): 9: 2026-11-28 slot 21:00, 2026-11-27 slot 23:00, 2026-11-27 slot 21:00, 2026-11-27 slot 18:00, 2026-11-24 slot 18:00, 2026-11-24 slot 12:00, 2026-11-22 slot 18:00, 2026-11-22 slot 12:00, 2026-11-21 slot 12:00
 - repost candidates (3-10 d old, >=2x median and >=500): https://youtube.com/shorts/eIrJswSAyc8 (948), https://youtube.com/shorts/X5n1oYjswU4 (837), https://youtube.com/shorts/456eaTziVXo (997), https://youtube.com/shorts/qPWnpi3W-qU (988), https://youtube.com/shorts/9C13RrEBMrQ (998), https://youtube.com/shorts/NcGl7t2Sup0 (941), https://youtube.com/shorts/IE96ktjdgVk (911), https://youtube.com/shorts/ztIn-8ALyyY (1278), https://youtube.com/shorts/lDQYaHW9OZI (988)
@@ -38,7 +38,7 @@ Accounts: youtube/Vice City Clips DE HQ subscribers 0, total_views 2355, videos 
 
 Posts (newest first): date Brussels | platform | account | views | skip | watch s | likes/comm | line 1
 12-06 02:01 | yo | leonidadashc | 2 | - | - | 0/0 | Boeshi learns you can threaten NPCs for info in GTA 6 #gta6 #Boeshi
-12-05 23:03 | yo | dailystreamd | 1176 | - | - | 10/0 | CaseOh says working a packed Waffle House is a war zone 💀 #caseoh #shorts
+12-05 23:03 | yo | dailystreamd | 1197 | - | - | 10/0 | CaseOh says working a packed Waffle House is a war zone 💀 #caseoh #shorts
 12-05 18:03 | yo | Vice City Cl | 1067 | - | - | 6/0 | Boeshi merkt: In GTA 6 kann man NPCs bedrohen 😭 gta 6 npc bedrohen #shorts #Boes
 12-05 18:02 | in | leonidadashc | 152 | 25% | 11.8 | 0/0 | #ad Boeshi bribes an NPC for the trap house, gets refused, then learns you can t
 12-04 21:02 | yo | leonidadashc | 1021 | - | - | 12/1 | Dom finds out you can't kill a manatee in GTA 6 😭 gta 6 manatee #gta6 #dasgasdom
@@ -46,7 +46,7 @@ Posts (newest first): date Brussels | platform | account | views | skip | watch 
 12-03 23:02 | yo | leonidadashc | 1073 | - | - | 10/0 | Dom says GTA 6 Jason is useless during the jewelry store robbery 😭 #gta6 #dasgas
 12-03 18:05 | yo | leonidadashc | 704 | - | - | 11/0 | Dom refuses the GTA 6 money glitch and would rather grind #gta6 #dasgasdom3
 12-03 18:04 | yo | Vice City Cl | 3 | - | - | 0/0 | Dom merkt: Seekühe sind in GTA 6 unsterblich 😭 gta 6 seekuh #shorts #Dom
-12-03 02:07 | yo | dailystreamd | 2314 | - | - | 19/0 | Jynxzi finds out his duo was secretly engaged for 2 months 😭 #jynxzi #shorts
+12-03 02:07 | yo | dailystreamd | 2340 | - | - | 19/0 | Jynxzi finds out his duo was secretly engaged for 2 months 😭 #jynxzi #shorts
 12-03 02:05 | yo | leonidadashc | 422 | - | - | 0/0 | Boeshi gets wasted in his GTA 6 getaway car and spits on his monitor #gta6 #Boes
 12-03 02:02 | in | leonidadashc | 0 | 0% | - | 0/0 | #ad Dom refuses the GTA 6 money glitch: "I'd rather hard work for it" 💀 gta 6 mo
 12-02 21:03 | yo | leonidadashc | 948 | - | - | 4/0 | Boeshi's Jason goes paralyzed mid boat chase, GTA 6 glitch #gta6 #Boeshi
