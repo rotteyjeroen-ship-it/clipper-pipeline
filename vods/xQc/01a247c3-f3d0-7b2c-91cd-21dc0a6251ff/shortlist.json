@@ -1,0 +1,58 @@
+{
+ "vod_id": "01a247c3-f3d0-7b2c-91cd-21dc0a6251ff",
+ "streamer": "xQc",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://kick.com/xqc/videos/01a247c3-f3d0-7b2c-91cd-21dc0a6251ff",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "Most candidates consist of generic, incoherent gaming loot comms without strong punchlines, but C15 and C17 offer quick funny observations.",
+ "made_at": "2026-12-06T12:01:53+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C17",
+   "start": "14:21:44",
+   "end": "14:22:11",
+   "start_s": 51704,
+   "end_s": 51731,
+   "dur_s": 27,
+   "score": 6,
+   "type": "wild",
+   "why": "Humorous banter about being ridiculously overpowered with decoder loot that could breach Alcatraz.",
+   "hook_a": "When the loot stack gets ridiculous",
+   "hook_b": "They are ready to raid everything",
+   "heuristic": 11.5,
+   "lines": [
+    "14:21:44 With whenever we want to raid though like I don't think you're you're seeing what I'm seeing right now",
+    "14:21:49 Like this decoder stack is like it's brain dead",
+    "14:21:53 Yeah, can't we just like raid everything? Yeah, I don't think it'd be hard to find a base. You can't wait with this",
+    "14:21:59 Brother you could get into Alcatraz",
+    "14:22:03 Yeah, literally",
+    "14:22:08 Honestly shouldn't we wait to use them till we get to tier three?"
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C15",
+   "start": "13:44:45",
+   "end": "13:45:00",
+   "start_s": 49485,
+   "end_s": 49500,
+   "dur_s": 15,
+   "score": 6,
+   "type": "funny",
+   "why": "Funny sudden observation about a player changing accents depending on in-game voice chat.",
+   "hook_a": "Bro switched accents mid game",
+   "hook_b": "His mic voice vs game voice",
+   "heuristic": 10.4,
+   "lines": [
+    "13:44:40 Go that way.",
+    "13:44:45 You're setting the car up.",
+    "13:44:48 Why does this guy sound like American on his other mic?",
+    "13:44:52 And then as soon as he starts to talk in game,",
+    "13:44:54 this guy, he sounds like Taiwanese.",
+    "13:44:55 Like what the fuck?"
+   ]
+  }
+ ]
+}

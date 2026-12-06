@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a247c3-f3d0-7b2c-91cd-21dc0a6251ff",
+  "streamer": "xQc",
+  "platform": "kick",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://kick.com/xqc/videos/01a247c3-f3d0-7b2c-91cd-21dc0a6251ff",
+  "title": "🤡LIVE🤡CLICK🤡HERE🤡LOCK IN🤡DRAMA🤡NEWS🤡VIDEOS🤡RAGEBAIT FREE🤡BROADCAST🤡GAMES🤡REACTS🤡STUFF🤡",
+  "duration_s": 54080,
+  "stream_start_utc": "2026-12-05T19:52:34+00:00",
+  "processed_at": "2026-12-06T11:59:12+00:00",
+  "processing_s": 651,
+  "transcribed_last_hours": 4,
+  "path": "vods/xQc/01a247c3-f3d0-7b2c-91cd-21dc0a6251ff"
+ },
+ {
   "vod_id": "2950808440",
   "streamer": "Boeshi",
   "platform": "twitch",
