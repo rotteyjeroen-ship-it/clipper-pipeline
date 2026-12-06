@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2949717602",
-  "checked_at": "2026-12-05T23:42:06+00:00"
+  "checked_at": "2026-12-06T01:03:43+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,25 +15,25 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2949540970",
-  "checked_at": "2026-12-05T23:42:08+00:00"
+  "checked_at": "2026-12-06T01:03:45+00:00"
  },
  "Jynxzi": {
-  "live": false,
-  "title": "[695/730] ⭐️ LAS VEGAS IRL STREAM ⭐️ DAY 1 of 2 ⭐️",
+  "live": true,
+  "title": "Jynxzi (live) 2026-12-06 01:03",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "2949384961",
-  "checked_at": "2026-12-05T23:42:09+00:00"
+  "live_since": "2026-12-06T01:03:47+00:00",
+  "last_vod": null,
+  "checked_at": "2026-12-06T01:03:47+00:00"
  },
  "xQc": {
   "live": true,
-  "title": "🤡LIVE🤡CLICK🤡HERE🤡LOCK IN🤡DRAMA🤡NEWS🤡VIDEOS🤡RAGEBAIT FREE🤡BROADCAST🤡GAMES🤡REACTS🤡STUFF🤡 2026-12-05 23:42",
+  "title": "🤡LIVE🤡CLICK🤡HERE🤡LOCK IN🤡DRAMA🤡NEWS🤡VIDEOS🤡RAGEBAIT FREE🤡BROADCAST🤡GAMES🤡REACTS🤡STUFF🤡 2026-12-06 01:03",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": "2026-12-05T19:54:33+00:00",
   "last_vod": "01a247c3-f3d0-7b2c-91cd-21dc0a6251ff",
-  "checked_at": "2026-12-05T23:42:10+00:00"
+  "checked_at": "2026-12-06T01:03:48+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,6 +42,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2950148853",
-  "checked_at": "2026-12-05T23:42:11+00:00"
+  "checked_at": "2026-12-06T01:03:50+00:00"
  }
 }
