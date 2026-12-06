@@ -1,0 +1,88 @@
+{
+ "vod_id": "2950808440",
+ "streamer": "Boeshi",
+ "lane": "gta",
+ "campaign": "boeshi-gta6",
+ "url": "https://www.twitch.tv/videos/2950808440",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "Streamer is constantly reading chat and arguing with viewers rather than highlighting gameplay mechanics or unique GTA discoveries.",
+ "made_at": "2026-12-06T10:02:31+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C19",
+   "start": "2:36:28",
+   "end": "2:37:09",
+   "start_s": 9388,
+   "end_s": 9429,
+   "dur_s": 41,
+   "score": 6,
+   "type": "wild",
+   "why": "Streamer blows stealth inside an elevator mission and panics when forced into a chaotic gunfight.",
+   "hook_a": "when stealth completely fails in gta",
+   "hook_b": "he was supposed to be quiet",
+   "heuristic": 13.0,
+   "lines": [
+    "2:36:26 Don't wait.",
+    "2:36:28 Don't wait.",
+    "2:36:29 elevator. Alright, I guess we have to just wait. Wait, we have our guns though. Oh shit.",
+    "2:36:35 Ah shoot. Frick, I was supposed to be quiet. I guess we got to shoot him, bro. I'm so",
+    "2:36:44 sorry. I'm so sorry. My god, what? Alright. I should have been, I should have been, I",
+    "2:37:02 should have been more sneaky. The Tiger, we're gonna have to fight the Tiger. Watch, bro."
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C17",
+   "start": "2:24:52",
+   "end": "2:25:20",
+   "start_s": 8692,
+   "end_s": 8720,
+   "dur_s": 28,
+   "score": 5,
+   "type": "discovery",
+   "why": "Streamer spots a rare Pagani supercar and tries figuring out where to sell it mid-mission.",
+   "hook_a": "finding a pagani in vice city",
+   "hook_b": "can you sell rare cars here",
+   "heuristic": 11.9,
+   "lines": [
+    "2:24:48 Dude, these freaking cars, they don't know how to drive.",
+    "2:24:55 Damn, this is a Pagani.",
+    "2:24:58 Pagani car.",
+    "2:24:59 Can I sell this car?",
+    "2:25:03 Is this one about Randy?",
+    "2:25:06 You think Randy would take this?",
+    "2:25:10 Come on, we're Randy yet.",
+    "2:25:13 Randy, Randy, we're all you.",
+    "2:25:16 Grande.",
+    "2:25:17 Oh yeah, I guess we can't see Randy right now because we're in the freaking mission."
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C6",
+   "start": "39:51",
+   "end": "40:15",
+   "start_s": 2391,
+   "end_s": 2415,
+   "dur_s": 24,
+   "score": 5,
+   "type": "funny",
+   "why": "Streamer yells in panic as an NPC companion refuses to get into the getaway car.",
+   "hook_a": "npc refuses to enter the getaway car",
+   "hook_b": "worst companion timing ever",
+   "heuristic": 13.8,
+   "lines": [
+    "39:46 Let's go, let's go.",
+    "39:51 Come on.",
+    "39:54 Get in the car!",
+    "39:55 Get in the frickin' car, Cisco!",
+    "40:02 Why is Cisco going in the car?",
+    "40:05 Yo, whoa!",
+    "40:06 Go in the car, geez!",
+    "40:10 Closro's gonna get, frickin' get us!",
+    "40:12 Geez!"
+   ]
+  }
+ ]
+}
