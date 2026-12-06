@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2950808440",
-  "checked_at": "2026-12-06T14:00:00+00:00"
+  "checked_at": "2026-12-06T14:48:23+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2949540970",
-  "checked_at": "2026-12-06T14:00:02+00:00"
+  "checked_at": "2026-12-06T14:48:25+00:00"
  },
  "Jynxzi": {
   "live": false,
-  "title": null,
+  "title": "[695/730] ⭐️ LAS VEGAS IRL STREAM ⭐️ DAY 1 of 2 ⭐️",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": null,
-  "last_vod": null,
-  "checked_at": "2026-12-06T14:00:03+00:00"
+  "last_vod": "2950537378",
+  "checked_at": "2026-12-06T14:48:26+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a247c3-f3d0-7b2c-91cd-21dc0a6251ff",
-  "checked_at": "2026-12-06T14:00:03+00:00"
+  "checked_at": "2026-12-06T14:48:26+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,6 +42,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2950148853",
-  "checked_at": "2026-12-06T14:00:05+00:00"
+  "checked_at": "2026-12-06T14:48:28+00:00"
  }
 }
