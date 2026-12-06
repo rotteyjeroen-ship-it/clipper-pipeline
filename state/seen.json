@@ -104,5 +104,9 @@
  "Boeshi/2950807678": {
   "status": "skipped",
   "why": "short"
+ },
+ "xQc/01a24db9-fbe0-74dd-9cbf-b0f7d4fc49ad": {
+  "status": "live",
+  "since": "2026-12-06T23:43:52+00:00"
  }
 }

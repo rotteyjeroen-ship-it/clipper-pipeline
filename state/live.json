@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": null,
-  "checked_at": "2026-12-06T22:45:33+00:00"
+  "checked_at": "2026-12-06T23:43:48+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2949540970",
-  "checked_at": "2026-12-06T22:45:34+00:00"
+  "checked_at": "2026-12-06T23:43:50+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,24 +24,24 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2950537378",
-  "checked_at": "2026-12-06T22:45:35+00:00"
+  "checked_at": "2026-12-06T23:43:51+00:00"
  },
  "xQc": {
-  "live": false,
-  "title": "🤡LIVE🤡CLICK🤡HERE🤡LOCK IN🤡DRAMA🤡NEWS🤡VIDEOS🤡RAGEBAIT FREE🤡BROADCAST🤡GAMES🤡REACTS🤡STUFF🤡",
+  "live": true,
+  "title": "4908304982309495798598475934795634586754572 2026-12-06 23:43",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "01a247c3-f3d0-7b2c-91cd-21dc0a6251ff",
-  "checked_at": "2026-12-06T22:45:35+00:00"
+  "live_since": "2026-12-06T23:43:52+00:00",
+  "last_vod": "01a24db9-fbe0-74dd-9cbf-b0f7d4fc49ad",
+  "checked_at": "2026-12-06T23:43:52+00:00"
  },
  "Kai Cenat": {
   "live": false,
-  "title": null,
+  "title": "🎄BEAUTIFUL SATURDAY🎄CLICK HERE🎄",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": null,
-  "last_vod": null,
-  "checked_at": "2026-12-06T22:45:37+00:00"
+  "last_vod": "2950148853",
+  "checked_at": "2026-12-06T23:43:54+00:00"
  }
 }
