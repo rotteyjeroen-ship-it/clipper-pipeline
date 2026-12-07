@@ -50,4 +50,10 @@ def resolve(token, username=None):
         if len(accs) > 1:
             names = ", ".join(a.get("username") or a["id"] for a in accs)
             raise RuntimeError(f"token has several Instagram accounts ({names}), none named {username}")
-    return b, accs[0]["id"], "unified"
+    ig_id = accs[0]["id"]
+    if username:
+        real = (_get(f"{b}/{ig_id}", token, fields="username").get("username") or "")
+        if real.lower() != username.lower():
+            raise RuntimeError(f"this token is linked to @{real}, not @{username}: generate the token again "
+                               f"while logged in to Instagram as @{username}")
+    return b, ig_id, "unified"
