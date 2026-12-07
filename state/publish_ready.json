@@ -1,16 +1,16 @@
 {
- "checked_at": "2026-12-07T13:16:40Z",
+ "checked_at": "2026-12-07T15:14:37Z",
  "accounts": {
   "leonidadashcam123": {
    "ready": true,
    "token_type": "unified",
-   "quota_used": 1,
+   "quota_used": 2,
    "quota_total": 100
   },
   "dailystreamdosehq": {
    "ready": true,
    "token_type": "unified",
-   "quota_used": 1,
+   "quota_used": 2,
    "quota_total": 100
   }
  }
