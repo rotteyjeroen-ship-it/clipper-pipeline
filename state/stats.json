@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T13:06:38+00:00",
+ "generated_utc": "2026-12-07T13:16:38+00:00",
  "accounts": {
   "youtube/leonidadashcam123": {
    "subscribers": 4,
@@ -18,19 +18,14 @@
   },
   "instagram/leonidadashcam123": {
    "followers": 0,
-   "media_count": 40,
-   "insights_error": "HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmEPT_o8hlBaLBqVUZDWUm6\"}}"
+   "media_count": 40
   },
   "instagram/dailystreamdosehq": {
    "followers": 5,
-   "media_count": 3,
-   "insights_error": "HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AR00pToHNV0ZLR5kmRzSV7T\"}}"
+   "media_count": 3
   }
  },
- "problems": [
-  "Instagram leonidadashcam123: no views/reach (insights failed): HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmEPT_o8hlBaLBqVUZDWUm6\"}}",
-  "Instagram dailystreamdosehq: no views/reach (insights failed): HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AR00pToHNV0ZLR5kmRzSV7T\"}}"
- ],
+ "problems": [],
  "posts": [
   {
    "platform": "youtube",
@@ -55,14 +50,14 @@
    "age_d": 0.6,
    "line1": "CaseOh can't sleep without a fan and rain sounds creep him out 😭",
    "streamer": "CaseOh",
-   "views": 0,
-   "reach": 0,
+   "views": 127,
+   "reach": 112,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.478,
+   "avg_watch_s": 6.6
   },
   {
    "platform": "youtube",
@@ -87,14 +82,14 @@
    "age_d": 0.7,
    "line1": "#ad Boeshi rides past a cop car and finds out GTA 6 cops just give up if you leave their range 💀 gta 6 cops gi",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 158,
+   "reach": 106,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.34,
+   "avg_watch_s": 8.0
   },
   {
    "platform": "youtube",
@@ -147,14 +142,14 @@
    "age_d": 1.6,
    "line1": "CaseOh says a packed Waffle House is a war zone and he could never work there 💀",
    "streamer": "CaseOh",
-   "views": 0,
-   "reach": 0,
+   "views": 127,
+   "reach": 116,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.302,
+   "avg_watch_s": 7.5
   },
   {
    "platform": "youtube",
@@ -179,14 +174,14 @@
    "age_d": 1.8,
    "line1": "#ad Boeshi bribes an NPC for the trap house, gets refused, then learns you can threaten them for info in GTA 6",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 152,
+   "reach": 124,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.252,
+   "avg_watch_s": 11.8
   },
   {
    "platform": "youtube",
@@ -211,14 +206,14 @@
    "age_d": 3.5,
    "line1": "#ad Dom tries to hurt a manatee in GTA 6 and finds out they're immortal 😭 gta 6 manatee",
    "streamer": "Dom",
-   "views": 0,
-   "reach": 0,
+   "views": 157,
+   "reach": 121,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.281,
+   "avg_watch_s": 11.7
   },
   {
    "platform": "youtube",
@@ -305,7 +300,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
+   "skip_rate": 0.0,
    "avg_watch_s": 0.0
   },
   {
@@ -331,14 +326,14 @@
    "age_d": 4.7,
    "line1": "#ad Dom robs a GTA 6 jewelry store while Jason just stands there doing nothing 😭 gta 6 jason",
    "streamer": "Dom",
-   "views": 0,
-   "reach": 0,
+   "views": 140,
+   "reach": 130,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.287,
+   "avg_watch_s": 10.0
   },
   {
    "platform": "youtube",
@@ -397,7 +392,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
+   "skip_rate": 0.0,
    "avg_watch_s": 0.0
   },
   {
@@ -429,7 +424,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
+   "skip_rate": 0.0,
    "avg_watch_s": 0.0
   },
   {
@@ -455,14 +450,14 @@
    "age_d": 5.7,
    "line1": "#ad Boeshi's Jason goes limp mid boat chase, a GTA 6 glitch nobody expected 😭",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 113,
+   "reach": 99,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.27,
+   "avg_watch_s": 7.5
   },
   {
    "platform": "youtube",
@@ -487,14 +482,14 @@
    "age_d": 5.9,
    "line1": "#ad Boeshi steals a car and the GTA 6 cops instantly know it was him 😭",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 111,
+   "reach": 102,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.33299999999999996,
+   "avg_watch_s": 7.8
   },
   {
    "platform": "instagram",
@@ -505,14 +500,14 @@
    "age_d": 6.3,
    "line1": "CaseOh gets chased by giant donuts in a horror bakery game and still says one looks good 🍩",
    "streamer": "CaseOh",
-   "views": 0,
-   "reach": 0,
+   "views": 141,
+   "reach": 113,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.207,
+   "avg_watch_s": 10.6
   },
   {
    "platform": "youtube",
@@ -537,14 +532,14 @@
    "age_d": 6.5,
    "line1": "Boeshi finds Lucia's pic with her personal trainer on her GTA 6 phone and he can't delete it 😭",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 163,
+   "reach": 119,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.331,
+   "avg_watch_s": 8.7
   },
   {
    "platform": "youtube",
@@ -575,8 +570,8 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.0,
+   "avg_watch_s": 7.4
   },
   {
    "platform": "youtube",
@@ -601,14 +596,14 @@
    "age_d": 6.7,
    "line1": "Boeshi roasts bikers for risking their lives in GTA 6… then lane splits into a tanker 💀 gta 6 motorcycle crash",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 124,
+   "reach": 111,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.309,
+   "avg_watch_s": 9.4
   },
   {
    "platform": "youtube",
@@ -633,14 +628,14 @@
    "age_d": 6.9,
    "line1": "Boeshi hits an NPC in GTA 6, there's blood everywhere… and he just gets back up 💀 gta 6 npcs",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 141,
+   "reach": 129,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.26899999999999996,
+   "avg_watch_s": 6.6
   },
   {
    "platform": "youtube",
@@ -665,14 +660,14 @@
    "age_d": 7.7,
    "line1": "Chat says Boeshi sounds like Lucia in GTA 6, so he flexes on them 💪😭 gta 6 jason lucia",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 149,
+   "reach": 120,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.345,
+   "avg_watch_s": 8.5
   },
   {
    "platform": "instagram",
@@ -683,14 +678,14 @@
    "age_d": 7.8,
    "line1": "Boeshi says he finally drives amazingly in GTA 6… seconds later his dirt bike is in a dumpster 😭 gta 6 dirt bi",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 129,
+   "reach": 111,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.336,
+   "avg_watch_s": 7.2
   },
   {
    "platform": "youtube",
@@ -729,14 +724,14 @@
    "age_d": 8.0,
    "line1": "Dom steals a jumbo jet in GTA 6, gets chased by fighter jets at 6 stars… then forgets his parachute 😭 gta 6 fi",
    "streamer": "Dom",
-   "views": 0,
-   "reach": 0,
+   "views": 131,
+   "reach": 115,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.342,
+   "avg_watch_s": 10.4
   },
   {
    "platform": "instagram",
@@ -747,14 +742,14 @@
    "age_d": 8.5,
    "line1": "Boeshi pulls a guy out of a burning car in GTA 6, \"we were a good Samaritan today\"… then robs an armored truck",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 127,
+   "reach": 108,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.39799999999999996,
+   "avg_watch_s": 7.1
   },
   {
    "platform": "youtube",
@@ -793,14 +788,14 @@
    "age_d": 8.8,
    "line1": "Boeshi just wanted his car back in GTA 6, jumped the wall and landed straight in a pool 😭🏊 gta 6 funny moments",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 159,
+   "reach": 128,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.307,
+   "avg_watch_s": 8.1
   },
   {
    "platform": "youtube",
@@ -825,14 +820,14 @@
    "age_d": 9.0,
    "line1": "Boeshi steals a cop car in GTA 6 and the cops just give up 😭🚓 gta 6 stealing a cop car",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 117,
+   "reach": 105,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.44799999999999995,
+   "avg_watch_s": 318.5
   },
   {
    "platform": "instagram",
@@ -849,7 +844,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
+   "skip_rate": 0.0,
    "avg_watch_s": 0.0
   },
   {
@@ -889,14 +884,14 @@
    "age_d": 9.6,
    "line1": "Boeshi plays the GTA 6 robbery mission and hits store after store: \"they don't even know it's us\" 💰😭",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 125,
+   "reach": 114,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.29600000000000004,
+   "avg_watch_s": 8.5
   },
   {
    "platform": "youtube",
@@ -921,14 +916,14 @@
    "age_d": 9.7,
    "line1": "Boeshi gets jumped off his ATV and wasted in GTA 6, losing his whole stash 😭 gta 6 wasted out of nowhere",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 131,
+   "reach": 117,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.314,
+   "avg_watch_s": 6.3
   },
   {
    "platform": "instagram",
@@ -939,14 +934,14 @@
    "age_d": 9.8,
    "line1": "Boeshi finally lands the GTA 6 crop duster plane and he's way too proud of himself 😭✈️ gta 6 plane landing",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 131,
+   "reach": 110,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.4,
+   "avg_watch_s": 8.4
   },
   {
    "platform": "youtube",
@@ -977,8 +972,8 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.0,
+   "avg_watch_s": 21.5
   },
   {
    "platform": "instagram",
@@ -989,14 +984,14 @@
    "age_d": 10.7,
    "line1": "Boeshi drove right up to the GTA 6 police station and couldn't work out why there were so many cops 🚓😭",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 144,
+   "reach": 122,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.285,
+   "avg_watch_s": 8.3
   },
   {
    "platform": "youtube",
@@ -1027,7 +1022,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
+   "skip_rate": 0.0,
    "avg_watch_s": 0.0
   },
   {
@@ -1045,8 +1040,8 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.0,
+   "avg_watch_s": 16.9
   },
   {
    "platform": "instagram",
@@ -1057,14 +1052,14 @@
    "age_d": 11.7,
    "line1": "Boeshi gets attacked by a tiger in GTA 6 and Lucia has to fight it off 🐯",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 112,
+   "reach": 103,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.382,
+   "avg_watch_s": 6.4
   },
   {
    "platform": "youtube",
@@ -1089,14 +1084,14 @@
    "age_d": 11.8,
    "line1": "Kai Cenat got greedy in the GTA 6 money race vs Speed and lost $500K in one second 😭",
    "streamer": "Kai Cenat",
-   "views": 0,
-   "reach": 0,
+   "views": 167,
+   "reach": 117,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.302,
+   "avg_watch_s": 10.5
   },
   {
    "platform": "instagram",
@@ -1107,14 +1102,14 @@
    "age_d": 12.6,
    "line1": "Boeshi tries the GTA 6 edge of map easter egg where dogs come to save you 🐶",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 119,
+   "reach": 103,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.47600000000000003,
+   "avg_watch_s": 13.6
   },
   {
    "platform": "instagram",
@@ -1125,14 +1120,14 @@
    "age_d": 12.7,
    "line1": "Boeshi goes full action hero in a 4-star GTA 6 police shootout 🔥",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 103,
+   "reach": 100,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.541,
+   "avg_watch_s": 4.3
   },
   {
    "platform": "instagram",
@@ -1143,14 +1138,14 @@
    "age_d": 12.8,
    "line1": "Boeshi brags about his aim, then the GTA 6 pistol needs 5 shots to drop one guy 😭",
    "streamer": "Boeshi",
-   "views": 0,
-   "reach": 0,
+   "views": 117,
+   "reach": 108,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.45899999999999996,
+   "avg_watch_s": 4.6
   },
   {
    "platform": "youtube",
@@ -1189,14 +1184,14 @@
    "age_d": 13.7,
    "line1": "KreekCraft finds a streamer doing the GTA 6 trunk challenge 😭",
    "streamer": "KreekCraft",
-   "views": 0,
-   "reach": 0,
+   "views": 161,
+   "reach": 134,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.221,
+   "avg_watch_s": 11.5
   },
   {
    "platform": "instagram",
@@ -1207,14 +1202,14 @@
    "age_d": 13.8,
    "line1": "KreekCraft tries the GTA 6 money glitch and it actually works 😱",
    "streamer": "KreekCraft",
-   "views": 0,
-   "reach": 0,
+   "views": 176,
+   "reach": 133,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.341,
+   "avg_watch_s": 10.8
   },
   {
    "platform": "instagram",
@@ -1225,14 +1220,14 @@
    "age_d": 14.7,
    "line1": "Dylan Page and the boys found a zombie, Red Hulk and a giant crab in GTA 6 👀",
    "streamer": "Dylan Page",
-   "views": 0,
-   "reach": 0,
+   "views": 124,
+   "reach": 104,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.413,
+   "avg_watch_s": 8.6
   },
   {
    "platform": "instagram",
@@ -1243,14 +1238,14 @@
    "age_d": 14.8,
    "line1": "Watch KreekCraft on YouTube and Twitch #GTA6 #KreekCraft #GrandTheftAutoVI",
    "streamer": "KreekCraft",
-   "views": 0,
-   "reach": 0,
+   "views": 193,
+   "reach": 137,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.34299999999999997,
+   "avg_watch_s": 16.7
   },
   {
    "platform": "youtube",
@@ -1289,14 +1284,14 @@
    "age_d": 16.1,
    "line1": "Watch KreekCraft on YouTube and Twitch #GTA6 #KreekCraft #GrandTheftAutoVI",
    "streamer": "KreekCraft",
-   "views": 0,
-   "reach": 0,
+   "views": 154,
+   "reach": 117,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.39299999999999996,
+   "avg_watch_s": 13.4
   },
   {
    "platform": "youtube",
@@ -1321,14 +1316,14 @@
    "age_d": 16.8,
    "line1": "One overtake too many. GTA 6 crash physics are something else.",
    "streamer": "Kai Cenat",
-   "views": 0,
-   "reach": 0,
+   "views": 219,
+   "reach": 158,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.168,
+   "avg_watch_s": 22.3
   },
   {
    "platform": "youtube",
@@ -1353,14 +1348,14 @@
    "age_d": 17.7,
    "line1": "Seconds after the fight, the police scanner was already calling it in. The details in this game 👀",
    "streamer": "Kai Cenat",
-   "views": 0,
-   "reach": 0,
+   "views": 172,
+   "reach": 125,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.171,
+   "avg_watch_s": 18.4
   },
   {
    "platform": "youtube",
@@ -1391,8 +1386,8 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0
+   "skip_rate": 0.0,
+   "avg_watch_s": 2.7
   },
   {
    "platform": "youtube",
