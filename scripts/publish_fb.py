@@ -5,10 +5,11 @@ publish_ig.py has written its result. Runs only for jobs with "facebook": true.
 Adds fb_ok, fb_permalink / fb_error (and fb_video_id) to the existing result file; never changes "ok"
 (that stays the Instagram result).
 
-Needs env FB_PAGE_TOKENS = {"<instagram username>": "<Page access token of that account's Facebook Page>"},
-e.g. {"dailystreamdosehq": "EAA..."} for the "Daily Stream Dose" Page. The token needs pages_show_list,
-pages_read_engagement and pages_manage_posts (Graph API Explorer: get a User token with those, then
-/me/accounts gives the Page token; a long-lived user token gives a Page token that doesn't expire).
+Needs env FB_PAGE_TOKENS = {"<instagram username>": "<token>"}, e.g. {"dailystreamdosehq": "EAA..."}.
+The token may be the Page token itself, or the user / system-user token from a Facebook Login for Business
+configuration with the "Daily Stream Dose" Page as asset (then the Page token is fetched via /me/accounts).
+Permissions: pages_show_list, pages_read_engagement, pages_manage_posts, publish_video (+ business_management
+for a system-user token).
 Facebook's limit: 30 API-published reels per Page per 24 h. Never prints a token.
 """
 import sys, os, json, time, urllib.request, urllib.parse, urllib.error
@@ -37,12 +38,32 @@ def req(method, url, token, params=None, headers=None):
         raise RuntimeError(f"{method} {url.split('?')[0].split('/')[-1]}: HTTP {e.code} {body}") from None
 
 
+def page_token(token):
+    """Accepts a Page token, or a user / system-user token (Facebook Login for Business configuration)
+    that has the Page as an asset: then the Page's own token comes from /me/accounts."""
+    try:
+        pages = req("GET", f"{GRAPH}/me/accounts", token, {"fields": "id,name,access_token"}).get("data", [])
+    except RuntimeError:
+        pages = []  # a Page token can't list accounts: it already is the Page
+    if not pages:
+        return token, req("GET", f"{GRAPH}/me", token, {"fields": "id,name"})
+    want = (os.environ.get("FB_PAGE_NAME") or "Daily Stream Dose").lower()
+    match = [p for p in pages if (p.get("name") or "").lower() == want] or (pages if len(pages) == 1 else [])
+    if not match:
+        names = ", ".join(p.get("name") or p["id"] for p in pages)
+        raise RuntimeError(f"token sees several Pages ({names}), none named {want}")
+    p = match[0]
+    if not p.get("access_token"):
+        raise RuntimeError(f"no Page access token for {p.get('name')} (needs pages_show_list + a task on the Page)")
+    return p["access_token"], {"id": p["id"], "name": p.get("name")}
+
+
 def publish(job, video_url):
     tokens = json.loads(os.environ.get("FB_PAGE_TOKENS") or "{}")
     token = tokens.get(job["account"])
     if not token:
         raise RuntimeError(f"no Facebook Page token for {job['account']} in FB_PAGE_TOKENS")
-    page = req("GET", f"{GRAPH}/me", token, {"fields": "id,name"})
+    token, page = page_token(token)
     page_id = page["id"]
     start = req("POST", f"{GRAPH}/{page_id}/video_reels", token, {"upload_phase": "start"})
     vid = start["video_id"]

@@ -76,7 +76,8 @@ workflow first, Chrome (leonidadashcam123) / Buffer (dailystreamdosehq) only as 
 ### Facebook Page reels (built 7 Dec 2026, inactive until the Page token exists)
 A job with "facebook": true is also published as a Reel on that account's Facebook Page (scripts/publish_fb.py,
 Reels Publishing API, max 30 reels per Page per 24 h). Results get fb_ok + fb_permalink | fb_error; "ok" stays the
-Instagram result. To switch it on, Jeroen: in the same Meta app add the permissions pages_show_list,
-pages_read_engagement and pages_manage_posts, get a long-lived User token in the Graph API Explorer as the admin of
-the "Daily Stream Dose" Page, call /me/accounts with it and copy that Page's access_token (a Page token from a
-long-lived user token doesn't expire), then add repo secret FB_PAGE_TOKENS = {"dailystreamdosehq": "<page token>"}.
+Instagram result. To switch it on, Jeroen: in the Meta app's Facebook Login for Business → Configurations →
+"Create configuration": token type System-user access token (expiry: never), asset = the "Daily Stream Dose" Page,
+permissions pages_show_list, pages_read_engagement, pages_manage_posts, publish_video (+ business_management if
+offered). Log in once with that configuration and put the token in repo secret
+FB_PAGE_TOKENS = {"dailystreamdosehq": "<token>"}; a Page token works too.
