@@ -11,7 +11,9 @@ Never prints a token.
 """
 import sys, os, json, time, urllib.request, urllib.parse, urllib.error
 
-API = "https://graph.instagram.com/" + os.environ.get("IG_API_VERSION", "v26.0")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ig_api  # IGAA tokens -> graph.instagram.com, EAA (Unified login) tokens -> graph.facebook.com
+API = None
 
 
 def call(method, path, token, **params):
@@ -34,10 +36,11 @@ def publish(job, video_url):
     token = tokens.get(job["account"])
     if not token:
         raise RuntimeError(f"no token for {job['account']} in IG_TOKENS")
-    me = call("GET", "me", token, fields="user_id,username")
+    global API
+    API, ig_id, _ = ig_api.resolve(token, job["account"])
+    me = call("GET", ig_id, token, fields="username")
     if me.get("username", "").lower() != job["account"].lower():
         raise RuntimeError(f"token belongs to @{me.get('username')}, not @{job['account']}")
-    ig_id = me["user_id"]
     params = {"media_type": "REELS", "video_url": video_url, "caption": job.get("caption", ""),
               "share_to_feed": "true" if job.get("share_to_feed", True) else "false"}
     if job.get("trial"):

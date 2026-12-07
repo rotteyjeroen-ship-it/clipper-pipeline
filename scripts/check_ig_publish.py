@@ -7,21 +7,23 @@ The Chrome poster reads it to decide API vs Chrome per account. Never prints a t
 import os, json, time, urllib.request, urllib.parse, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-API = "https://graph.instagram.com/" + os.environ.get("IG_API_VERSION", "v26.0")
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ig_api
 
 
-def get(path, token, **params):
+def get(api, path, token, **params):
     params["access_token"] = token
-    with urllib.request.urlopen(f"{API}/{path}?{urllib.parse.urlencode(params)}", timeout=60) as r:
+    with urllib.request.urlopen(f"{api}/{path}?{urllib.parse.urlencode(params)}", timeout=60) as r:
         return json.load(r)
 
 
 out = {}
 for user, tok in json.loads(os.environ.get("IG_TOKENS") or "{}").items():
     try:
-        ig_id = get("me", tok, fields="user_id")["user_id"]
-        d = get(f"{ig_id}/content_publishing_limit", tok, fields="quota_usage,config")["data"][0]
-        out[user] = {"ready": True, "quota_used": d.get("quota_usage"),
+        api, ig_id, k = ig_api.resolve(tok, user)
+        d = get(api, f"{ig_id}/content_publishing_limit", tok, fields="quota_usage,config")["data"][0]
+        out[user] = {"ready": True, "token_type": k, "quota_used": d.get("quota_usage"),
                      "quota_total": (d.get("config") or {}).get("quota_total")}
     except urllib.error.HTTPError as e:
         out[user] = {"ready": False, "why": f"HTTP {e.code} {e.read().decode('utf-8', 'replace')[:160]}"}

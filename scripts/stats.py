@@ -97,12 +97,14 @@ def youtube_rows(acc, key, days):
 
 
 # ---------- Instagram API with Instagram Login (free; token per account, refreshed by refresh_ig_tokens.py) ----------
-IG = os.environ.get("IG_API_BASE", "https://graph.instagram.com/")
+import sys as _sys
+_sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ig_api  # handles IGAA (graph.instagram.com) and EAA Unified-login (graph.facebook.com) tokens
 # tried in this order; a metric the API rejects is dropped and the call retried
 IG_METRICS = ["views", "reach", "saved", "shares", "ig_reels_avg_watch_time", "reels_skip_rate"]
 
 
-def ig_insights(media_id, token, metrics):
+def ig_insights(IG, media_id, token, metrics):
     while metrics:
         q = urllib.parse.urlencode({"metric": ",".join(metrics), "access_token": token})
         try:
@@ -123,10 +125,12 @@ def ig_insights(media_id, token, metrics):
 
 
 def instagram_rows(acc, token, days):
-    me = get_json(f"{IG}me?" + urllib.parse.urlencode(
-        {"fields": "user_id,username,followers_count,media_count", "access_token": token}))
+    b, ig_id, _ = ig_api.resolve(token, acc["name"])
+    IG = b + "/"
+    me = get_json(f"{IG}{ig_id}?" + urllib.parse.urlencode(
+        {"fields": "username,followers_count,media_count", "access_token": token}))
     cutoff = datetime.now(timezone.utc) - timedelta(days=days)
-    url = f"{IG}me/media?" + urllib.parse.urlencode(
+    url = f"{IG}{ig_id}/media?" + urllib.parse.urlencode(
         {"fields": "id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count",
          "limit": 50, "access_token": token})
     rows, metrics = [], list(IG_METRICS)
@@ -140,7 +144,7 @@ def instagram_rows(acc, token, days):
                 continue
             if m.get("media_type") != "VIDEO" and m.get("media_product_type") != "REELS":
                 continue
-            ins, metrics = ig_insights(m["id"], token, metrics)
+            ins, metrics = ig_insights(IG, m["id"], token, metrics)
             rows.append({"timestamp": m["timestamp"], "media_permalink": m.get("permalink"),
                          "media_caption": m.get("caption"), "media_type": "REELS",
                          "media_views": ins.get("views"), "media_reach": ins.get("reach"),

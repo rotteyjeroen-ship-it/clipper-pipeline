@@ -11,6 +11,12 @@ if not tokens:
     sys.exit("refresh: IG_TOKENS secret is empty")
 out, failed = {}, []
 for user, tok in tokens.items():
+    if tok.startswith("EAA"):
+        # Unified-login (Business Integration System User) token: not refreshed through ig_refresh_token;
+        # whether it expires is set in the dashboard configuration. Kept as is.
+        out[user] = tok
+        print(f"{user}: Unified-login token, no refresh needed/possible here; kept")
+        continue
     q = urllib.parse.urlencode({"grant_type": "ig_refresh_token", "access_token": tok})
     try:
         with urllib.request.urlopen(f"https://graph.instagram.com/refresh_access_token?{q}", timeout=60) as r:

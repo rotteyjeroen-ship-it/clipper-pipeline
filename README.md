@@ -51,6 +51,14 @@ A missing key just skips that backend, so it works with no secrets at all (local
 Test one backend: Actions → shortlist → Run workflow → backends `local` (or `gemini`), VOD id.
 
 ## Instagram publishing without Chrome (built 3 Dec 2026, inactive until the tokens can publish)
+
+Token types (7 Dec 2026): the Meta dashboard now defaults to **Unified login**, which gives `EAA...` tokens
+(Business Integration System User). Those only work on `graph.facebook.com` and the account id comes from
+`/me/assigned_instagram_accounts`; `scripts/ig_api.py` handles that, and old `IGAA...` tokens still work. EAA tokens
+are not refreshed by ig-token-refresh (expiry is set in the Unified-login configuration). Publishing with EAA needs
+`instagram_content_publish`. Test an EAA token in a browser:
+`https://graph.facebook.com/v27.0/me/assigned_instagram_accounts?fields=id,username&access_token=TOKEN`
+
 1. Jeroen: in the Meta app used for the stats tokens, add the permission `instagram_business_content_publish`,
    log in again for each account with that scope and put the new long-lived tokens in `IG_TOKENS` (same JSON).
 2. The clip-stats job then writes `state/publish_ready.json` (ready true per account).
