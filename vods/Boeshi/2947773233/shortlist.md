@@ -1,7 +1,7 @@
 # Shortlist Boeshi vod 2947773233 | lane gta | campaign boeshi-gta6 | by gemini/gemini-flash-lite-latest
 https://www.twitch.tv/videos/2947773233 | title: Streaming GTA 6 (gone wrong)
 Stream notes: Streamer plays through GTA missions with funny reactions and occasional discovery moments regarding game mechanics and bugs.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C2 18:43-19:30 (47 s) score 9/10 wild
 why: Streamer rants about how impossibly hard GTA driving physics are compared to GTA 5.

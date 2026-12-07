@@ -1,7 +1,7 @@
 # Shortlist CaseOh vod 2945860555 | lane streamer_irl | campaign none | by local/Qwen3.5-4B-Q4_K_M.gguf
 https://www.twitch.tv/videos/2945860555 | title: 🟨LOSING MY MIND🟨
 Stream notes: Stream is chaotic with viewer count fluctuations, police visits, and ghost stories.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C16 1:45:32-1:46:13 (41 s) score 9/10 reaction
 why: Viewer confronts streamer, escalating to absurdity.

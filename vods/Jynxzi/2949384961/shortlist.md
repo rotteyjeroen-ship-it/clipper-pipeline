@@ -1,7 +1,7 @@
 # Shortlist Jynxzi vod 2949384961 | lane streamer_irl | campaign none | by gemini/gemini-flash-latest
 https://www.twitch.tv/videos/2949384961 | title: [695/730] ⭐️ LAS VEGAS IRL STREAM ⭐️ DAY 1 of 2 ⭐️
 Stream notes: High-energy chaotic Vegas IRL stream featuring high-stakes casino gambling and drunken group banter.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C1 1:44:31-1:45:14 (43 s) score 7/10 funny
 why: The dealer immediately roasts them as bums, followed by Ron claiming he is fine to drive.

@@ -18,6 +18,7 @@ SEEN = os.path.join(ROOT, "state", "seen.json")
 LIVE = os.path.join(ROOT, "state", "live.json")
 READY = os.path.join(ROOT, "state", "ready.json")
 KEEP_DAYS = 14
+MIN_WORDS_PER_H = 400  # normal streams give 4,000-9,000 words per hour
 
 
 def now():
@@ -111,9 +112,21 @@ def process(s, v, budget_s):
     cmd = [sys.executable, os.path.join(ROOT, "scripts", "find_moments.py"), url, work]
     if s.get("last_hours"):
         cmd += ["-", str(s["last_hours"])]
-    r = subprocess.run(cmd, timeout=budget_s)
+    env = dict(os.environ)
+    # one VOD may use at most 2.5 h, so a queue of several still gets done; find_moments falls back to
+    # the fast model by itself if the good one would not finish inside this
+    env["FM_BUDGET_S"] = str(max(min(budget_s - 600, 9000), 900))
+    env["FM_HOTWORDS"] = ", ".join([s["name"], s["channel"]] + s.get("hotwords", []))
+    r = subprocess.run(cmd, timeout=budget_s, env=env)
     if r.returncode:
         return False, "find_moments failed"
+    # a near-empty transcript means muted/missing audio or a broken download: fail it so it is retried
+    words = sum(len(l.split()) - 1 for l in open(os.path.join(work, "transcript.txt"))) \
+        if os.path.exists(os.path.join(work, "transcript.txt")) else 0
+    hours = min((v.get("duration") or 0) / 3600, s.get("last_hours") or 99) or 1
+    if words < MIN_WORDS_PER_H * hours:
+        shutil.rmtree(work, ignore_errors=True)
+        return False, f"transcript nearly empty ({words} words for {hours:.1f} h): muted or broken audio?"
     r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "candidates.py"), work, "--lane", s["lane"]],
                        capture_output=True, text=True)
     print("  " + (r.stdout or r.stderr).strip())

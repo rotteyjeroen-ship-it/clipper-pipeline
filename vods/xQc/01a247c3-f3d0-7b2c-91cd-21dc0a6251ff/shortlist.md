@@ -1,7 +1,7 @@
 # Shortlist xQc vod 01a247c3-f3d0-7b2c-91cd-21dc0a6251ff | lane streamer_irl | campaign none | by gemini/gemini-flash-latest
 https://kick.com/xqc/videos/01a247c3-f3d0-7b2c-91cd-21dc0a6251ff | title: 🤡LIVE🤡CLICK🤡HERE🤡LOCK IN🤡DRAMA🤡NEWS🤡VIDEOS🤡RAGEBAIT FREE🤡BROADCAST🤡GAMES🤡REACTS🤡STUFF🤡
 Stream notes: Most candidates consist of generic, incoherent gaming loot comms without strong punchlines, but C15 and C17 offer quick funny observations.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C17 14:21:44-14:22:11 (27 s) score 6/10 wild
 why: Humorous banter about being ridiculously overpowered with decoder loot that could breach Alcatraz.

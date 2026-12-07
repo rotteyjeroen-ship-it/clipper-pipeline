@@ -1,5 +1,5 @@
 {
- "_note": "Edit this list to add/remove streamers. lane: gta | streamer_irl. title_filter: regex the VOD title must match (empty = any). enabled false = skip. min_minutes: ignore shorter VODs. last_hours: transcribe only the last N hours of a VOD (growth lane needs 1 clip/day).",
+ "_note": "Edit this list to add/remove streamers. lane: gta | streamer_irl. title_filter: regex the VOD title must match (empty = any). enabled false = skip. min_minutes: ignore shorter VODs. last_hours: transcribe only the last N hours of a VOD (growth lane needs 1 clip/day). hotwords: extra names that Whisper should spell right (the streamer's name and channel are added automatically).",
  "streamers": [
   {
    "name": "Boeshi",
@@ -9,7 +9,12 @@
    "campaign": "boeshi-gta6",
    "title_filter": "gta",
    "enabled": true,
-   "min_minutes": 20
+   "min_minutes": 20,
+   "hotwords": [
+    "Cisco",
+    "Randy",
+    "Lucia"
+   ]
   },
   {
    "name": "CaseOh",
@@ -60,10 +65,14 @@
    "platform": "kick",
    "channel": "dasgasd3m",
    "lane": "gta",
-   "campaign": null,
+   "campaign": "dasgasd3m-ruckus",
    "title_filter": "",
-   "enabled": false,
-   "min_minutes": 30
+   "enabled": true,
+   "min_minutes": 30,
+   "hotwords": [
+    "Dom",
+    "Ruckus"
+   ]
   }
  ]
 }

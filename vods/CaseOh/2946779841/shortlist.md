@@ -1,7 +1,7 @@
 # Shortlist CaseOh vod 2946779841 | lane streamer_irl | campaign none | by local/Qwen3.5-4B-Q4_K_M.gguf
 https://www.twitch.tv/videos/2946779841 | title: 🟨LOSING MY MIND🟨
 Stream notes: Stream is chaotic with good moments but mostly filler. Pick the food debate and game chaos.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C8 1:47:31-1:48:13 (42 s) score 9/10 opinion
 why: Relatable food debate with clear stance and humor.

@@ -1,7 +1,7 @@
 # Shortlist Jynxzi vod 2947333912 | lane streamer_irl | campaign none | by local/Qwen3.5-4B-Q4_K_M.gguf
 https://www.twitch.tv/videos/2947333912 | title: [693/730] 🟡 OPENING 200 ALPHA PACKS @ 3:30 PM ET 🟡 NEW PACKS NEW SEASON 🟡 FLYIN TO VEGAS TMR 🟡
 Stream notes: High energy CS2 stream with lots of chaos and strategy talk. Good for gaming clips.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C5 2:51:30-2:52:15 (45 s) score 9/10 opinion
 why: Absurd Take on Jynxzi as a superhero. High relatability.

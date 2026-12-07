@@ -1,7 +1,7 @@
 # Shortlist xQc vod 01a233fe-0840-76cf-9492-50c3ae1dc676 | lane streamer_irl | campaign none | by local/Qwen3.5-4B-Q4_K_M.gguf
 https://kick.com/xqc/videos/01a233fe-0840-76cf-9492-50c3ae1dc676 | title: 🐺LIVE🐺CLICK🐺HERE🐺LOCK IN🐺DRAMA🐺NEWS🐺VIDEOS🐺GAMES🐺REACTS🐺DOING STUFF🐺IDK🐺JUST LOCK IN LITTLE BUDDY🐺
 Stream notes: Stream focused on GTA gameplay with frequent money struggles and funny reactions to game mechanics.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C13 9:14:45-9:15:30 (45 s) score 9/10 reaction
 why: Hilarious rant about a dumb game moment

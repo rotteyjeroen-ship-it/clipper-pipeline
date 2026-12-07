@@ -1,7 +1,7 @@
 # Shortlist CaseOh vod 2949540970 | lane streamer_irl | campaign none | by gemini/gemini-flash-latest
 https://www.twitch.tv/videos/2949540970 | title: 🟨LOSING MY MIND🟨
 Stream notes: CaseOh delivers top tier comedy reacting to chat comments and absurd gameplay moments.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C16 2:49:49-2:50:22 (33 s) score 9/10 funny
 why: CaseOh gets outraged at chat asking him to save Jynxzi while he is in rural Arkansas.

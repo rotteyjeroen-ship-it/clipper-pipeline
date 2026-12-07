@@ -27,7 +27,8 @@
   "status": "old"
  },
  "xQc/01a22e69-2b30-77b4-bd96-cf08a2bb583a": {
-  "status": "done"
+  "status": "skipped",
+  "why": "transcript nearly empty (4 lines for 4 h), removed 7 Dec"
  },
  "xQc/01a22426-b818-7572-ad81-fc83183561e9": {
   "status": "old"

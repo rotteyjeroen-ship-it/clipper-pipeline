@@ -1,7 +1,7 @@
 # Shortlist CaseOh vod 2947692748 | lane streamer_irl | campaign none | by local/Qwen3.5-4B-Q4_K_M.gguf
 https://www.twitch.tv/videos/2947692748 | title: 🟨LOSING MY MIND🟨
 Stream notes: Stream is chaotic with driving test stories and mystery clips. Best clips have clear hooks.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C13 2:04:30-2:05:12 (42 s) score 9/10 story
 why: Creepy mystery story with a shocking twist ending.

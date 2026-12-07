@@ -1,7 +1,7 @@
 # Shortlist Kai Cenat vod 2950148853 | lane streamer_irl | campaign none | by gemini/gemini-flash-latest
 https://www.twitch.tv/videos/2950148853 | title: 🎄BEAUTIFUL SATURDAY🎄CLICK HERE🎄
 Stream notes: Mostly chill gaming stream with tech issues; the debate about Batman vs Spider-Man stands out as the best standalone clip.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C16 1:50:07-1:50:42 (35 s) score 8/10 opinion
 why: Kai passionately argues against chat that Batman could ever beat Spider-Man in a fight.

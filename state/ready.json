@@ -285,21 +285,6 @@
   "path": "vods/Jynxzi/2946214158"
  },
  {
-  "vod_id": "01a22e69-2b30-77b4-bd96-cf08a2bb583a",
-  "streamer": "xQc",
-  "platform": "kick",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://kick.com/xqc/videos/01a22e69-2b30-77b4-bd96-cf08a2bb583a",
-  "title": "🐈LIVE🐈CLICK🐈HERE🐈LOCK IN🐈DRAMA🐈NEWS🐈VIDEOS🐈REACTS🐈BEST GAMER 2026🐈BEST STREAMER IN THE W O R L D 🐈",
-  "duration_s": 38717,
-  "stream_start_utc": "2026-11-30T21:42:54+00:00",
-  "processed_at": "2026-12-01T10:48:09+00:00",
-  "processing_s": 90,
-  "transcribed_last_hours": 4,
-  "path": "vods/xQc/01a22e69-2b30-77b4-bd96-cf08a2bb583a"
- },
- {
   "vod_id": "2945981026",
   "streamer": "Boeshi",
   "platform": "twitch",

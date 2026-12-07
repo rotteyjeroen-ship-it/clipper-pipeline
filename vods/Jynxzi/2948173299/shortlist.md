@@ -1,7 +1,7 @@
 # Shortlist Jynxzi vod 2948173299 | lane streamer_irl | campaign none | by gemini/gemini-flash-lite-latest
 https://www.twitch.tv/videos/2948173299 | title: [694/730] 🚨 EARLY STREAM 🚨 NEW RAINBOW 6 SIEGE SEASON DAY 3 🚨 FLYING TO VEGAS LATER TONIGHT 🚨
 Stream notes: Stream features Jynxzi hyping up his upcoming Vegas trip, raging at Rainbow Six Siege, and playing chess.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C20 2:48:30-2:49:15 (45 s) score 9/10 wild
 why: Jynxzi goes completely unhinged over losing in Siege and makes a wild promise to chat out of desperation.

@@ -1,7 +1,7 @@
 # Shortlist xQc vod 01a23dec-9ab0-7c76-8848-3eebb6d3ec5f | lane streamer_irl | campaign none | by local/Qwen3.5-4B-Q4_K_M.gguf
 https://kick.com/xqc/videos/01a23dec-9ab0-7c76-8848-3eebb6d3ec5f | title: 🐧LIVE🐧CLICK🐧LOCK IN🐧DRAMA🐧NEWS🐧VIDEOS🐧GAMES🐧REACTS🐧IMPORTANT BROADCAST🐧PULL UP🐧QUICKLY🐧ALERT🐧RED ALERT🐧
 Stream notes: Stream is chaotic gameplay with lots of money and player drama. Good for high-energy clips.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C20 9:13:34-9:14:10 (36 s) score 9/10 reaction
 why: Insults a player for camping. High energy, relatable rage.

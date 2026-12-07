@@ -1,7 +1,7 @@
 # Shortlist CaseOh vod 2948595916 | lane streamer_irl | campaign none | by gemini/gemini-flash-latest
 https://www.twitch.tv/videos/2948595916 | title: 🟨LOSING MY MIND🟨
 Stream notes: CaseOh delivered great relatable commentary during restaurant simulator gameplay and characteristic high-energy panic while playing Roblox horror games.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C15 1:48:32-1:49:01 (29 s) score 9/10 opinion
 why: CaseOh gives a hilarious, highly relatable rant comparing working at a packed Waffle House to a war zone.

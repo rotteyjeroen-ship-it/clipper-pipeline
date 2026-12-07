@@ -171,8 +171,8 @@ def shortlist(d, force=False):
           f"{meta.get('url')} | title: {meta.get('title')}"]
     if notes:
         md.append(f"Stream notes: {notes}")
-    md.append("Top picks, best first. Times are VOD times (from the start of the transcribed part, same as "
-              "candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.")
+    md.append("Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the "
+              "last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.")
     for r in res:
         sc = f"score {r['score']}/10" if r["score"] else f"heuristic {r['heuristic']}"
         md.append(f"\n## P{r['rank']} = {r['candidate']} {r['start']}-{r['end']} ({r['dur_s']} s) {sc} {r['type']}")

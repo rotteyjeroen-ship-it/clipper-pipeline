@@ -1,7 +1,7 @@
 # Shortlist Boeshi vod 2946899875 | lane gta | campaign boeshi-gta6 | by local/Qwen3.5-4B-Q4_K_M.gguf
 https://www.twitch.tv/videos/2946899875 | title: Streaming GTA 6 (gone wrong)
 Stream notes: Stream has good GTA 6 gameplay moments but mostly chat banter.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C15 1:02:30-1:03:15 (45 s) score 9/10 discovery
 why: Streamer discovers a mission is the worst ROI on the map.

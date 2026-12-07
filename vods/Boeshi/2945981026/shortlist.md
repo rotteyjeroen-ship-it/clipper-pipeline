@@ -1,7 +1,7 @@
 # Shortlist Boeshi vod 2945981026 | lane gta | campaign boeshi-gta6 | by local/Qwen3.5-4B-Q4_K_M.gguf
 https://www.twitch.tv/videos/2945981026 | title: Streaming GTA 6 (gone wrong)
 Stream notes: Stream has multiple GTA 6 mechanics revealed. C13 and C16 are strongest for discovery.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C13 2:17:28-2:17:57 (29 s) score 9/10 reaction
 why: Streamer realizes he snitched on himself with cops.

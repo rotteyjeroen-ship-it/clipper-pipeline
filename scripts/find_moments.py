@@ -1,11 +1,20 @@
 #!/usr/bin/env python3
 """find_moments.py <vod_url> <out_dir> [model] [last_hours]
-last_hours: transcribe only the last N hours (timestamps stay absolute).
+last_hours: transcribe only the last N hours (timestamps stay absolute, i.e. full-VOD times).
 Downloads the VOD at 160p, transcribes it with faster-whisper in 15-minute chunks
 (memory-safe for 10 h VODs), writes transcript.txt (m:ss text), segs.jsonl and loud.txt.
-Safe to re-run: skips steps whose output already exists."""
-import sys, os, json, subprocess, wave
+Safe to re-run: skips steps whose output already exists.
+Model: small.en with beam search (7 Dec 2026; base.en/beam 1 garbled names and game talk). Env overrides:
+  WHISPER_MODEL, WHISPER_BEAM, FM_BUDGET_S (seconds this run may take; if the first chunk shows the
+  good model won't finish in time, the rest is done with base.en so the VOD is never lost),
+  FM_HOTWORDS (extra names, comma separated, e.g. the streamer's name and friends)."""
+import sys, os, json, subprocess, wave, time
 import numpy as np
+
+# spelled right more often when Whisper is told these words exist
+VOCAB = ("GTA 6, GTA, Vice City, Leonida, Lucia, Jason, Rockstar, NPC, NPCs, cops, wanted level, heist, "
+         "Twitch, Kick, chat, stream, streamer, subs, gifted, donation, W, L, bro, bruh, no way, Kai Cenat, "
+         "xQc, Jynxzi, CaseOh, Boeshi, dasgasd3m, Dom, Speed, Adin Ross")
 
 CHUNK_S = 15 * 60
 SR = 16000
@@ -18,7 +27,7 @@ def ts(x):
 
 def main():
     url, out = sys.argv[1], sys.argv[2]
-    model_name = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] != "-" else "base.en"
+    model_name = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] != "-" else "small.en"
     last_h = float(sys.argv[4]) if len(sys.argv) > 4 else 0
     os.makedirs(out, exist_ok=True)
     vid, wav = os.path.join(out, "vod160.mp4"), os.path.join(out, "audio.wav")
@@ -54,7 +63,13 @@ def main():
     open(os.path.join(out, "loud.txt"), "w").write("\n".join(ts(t) for t in sorted(top)) + "\n")
 
     from faster_whisper import WhisperModel
+    model_name = os.environ.get("WHISPER_MODEL") or model_name
+    beam = int(os.environ.get("WHISPER_BEAM", "5"))
+    budget = float(os.environ.get("FM_BUDGET_S", "0"))
+    hot = VOCAB + (", " + os.environ["FM_HOTWORDS"] if os.environ.get("FM_HOTWORDS") else "")
     model = WhisperModel(model_name, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 2)
+    print(f"  whisper {model_name}, beam {beam}", flush=True)
+    t_start = time.time()
     n_seg = 0
     with wave.open(wav) as w, open(os.path.join(out, "segs.jsonl"), "w") as fj, \
             open(os.path.join(out, "transcript.txt"), "w") as ft:
@@ -63,13 +78,15 @@ def main():
             off = int(total - last_h * 3600 * SR)
             w.setpos(off)
             print(f"  only the last {last_h:g} h: from {ts(off / SR)}", flush=True)
+        first_off = off
         while off < total:
             buf = w.readframes(SR * CHUNK_S)
             if not buf:
                 break
             audio = np.frombuffer(buf, np.int16).astype(np.float32) / 32768.0
             base = off / SR
-            segs, _ = model.transcribe(audio, language="en", word_timestamps=False, vad_filter=True, beam_size=1)
+            segs, _ = model.transcribe(audio, language="en", word_timestamps=False, vad_filter=True,
+                                       beam_size=beam, hotwords=hot, condition_on_previous_text=False)
             for s in segs:
                 a, e = base + s.start, base + s.end
                 fj.write(json.dumps({"s": round(a, 1), "e": round(e, 1), "t": s.text.strip()}) + "\n")
@@ -77,8 +94,19 @@ def main():
                 n_seg += 1
             off += len(audio)
             print(f"  transcribed {ts(off / SR)} / {ts(total / SR)}", flush=True)
+            # speed guard: after the first chunk, fall back to the fast model if the rest won't fit the budget
+            if budget and model_name != "base.en" and off < total:
+                spent = time.time() - t_start
+                left_audio = (total - off) / SR
+                rate = spent / max((off - first_off) / SR, 1)
+                if spent + left_audio * rate > budget * 0.85:
+                    print(f"  too slow for the budget ({rate:.2f} s per audio s): rest with base.en", flush=True)
+                    model_name, beam = "base.en", 1
+                    model = WhisperModel(model_name, device="cpu", compute_type="int8",
+                                         cpu_threads=os.cpu_count() or 2)
     os.remove(wav)
-    print(f"find_moments: {n_seg} segments, {ts(total / SR)} of audio")
+    print(f"find_moments: {n_seg} segments, {ts(total / SR)} of audio, model {model_name}, "
+          f"{int(time.time() - t_start)} s transcribing")
 
 
 if __name__ == "__main__":

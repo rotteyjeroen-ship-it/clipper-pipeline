@@ -1,7 +1,7 @@
 # Shortlist Jynxzi vod 2951696083 | lane streamer_irl | campaign none | by gemini/gemini-flash-lite-latest
 https://www.twitch.tv/videos/2951696083 | title: [697/730] ⭐️ IM BACK HOME ⭐️ WE NEED TO TALK ⭐️
 Stream notes: Streamer shares wild Vegas stories including losing big on baccarat, getting swatted, and dealing with zyns.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C2 15:15-15:58 (43 s) score 9/10 story
 why: Jynxzi explains why he threw up on the bus because he kept a zyn in for too long.

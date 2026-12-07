@@ -1,7 +1,7 @@
 # Shortlist Jynxzi vod 2946214158 | lane streamer_irl | campaign none | by local/Qwen3.5-4B-Q4_K_M.gguf
 https://www.twitch.tv/videos/2946214158 | title: [692/730] 🟡 NEW SEASON OF RAINBOW SIX SIEGE 🟡 NEW RANKED DUO MODE w/ STOMPN 🟡 BING CHILLIN 🟡 OPENING 200 ALPHA PACKS TOMORROW 🟡
 Stream notes: Stream has good comedic moments about drinking and gameplay, but some segments need context.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C1 8:54:22-8:54:55 (33 s) score 9/10 funny
 why: Streamer puts on hoodie to look cool but immediately admits he's drunk and can't see.

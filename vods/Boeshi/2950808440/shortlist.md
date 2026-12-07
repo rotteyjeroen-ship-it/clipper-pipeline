@@ -1,7 +1,7 @@
 # Shortlist Boeshi vod 2950808440 | lane gta | campaign boeshi-gta6 | by gemini/gemini-flash-latest
 https://www.twitch.tv/videos/2950808440 | title: Streaming GTA 6 (Going To Aldi 6)
 Stream notes: Streamer is constantly reading chat and arguing with viewers rather than highlighting gameplay mechanics or unique GTA discoveries.
-Top picks, best first. Times are VOD times (from the start of the transcribed part, same as candidates.txt). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
+Top picks, best first. Times are full-VOD times (seconds from the start of the whole VOD, even when only the last hours were transcribed; use them as-is with yt-dlp --download-sections, no offset). Hooks are drafts: keep, fix or replace them. Open candidates.txt only if none fits.
 
 ## P1 = C19 2:36:28-2:37:09 (41 s) score 6/10 wild
 why: Streamer blows stealth inside an elevator mission and panics when forced into a chaotic gunfight.
