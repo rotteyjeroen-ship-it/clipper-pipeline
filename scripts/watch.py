@@ -107,7 +107,7 @@ def process(s, v, budget_s):
     work = os.path.join("/tmp", "work", vid)
     os.makedirs(work, exist_ok=True)
     t0 = time.time()
-    url = vod_url(s, vid)
+    url = s.get("url") or vod_url(s, vid)  # fetch_source.py passes a local file for provided footage
     print(f"  processing {s['name']} {vid} ({(v.get('duration') or 0) / 3600:.1f} h) {url}", flush=True)
     cmd = [sys.executable, os.path.join(ROOT, "scripts", "find_moments.py"), url, work]
     if s.get("last_hours"):
@@ -116,6 +116,8 @@ def process(s, v, budget_s):
     # one VOD may use at most 2.5 h, so a queue of several still gets done; find_moments falls back to
     # the fast model by itself if the good one would not finish inside this
     env["FM_BUDGET_S"] = str(max(min(budget_s - 600, 9000), 900))
+    if s.get("language"):
+        env["WHISPER_LANG"] = s["language"]
     env["FM_HOTWORDS"] = ", ".join([s["name"], s["channel"]] + s.get("hotwords", []))
     r = subprocess.run(cmd, timeout=budget_s, env=env)
     if r.returncode:
@@ -137,7 +139,7 @@ def process(s, v, budget_s):
         if os.path.exists(os.path.join(work, f)):
             shutil.copy(os.path.join(work, f), os.path.join(out, f))
     meta = {"vod_id": vid, "streamer": s["name"], "platform": s["platform"], "lane": s["lane"],
-            "campaign": s.get("campaign"), "url": url, "title": v.get("title"), "duration_s": v.get("duration"),
+            "campaign": s.get("campaign"), "url": s.get("source_url") or url, "title": v.get("title"), "duration_s": v.get("duration"),
             "stream_start_utc": v.get("start_utc"), "processed_at": now().isoformat(timespec="seconds"),
             "processing_s": int(time.time() - t0), "transcribed_last_hours": s.get("last_hours"),
             "path": os.path.relpath(out, ROOT)}

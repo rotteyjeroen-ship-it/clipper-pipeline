@@ -40,6 +40,16 @@ IRL = r"\b(chat|bro|mom|dad|girl|date|food|eat|eating|money|fight|scared|cook|st
 REACT = r"\b(bro|what|no way|wait|yo|oh my god|omg|bruh|crazy|insane|wild|nah|dude|why|how)\b|!"
 OPINION = r"\b(i think|honestly|bro this game|this game is|rockstar|best|worst|trash|overrated|underrated|realistic|they really|y'?all|stop)\b"
 DISCOVERY = r"\b(you can|did you know|you could|it lets you|there'?s a|you have to|they added|i didn'?t know|found out|learned|you can'?t|you don'?t have to|how do you|it actually)\b"
+if lane == "lang_de":  # German transcripts (German-speaking GTA 6 streamers, 7 Dec 2026)
+    GAME = (r"\b(gta|jason|lucia|vice|leonida|map|karte|auto|autos|cop|cops|polizei|bullen|fahndung|sterne?|waffe|"
+            r"knarre|npc|npcs|mission|überfall|bank|laden|geld|kohle|verfolgung|outfit|tattoo|handy|wohnung|haus|"
+            r"strand|sumpf|alligator|krokodil|schießen|fahren|unfall|crash|boot|flugzeug|heli)\b")
+    REACT = r"\b(alter|digga|bruder|was|nein|warte|krass|wild|junge|ey|boah|wtf|wieso|warum|wie|oh mein gott|ach du)\b|!"
+    OPINION = (r"\b(ich finde|ehrlich|dieses spiel|das spiel ist|rockstar|beste|schlechteste|müll|überbewertet|"
+               r"realistisch|die haben|leute|chat)\b")
+    DISCOVERY = (r"\b(man kann|wusstet ihr|wusstest du|kann man|es gibt|man muss|haben die|wusste ich nicht|"
+                 r"herausgefunden|gelernt|man kann nicht|wie macht man|das geht)\b")
+    BAD = r"\b(abonniert|abo|sponsor|werbung|bin gleich zurück|toilette|spende\w*|prime|intro|gleich geht's los)\b"
 QUESTION = r"\?"
 BAD = r"\b(subscribe|sponsor|ad break|be right back|brb|bathroom|donat\w*|sub(s|bed)?|prime|intro|starting soon)\b"
 
@@ -55,7 +65,7 @@ def score(a, b):
         return -1, {}
     f = {
         "game": len(re.findall(GAME, t)),
-        "irl": len(re.findall(IRL, t)) if lane != "gta" else 0,
+        "irl": len(re.findall(IRL, t)) if lane not in ("gta", "lang_de") else 0,
         "react": len(re.findall(REACT, t)),
         "opinion": len(re.findall(OPINION, t)),
         "disc": len(re.findall(DISCOVERY, t)),
@@ -64,7 +74,7 @@ def score(a, b):
     }
     s = (min(f["react"], 8) * 0.6 + f["opinion"] * 1.2 + f["disc"] * 1.5 + min(f["q"], 4) * 0.5
          - f["bad"] * 3 + min(words / WIN, 3.5) * 0.8)
-    if lane == "gta":
+    if lane in ("gta", "lang_de"):
         if f["game"] == 0:
             return -1, f  # GTA lane: chat banter without any game words is never a GTA 6 clip
         s += min(f["game"], 6) * 1.0
@@ -98,7 +108,7 @@ def pick(ws, n):
 
 picked = pick(wins, N)
 disc = pick([(f["disc"] * 2 + s * 0.2, a, f) for s, a, f in wins
-             if f.get("disc", 0) >= 1 and (lane != "gta" or f.get("game", 0) >= 1)], 8)
+             if f.get("disc", 0) >= 1 and (lane not in ("gta", "lang_de") or f.get("game", 0) >= 1)], 8)
 
 
 def block(title, items):

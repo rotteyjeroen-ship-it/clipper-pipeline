@@ -31,13 +31,16 @@ def main():
     last_h = float(sys.argv[4]) if len(sys.argv) > 4 else 0
     os.makedirs(out, exist_ok=True)
     vid, wav = os.path.join(out, "vod160.mp4"), os.path.join(out, "audio.wav")
+    if os.path.isfile(url):  # a local video (campaign-provided footage fetched by fetch-source.yml)
+        vid = url
     if not os.path.exists(wav):
         if not os.path.exists(vid):  # Kick "160p", Twitch "160p"/"160p30"
             subprocess.run(["yt-dlp", "-q", "--no-progress", "-N", "8", "-f", "160p/160p30/worst",
                             "-o", vid, url], check=True)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", vid, "-vn", "-ac", "1", "-ar", str(SR),
                         "-c:a", "pcm_s16le", wav], check=True)
-        os.remove(vid)  # keep disk small; the 160p video isn't needed after this
+        if vid != url:
+            os.remove(vid)  # keep disk small; the 160p video isn't needed after this
 
     with wave.open(wav) as w:
         total = w.getnframes()
@@ -63,6 +66,9 @@ def main():
     open(os.path.join(out, "loud.txt"), "w").write("\n".join(ts(t) for t in sorted(top)) + "\n")
 
     from faster_whisper import WhisperModel
+    lang = os.environ.get("WHISPER_LANG", "en")
+    if lang != "en" and model_name.endswith(".en"):
+        model_name = model_name[:-3]  # English-only models can't do German: use the multilingual one
     model_name = os.environ.get("WHISPER_MODEL") or model_name
     beam = int(os.environ.get("WHISPER_BEAM", "5"))
     budget = float(os.environ.get("FM_BUDGET_S", "0"))
@@ -85,7 +91,7 @@ def main():
                 break
             audio = np.frombuffer(buf, np.int16).astype(np.float32) / 32768.0
             base = off / SR
-            segs, _ = model.transcribe(audio, language="en", word_timestamps=False, vad_filter=True,
+            segs, _ = model.transcribe(audio, language=lang, word_timestamps=False, vad_filter=True,
                                        beam_size=beam, hotwords=hot, condition_on_previous_text=False)
             for s in segs:
                 a, e = base + s.start, base + s.end
@@ -95,13 +101,13 @@ def main():
             off += len(audio)
             print(f"  transcribed {ts(off / SR)} / {ts(total / SR)}", flush=True)
             # speed guard: after the first chunk, fall back to the fast model if the rest won't fit the budget
-            if budget and model_name != "base.en" and off < total:
+            if budget and model_name not in ("base.en", "base") and off < total:
                 spent = time.time() - t_start
                 left_audio = (total - off) / SR
                 rate = spent / max((off - first_off) / SR, 1)
                 if spent + left_audio * rate > budget * 0.85:
                     print(f"  too slow for the budget ({rate:.2f} s per audio s): rest with base.en", flush=True)
-                    model_name, beam = "base.en", 1
+                    model_name, beam = ("base.en" if lang == "en" else "base"), 1
                     model = WhisperModel(model_name, device="cpu", compute_type="int8",
                                          cpu_threads=os.cpu_count() or 2)
     os.remove(wav)

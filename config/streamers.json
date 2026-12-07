@@ -1,5 +1,5 @@
 {
- "_note": "Edit this list to add/remove streamers. lane: gta | streamer_irl. title_filter: regex the VOD title must match (empty = any). enabled false = skip. min_minutes: ignore shorter VODs. last_hours: transcribe only the last N hours of a VOD (growth lane needs 1 clip/day). hotwords: extra names that Whisper should spell right (the streamer's name and channel are added automatically).",
+ "_note": "Edit this list to add/remove streamers. lane: gta | streamer_irl. title_filter: regex the VOD title must match (empty = any). enabled false = skip. min_minutes: ignore shorter VODs. last_hours: transcribe only the last N hours of a VOD (growth lane needs 1 clip/day). hotwords: extra names that Whisper should spell right (the streamer's name and channel are added automatically). language: transcription language (de = German, multilingual model); German streamers use lane lang_de.",
  "streamers": [
   {
    "name": "Boeshi",
@@ -72,6 +72,21 @@
    "hotwords": [
     "Dom",
     "Ruckus"
+   ]
+  },
+  {
+   "name": "Neskanell",
+   "platform": "twitch",
+   "channel": "neskanell",
+   "lane": "lang_de",
+   "campaign": null,
+   "title_filter": "gta",
+   "enabled": true,
+   "min_minutes": 30,
+   "last_hours": 4,
+   "language": "de",
+   "hotwords": [
+    "Neskanell"
    ]
   }
  ]

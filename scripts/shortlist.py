@@ -28,7 +28,8 @@ LANE_RULES = {
     "streamer_irl": ("General streamer clips for a growth channel. Best: a moment that is funny, relatable or "
                      "shocking on its own, understandable with zero context in the first 2 seconds, with a clear "
                      "payoff (punchline, reaction, story ending)."),
-    "lang_de": ("German GTA 6 clips. Same as GTA: discoveries, wild moments, strong reactions about GTA 6 gameplay."),
+    "lang_de": ("German GTA 6 clips from German-speaking streamers. Same as GTA: discoveries, wild moments, strong "
+                "reactions about GTA 6 gameplay. The transcript is German: write why, hook_a and hook_b in German."),
 }
 
 SYSTEM = """You are an expert short-form video clipper (TikTok / Instagram Reels / YouTube Shorts).
