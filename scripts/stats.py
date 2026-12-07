@@ -104,6 +104,9 @@ import ig_api  # handles IGAA (graph.instagram.com) and EAA Unified-login (graph
 IG_METRICS = ["views", "reach", "saved", "shares", "ig_reels_avg_watch_time", "reels_skip_rate"]
 
 
+IG_LAST_ERR = {}
+
+
 def ig_insights(IG, media_id, token, metrics):
     while metrics:
         q = urllib.parse.urlencode({"metric": ",".join(metrics), "access_token": token})
@@ -115,6 +118,7 @@ def ig_insights(IG, media_id, token, metrics):
                 out[m["name"]] = m.get("total_value", {}).get("value", vals[0].get("value"))
             return out, metrics
         except RuntimeError as e:
+            IG_LAST_ERR["err"] = str(e)[:300]
             bad = [m for m in metrics if m in str(e)]
             if not bad:
                 if len(metrics) == 1:
@@ -154,7 +158,10 @@ def instagram_rows(acc, token, days):
                          "media_reel_avg_watch_time": ins.get("ig_reels_avg_watch_time"),
                          "account_name": me.get("username") or acc["name"]})
         url = None if old else d.get("paging", {}).get("next")
-    return rows, {"followers": me.get("followers_count"), "media_count": me.get("media_count")}
+    i = {"followers": me.get("followers_count"), "media_count": me.get("media_count")}
+    if rows and all(r["media_views"] is None and r["media_reach"] is None for r in rows):
+        i["insights_error"] = IG_LAST_ERR.get("err") or "insights returned no data"
+    return rows, i
 
 
 def load_accounts():
@@ -193,6 +200,8 @@ def pull(days):
             rows, i = instagram_rows(acc, tok, days)
             ig += rows
             info[f"instagram/{acc['name']}"] = i
+            if i.get("insights_error"):
+                problems.append(f"Instagram {acc['name']}: no views/reach (insights failed): {i['insights_error']}")
         except Exception as e:
             problems.append(f"Instagram {acc['name']}: {e}")
     if need_windsor:
