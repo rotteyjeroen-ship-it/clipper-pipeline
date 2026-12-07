@@ -30,8 +30,16 @@ def from_release(v):
     return r.returncode == 0 and os.path.exists(src)
 
 
-r = subprocess.run(["yt-dlp", "--no-warnings", "-j", url], capture_output=True, text=True)
-if r.returncode == 0 and r.stdout.strip():
+LOCAL = os.environ.get("LOCAL_SRC")  # transcribe-branch.yml: audio Jeroen downloaded, pushed as parts; no download
+if LOCAL:
+    src = os.path.abspath(LOCAL)
+    r = None
+else:
+    r = subprocess.run(["yt-dlp", "--no-warnings", "-j", url], capture_output=True, text=True)
+if LOCAL:
+    info = {"id": os.environ.get("SRC_ID") or url_id(url), "title": os.environ.get("SRC_TITLE") or None,
+            "duration": float(os.environ.get("SRC_DURATION") or 0) or None}
+elif r.returncode == 0 and r.stdout.strip():
     info = json.loads(r.stdout.splitlines()[0])
 elif from_release(url_id(url)):
     d = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
@@ -57,8 +65,13 @@ if lang != "en":
 ok, meta = watch.process(s, v, 5 * 3600)
 if not ok:
     sys.exit(f"failed: {meta}")
-meta["source_mp4"] = asset
-meta["note"] = "campaign-provided footage: cut from source_mp4 (github release), not from the platform"
+if LOCAL:
+    meta["source_mp4"] = os.environ.get("SRC_VIDEO_NOTE") or None
+    meta["note"] = ("campaign-provided footage, transcribed from audio only; the video is NOT on GitHub "
+                    "(see source_mp4 for where it is), cut it from there")
+else:
+    meta["source_mp4"] = asset
+    meta["note"] = "campaign-provided footage: cut from source_mp4 (github release), not from the platform"
 watch.save(os.path.join(watch.ROOT, meta["path"], "meta.json"), meta)
 ready = watch.load(watch.READY, [])
 ready = [m for m in ready if m["vod_id"] != vid]
