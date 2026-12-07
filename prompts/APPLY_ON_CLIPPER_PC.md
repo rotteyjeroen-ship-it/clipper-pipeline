@@ -240,7 +240,11 @@ hooks yourself (they are drafts) and render. Open candidates.txt only when no pi
 transcript."
 If the prompt has its own sentence telling it to read candidates.txt first, replace that sentence with the paragraph.
 
-### B3. Chrome poster (both accounts): Instagram through the API. DO NOT APPLY YET.
+### B3. Chrome poster (both accounts): Instagram through the API. STATUS: APPLIED on 7 Dec 2026 (14:43 Brussels) from a chat on the clipper PC, with "trial": false
+Test 7 Dec 2026: trial reels were refused for both accounts ("does not meet the trial reel follower requirement"); the non-trial
+test jobs apitest-leonida-20261207b and apitest-dsd-20261207b published fine. Applied as: API first for both accounts' Instagram,
+job id = queue id (retry: -r2), trial false, poll state/published up to 10 min, then first comment + Content Rewards submission by
+the poster itself; fallback on failure = leonidadashcam123 Chrome flow, dailystreamdosehq Buffer. Original text below for reference.
 Apply only after Jeroen says the Instagram tokens have the publish permission AND one test post through the
 publish-ig workflow worked (see README "Instagram publishing without Chrome"). Then add to the Instagram step:
 "Instagram goes through the API instead of Chrome when the item's account has a token with publish permission
