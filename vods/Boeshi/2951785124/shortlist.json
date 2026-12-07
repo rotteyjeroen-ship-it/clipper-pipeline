@@ -1,0 +1,80 @@
+{
+ "vod_id": "2951785124",
+ "streamer": "Boeshi",
+ "lane": "gta",
+ "campaign": "boeshi-gta6",
+ "url": "https://www.twitch.tv/videos/2951785124",
+ "backend": "gemini/gemini-flash-lite-latest",
+ "notes": "Streamer plays GTA 6 roleplay with funny chat interactions and intense missions.",
+ "made_at": "2026-12-07T15:21:59+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C3",
+   "start": "23:46",
+   "end": "24:18",
+   "start_s": 1426,
+   "end_s": 1458,
+   "dur_s": 32,
+   "score": 9,
+   "type": "funny",
+   "why": "Hilarious drive-by shooting while complaining about free game ads.",
+   "hook_a": "Driving and committing crimes in GTA 6",
+   "hook_b": "Worst driver ever spotted in GTA 6",
+   "heuristic": 17.2,
+   "lines": [
+    "23:14 to me, you know I'm so lucky, I have free money to buy, stupid, got him, got it, got it, who's",
+    "23:46 is being a meany-peeny, so I had to end his life, oh ho, getting reports of a hit and run, we're",
+    "24:01 almost there, we're almost there, one tap, the NPC, I did, as you saw, what a beautiful, bro,",
+    "24:13 red half my man, I'm so sorry, Chris though, I'm so sorry, yo, you know I just don't look"
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C8",
+   "start": "1:00:15",
+   "end": "1:01:00",
+   "start_s": 3615,
+   "end_s": 3660,
+   "dur_s": 45,
+   "score": 8,
+   "type": "reaction",
+   "why": "Streamer panics over potential GTA 6 story spoilers in chat.",
+   "hook_a": "Panicking over real GTA 6 spoilers",
+   "hook_b": "Chat tries to ruin GTA 6 story",
+   "heuristic": 18.2,
+   "lines": [
+    "1:00:14 how many Bs, chat right now, chat right now, please, don't spoil GTA, delete that chat, it's an actual spoiler, I didn't see it,",
+    "1:00:23 I didn't see it, please, $5,000, yeah, mods, delete that chat if it's a spoiler,",
+    "1:00:29 is it a spoiler, is that a spoiler, is that a spoiler, bro, is that a spoiler, please, don't",
+    "1:00:34 tell me, is it a spoiler, is it a spoiler, no character in GTA is innocent, is it a spoiler,",
+    "1:00:41 is it a spoiler, okay, good, okay, if it's a spoiler, delete it, please, no, if it's",
+    "1:00:47 not a spoiler, then you can show it, it was fake, okay, okay, you don't have to delete",
+    "1:00:53 Please show your face, please show your face, Poppy, evil face emoji. What? Why is my chat being freaky? What's going on? No, okay. I got you, don't worry. Thank you, Lulama. If it's a genuine spoiler, just delete them, delete them. If it's fake, then it's fine, you can leave it. Do you know Jynx? Jynx? Who's Jynx? Drasterate? I am, I am. Dude, how many, how many did you have to drink?"
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C13",
+   "start": "1:52:39",
+   "end": "1:53:15",
+   "start_s": 6759,
+   "end_s": 6795,
+   "dur_s": 36,
+   "score": 8,
+   "type": "funny",
+   "why": "Complaining about immortal NPCs right before needing a bathroom break.",
+   "hook_a": "These GTA 6 NPCs are immortal",
+   "hook_b": "NPCs will not die in GTA 6",
+   "heuristic": 18.2,
+   "lines": [
+    "1:52:39 I mean, I did, I mean, this is the name, isn't it?",
+    "1:52:42 Come on! Come on, I don't have any heals, bro.",
+    "1:52:46 Oh shoot, oh shoot, I can't frickin', please, god, can you shoot him?",
+    "1:52:53 I have no heals, YouTube viewers are loyal, nah facts, bro, but like, at least they're here, bruh, I'm so happy.",
+    "1:53:02 Ugh, I don't even know what I meant to say, but um,",
+    "1:53:08 I mean, I'm there, I said you on stream, okay, wait, gimme a sec, I got, I really got a pee actually, let me pee, maybe that's why my aim's dog water, gimme a sec, gimme a sec, who left you to the two people watching, alright, let me take my hair out of my face, alright, let's go, bruh, I think I'm seeing ghosts in my head, what do you mean, you're seeing ghosts, why, why are you seeing ghosts, the visor getting, we're just getting food and then, he came back, what are you talking about, bruh, I think, I think I'm seeing ghosts,"
+   ]
+  }
+ ]
+}
