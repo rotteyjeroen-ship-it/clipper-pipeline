@@ -1,5 +1,22 @@
 [
  {
+  "vod_id": "FeoonaMGWiM",
+  "streamer": "Antonio Brown",
+  "platform": "provided",
+  "lane": "streamer_irl",
+  "campaign": "antonio-brown-kick",
+  "url": "https://youtu.be/FeoonaMGWiM",
+  "title": "Antonio Brown Goes Bowling w/ Baddies (Full Stream)",
+  "duration_s": 17798.0,
+  "stream_start_utc": null,
+  "processed_at": "2026-12-07T10:04:46+00:00",
+  "processing_s": 5377,
+  "transcribed_last_hours": null,
+  "path": "vods/Antonio_Brown/FeoonaMGWiM",
+  "source_mp4": "clipper PC: C:\\Users\\clipper\\Clipper\\sources\\antonio-brown-bowling.398.mp4 (720p video) + .140.m4a (audio), 2.7 GB",
+  "note": "campaign-provided footage, transcribed from audio only; the video is NOT on GitHub (see source_mp4 for where it is), cut it from there"
+ },
+ {
   "vod_id": "2950808440",
   "streamer": "Boeshi",
   "platform": "twitch",
