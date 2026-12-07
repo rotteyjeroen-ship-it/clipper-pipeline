@@ -1,12 +1,12 @@
 {
  "Boeshi": {
   "live": false,
-  "title": "Streaming GTA 6 (I wanna stream earlier 😔)",
+  "title": null,
   "lane": "gta",
   "campaign": "boeshi-gta6",
   "live_since": null,
-  "last_vod": "2951785124",
-  "checked_at": "2026-12-07T17:26:52+00:00"
+  "last_vod": null,
+  "checked_at": "2026-12-07T20:54:27+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2951684585",
-  "checked_at": "2026-12-07T20:05:49+00:00"
+  "checked_at": "2026-12-07T20:54:28+00:00"
  },
  "Jynxzi": {
   "live": true,
-  "title": "[698/730] 🔴 REACTS -> CLIPS -> FORTNITE -> R6 CHAMP PUSH 🔴 2026-12-07 20:05",
+  "title": "[698/730] 🔴 REACTS -> CLIPS -> FORTNITE -> R6 CHAMP PUSH 🔴 2026-12-07 20:54",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": "2026-12-07T19:55:25+00:00",
   "last_vod": "2952199257",
-  "checked_at": "2026-12-07T20:05:51+00:00"
+  "checked_at": "2026-12-07T20:54:31+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a24db9-fbe0-74dd-9cbf-b0f7d4fc49ad",
-  "checked_at": "2026-12-07T20:05:51+00:00"
+  "checked_at": "2026-12-07T20:54:31+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,7 +42,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2950148853",
-  "checked_at": "2026-12-07T20:05:52+00:00"
+  "checked_at": "2026-12-07T20:54:32+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,15 +51,15 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a24e3d-9f18-716e-8c89-c676f483856f",
-  "checked_at": "2026-12-07T20:05:53+00:00"
+  "checked_at": "2026-12-07T20:54:33+00:00"
  },
  "Neskanell": {
   "live": false,
-  "title": null,
+  "title": "61% STORY - Kapitel 3 🚨 WIR MACHEN DEN ENTSPANNTEN 🚨TAG 10 🚨 !dc !ig !tt !yt !socials",
   "lane": "lang_de",
   "campaign": null,
   "live_since": null,
-  "last_vod": null,
-  "checked_at": "2026-12-07T20:05:54+00:00"
+  "last_vod": "2951168449",
+  "checked_at": "2026-12-07T20:54:34+00:00"
  }
 }
