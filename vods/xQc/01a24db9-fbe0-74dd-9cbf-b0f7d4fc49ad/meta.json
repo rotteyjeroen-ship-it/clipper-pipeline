@@ -1,0 +1,15 @@
+{
+ "vod_id": "01a24db9-fbe0-74dd-9cbf-b0f7d4fc49ad",
+ "streamer": "xQc",
+ "platform": "kick",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://kick.com/xqc/videos/01a24db9-fbe0-74dd-9cbf-b0f7d4fc49ad",
+ "title": "4908304982309495798598475934795634586754572",
+ "duration_s": 33848,
+ "stream_start_utc": "2026-12-06T23:39:24+00:00",
+ "processed_at": "2026-12-07T12:12:22+00:00",
+ "processing_s": 5364,
+ "transcribed_last_hours": 4,
+ "path": "vods/xQc/01a24db9-fbe0-74dd-9cbf-b0f7d4fc49ad"
+}
