@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2950808440",
+  "streamer": "Boeshi",
+  "platform": "twitch",
+  "lane": "gta",
+  "campaign": "boeshi-gta6",
+  "url": "https://www.twitch.tv/videos/2950808440",
+  "title": "Streaming GTA 6 (Going To Aldi 6)",
+  "duration_s": 11058,
+  "stream_start_utc": "2026-12-06T06:36:02+00:00",
+  "processed_at": "2026-12-07T07:39:50+00:00",
+  "processing_s": 2771,
+  "transcribed_last_hours": null,
+  "path": "vods/Boeshi/2950808440"
+ },
+ {
   "vod_id": "2951696083",
   "streamer": "Jynxzi",
   "platform": "twitch",
@@ -28,21 +43,6 @@
   "processing_s": 651,
   "transcribed_last_hours": 4,
   "path": "vods/xQc/01a247c3-f3d0-7b2c-91cd-21dc0a6251ff"
- },
- {
-  "vod_id": "2950808440",
-  "streamer": "Boeshi",
-  "platform": "twitch",
-  "lane": "gta",
-  "campaign": "boeshi-gta6",
-  "url": "https://www.twitch.tv/videos/2950808440",
-  "title": "Streaming GTA 6 (Going To Aldi 6)",
-  "duration_s": 11058,
-  "stream_start_utc": "2026-12-06T06:36:02+00:00",
-  "processed_at": "2026-12-06T10:01:00+00:00",
-  "processing_s": 428,
-  "transcribed_last_hours": null,
-  "path": "vods/Boeshi/2950808440"
  },
  {
   "vod_id": "2950537378",

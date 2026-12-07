@@ -1,12 +1,12 @@
 {
  "Boeshi": {
-  "live": false,
-  "title": "Streaming GTA 6 (Going To Aldi 6)",
+  "live": true,
+  "title": "Streaming GTA 6 (I wanna stream earlier 😔)",
   "lane": "gta",
   "campaign": "boeshi-gta6",
-  "live_since": null,
-  "last_vod": "2950808440",
-  "checked_at": "2026-12-07T06:12:58+00:00"
+  "live_since": "2026-12-07T06:53:33+00:00",
+  "last_vod": "2951785124",
+  "checked_at": "2026-12-07T06:53:33+00:00"
  },
  "CaseOh": {
   "live": true,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": "2026-12-07T04:08:10+00:00",
   "last_vod": "2949540970",
-  "checked_at": "2026-12-07T06:12:59+00:00"
+  "checked_at": "2026-12-07T06:53:35+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,16 +24,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2951696083",
-  "checked_at": "2026-12-07T06:13:01+00:00"
+  "checked_at": "2026-12-07T06:53:36+00:00"
  },
  "xQc": {
-  "live": true,
-  "title": "4908304982309495798598475934795634586754572 2026-12-07 06:13",
+  "live": false,
+  "title": "4908304982309495798598475934795634586754572",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-06T23:43:52+00:00",
+  "live_since": null,
   "last_vod": "01a24db9-fbe0-74dd-9cbf-b0f7d4fc49ad",
-  "checked_at": "2026-12-07T06:13:03+00:00"
+  "checked_at": "2026-12-07T06:53:37+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,6 +42,15 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2950148853",
-  "checked_at": "2026-12-07T06:13:04+00:00"
+  "checked_at": "2026-12-07T06:53:38+00:00"
+ },
+ "dasgasd3m": {
+  "live": false,
+  "title": "late night jimmy fallon",
+  "lane": "gta",
+  "campaign": "dasgasd3m-ruckus",
+  "live_since": null,
+  "last_vod": "01a24e3d-9f18-716e-8c89-c676f483856f",
+  "checked_at": "2026-12-07T06:53:38+00:00"
  }
 }
