@@ -11,8 +11,10 @@ import watch  # noqa: E402
 
 url, name, lane, campaign = sys.argv[1:5]
 lang = sys.argv[5] if len(sys.argv) > 5 else "en"
-info = json.loads(subprocess.run(["yt-dlp", "--no-warnings", "-j", url], capture_output=True, text=True,
-                                 check=True).stdout.splitlines()[0])
+r = subprocess.run(["yt-dlp", "--no-warnings", "-j", url], capture_output=True, text=True)
+if r.returncode != 0 or not r.stdout.strip():
+    sys.exit(f"yt-dlp could not read {url}:\n{r.stderr.strip()[-2000:]}")
+info = json.loads(r.stdout.splitlines()[0])
 vid = re.sub(r"[^A-Za-z0-9_-]", "", info["id"])
 src = os.path.abspath("src.mp4")
 if not os.path.exists(src):
