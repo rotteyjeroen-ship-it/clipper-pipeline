@@ -1,0 +1,66 @@
+name: transcribe-branch
+# Audio of campaign-provided footage pushed to a temporary branch as <100 MB parts (src.part*):
+# reassemble, transcribe + rank like an ended VOD, commit results to main, delete the temporary branch.
+on:
+  workflow_dispatch:
+    inputs:
+      branch: {description: "Temporary branch with src.part* files", required: true}
+      ext: {description: "Extension of the reassembled file", required: true, default: m4a}
+      id: {description: "Source id (e.g. YouTube id)", required: true}
+      title: {description: "Title", required: true}
+      duration: {description: "Duration in seconds", required: true}
+      url: {description: "Original URL", required: true}
+      name: {description: "Streamer name", required: true}
+      lane: {description: "gta | streamer_irl | lang_de", required: true, default: streamer_irl}
+      campaign: {description: "Campaign id or none", required: true, default: none}
+      video_note: {description: "Where the video is", required: true, default: "clipper PC"}
+permissions:
+  contents: write
+concurrency:
+  group: watch
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Tools
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          pip install -q -r requirements.txt
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: whisper-small-en-v1}
+      - name: Get the parts
+        run: |
+          git fetch -q --depth 1 origin "${{ github.event.inputs.branch }}"
+          mkdir -p /tmp/parts && cd /tmp/parts
+          git -C "$GITHUB_WORKSPACE" archive FETCH_HEAD | tar -x
+          cat $(ls src.part* | sort) > "/tmp/src.${{ github.event.inputs.ext }}"
+          ls -la /tmp/src.*
+      - name: Transcribe and rank
+        env:
+          LOCAL_SRC: /tmp/src.${{ github.event.inputs.ext }}
+          SRC_ID: ${{ github.event.inputs.id }}
+          SRC_TITLE: ${{ github.event.inputs.title }}
+          SRC_DURATION: ${{ github.event.inputs.duration }}
+          SRC_VIDEO_NOTE: ${{ github.event.inputs.video_note }}
+        run: python scripts/fetch_source.py "${{ github.event.inputs.url }}" "${{ github.event.inputs.name }}" "${{ github.event.inputs.lane }}" "${{ github.event.inputs.campaign }}" en
+      - name: Shortlist
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python scripts/shortlist.py --missing || true
+      - name: Commit and clean up
+        if: always()
+        run: |
+          git config user.name "clipper-bot"; git config user.email "clipper-bot@users.noreply.github.com"
+          git add -A state vods
+          if ! git diff --cached --quiet; then
+            git commit -q -m "transcribe-branch: ${{ github.event.inputs.name }} ${{ github.event.inputs.id }}"
+            for i in 1 2 3; do git pull -q --rebase -X ours && git push -q && break; sleep 5; done
+          fi
+          git push -q origin --delete "${{ github.event.inputs.branch }}" || true
