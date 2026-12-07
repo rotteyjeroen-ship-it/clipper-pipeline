@@ -5,7 +5,10 @@ spec = {"name", "src" (full-res mp4 of the range), "cuts": [[a,b],...] (src seco
 "end_card": str|null, "cover_s" (optional), "target_mib": 8.5 or "crf": 20, "out_dir",
 "captions": optional [[start_s, end_s, "TEXT"], ...] on the finished clip, replacing the English word captions
 (language test: run --preview-only first, read <name>_words.json, translate per 2-4 words, add them here),
-"caption_lang": optional label, e.g. "nl"}
+"caption_lang": optional label, e.g. "nl",
+"layout": optional "irl" for camera/IRL footage without a facecam (7 Dec 2026): no cam/game crops; the whole
+frame (zoom "irl_zoom", default 1.25, centred, shift with "irl_x" = -1..1) sits in the middle over a blurred
+copy of itself, captions go below it}
 Always writes <name>_words.json (word timings of the finished cut) and <name>_summary.json."""
 import sys, os, json, subprocess, re, shutil, tempfile
 import numpy as np
@@ -21,6 +24,8 @@ STAR = {"fuck": "F***", "fucking": "F***ING", "fucked": "F***ED", "shit": "SH*T"
         "bitch": "B*TCH", "ass": "A**", "damn": "DAMN"}
 SLURS = re.compile(r"\bn+i+g+(a|er|ga|gas|ers)?\b|\bf+a+g+\b|\bretard", re.I)
 YELLOW, BLACK = (255, 214, 0, 255), (0, 0, 0, 255)
+CAP_Y = 775  # caption centre; layout "irl" moves it below the picture
+IRL_Y, IRL_H = 420, 760  # layout "irl": picture top and height
 
 
 def sh(*a, **k):
@@ -163,7 +168,9 @@ def probe(path):
 def preflight(spec):
     """Check the spec before any rendering, so a mistake costs seconds instead of a render."""
     err = []
-    for k in ("name", "src", "cuts", "cam", "game", "hook_q", "hook_s"):
+    need = ("name", "src", "cuts", "hook_q", "hook_s") if spec.get("layout") == "irl" else \
+        ("name", "src", "cuts", "cam", "game", "hook_q", "hook_s")
+    for k in need:
         if not spec.get(k):
             err.append(f"missing '{k}'")
     if err:
@@ -183,7 +190,7 @@ def preflight(spec):
             err.append(f"cut {i} {c} is not [start < end]")
         elif sdur and c[1] > sdur + 0.05:
             err.append(f"cut {i} ends at {c[1]} s but src is {sdur:.1f} s")
-    if v:
+    if v and spec.get("layout") != "irl":
         for k in ("cam", "game"):
             try:
                 w, h, x, y = (int(float(n)) for n in str(spec[k]).split(":"))
@@ -253,7 +260,7 @@ def write_ass(words, path, total):
         b = min(nxt, g[-1][1] + 0.6, total)  # don't hold a caption through a gap with no speech
         txt = " ".join(clean_word(w) for _, _, w in g).strip()
         if txt:
-            ev.append(f"Dialogue: 0,{ass_time(a)},{ass_time(max(b, a + 0.3))},C,{{\\pos(540,775)}}{txt}")
+            ev.append(f"Dialogue: 0,{ass_time(a)},{ass_time(max(b, a + 0.3))},C,{{\\pos(540,{CAP_Y})}}{txt}")
     open(path, "w").write(head + "\n".join(ev) + "\n")
     return len(ev)
 
@@ -266,7 +273,7 @@ def write_ass_groups(groups, path, total):
         a, b = max(float(a), 0), min(float(b), total)
         txt = " ".join(clean_word(w) for w in str(txt).split())
         if txt and b > a:
-            ev.append(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},C,{{\\pos(540,775)}}{txt}")
+            ev.append(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},C,{{\\pos(540,{CAP_Y})}}{txt}")
     open(path, "w").write(head + "[Events]\nFormat: Layer, Start, End, Style, Text\n" + "\n".join(ev) + "\n")
     return len(ev)
 
@@ -285,7 +292,10 @@ def main():
 
 
 def render(spec, name, work, out_dir, preview_only):
+    global CAP_Y
     src = spec["src"]
+    if spec.get("layout") == "irl":
+        CAP_Y = IRL_Y + IRL_H + 130
 
     parts = []
     for i, (a, b) in enumerate(spec["cuts"]):
@@ -330,6 +340,15 @@ def render(spec, name, work, out_dir, preview_only):
 
     def graph(hook_png, hook_size):
         inputs = ["-i", joined, "-loop", "1", "-i", hook_png]
+        if spec.get("layout") == "irl":
+            z = float(spec.get("irl_zoom", 1.25))
+            fw, fh = int(W * z) // 2 * 2, int(IRL_H * z) // 2 * 2
+            fx = int((fw - W) / 2 * (1 + max(-1.0, min(1.0, float(spec.get("irl_x", 0))))))
+            f = [f"[0:v]split=2[a][b]",
+                 f"[a]scale=-2:{H},crop={W}:{H},boxblur=24:2,eq=brightness=-0.08,setsar=1[bg]",
+                 f"[b]scale={fw}:{fh},crop={W}:{IRL_H}:{fx}:{(fh - IRL_H) // 2},setsar=1[fg]",
+                 f"[bg][fg]overlay=0:{IRL_Y}[st]"]
+            return _rest(f, inputs, hook_size)
         f = [f"[0:v]split=2[a][b]",
              f"[a]crop={spec['cam']},scale={W}:{CAM_H},setsar=1[cam0]",
              f"[b]crop={spec['game']},scale={W}:{GAME_H},setsar=1[game]"]
@@ -341,6 +360,9 @@ def render(spec, name, work, out_dir, preview_only):
             f.append(f"[c1][cz]overlay=0:0:enable='between(t,{punch[0]},{punch[1]})'[cam]")
             cam = "cam"
         f.append(f"[{cam}][game]vstack=2[st]")
+        return _rest(f, inputs, hook_size)
+
+    def _rest(f, inputs, hook_size):
         cur, idx = "st", 2
         hx = (W - hook_size[0]) // 2
         f.append(f"[{cur}][1:v]overlay={hx}:150:shortest=1[h]"); cur = "h"
