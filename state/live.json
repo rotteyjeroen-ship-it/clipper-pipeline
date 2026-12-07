@@ -1,7 +1,7 @@
 {
  "Boeshi": {
   "live": false,
-  "title": null,
+  "title": "Streaming GTA 6 (I wanna stream earlier 😔)",
   "lane": "gta",
   "campaign": "boeshi-gta6",
   "live_since": null,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2951684585",
-  "checked_at": "2026-12-07T15:23:17+00:00"
+  "checked_at": "2026-12-07T20:05:49+00:00"
  },
  "Jynxzi": {
-  "live": false,
-  "title": "[697/730] ⭐️ IM BACK HOME ⭐️ WE NEED TO TALK ⭐️",
+  "live": true,
+  "title": "[698/730] 🔴 REACTS -> CLIPS -> FORTNITE -> R6 CHAMP PUSH 🔴 2026-12-07 20:05",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "2951696083",
-  "checked_at": "2026-12-07T15:23:18+00:00"
+  "live_since": "2026-12-07T19:55:25+00:00",
+  "last_vod": "2952199257",
+  "checked_at": "2026-12-07T20:05:51+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a24db9-fbe0-74dd-9cbf-b0f7d4fc49ad",
-  "checked_at": "2026-12-07T15:23:19+00:00"
+  "checked_at": "2026-12-07T20:05:51+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -41,8 +41,8 @@
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": null,
-  "last_vod": null,
-  "checked_at": "2026-12-07T15:23:20+00:00"
+  "last_vod": "2950148853",
+  "checked_at": "2026-12-07T20:05:52+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,15 +51,15 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a24e3d-9f18-716e-8c89-c676f483856f",
-  "checked_at": "2026-12-07T15:23:21+00:00"
+  "checked_at": "2026-12-07T20:05:53+00:00"
  },
  "Neskanell": {
   "live": false,
-  "title": "61% STORY - Kapitel 3 🚨 WIR MACHEN DEN ENTSPANNTEN 🚨TAG 10 🚨 !dc !ig !tt !yt !socials",
+  "title": null,
   "lane": "lang_de",
   "campaign": null,
   "live_since": null,
-  "last_vod": "2951168449",
-  "checked_at": "2026-12-07T15:23:22+00:00"
+  "last_vod": null,
+  "checked_at": "2026-12-07T20:05:54+00:00"
  }
 }
