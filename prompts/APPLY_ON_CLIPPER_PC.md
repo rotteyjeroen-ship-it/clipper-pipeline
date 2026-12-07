@@ -1,6 +1,50 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
-## BATCH 6: written 4 Dec 2026 15:20, STATUS: TO APPLY (Live clip maker once a day, Daily clip batch only fills gaps)
+## BATCH 7: written 7 Dec 2026 08:30, STATUS: TO APPLY (includes batch 6, which was never applied; quality fixes after the 7 Dec audit)
+
+Why (audit, 7 Dec 2026): since 3 Dec the Live clip maker rejected every Boeshi VOD ("no moment passed the quality
+bar") while the daily batch made good clips from the same shortlists' P1 picks; and growth-lane pending docs piled
+up (xQc 4 Dec, Jynxzi 5+6 Dec) because the clip maker still takes ONE doc per run and runs once a day. Also the Live
+check and the clip maker both fire at 23:37. Jeroen approved all fixes in chat on 7 Dec 2026 ("implement all").
+Already done from the chat: watcher uses small.en + beam search (better transcripts), Dom (dasgasd3m) watched again,
+the stuck xQc 4 Dec and Jynxzi 5 Dec pending docs set to "expired" (Jynxzi 6 Dec stays pending).
+Apply: in a chat on the clipper PC say "apply batch 7 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
+Reply one line per item. Batch 6 below is applied as part of this batch (G1 = F1, G3 = F3; G2 = F2 plus more).
+
+### G1. Live check (trig_017GpmDvt2omeXT8q3MmfHJm) = batch 6 F1, unchanged
+Schedule "CRON_TZ=Europe/Brussels 27 23 * * *", name "Live check (1x/day 23:27, small model)", and F1's prompt edits.
+
+### G2. Live clip maker (trig_019SSZwSgPTBRWdnTadLQCNJ): batch 6 F2 plus:
+- (F2) first paragraph schedule text, STEP 0 "work through ALL pending ENDED docs", LIVE mode = expired.
+- STEP 0 addition: growth-lane docs: only the newest pending growth-lane doc is clipped (1 post per platform per
+  day); set older pending growth-lane docs to status "expired" with note "superseded by a newer stream".
+- Step 2, replace "has already transcribed this VOD (base.en)" with "has already transcribed this VOD (small.en with
+  beam search since 7 Dec 2026; base.en before)".
+- Step 3, replace "Only cut moments that clearly pass the skill's quality bar; if none does, record data/live/covered
+  (step 6), mark the pending doc \"done\" and stop silently." with:
+  "CHECK THE FOOTAGE BEFORE REJECTING (Jeroen, 7 Dec 2026: from 3 to 6 Dec every Boeshi VOD was rejected on text
+  alone while the daily batch made good clips from the same P1 picks). The transcript is machine-made and garbles
+  names, game dialogue and crosstalk: a garbled or unclear line is never by itself a reason to reject a pick. For an
+  approved-campaign VOD, if shortlist P1 or P2 has score 6/10 or more (or, in a 'by heuristic' shortlist, is one of
+  the top 2), download those ranges (yt-dlp --download-sections, 360p is enough) and judge the moment from the
+  footage itself (a few frames + small.en word timestamps of that range) before deciding. If the footage shows a
+  clear moment with a hook (something happens, a reaction, a discovery, a payoff), cut it: at least 1 clip per
+  approved-campaign VOD when one checked pick holds up. Reject a VOD only after the footage of its top 2 picks failed;
+  then note per pick why in one line (e.g. 'P1 = loading screen', 'P2 = only chat reading'). Growth lane: same check
+  for its P1. Then, if nothing passes, record data/live/covered (step 6), mark the pending doc \"done\" with that
+  note and stop silently."
+- APPROVED CAMPAIGNS: Dom/Ruckus line add: "Dom is watched by the pipeline again since 7 Dec 2026; its campaign doc
+  ruckus-dasgasd3m said Active on 3 Dec (deadline 19 Dec, YouTube is the only eligible platform while TikTok is
+  paused, #dasgasdom3, credit line from the skill). Treat it as approved while that doc's status is active."
+
+### G3. Daily clip batch (trig_012g8WoZ94gbiLVqNkcMsSEf) = batch 6 F3 plus:
+- READY VODS paragraph: replace "(faster-whisper base.en)" with "(faster-whisper small.en with beam search since
+  7 Dec 2026)".
+- Same "CHECK THE FOOTAGE BEFORE REJECTING" rule as G2 for the shortlist picks it considers.
+
+---
+
+## BATCH 6: written 4 Dec 2026 15:20, STATUS: NOT APPLIED (only the clip maker's schedule changed); now part of BATCH 7 (Live clip maker once a day, Daily clip batch only fills gaps)
 
 Jeroen (4 Dec 2026 15:15): "Only run live clip maker at 23:37 and let it check all new streams from the day, keep
 daily clip batch to fill the gaps if no new interesting streams came up."
