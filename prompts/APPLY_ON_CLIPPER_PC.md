@@ -1,6 +1,10 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
-## BATCH 7: written 7 Dec 2026 08:30, STATUS: TO APPLY (includes batch 6, which was never applied; quality fixes after the 7 Dec audit)
+## BATCH 7 + 8: written 7 Dec 2026, STATUS: APPLIED on 7 Dec 2026 (08:34-08:43 Brussels) from a chat on the clipper PC
+
+Batch 8 (same chat, Jeroen: "yes do all of that"): dailystreamdosehq 2 posts/day (23:00 + 02:00); leonidadashcam123 YouTube no longer at 02:00; German channel gets its own German streamers (Neskanell, lane lang_de) and no more translated copies of English clips; Antonio Brown campaign joined for dailystreamdosehq (Live check, Live clip maker, Chrome poster, Clip link submitter updated; rules in data/cr/campaigns/antonio-brown-kick). Original batch 7 text below for reference.
+
+### (batch 7 as written)
 
 Why (audit, 7 Dec 2026): since 3 Dec the Live clip maker rejected every Boeshi VOD ("no moment passed the quality
 bar") while the daily batch made good clips from the same shortlists' P1 picks; and growth-lane pending docs piled
