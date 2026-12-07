@@ -1,13 +1,17 @@
 {
- "checked_at": "2026-12-07T11:42:36Z",
+ "checked_at": "2026-12-07T12:56:46Z",
  "accounts": {
   "leonidadashcam123": {
-   "ready": false,
-   "why": "HTTP 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AohWsi2CKvwdRUJQZiUordt\"}}"
+   "ready": true,
+   "token_type": "unified",
+   "quota_used": 1,
+   "quota_total": 100
   },
   "dailystreamdosehq": {
-   "ready": false,
-   "why": "HTTP 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AO-5wYbDihmDj2BCEp1uWJ5\"}}"
+   "ready": true,
+   "token_type": "unified",
+   "quota_used": 1,
+   "quota_total": 100
   }
  }
 }
