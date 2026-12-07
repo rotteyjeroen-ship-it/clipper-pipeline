@@ -1,6 +1,10 @@
-# Clip stats 2026-12-07 14:03 Brussels (last 21 days; YouTube Data API, Instagram API)
+# Clip stats 2026-12-07 14:06 Brussels (last 21 days; YouTube Data API, Instagram API)
 
-Accounts: instagram/dailystreamdosehq followers 5, media_count 3; instagram/leonidadashcam123 followers 0, media_count 40; youtube/Vice City Clips DE HQ subscribers 0, total_views 2356, videos 4; youtube/dailystreamdosehq subscribers 1, total_views 6791, videos 5; youtube/leonidadashcam123 subscribers 4, total_views 12555, videos 35
+PROBLEMS (stats below are incomplete):
+- Instagram leonidadashcam123: no views/reach (insights failed): HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AmEPT_o8hlBaLBqVUZDWUm6"}}
+- Instagram dailystreamdosehq: no views/reach (insights failed): HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AR00pToHNV0ZLR5kmRzSV7T"}}
+
+Accounts: instagram/dailystreamdosehq followers 5, media_count 3, insights_error HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AR00pToHNV0ZLR5kmRzSV7T"}}; instagram/leonidadashcam123 followers 0, media_count 40, insights_error HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AmEPT_o8hlBaLBqVUZDWUm6"}}; youtube/Vice City Clips DE HQ subscribers 0, total_views 2356, videos 4; youtube/dailystreamdosehq subscribers 1, total_views 6928, videos 5; youtube/leonidadashcam123 subscribers 4, total_views 12555, videos 35
 
 ## instagram dailystreamdosehq: 3 posts, 14-day median views 1, total views 0
 - median skip rate (left in first 3 s) 0%, median avg watch 0.0 s
@@ -23,7 +27,7 @@ Accounts: instagram/dailystreamdosehq followers 5, media_count 3; instagram/leon
 - by streamer (median views of live posts, n): Boeshi 1221 (n=1); Dom 645 (n=2)
 - top 3: 1287 views: Dom lehnt den GTA 6 Geld-Glitch ab und grindet lieber 💀 #shorts #Dom | 1221 views: Boeshi merkt: In GTA 6 kann man NPCs bedrohen 😭 gta 6 npc bedrohen #sh | 6 views: Boeshi merkt: GTA 6 Cops geben einfach auf 💀 gta 6 cops geben auf #sho
 
-## youtube dailystreamdosehq: 5 posts, 14-day median views 1638, total views 8068
+## youtube dailystreamdosehq: 5 posts, 14-day median views 1638, total views 8066
 - engagement (likes+comments+shares / views) 0.78% (campaigns want 0.8%+)
 - repost candidates (3-10 d old, >=2x median and >=500): none
 - by slot (median views of live posts, n): 02:00 2023 (n=3); 23:00 1207 (n=1)
@@ -41,7 +45,7 @@ Accounts: instagram/dailystreamdosehq followers 5, media_count 3; instagram/leon
 Posts (newest first): date Brussels | platform | account | views | skip | watch s | likes/comm | line 1
 12-07 02:01 | yo | leonidadashc | 0 | - | - | 0/0 | Boeshi finds out GTA 6 cops just give up if you leave their range #gta6 #Boeshi
 12-06 23:03 | in | dailystreamd | 0 | - | - | 1/0 | CaseOh can't sleep without a fan and rain sounds creep him out 😭
-12-06 23:03 | yo | dailystreamd | 1088 | - | - | 11/0 | CaseOh can't sleep without a fan, even rain sounds creep him out 😭 #caseoh #shor
+12-06 23:03 | yo | dailystreamd | 1086 | - | - | 11/0 | CaseOh can't sleep without a fan, even rain sounds creep him out 😭 #caseoh #shor
 12-06 21:02 | in | leonidadashc | 0 | - | - | 0/0 | #ad Boeshi rides past a cop car and finds out GTA 6 cops just give up if you lea
 12-06 18:02 | yo | Vice City Cl | 6 | - | - | 0/0 | Boeshi merkt: GTA 6 Cops geben einfach auf 💀 gta 6 cops geben auf #shorts #Boesh
 12-06 02:01 | yo | leonidadashc | 1 | - | - | 0/0 | Boeshi learns you can threaten NPCs for info in GTA 6 #gta6 #Boeshi

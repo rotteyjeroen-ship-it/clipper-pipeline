@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T13:03:30+00:00",
+ "generated_utc": "2026-12-07T13:06:38+00:00",
  "accounts": {
   "youtube/leonidadashcam123": {
    "subscribers": 4,
@@ -8,7 +8,7 @@
   },
   "youtube/dailystreamdosehq": {
    "subscribers": 1,
-   "total_views": 6791,
+   "total_views": 6928,
    "videos": 5
   },
   "youtube/Vice City Clips DE HQ": {
@@ -18,14 +18,19 @@
   },
   "instagram/leonidadashcam123": {
    "followers": 0,
-   "media_count": 40
+   "media_count": 40,
+   "insights_error": "HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmEPT_o8hlBaLBqVUZDWUm6\"}}"
   },
   "instagram/dailystreamdosehq": {
    "followers": 5,
-   "media_count": 3
+   "media_count": 3,
+   "insights_error": "HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AR00pToHNV0ZLR5kmRzSV7T\"}}"
   }
  },
- "problems": [],
+ "problems": [
+  "Instagram leonidadashcam123: no views/reach (insights failed): HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmEPT_o8hlBaLBqVUZDWUm6\"}}",
+  "Instagram dailystreamdosehq: no views/reach (insights failed): HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AR00pToHNV0ZLR5kmRzSV7T\"}}"
+ ],
  "posts": [
   {
    "platform": "youtube",
@@ -68,7 +73,7 @@
    "age_d": 0.6,
    "line1": "CaseOh can't sleep without a fan, even rain sounds creep him out 😭 #caseoh #shorts",
    "streamer": "CaseOh",
-   "views": 1088,
+   "views": 1086,
    "likes": 11,
    "comments": 0,
    "shares": 0
