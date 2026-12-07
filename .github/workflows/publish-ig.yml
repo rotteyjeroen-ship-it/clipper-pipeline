@@ -3,8 +3,11 @@ name: publish-ig
 # Instagram Reels without Chrome. A Claude task pushes <id>.mp4 + <id>.json to the "outbox" branch
 # (folder outbox/); this job publishes every job through the Instagram API, writes the result to
 # state/published/<id>.json on main, and then wipes the outbox branch so the videos don't stay in the repo.
-# Job json: {"id", "account" (instagram username), "caption", "trial" (bool), "share_to_feed" (bool)}
+# Job json: {"id", "account" (instagram username), "caption", "trial" (bool), "share_to_feed" (bool),
+#            "facebook" (bool, optional: also publish it as a Reel on that account's Facebook Page)}
 # Needs secret IG_TOKENS with tokens that include instagram_business_content_publish.
+# Facebook (optional, 7 Dec 2026): secret FB_PAGE_TOKENS {"<instagram username>": "<Page access token>"};
+# results get fb_ok + fb_permalink | fb_error. Without the secret, fb_error says so and Instagram is unaffected.
 on:
   push:
     branches: [outbox]
@@ -38,6 +41,7 @@ jobs:
       - name: Publish
         env:
           IG_TOKENS: ${{ secrets.IG_TOKENS }}
+          FB_PAGE_TOKENS: ${{ secrets.FB_PAGE_TOKENS }}
         run: |
           mkdir -p main/state/published
           sha=$(git -C outbox-branch rev-parse HEAD)
@@ -48,6 +52,9 @@ jobs:
             [ -f "outbox-branch/outbox/$id.mp4" ] || { echo "$id: no $id.mp4 next to the job"; continue; }
             url="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${sha}/outbox/$id.mp4"
             RESULT_FILE="main/state/published/$id.json" python main/scripts/publish_ig.py "$job" "$url" || true
+            if python -c "import json,sys; sys.exit(0 if json.load(open(sys.argv[1])).get('facebook') else 1)" "$job"; then
+              python main/scripts/publish_fb.py "$job" "$url" "main/state/published/$id.json" || true
+            fi
           done
 
       - name: Save results on main

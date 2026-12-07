@@ -68,3 +68,15 @@ are not refreshed by ig-token-refresh (expiry is set in the Unified-login config
    caption for paid campaigns.
 4. Do one test post, then apply batch 2 / B3 in prompts/APPLY_ON_CLIPPER_PC.md.
 YouTube is not done through the API on purpose: uploads from unaudited API projects are locked to private.
+
+Status 7 Dec 2026: live. Test posts worked on both accounts with "trial": false (trial reels are refused: both
+accounts are below Instagram's follower minimum). B3 applied to the Chrome poster: Instagram goes through this
+workflow first, Chrome (leonidadashcam123) / Buffer (dailystreamdosehq) only as fallback.
+
+### Facebook Page reels (built 7 Dec 2026, inactive until the Page token exists)
+A job with "facebook": true is also published as a Reel on that account's Facebook Page (scripts/publish_fb.py,
+Reels Publishing API, max 30 reels per Page per 24 h). Results get fb_ok + fb_permalink | fb_error; "ok" stays the
+Instagram result. To switch it on, Jeroen: in the same Meta app add the permissions pages_show_list,
+pages_read_engagement and pages_manage_posts, get a long-lived User token in the Graph API Explorer as the admin of
+the "Daily Stream Dose" Page, call /me/accounts with it and copy that Page's access_token (a Page token from a
+long-lived user token doesn't expire), then add repo secret FB_PAGE_TOKENS = {"dailystreamdosehq": "<page token>"}.
