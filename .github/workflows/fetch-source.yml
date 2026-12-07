@@ -9,6 +9,7 @@ on:
       lane: {description: "gta | streamer_irl | lang_de", required: true, default: streamer_irl}
       campaign: {description: "Campaign id or none", required: true, default: none}
       language: {description: "en or de", required: true, default: en}
+      title: {description: "Video title (optional, used when the clipper PC uploaded the footage)", required: false, default: ""}
 
 permissions:
   contents: write
@@ -35,6 +36,8 @@ jobs:
         id: run
         env:
           LANG_IN: ${{ github.event.inputs.language }}
+          TITLE_IN: ${{ github.event.inputs.title }}
+          GH_TOKEN: ${{ github.token }}
         run: python scripts/fetch_source.py "${{ github.event.inputs.url }}" "${{ github.event.inputs.name }}" "${{ github.event.inputs.lane }}" "${{ github.event.inputs.campaign }}" "$LANG_IN"
       - name: Attach video to a release
         env: {GH_TOKEN: "${{ github.token }}"}

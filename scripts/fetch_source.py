@@ -11,16 +11,43 @@ import watch  # noqa: E402
 
 url, name, lane, campaign = sys.argv[1:5]
 lang = sys.argv[5] if len(sys.argv) > 5 else "en"
-r = subprocess.run(["yt-dlp", "--no-warnings", "-j", url], capture_output=True, text=True)
-if r.returncode != 0 or not r.stdout.strip():
-    sys.exit(f"yt-dlp could not read {url}:\n{r.stderr.strip()[-2000:]}")
-info = json.loads(r.stdout.splitlines()[0])
-vid = re.sub(r"[^A-Za-z0-9_-]", "", info["id"])
 src = os.path.abspath("src.mp4")
+repo = os.environ.get("GITHUB_REPOSITORY", "rotteyjeroen-ship-it/clipper-pipeline")
+
+
+def url_id(u):
+    m = re.search(r"(?:youtu\.be/|[?&]v=|/shorts/|/live/|/embed/)([A-Za-z0-9_-]{11})", u)
+    return m.group(1) if m else None
+
+
+def from_release(v):
+    """Footage the clipper PC already uploaded (scripts/pc_fetch.sh) to release src-<id>: YouTube blocks
+    GitHub's servers ("Sign in to confirm you're not a bot"), but not Jeroen's home connection."""
+    if not v:
+        return False
+    r = subprocess.run(["gh", "release", "download", f"src-{v}", "-R", repo, "-p", f"src-{v}.mp4", "-O", src,
+                        "--clobber"], capture_output=True, text=True)
+    return r.returncode == 0 and os.path.exists(src)
+
+
+r = subprocess.run(["yt-dlp", "--no-warnings", "-j", url], capture_output=True, text=True)
+if r.returncode == 0 and r.stdout.strip():
+    info = json.loads(r.stdout.splitlines()[0])
+elif from_release(url_id(url)):
+    d = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
+                       capture_output=True, text=True).stdout.strip()
+    info = {"id": url_id(url), "title": os.environ.get("TITLE_IN") or None,
+            "duration": float(d) if d else None}
+    print(f"yt-dlp blocked here; using the clipper PC's upload (release src-{info['id']})")
+else:
+    sys.exit(f"yt-dlp could not read {url}:\n{r.stderr.strip()[-2000:]}\n"
+             f"YouTube blocks GitHub's servers. Download it on the clipper PC instead: "
+             f"bash scripts/pc_fetch.sh '{url}' (see prompts/APPLY_ON_CLIPPER_PC.md, batch 9), "
+             f"then run this workflow again.")
+vid = re.sub(r"[^A-Za-z0-9_-]", "", info["id"])
 if not os.path.exists(src):
     subprocess.run(["yt-dlp", "--no-warnings", "-N", "8", "-f", "bv*[height<=480]+ba/b[height<=480]/b",
                     "--merge-output-format", "mp4", "-o", src, url], check=True)
-repo = os.environ.get("GITHUB_REPOSITORY", "rotteyjeroen-ship-it/clipper-pipeline")
 asset = f"https://github.com/{repo}/releases/download/src-{vid}/src-{vid}.mp4"
 s = {"name": name, "platform": "provided", "channel": name.lower().replace(" ", ""), "lane": lane,
      "campaign": None if campaign in ("", "none") else campaign, "url": src, "source_url": url}

@@ -1,5 +1,35 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 9: written 7 Dec 2026 09:40, STATUS: NOT APPLIED YET (YouTube source footage via the clipper PC)
+
+Why: fetch-source failed on 7 Dec 2026 08:41 for the Antonio Brown Kick campaign footage (https://youtu.be/FeoonaMGWiM):
+YouTube answers GitHub's servers with "Sign in to confirm you're not a bot", same as the cloud clip sessions. Jeroen
+(7 Dec 2026, "yes"): download YouTube footage on the clipper PC (home connection) and hand it to GitHub from there.
+Done in the repo: scripts/pc_fetch.sh (download <=480p, upload to release src-<id>, start fetch-source) and
+fetch_source.py now uses that upload when yt-dlp is blocked. Apply: in a chat on the clipper PC say
+"apply batch 9 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
+
+### I0. One-time setup (Jeroen)
+- Create a fine-grained GitHub token: repo rotteyjeroen-ship-it/clipper-pipeline only, permissions Contents
+  read/write + Actions read/write, expiry 1 year. Save it as C:\Users\clipper\clipper-secrets\gh_token.txt
+  (that folder is connected to the clipper-PC chat as $HOME/mnt/clipper). Never paste it in chat.
+
+### I1. Test + run now (Claude, in the clipper-PC chat)
+- Clone or pull the repo in device_bash, then run:
+  bash scripts/pc_fetch.sh "https://youtu.be/FeoonaMGWiM" "Antonio Brown" streamer_irl antonio-brown-kick en
+- If yt-dlp on the clipper PC is ALSO refused (bot check or no network to youtube.com from the device_bash VM),
+  stop and report the exact error line: then the fallback is the YouTube cookies option, Jeroen decides.
+- When it prints "fetch-source started", check the run (gh run list --workflow fetch-source.yml) after ~20 min.
+
+### I2. Live clip maker + Daily clip batch (rule, add to both prompts)
+"CAMPAIGN FOOTAGE ON YOUTUBE: when a campaign's source is a YouTube video (not a Kick/Twitch VOD the watcher
+already handles) and it is not yet in state/ready.json, don't try to download it in the cloud and don't run
+fetch-source from GitHub: run `bash scripts/pc_fetch.sh '<url>' '<streamer>' <lane> <campaign id> <en|de>` in
+device_bash on this PC (repo checkout in $HOME), then continue with other work; the ranked VOD appears in
+state/ready.json about 20-40 min later and the next run clips it (cut from meta.json source_mp4)."
+
+Reply one line per item: done / failed (why).
+
 ## BATCH 7 + 8: written 7 Dec 2026, STATUS: APPLIED on 7 Dec 2026 (08:34-08:43 Brussels) from a chat on the clipper PC
 
 Batch 8 (same chat, Jeroen: "yes do all of that"): dailystreamdosehq 2 posts/day (23:00 + 02:00); leonidadashcam123 YouTube no longer at 02:00; German channel gets its own German streamers (Neskanell, lane lang_de) and no more translated copies of English clips; Antonio Brown campaign joined for dailystreamdosehq (Live check, Live clip maker, Chrome poster, Clip link submitter updated; rules in data/cr/campaigns/antonio-brown-kick). Original batch 7 text below for reference.
