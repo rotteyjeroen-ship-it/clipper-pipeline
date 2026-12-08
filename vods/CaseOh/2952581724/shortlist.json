@@ -1,0 +1,120 @@
+{
+ "vod_id": "2952581724",
+ "streamer": "CaseOh",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2952581724",
+ "backend": "local/Qwen3.5-4B-Q4_K_M.gguf",
+ "notes": "Stream is mostly horror game commentary with some funny interactions and road rage rants.",
+ "made_at": "2026-12-08T09:53:14+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C19",
+   "start": "3:44:30",
+   "end": "3:44:57",
+   "start_s": 13470,
+   "end_s": 13497,
+   "dur_s": 27,
+   "score": 9,
+   "type": "reaction",
+   "why": "Repetitive rant about voice not sounding like Jason is funny and engaging.",
+   "hook_a": "That doesn't sound like Jason",
+   "hook_b": "You are trippin' right now",
+   "heuristic": 15.6,
+   "lines": [
+    "3:44:30 That don't sound like Jason.",
+    "3:44:32 I'm gonna tell you where I hid the key.",
+    "3:44:34 But you see the key?",
+    "3:44:36 Oh, come on. Fucking seriously?",
+    "3:44:39 That does not sound like Jason, chat. Y'all are trippin' by the way.",
+    "3:44:43 Y'all are straight up trippin'. That does not sound like Jason.",
+    "3:44:47 Y'all are... Y'all got like... Post-Jason Syndrome."
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C16",
+   "start": "2:57:36",
+   "end": "2:58:08",
+   "start_s": 10656,
+   "end_s": 10688,
+   "dur_s": 32,
+   "score": 7,
+   "type": "funny",
+   "why": "Funny interaction with the Ramen Shop game character ordering weird items.",
+   "hook_a": "Christmas Day shift",
+   "hook_b": "Peppermint marshmallow hot chocolate",
+   "heuristic": 16.8,
+   "lines": [
+    "2:57:00 chat, whipped cream is one of the best, chat, whipped cream is one of the best things ever, by the way, whipped cream is so good, dude, there you go, thanks, I needed that, no problem, I'll be patrolling around here a bit longer, so hopefully this helps, anyway, Merry Christmas, you too, stay safe, maybe we're good, since there's an officer hanging around, but I don't know, bruh, I'm nervous, James gonna kill me, I've been with Krampus last night, we escaped his house, how you doing, sir,",
+    "2:57:36 How may I help you? Hey Merry Christmas, Merry Christmas, what can I get for you? Two gingerbread men and a whipped hot chocolate and one pepper marshmallow. By the way, why are you still working on Christmas Day? I just got one last shift before I'm done. I gotcha, well hang in there. Thank you. This dude always got a big order chat. I mean, I ain't complaining or nothing, but yeah, I am complaining actually. Golly, you gotta have a big order every time, man. Come on. Let's get the hot chocolate going first. Milk."
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C7",
+   "start": "1:22:37",
+   "end": "1:23:01",
+   "start_s": 4957,
+   "end_s": 4981,
+   "dur_s": 24,
+   "score": 8,
+   "type": "reaction",
+   "why": "Road rage rant is relatable and gets people talking about Florida traffic.",
+   "hook_a": "Florida road rage",
+   "hook_b": "Taxi driver won't stop",
+   "heuristic": 15.5,
+   "lines": [
+    "1:22:33 Golly.",
+    "1:22:37 You know what's disgusting about this?",
+    "1:22:38 The person that ran the red light and don't even look like their truck god dammit, that's",
+    "1:22:41 crazy.",
+    "1:22:42 You can always count on Florida to have a good road rage incident.",
+    "1:22:56 This taxi driver takes his job seriously, and he won't stop until he's gotten through",
+    "1:23:00 these windows."
+   ]
+  },
+  {
+   "rank": 4,
+   "candidate": "C11",
+   "start": "2:09:45",
+   "end": "2:10:30",
+   "start_s": 7785,
+   "end_s": 7830,
+   "dur_s": 45,
+   "score": 6,
+   "type": "story",
+   "why": "Workplace conflict story with a clear punchline about the manager.",
+   "hook_a": "Can I talk to manager",
+   "hook_b": "He is unavailable",
+   "heuristic": 15.4,
+   "lines": [
+    "2:09:43 You ain't got no business partners, you actin' like you in a hurry, you ain't got nothin' goin' on, sir, you're business partners, what's y'all run, what's y'all scalpin' people or somethin' for PlayStation 5s? You done lost your mind, you're business partners, huh? Yeah, okay, bubba, huh, get a load of this Goober, chat, his business partners are comin', you gon' rush me, cause you're business partners. Let me guess, I'm doin' this very fast, he's still gonna find a way to complain that it took too long when I'm done, watch, he's still gon' find a way.",
+    "2:10:22 Here you go, sir. Can I talk to your manager? Uh, he's currently unavailable. First, you take too long to make my call- what'd I tell ya? Case, how are you tonight? I was good until this goober walked in. And now you can't get your manager? Why would I have the- why would I say I'm sorry, sir? I'm not saying nothing here. You're lucky he's not here. And you'll be lucky to make it home. Oh, man, what you talking about? You'd be fired on the spot, AI. Hope you wrap your car around a telephone pole on the way home. Oh, loser."
+   ]
+  },
+  {
+   "rank": 5,
+   "candidate": "C5",
+   "start": "22:19",
+   "end": "22:54",
+   "start_s": 1339,
+   "end_s": 1374,
+   "dur_s": 35,
+   "score": 5,
+   "type": "opinion",
+   "why": "Movie discussion is okay but lacks a strong hook or payoff.",
+   "hook_a": "The Platform movie",
+   "hook_b": "Paranormal Activity comparison",
+   "heuristic": 16.7,
+   "lines": [
+    "22:11 Bro, I want to watch that one movie, The Platform, bruh. CaseOh's Thunderous Twerk with the Five-Gifted, thank you.",
+    "22:19 Bro, I want to watch The Platform. Y'all seen the trailers? Y'all seen that movie?",
+    "22:28 They just beat Thrall. Yo, that movie look crazy, bruh. It's mid. Is it for real? Clayface is fire?",
+    "22:42 Bro, you know what movies I was wanting to go back and watch? The Paranormal Activity.",
+    "22:50 Bro, do y'all remember when Paranormal Activity came out? Everybody was like,"
+   ]
+  }
+ ]
+}
