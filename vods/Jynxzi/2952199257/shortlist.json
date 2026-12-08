@@ -1,0 +1,87 @@
+{
+ "vod_id": "2952199257",
+ "streamer": "Jynxzi",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2952199257",
+ "backend": "gemini/gemini-flash-lite-latest",
+ "notes": "Solid VOD with great comedic timing from teammates and funny reactions from Jynxzi during Fortnite and Siege matches.",
+ "made_at": "2026-12-08T04:09:27+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C4",
+   "start": "3:51:45",
+   "end": "3:52:30",
+   "start_s": 13905,
+   "end_s": 13950,
+   "dur_s": 45,
+   "score": 9,
+   "type": "funny",
+   "why": "Jynxzi asks his chat if they have ever gooned to a Fortnite skin, leading to hilarious denial.",
+   "hook_a": "Have you ever gooned to Fortnite",
+   "hook_b": "Jynxzi exposes his entire chat right here",
+   "heuristic": 14.3,
+   "lines": [
+    "3:51:43 for Christmas times! Oh my god, chat, it's the best time of the year for Fortnite. What",
+    "3:51:48 What is this? Usada, pekoro, shirakami, fubuki, bando. Chat, who is this? And the chat is typing",
+    "3:51:59 Woah, woah, Sho-fi. Yeah, ban that guy. Yo chat, I just want y'all to be dead ass honest",
+    "3:52:09 with me. Cause I can personally say I have never goon to a Fortnite skin. Yo chat, have",
+    "3:52:17 Have you ever gooned to a Fortnite skin?",
+    "3:52:20 Just answer the question, bro, yes or no?",
+    "3:52:26 Yes, yes, 100%, hell yes, oh, my editor typed 10 minutes ago, I am right now, on a good day,"
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C9",
+   "start": "4:29:15",
+   "end": "4:30:00",
+   "start_s": 16155,
+   "end_s": 16200,
+   "dur_s": 45,
+   "score": 8,
+   "type": "wild",
+   "why": "Teammate says something wild mid-game about Drake while Jynxzi gets random friend requests.",
+   "hook_a": "He said what about Drake",
+   "hook_b": "Bro why are they sending friend requests",
+   "heuristic": 16.0,
+   "lines": [
+    "4:29:15 I'm coming, I'm coming, bro, Drake got me, Drake got me, put his fat penis on you, alright, yo, yo, relax a little bit, you guys got my reboot?",
+    "4:29:25 Wait, bro, who is, who is Yupay? Why is he sending me friend requests?",
+    "4:29:37 Who's what? This guy's Yupay. Why am I getting friend requests?",
+    "4:29:45 Jynxzi, that Aegis stream was fire, bro. Dude, I don't know why you're getting friend requests,",
+    "4:29:55 Somebody, I don't know. Oh my god. I'm so popular. I have so many new friends. Alright, where's the nearest one? Guys, we need this guy back so we're not building. I ran here. Don't worry, guys. I'm here to save the day. You got this, yo. Wait, wait, but you could, you could go get him. Oh, he's locked in. Don't"
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C16",
+   "start": "5:57:15",
+   "end": "5:58:00",
+   "start_s": 21435,
+   "end_s": 21480,
+   "dur_s": 45,
+   "score": 8,
+   "type": "funny",
+   "why": "Teammate asks to borrow 200 bucks after losing day trading, then asks for DoorDash.",
+   "hook_a": "Can I borrow 200 bucks real quick",
+   "hook_b": "He actually asked the streamer for DoorDash",
+   "heuristic": 14.3,
+   "lines": [
+    "5:57:12 Let me save you the goddamn trouble. Alright, let's win this game, bro.",
+    "5:57:20 Yo, Jynxzi, I got a question.",
+    "5:57:22 yo, talk to me, bro, what up yo, so like, i kinda lost a lot of money doing day trading,",
+    "5:57:29 right?",
+    "5:57:30 if we win this, can i just borrow like 200 bucks?",
+    "5:57:32 oh my god, oh my god, wait, wait, i have doordash premium, hold on, oh my god, yo, yo, y'all",
+    "5:57:41 want some doordash?",
+    "5:57:42 yeah, yeah, what you got?",
+    "5:57:43 yo, i'll take some chicken tenders if you're offering from Popeye's, of course he wants",
+    "5:57:47 some food, bruh, you offered it, asshole!",
+    "5:57:51 Bro, I'll take some chicken poppers.",
+    "5:57:57 Actually, I'll give you like, two spots, like, lip kickin'."
+   ]
+  }
+ ]
+}
