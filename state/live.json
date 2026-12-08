@@ -1,21 +1,21 @@
 {
  "Boeshi": {
   "live": true,
-  "title": "Streaming GTA 6 (will bro finish?) 2026-12-08 05:05",
+  "title": "Streaming GTA 6 (will bro finish?) 2026-12-08 07:16",
   "lane": "gta",
   "campaign": "boeshi-gta6",
   "live_since": "2026-12-08T05:05:53+00:00",
   "last_vod": "2952633630",
-  "checked_at": "2026-12-08T05:05:53+00:00"
+  "checked_at": "2026-12-08T07:16:47+00:00"
  },
  "CaseOh": {
-  "live": true,
-  "title": "🟨LOSING MY MIND🟨",
+  "live": false,
+  "title": null,
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-08T04:09:45+00:00",
-  "last_vod": "2951684585",
-  "checked_at": "2026-12-08T05:05:55+00:00"
+  "live_since": null,
+  "last_vod": null,
+  "checked_at": "2026-12-08T07:16:48+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2952199257",
-  "checked_at": "2026-12-08T05:05:56+00:00"
+  "checked_at": "2026-12-08T07:16:49+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a24db9-fbe0-74dd-9cbf-b0f7d4fc49ad",
-  "checked_at": "2026-12-08T05:05:57+00:00"
+  "checked_at": "2026-12-08T07:16:49+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2952485563",
-  "checked_at": "2026-12-08T05:05:58+00:00"
+  "checked_at": "2026-12-08T07:16:50+00:00"
  },
  "dasgasd3m": {
   "live": true,
-  "title": "bald excllence 2026-12-08 05:05",
+  "title": "bald excllence 2026-12-08 07:16",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
   "live_since": "2026-12-08T05:05:59+00:00",
   "last_vod": "01a253df-35f8-7741-a24a-64df9b78a7b1",
-  "checked_at": "2026-12-08T05:05:59+00:00"
+  "checked_at": "2026-12-08T07:16:51+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2951168449",
-  "checked_at": "2026-12-08T05:06:01+00:00"
+  "checked_at": "2026-12-08T07:16:52+00:00"
  }
 }
