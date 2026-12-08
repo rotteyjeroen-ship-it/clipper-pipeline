@@ -1,12 +1,12 @@
 {
  "Boeshi": {
-  "live": false,
-  "title": null,
+  "live": true,
+  "title": "Streaming GTA 6 (will bro finish?) 2026-12-08 05:05",
   "lane": "gta",
   "campaign": "boeshi-gta6",
-  "live_since": null,
-  "last_vod": "2951785124",
-  "checked_at": "2026-12-08T02:57:07+00:00"
+  "live_since": "2026-12-08T05:05:53+00:00",
+  "last_vod": "2952633630",
+  "checked_at": "2026-12-08T05:05:53+00:00"
  },
  "CaseOh": {
   "live": true,
@@ -15,16 +15,7 @@
   "campaign": null,
   "live_since": "2026-12-08T04:09:45+00:00",
   "last_vod": "2951684585",
-  "checked_at": "2026-12-08T04:10:18+00:00"
- },
- "Jynxzi": {
-  "live": false,
-  "title": "🟨LOSING MY MIND🟨",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "live_since": null,
-  "last_vod": "2951684585",
-  "checked_at": "2026-12-08T02:57:08+00:00"
+  "checked_at": "2026-12-08T05:05:55+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -33,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2952199257",
-  "checked_at": "2026-12-08T02:57:11+00:00"
+  "checked_at": "2026-12-08T05:05:56+00:00"
  },
  "xQc": {
   "live": false,
@@ -42,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a24db9-fbe0-74dd-9cbf-b0f7d4fc49ad",
-  "checked_at": "2026-12-08T02:57:11+00:00"
+  "checked_at": "2026-12-08T05:05:57+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -51,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2952485563",
-  "checked_at": "2026-12-08T02:57:14+00:00"
+  "checked_at": "2026-12-08T05:05:58+00:00"
  },
  "dasgasd3m": {
-  "live": false,
-  "title": "late night jimmy fallon",
+  "live": true,
+  "title": "bald excllence 2026-12-08 05:05",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
-  "live_since": null,
-  "last_vod": "01a24e3d-9f18-716e-8c89-c676f483856f",
-  "checked_at": "2026-12-08T02:57:14+00:00"
+  "live_since": "2026-12-08T05:05:59+00:00",
+  "last_vod": "01a253df-35f8-7741-a24a-64df9b78a7b1",
+  "checked_at": "2026-12-08T05:05:59+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -69,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2951168449",
-  "checked_at": "2026-12-08T02:57:16+00:00"
+  "checked_at": "2026-12-08T05:06:01+00:00"
  }
 }
