@@ -1,17 +1,13 @@
 {
- "checked_at": "2026-12-08T10:18:28Z",
+ "checked_at": "2026-12-08T15:13:04Z",
  "accounts": {
   "leonidadashcam123": {
-   "ready": true,
-   "token_type": "unified",
-   "quota_used": 2,
-   "quota_total": 100
+   "ready": false,
+   "why": "RuntimeError: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AJMrzvWRaIyw9KRfcRYDVRk\"}}"
   },
   "dailystreamdosehq": {
-   "ready": true,
-   "token_type": "unified",
-   "quota_used": 3,
-   "quota_total": 100
+   "ready": false,
+   "why": "RuntimeError: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ASUs4YgyQbK1OQhdiVtgi8R\"}}"
   }
  }
 }
