@@ -1,7 +1,7 @@
 {
  "Boeshi": {
   "live": false,
-  "title": "Streaming GTA 6 (I wanna stream earlier 😔)",
+  "title": null,
   "lane": "gta",
   "campaign": "boeshi-gta6",
   "live_since": null,
@@ -9,6 +9,15 @@
   "checked_at": "2026-12-08T02:57:07+00:00"
  },
  "CaseOh": {
+  "live": true,
+  "title": "🟨LOSING MY MIND🟨",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "live_since": "2026-12-08T04:09:45+00:00",
+  "last_vod": "2951684585",
+  "checked_at": "2026-12-08T04:10:18+00:00"
+ },
+ "Jynxzi": {
   "live": false,
   "title": "🟨LOSING MY MIND🟨",
   "lane": "streamer_irl",
