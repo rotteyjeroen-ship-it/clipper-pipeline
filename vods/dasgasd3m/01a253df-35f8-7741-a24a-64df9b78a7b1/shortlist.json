@@ -1,0 +1,78 @@
+{
+ "vod_id": "01a253df-35f8-7741-a24a-64df9b78a7b1",
+ "streamer": "dasgasd3m",
+ "lane": "gta",
+ "campaign": "dasgasd3m-ruckus",
+ "url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "Most candidates were non-gameplay chat banter or Fortnite matches; D3 and C4 contained the strongest direct commentary on GTA mechanics.",
+ "made_at": "2026-12-08T16:08:57+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "D3",
+   "start": "8:55:30",
+   "end": "8:56:15",
+   "start_s": 32130,
+   "end_s": 32175,
+   "dur_s": 45,
+   "score": 9,
+   "type": "discovery",
+   "why": "Streamer discovers how car registration and psycho profiles impact the ending and relationship with Lucia in GTA 6.",
+   "hook_a": "How car registrations affect your GTA ending",
+   "hook_b": "He realized his GTA 6 profile was cooked",
+   "heuristic": 9.0,
+   "lines": [
+    "8:55:29 Everyone dying?",
+    "8:55:30 Yeah.",
+    "8:55:31 Kinda gotta have patience on this game, we're gonna get a bad ending from what I heard, so.",
+    "8:55:35 N***a Penis, but hula liqueur, over ten thousand dollars worth of things in this car, gotta move very precise. Try registering the car. I don't think you can register those those those fucking lambos.",
+    "8:56:02 V-Lones that you can register?",
+    "8:56:05 All right. Yes I can. You're getting the bad ending 100%, well how about you suck my dick 100%? If I could ask bitch. You have a psycho profile you're cooked? No I'm not. Oh I didn't know that. Fuck I already have a psycho profile for Lucia. I'm barely 37% in the game. Jesus. You don't get able to do that. What the fuck am I going? I just boarded this shit. You're getting the gangsta in there. Yeah my relationship with Lucia."
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C4",
+   "start": "1:38:28",
+   "end": "1:38:45",
+   "start_s": 5908,
+   "end_s": 5925,
+   "dur_s": 17,
+   "score": 8,
+   "type": "opinion",
+   "why": "Streamer breaks down how police detection and NPC mechanics completely differ in GTA 6.",
+   "hook_a": "Why GTA 6 cop mechanics are revolutionary",
+   "hook_b": "The best new detail in GTA 6",
+   "heuristic": 16.0,
+   "lines": [
+    "1:38:26 It's a fucking really good setup.",
+    "1:38:28 How do you even buy GTA 6?",
+    "1:38:30 I love the game.",
+    "1:38:32 I'm only on chapter 2, I haven't done in chapter 3 just yet, but I'm mostly just trying to explore",
+    "1:38:37 the northern region.",
+    "1:38:38 And it's been awesome.",
+    "1:38:39 M.C. I mean honestly my favorite part about the game is the NPCs really just do make the world feel alive but I think my favorite like just addition to the game that makes everything else so different from every other GTA is that the experience you get with the cops, like the fact that like I can be in my car, do a crime and I don't have to worry about the police just knowing who the fuck I am and I can take every precautionary measure to try to just get away from them."
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C18",
+   "start": "6:40:00",
+   "end": "6:40:45",
+   "start_s": 24000,
+   "end_s": 24045,
+   "dur_s": 45,
+   "score": 7,
+   "type": "reaction",
+   "why": "Streamer reacts to alien abduction mechanics and fears glitching a rare secret Easter egg.",
+   "hook_a": "Did he glitch this rare Easter egg",
+   "hook_b": "Finding the secret alien abduction",
+   "heuristic": 18.3,
+   "lines": [
+    "6:39:17 Honestly, this shit feel like a speedo. Time to get some rest. That was a crazy ass dream. Uh, man, that dream was a fucking movie. Uh, where the fuck is the dream? Alright, I'm going back to sleep. Nah, that dream was a fucking movie, bro. What? What? Bro, that dream was a fucking movie. NIGGA. What? Let me tell you, bruh. What you mean I glitched it? Fuck you mean I glitched it? The alien abducted me dumbass.",
+    "6:40:37 Boy, how do you glitch a glitchy- Don't get on your phone. What do you mean don't get on my phone? It's a manual setting. What are you talking about? Don't get on my phone. Try two more times. Alright. Probably, I might have actually glitched a fucking Easter egg. I have the worst fucking luck on this game. I can't help that chat. It's literally gonna make me go out to sleep. If I sleep tonight, you have to play a little in sleep. Alright, but."
+   ]
+  }
+ ]
+}

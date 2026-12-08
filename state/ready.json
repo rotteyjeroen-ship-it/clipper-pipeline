@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a253df-35f8-7741-a24a-64df9b78a7b1",
+  "streamer": "dasgasd3m",
+  "platform": "kick",
+  "lane": "gta",
+  "campaign": "dasgasd3m-ruckus",
+  "url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1",
+  "title": "bald excllence",
+  "duration_s": 34782,
+  "stream_start_utc": "2026-12-08T04:17:47+00:00",
+  "processed_at": "2026-12-08T16:05:57+00:00",
+  "processing_s": 3822,
+  "transcribed_last_hours": null,
+  "path": "vods/dasgasd3m/01a253df-35f8-7741-a24a-64df9b78a7b1"
+ },
+ {
   "vod_id": "2952633630",
   "streamer": "Boeshi",
   "platform": "twitch",
