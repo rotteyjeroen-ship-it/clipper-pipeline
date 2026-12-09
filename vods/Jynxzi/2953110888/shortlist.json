@@ -1,0 +1,90 @@
+{
+ "vod_id": "2953110888",
+ "streamer": "Jynxzi",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2953110888",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "Mostly standard R6 ranked gameplay comms with a few funny interactions with random teammates and reading unhinged chat messages.",
+ "made_at": "2026-12-09T04:30:52+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C20",
+   "start": "6:34:48",
+   "end": "6:35:28",
+   "start_s": 23688,
+   "end_s": 23728,
+   "dur_s": 40,
+   "score": 8,
+   "type": "funny",
+   "why": "Teammate asks Jynxzi how many likes for a PS5, and Jynxzi sets an impossible goal.",
+   "hook_a": "how many likes for a PS5",
+   "hook_b": "he asked for a free console",
+   "heuristic": 13.9,
+   "lines": [
+    "6:34:39 nah, you clutch it, you clutch it, you clutch it, uhh, I just missed a whole man on his head",
+    "6:34:48 yeah, Jynxzi, how many likes for a new PS5?",
+    "6:34:50 wait, are you playing on a PS5 right now?",
+    "6:34:53 uh, no, no, no, no, no, I don't have a PS5 and I want one",
+    "6:34:56 so how many likes for a PS5?",
+    "6:34:59 but you're on PC right now?",
+    "6:35:01 yeah, I'm on PC, but I wanna play GTA 6 and 2K, dude",
+    "6:35:05 but GTA 6 is gonna come out in like a month, bro, on PC",
+    "6:35:08 yeah, but what about 2K?",
+    "6:35:11 Oh, that's kind of valid, so how many likes for a PS5, uh, 7 million, bruh, 7 million, gg's, oh, you're a billionaire soon, come on, lower that a little bit, yeah, bro, uh, 7 million, bruh, you can get that, alright, thank you, bruh, 7 million, gg's, 10 seconds, what are you at, I'm gonna tag you in the video, dude, I know you probably won't see it, even if I get 7 million,"
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C7",
+   "start": "4:49:31",
+   "end": "4:49:57",
+   "start_s": 17371,
+   "end_s": 17397,
+   "dur_s": 26,
+   "score": 7,
+   "type": "funny",
+   "why": "Jynxzi checks YouTube chat for the first time and immediately gets insulted by an out-of-pocket comment.",
+   "hook_a": "reading youtube chat for the first time",
+   "hook_b": "youtube chat has no chill",
+   "heuristic": 13.7,
+   "lines": [
+    "4:49:26 Yeah, bro, let me turn off that Jynxie AI, like, bro, what, like, why do people, YouTube",
+    "4:49:32 chat, what's up, welcome to YouTube chat, how's it hanging Jynxie, red tomato, what is up butter",
+    "4:49:36 cup, bro, what is up, is your shoulder feeling better, yes, have your parents admitted you're",
+    "4:49:44 an accident, okay, that's a YouTube chat, yo, some of y'all in the YouTube chat are",
+    "4:49:48 like the nicest people ever, and then some of y'all are literally evil, have your parents",
+    "4:49:53 Just admitted you're an accident yet, really. Yo, he finally realized he's useless."
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C9",
+   "start": "5:12:22",
+   "end": "5:12:46",
+   "start_s": 18742,
+   "end_s": 18766,
+   "dur_s": 24,
+   "score": 6,
+   "type": "funny",
+   "why": "Jynxzi stops rapping to say hi to his lobby and instantly gets flamed by a toxic random.",
+   "hook_a": "he was not ready for this lobby",
+   "hook_b": "average rainbow six siege game chat",
+   "heuristic": 18.6,
+   "lines": [
+    "5:12:22 Wait, hold up, let me check the map bands.",
+    "5:12:25 Yo, kittens, what up, guys? How you kittens doin'?",
+    "5:12:29 Yo, your bitch ass is on my team, boss.",
+    "5:12:31 Yo, who the fuck is this?",
+    "5:12:34 Oh my god.",
+    "5:12:34 Yo, what's happening?",
+    "5:12:36 Yo, you guys are toxic as shit, bro. I just got on the mic.",
+    "5:12:40 There's no way.",
+    "5:12:40 What do you mean my bitch has this in your team, bro?",
+    "5:12:43 Yeah, I'm not.",
+    "5:12:44 Wait, what's happening?"
+   ]
+  }
+ ]
+}
