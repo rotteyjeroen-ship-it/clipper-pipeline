@@ -1,0 +1,63 @@
+{
+ "vod_id": "01a25922-1aa8-726a-9f23-872069ec5a20",
+ "streamer": "dasgasd3m",
+ "lane": "gta",
+ "campaign": "dasgasd3m-ruckus",
+ "url": "https://kick.com/dasgasd3m/videos/01a25922-1aa8-726a-9f23-872069ec5a20",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "Most candidates lacked gameplay context or contained purely off-topic banter; C14 and C17 provided the best in-game focus.",
+ "made_at": "2026-12-09T15:54:56+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C14",
+   "start": "5:23:30",
+   "end": "5:24:15",
+   "start_s": 19410,
+   "end_s": 19455,
+   "dur_s": 45,
+   "score": 7,
+   "type": "discovery",
+   "why": "Streamer shares an ATM mechanic tip to make easy cash early in the game.",
+   "hook_a": "how to make easy cash fast",
+   "hook_b": "did you know you can do this",
+   "heuristic": 13.7,
+   "lines": [
+    "5:23:26 I mean, I'm doing it right now, so I mean, like, you're good, bro.",
+    "5:23:32 I gotta say I did it today, I had jerk-offs this shit at least once.",
+    "5:23:40 What, nigga?",
+    "5:23:41 I'm deep in some booty, nigga.",
+    "5:23:43 I don't even have cash.",
+    "5:23:46 I'm gettin' the fuck out of here.",
+    "5:23:51 You can zoom on the phone on this one?",
+    "5:23:56 I just fullscreened this shit.",
+    "5:23:59 Let me see if I can share my screen screen.",
+    "5:24:04 It's working. It's working? Alright, fuck it. Yeah, all you gotta do is do a move. Let me go get some cash. Where the ATM at? You know I could tow fucking ATMs, nigga? I didn't know you could do you, but you gotta get a win. Uh, you gotta grab my nigga, tow truck. I need to invest in a tow truck, bro, cause them ATMs be havin' like, bruh, 50 racks in each of them. Damn. I got 152,000 right now. What's up, are you on? Uh, three."
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C17",
+   "start": "5:33:45",
+   "end": "5:34:30",
+   "start_s": 20025,
+   "end_s": 20070,
+   "dur_s": 45,
+   "score": 6,
+   "type": "reaction",
+   "why": "Funny gameplay reaction to strip club details and character interaction with Lucia.",
+   "hook_a": "when lucia texts you mid mission",
+   "hook_b": "bro was not expecting this detail",
+   "heuristic": 13.3,
+   "lines": [
+    "5:33:40 shit was weird as fuck, you have to do that shit, it's wicked, I think I found it on",
+    "5:33:47 accident, so like at the beginning of it you find a nigga on the road and he smoked",
+    "5:33:51 yeah, nah, no, no, no, you gonna smoke weed up, it's gonna be in this area, it's gonna be in the chapter 2 area",
+    "5:34:11 yeah, bruh, yeah, only $40?",
+    "5:34:12 nigah that's a McDonald's meal",
+    "5:34:13 niggah what?",
+    "5:34:15 What? This ghetto-ass, redneck-ass fucking VIP section. Ew, bro, why she look like that? Wait, hold on, this song's kinda busting though. Jesus, what you doing with that? What you doing with that shit, nigga? Wait, why Lucia is just telling me to say, all good? Fuck, uh, uh, what do I text her? What do I text her?"
+   ]
+  }
+ ]
+}
