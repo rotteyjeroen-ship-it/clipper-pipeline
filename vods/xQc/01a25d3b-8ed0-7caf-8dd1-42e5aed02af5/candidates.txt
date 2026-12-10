@@ -1,0 +1,230 @@
+# 20 candidates from 9:15:26 of VOD, lane streamer_irl (window 45s, context +-15s). Pick from these; open transcript.txt only around a time if you need more.
+
+## C1 5:24:00-5:24:45 score 14.3 [game1 irl2 react1 opinion1 disc5 q1]
+ 5:23:44 but now it's hard for you to figure out how much it takes of time. Basically, I want the player
+ 5:23:49 to go from the house to outside, right, and basically you can't progress further because
+ 5:23:57 you don't have the gear, because the mobs are too strong, the monsters are that is, and you
+>5:24:02 can't pick up the plants, right, so you have to go back home and do the minigame at home
+>5:24:08 with the defense, like plants and zombies kind of game, to have the defense, in order to
+>5:24:16 to get money in order to upgrade gear so that you can go further in, more HP, more, let's
+>5:24:24 say, I don't know, armor, better items to defeat the monsters, like the cycle is to go in forward,
+>5:24:31 get plants back at home, in forward, back up, so you can progress in, the whole playthrough
+>5:24:37 of this should take hours, on hours, on hours, it's a slow progression, you have to get in
+>5:24:43 in and get out, and then bosses and stuff like that, you know what I mean? Yeah, so I think
+ 5:24:53 maybe they should be the tasks, the other guys, but you need to rework the core fundamentals.
+ 5:24:59 Oh my god, shit bridge though, it's too strong, it's not scaled yet. Why am I shitlamps at?
+
+## C2 5:25:30-5:26:15 score 12.0 [irl4 react7 opinion2 q1]
+ 5:24:59 Oh my god, shit bridge though, it's too strong, it's not scaled yet. Why am I shitlamps at?
+>5:25:37 I'll let it go, I'll let it go, because I'm about to get mad, I'm about to get really
+>5:25:40 fucking mad. I'm reading the progress, chat, it's really cooking though, chat, I feel,
+>5:26:05 Oh my god, oh my god, oh my god, good cave though, good cave though, I mean it's better, chat, I think that we need, we need to talk about the models, I think we want everything reworked, the models, the textures, how, how the, the, the, every visual, but maybe not now one, oh, another mouse at home, blend I know, I have the blender thing, chat, this is nice,
+
+## C3 5:39:30-5:40:15 score 14.2 [game1 irl3 react9 opinion2 disc1 q3]
+ 5:39:10 Whoa, whoa, whoa, whoa, whoa, what was that? Okay, chat, I think this is where the final boss is at, at least the boss is level 1.
+>5:39:31 Chat, I think, was that you timing? Is that, it's the UI guys.
+>5:39:57 Up next, we're getting the adrenaline pumping, with the hype driving by, starting with Roddy
+>5:40:02 Riddle.
+>5:40:03 How's Under Attack?
+>5:40:05 I like that!
+>5:40:06 Wait, no!
+>5:40:07 That's what I wanted!
+>5:40:08 That's good!
+>5:40:09 How's Under Attack means you have to go back home and do the mini-game.
+ 5:40:21 The gameplay, chat, confirm, studio is free and it will hold its own play-test.
+ 5:40:27 So what's that, plus 554, what is that?
+
+## C4 5:40:15-5:41:00 score 14.0 [irl8 react10 disc1 q3]
+ 5:39:57 Up next, we're getting the adrenaline pumping, with the hype driving by, starting with Roddy
+ 5:40:02 Riddle.
+ 5:40:03 How's Under Attack?
+ 5:40:05 I like that!
+ 5:40:06 Wait, no!
+ 5:40:07 That's what I wanted!
+ 5:40:08 That's good!
+ 5:40:09 How's Under Attack means you have to go back home and do the mini-game.
+>5:40:21 The gameplay, chat, confirm, studio is free and it will hold its own play-test.
+>5:40:27 So what's that, plus 554, what is that?
+>5:40:30 I like how they talk to one another, lines of code, I like how they speak to one another,
+>5:40:47 Yeah, early they were blaming each other, that's crazy, does the game about? Still down, the game is about, the game is about the plants at home, and holding down the plotland, chat, it's about, wait, it's a little bit like B, nah, nah, stay back there, oh, what the fuck is this bridge? Oh, brother, chat, I don't think you should be able to encounter, like, max wins,
+
+## C5 5:49:00-5:49:45 score 13.3 [game1 irl3 react10 opinion1 disc1 q1]
+ 5:48:39 It's legendary planet! Legendary planet, go get it! It's legendary planet! Deadly ring turn back, yeah. Dude, it's a rare, it's so rare!
+>5:49:05 When you finished, it clearly didn't. You can increase graphics if you want when it's testing and pressing escape. No, no, no, don't go further. Hello? Oh, oh, hold on! Hold on!
+>5:49:31 You should add a meteor and an alien ship in the center of the map with aliens. Good, yes, yes!
+>5:49:38 Hold, hold, now bring him home, bring him home, you dipshit, what are you doing, oh my god he's throwing, chat, I think he's emulating scenarios and testing that exact scenario and then getting the fuck out, like he's making like save states pretty much almost, I mean so far so good, I mean chat, it's getting, it's coming together, I mean the QA guy is cooking hard, um, chat did you find anything that you didn't like about the jeep, it almost looked perfect,
+
+## C6 5:50:45-5:51:30 score 11.2 [irl3 react5 opinion2 q2]
+ 5:49:38 Hold, hold, now bring him home, bring him home, you dipshit, what are you doing, oh my god he's throwing, chat, I think he's emulating scenarios and testing that exact scenario and then getting the fuck out, like he's making like save states pretty much almost, I mean so far so good, I mean chat, it's getting, it's coming together, I mean the QA guy is cooking hard, um, chat did you find anything that you didn't like about the jeep, it almost looked perfect,
+>5:50:49 a Humvee, personally, but it's impressive that he knows what he's doing, though. I mean, genuinely.
+>5:51:07 Like, he takes screenshots and analyzes when he's dealing with the screenshots and shit.
+>5:51:11 Like, he says it sounds like some, you know what I mean? I'll take screenshots of the bad roads,
+>5:51:22 but I think he knows. Dude. Yeah, see? Functionality guys, whether they're working on it.
+ 5:51:42 Add a gate boss at the end of each ring. Sure. Fuck it. This is on fast mode.
+
+## C7 5:54:45-5:55:30 score 11.4 [game3 irl5 react5 q4]
+ 5:54:23 Okay, you should be able to die in the car. The car should have HP, and, um, well, I don't
+>5:54:53 know how to drive it because it needs to copy my driving. Yeah, chat, it's doing a lot of
+>5:55:04 work, chat, guys, three of the four guys are not even halfway through their work, uh, we'll
+>5:55:08 probably order some footage, just chill for a bit. Chat, does this use a lot of computers,
+>5:55:13 uh, uh, like RAM or anything like that, or can I do other shows while doing all that?
+>5:55:28 Fun? Oh, I like the background. The paths are looking a lot better. Wait, why did he take the pick up the sign, mate? He likes it more? Dude!
+
+## C8 5:58:00-5:58:45 score 16.1 [game6 irl7 react5 disc3 q2]
+ 5:57:44 all that it should say, the players should be able to use their brain to know how much
+ 5:57:49 health they need to be somewhere, or how much armor, or how much damage, and add a map, add
+ 5:57:56 jd, map cut, chat, chat, look how nice that looks, chat, since i made the map circular, you
+>5:58:20 can have like 50 spawn points, this is your house, but you can have the house the next over,
+>5:58:26 on the next time you log in, it's a completely different playthrough, what do you want from
+>5:58:35 What do you want for music, man? What do you want? We tried every genre today, you're mad about it, all of them.
+>5:58:39 I'm having things in the UI, but we're gonna chat. What about, um, if, if the side of the road had a curb, or, and you, you can't just drive up into the fucking, like, completely off, to make the player get out of the car and go to the, go to the pass on foot, cause, I don't think I,
+
+## C9 5:59:30-6:00:15 score 13.5 [game2 irl2 react6 opinion1 disc2 q3]
+ 5:58:39 I'm having things in the UI, but we're gonna chat. What about, um, if, if the side of the road had a curb, or, and you, you can't just drive up into the fucking, like, completely off, to make the player get out of the car and go to the, go to the pass on foot, cause, I don't think I,
+>5:59:36 It's gonna lame if you can just like, you know what I mean? It's getting a lot better. I think
+>5:59:54 it added a fix that the other guy suggested earlier. The jagged edges thing. Oh, look at the bones and
+>6:00:00 shit. It's looking really good. Wait, what? Wait, what did it say?
+
+## C10 6:09:45-6:10:30 score 12.1 [game1 irl4 react7 q4]
+ 6:09:23 work, okay, fast mode is off, maxed out on monies, that's fine, chat, I'll let it cook,
+ 6:09:40 chat, we can watch a little bit of react, I'll get some more tokens as well, okay, that was
+>6:09:48 actually rich, chat, I really enjoyed today's session, that was really good, chat, I feel
+>6:09:53 like I got caught up doing exactly what I said I wouldn't, right, and I made the project
+>6:09:59 I'm gonna get bigger, actually I wanted to downsize, I made it too big, it's sort of like a sidetrack
+>6:10:06 when I see all the possibilities that I can do, it makes me want to do everything, you know
+>6:10:09 what I mean?
+>6:10:17 Like chat, look, this is spawn 1, right?
+>6:10:20 This could be your playthrough, right?
+>6:10:21 You spawn over here, right?
+>6:10:23 This is what you get.
+>6:10:24 Plot 2, this is what you spawn, this is what you get.
+>6:10:26 Plot 3, this is what you get, and then you go to the desert.
+>6:10:29 Plot 4, this is what you get, and then you go to dead biome, whatever it's called.
+ 6:10:34 Spawn over here, go to snow biome.
+ 6:10:35 Spawn 6, bang.
+ 6:10:36 you go to Deep Dark Biome, spawn over here, boom, you go to Autumn Biome, spawn here, you
+ 6:10:42 go to Enter the Biome, you know what I mean?
+ 6:10:44 But there's going to be like 50 spawns, but now look at the island, spawn 1 is very far
+
+## C11 6:52:15-6:53:00 score 13.0 [game1 irl4 react5 opinion1 disc2]
+ 6:52:00 I mean, it's gonna put shit that I didn't even think about, most of the time, but when I leave
+ 6:52:04 blanks, dude, um, I think if you are creative and using it as a tool, right, um, like, I
+>6:52:20 don't think you have to feel like you're lesser freezing it, I mean, it's busted as shit, like,
+>6:52:30 this is exactly what I wanted, it doesn't even make sense, where's the water coming from,
+>6:52:35 But still, um, yeah, this is where the final boss is gonna be at. Also, I told that it'd be a Kenobi, it doesn't get it, it's stupid, but like that is, it doesn't finish.
+>6:52:46 C'mon, on the main channel video, that's why claw was slow for me today. It's not created, it actually is. This was all my ideas, the game is spoiled for all of us, all boo-fucking-hoo bitch ass, buddy, I didn't even add the mobs yet or the plants, we don't even know what we're doing with the game, bro, it's a spoiled, it's a fucking Roblox sloppy-tuppy game, man.
+ 6:53:14 like it came up with like color schemes and animations by itself like it's an
+
+## C12 6:59:30-7:00:15 score 18.2 [game4 irl7 react9 disc3 q7]
+ 6:59:00 Well, the map should, uh, it should be fog of war. It should only detect your map as you progress through it.
+ 6:59:26 Been juicing for too long.
+>6:59:32 It should also be a catalog of way to find certain creatures that you want.
+>6:59:35 Car in a garage?
+>6:59:37 What is that about? Is that a boss? Look at that!
+>6:59:42 Myerbloom. Are they getting more and more? I don't know how to summon the car though. How do you summon the car?
+>7:00:00 Garage, need 2k. How do you add, how do you get money?
+>7:00:14 Chat, I slopped this AI so badly that I don't know how to play my own game. Can I steal my own plans here? No, I'm not allowed. Dude!
+
+## C13 7:00:45-7:01:30 score 14.0 [game1 irl5 react6 disc2 q2]
+ 7:00:30 Yeah, I have a tutorial and all that, you know, how do you play? Well, I mean, the gameplay isn't really finished yet, or even started, but basically you're progressing to the game to go back home to do some waves of like, uh, defense, like zombies, whatever, uh, and one helps you progress the other, this is how you pretty much get money and shit like that. You know what I mean? Uh, the roof is...
+>7:01:19 Dude, you can always recycle the, the, the, the, man, fuck you, I, I can't believe that you don't, you don't like it, my civilian job's going to the game, what the fuck, how do I pause all of this, you don't, I don't care, okay, okay, um, I'm going to be a lock-in, we're going to hijack a server, and we're going to dominate the server, today we're going, we're going to tier 3,
+
+## C14 7:02:00-7:02:45 score 13.7 [irl3 react7 opinion3 disc1]
+ 7:01:19 Dude, you can always recycle the, the, the, the, man, fuck you, I, I can't believe that you don't, you don't like it, my civilian job's going to the game, what the fuck, how do I pause all of this, you don't, I don't care, okay, okay, um, I'm going to be a lock-in, we're going to hijack a server, and we're going to dominate the server, today we're going, we're going to tier 3,
+>7:02:07 Put little easter eggs in the game like the Pete's and on the roof
+>7:02:16 It's two hours already!
+>7:02:30 Two hours too late!
+>7:02:32 Three minutes until the new server!
+>7:02:37 Guys, stop lying while they sort of shit there!
+>7:02:39 Actually stop, actually stop, it's going to make me annoyed.
+>7:02:44 Gamemode's tomorrow at 7.30pm.
+ 7:02:46 Is it like the every year official broadcast and shit?
+ 7:02:50 What's up, Bags?
+ 7:02:51 What's up?
+ 7:02:53 When is the new server?
+ 7:02:56 20 minutes.
+ 7:02:57 Okay, just, you're lying.
+ 7:02:59 So lying.
+
+## C15 7:23:45-7:24:30 score 17.0 [game3 irl2 react5 opinion1 disc5 q1]
+ 7:23:28 I can't payload park for my life, but if I do an accident, of course it fucking wedges into the most insane spot of all time. Like, holy shit.
+>7:23:46 Hello? I'm broke, man, stop it! I'm broke, good luck, I'm broke, man, please, come on, bro.
+>7:23:54 Dude, dude, you can't aim like that. You can't not talk and aim like that. Like, I feel bad for you, man.
+>7:24:01 It's just an aura loss. Like, come on, like, you can't do that.
+>7:24:07 Like, your gameplay doesn't radiate the aura. You can't be mysterious.
+>7:24:14 Well, I didn't shoot a bullet there. I mean, you kind of wish that you didn't shoot low-key.
+>7:24:17 40 bullets, 40 bullets, 5 hitmarkers, okay, I will give you money, all you have to do is
+ 7:24:33 get on your knees and suck all of it, dipshit fuck, fuck you, okay, so that's done, next,
+ 7:24:42 K, you know what chat, I'm not trolling, I'm gonna lock in, no new servers, I'm locking in
+
+## C16 7:33:00-7:33:45 score 11.2 [game1 irl4 react5 opinion2 q1]
+ 7:32:31 for server restart, see the bush, why don't they have time for the bush, do I, he needs
+>7:33:01 hands up Qt, let me play the game, umm, I think if anything goes well tomorrow, progress on
+>7:33:10 it, probably take, I don't know how much, I feel like if the game was the size that I thought
+>7:33:16 it was gonna be initially, I mean it'd be playable like tomorrow, but I feel like it's
+>7:33:19 probably gonna be like 3 days, if I actually take it seriously, you know, one more volleyball,
+>7:33:33 solo mode only at restart, that's what I'm gonna do probably, I mean it's so much money
+>7:33:39 Dude, what the fuck? That's nothing. I think solo service could be interesting, but I also
+
+## C17 8:12:30-8:13:15 score 12.2 [game1 irl4 react9 q13]
+ 8:12:11 This level, this level, this level 5 thing, I mean, it's cosmetic, it's not real. I mean, I'm not stupid, it's a fake prompt, it's fake.
+ 8:12:21 Let's take a look. Whoa. I might just hit this key chat because I don't have any guns, I might as well hit the gun key, right?
+>8:12:56 Raw, what, nothing? I mean, fuck it. You know, give me some items. But, chat, does that also give you armor? I don't think so, does it?
+>8:13:06 No space. I can't give a fuck dude. What mag? MK3, MK3. Is that good? That key? What is it? What, the hotel? I've never been there before. Oh, that's the one with the back rooms, right? Nah. Chat, I need some friendly snipers that can help me get some, help me do all that. Wait, I can't even buy anything. Yo, can I give the key to somebody in chat? Any friendly snipers? What?
+
+## C18 8:55:00-8:55:45 score 12.0 [game2 irl3 react5 opinion1 disc1 q8]
+ 8:54:41 Is it loaded? It's fucking loaded.
+ 8:54:47 Oh.
+ 8:54:51 Unless...
+ 8:54:53 Fucking loaded, that's crazy.
+ 8:54:57 Hey, hands up, QT.
+>8:55:05 Can I send the cargo now?
+>8:55:12 Yeah, why not?
+>8:55:13 If I, if I, if I slow down at a car and I stop, I usually get out cuz we're gonna fight.
+>8:55:23 Yeah, sure.
+>8:55:24 You wanna do the cargo?
+>8:55:26 Yeah.
+>8:55:27 Yeah, why not?
+>8:55:28 You can always get zurged and so that was like always, it's kinda busted.
+>8:55:35 What?
+>8:55:36 You don't need the dough now?
+>8:55:37 What do you mean?
+>8:55:38 I'm taking the money.
+>8:55:39 What are you saying?
+>8:55:40 That shit.
+>8:55:41 Dumbass.
+>8:55:42 Yeah, I prompted this.
+ 8:55:45 In one prompt.
+ 8:55:46 Literally.
+ 8:55:47 Oh, it's free.
+ 8:55:55 Nope, somebody's here.
+ 8:55:57 He's in the bush.
+
+## C19 9:02:45-9:03:30 score 20.1 [game7 irl7 react7 opinion3 disc2 q6]
+ 9:02:26 fuck on on, fuck on on, fuck on on, fuck on on, fuck on on, where, where is it though?
+ 9:02:33 I don't fuck, dink, right here, probably in the car maybe, invite to the party, wait,
+>9:02:46 did it bug?
+>9:02:47 Yeah, I mean, you pick it up, you have to take it out, I think it's your car.
+>9:02:50 No, your car's there, bro.
+>9:02:52 Wait, I need the car, who pushed my car? Somebody pushed it!
+>9:02:58 I did not, I did not, I don't know who.
+>9:03:05 Is it?
+>9:03:11 Yeah, but it's green though, I honestly keep it, you know what I mean?
+>9:03:15 Oh, man.
+>9:03:16 Oh, man.
+>9:03:17 Well, I mean, I just wanted to keep it, because I mean, I think you could get some money out of it.
+>9:03:22 What's wrong with my key?
+>9:03:28 What is it?
+>9:03:29 It's lowkey green.
+ 9:03:30 nah, nah, nah, nah, nah, nah, it's fine, they can stay in there, it's just whatever, still the box, with it?
+
+## C20 9:13:45-9:14:30 score 14.9 [irl8 react4 opinion1 disc3]
+ 9:13:26 release of the slop, then it's real game, then it's game awards, where I will be nominated tomorrow,
+ 9:13:38 of course, developer of the year, and don't miss out tomorrow, 7pm, hello, goodbye, take care chat, bye bye, until tomorrow chat, good evening, have a good night, see ya, what's up, and see ya chat, go be happy, be nice, hope you all enjoy this, enjoy your minute, and have a good rest of your morning, I'm doing 9th, 5th, 11th, and thanks to everybody on all the socials, Discord, Twitter, YouTube, Kick, chat, chat, thanks for all our reasoning, I appreciate it so very much, goodbye, until tomorrow chat, goodbye,
+>9:14:11 Yeah, there's your windows, yeah, yeah, yeah, it's like 10-10-10, yeah, yeah, I'll do it man, alright, what about that, the telegram, the WhatsApp snipers, I feel like if you think I'm a prompt god, you can know exactly how many prompts and what would be the problems with the prompts, and you can literally one-prompt the game, like I'm telling you, if you think I'm like the prompt god, you can one-prompt and one-shot a whole game, like actually, I think that the goal is to be giving
+
+# D-list: discovery moments ("you can / did you know") for the discovery series. Already above: C1, C8, C12, C13, C15, C19, C20. New ones:
+
+## D1 9:14:30-9:15:15 score 8.1 [irl2 react3 opinion1 disc3]
+ 9:14:11 Yeah, there's your windows, yeah, yeah, yeah, it's like 10-10-10, yeah, yeah, I'll do it man, alright, what about that, the telegram, the WhatsApp snipers, I feel like if you think I'm a prompt god, you can know exactly how many prompts and what would be the problems with the prompts, and you can literally one-prompt the game, like I'm telling you, if you think I'm like the prompt god, you can one-prompt and one-shot a whole game, like actually, I think that the goal is to be giving
+ 9:15:15 The Prompt Lord, actually one prompting full ass realm, so it's good! Cheers!
