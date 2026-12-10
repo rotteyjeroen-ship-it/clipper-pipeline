@@ -1,5 +1,30 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 10b: written 10 Dec 2026 18:50, STATUS: NOT APPLIED YET (Buffer posts through the uploader)
+
+Why: batch 10 was applied at 14:21-14:37; the Buffer part of the uploader was added afterwards (16:37). Jeroen made
+the Buffer API key (in clipper-secrets and in the repo secrets). Apply: in a chat on the clipper PC say
+"apply batch 10b in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
+
+### L1. Update the uploader (Claude, in the clipper-PC chat)
+Download the current scripts/pc_uploader.py from main over C:\Users\clipper\Clipper\uploader\pc_uploader.py
+(same way as K1). Check the Buffer key file: a .txt in C:\Users\clipper\clipper-secrets with "buffer" in its name,
+holding only the key; if it has another extension or name, ask Jeroen to rename it (never read the key into chat).
+Ask Jeroen to run `python C:\Users\clipper\Clipper\uploader\pc_uploader.py --check` (or run it yourself if a
+Windows shell is available): wanted "buffer: OK (... leonidadashcam123 youtube 6afefa30ece6dfde5f1ea11f ...)".
+
+### L2. Live clip maker: add the BUFFER PARTS paragraph
+Add the paragraph that starts with "BUFFER PARTS:" in batch 10 K2 (below) right after the LOCAL UPLOADER paragraph
+that K2 already added. Keep everything else word for word.
+
+### L3. Chrome poster: add the buffer_job rule
+Add the paragraph that starts with "Items with buffer_job:" in batch 10 K3 (below) right after the "local_outbox"
+rule K3 already added.
+
+Reply one line per step: changed / unchanged / failed (why).
+
+---
+
 ## BATCH 10: written 10 Dec 2026 13:45, STATUS: K1-K3 APPLIED on 10 Dec 2026 (14:21-14:27 Brussels) from a chat on the clipper PC; J0 done 14:37 (github: OK after the trailing-slash fix in pc_uploader.py); K4 waits for the first pc_uploader post. Daily clip batch unchanged (it queues no Instagram data/queue/chrome items, only gta_de YouTube).
 
 Why: Jeroen (10 Dec 2026, "yes"): publish queued clips with a plain Python script on the clipper PC instead of a Claude
