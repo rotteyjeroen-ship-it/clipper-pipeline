@@ -1,6 +1,6 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
-## BATCH 10b: written 10 Dec 2026 18:50, STATUS: NOT APPLIED YET (Buffer posts through the uploader)
+## BATCH 10b: written 10 Dec 2026 18:50, STATUS: APPLIED on 10 Dec 2026 (19:17-19:20 Brussels) from a chat on the clipper PC: L1 pc_uploader.py updated, --check gave "buffer: OK (dailystreamdosehq instagram, leonidadashcam123 youtube, leonidadashcam123 instagram)" and "github: OK"; L2 Live clip maker and L3 Chrome poster prompts updated (Buffer posts through the uploader)
 
 Why: batch 10 was applied at 14:21-14:37; the Buffer part of the uploader was added afterwards (16:37). Jeroen made
 the Buffer API key (in clipper-secrets and in the repo secrets). Apply: in a chat on the clipper PC say
