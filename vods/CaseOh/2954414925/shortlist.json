@@ -1,0 +1,83 @@
+{
+ "vod_id": "2954414925",
+ "streamer": "CaseOh",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2954414925",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "Solid variety of CaseOh chat debates about driving rules and intelligence, mixed with typical indie horror comedy.",
+ "made_at": "2026-12-10T08:17:30+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C2",
+   "start": "45:13",
+   "end": "45:55",
+   "start_s": 2713,
+   "end_s": 2755,
+   "dur_s": 42,
+   "score": 8,
+   "type": "funny",
+   "why": "Case roasts chat about having college degrees and catches them in a lie.",
+   "hook_a": "degrees do not mean you are smart",
+   "hook_b": "case roasts chat about college degrees",
+   "heuristic": 18.8,
+   "lines": [
+    "45:13 You know how many people got degrees from college, walk around just stupid?",
+    "45:22 Like, you understand that, right? I just saw a few people say me.",
+    "45:32 First off, there ain't no way y'all got a college degree. Y'all know y'all lying. Y'all know y'all lying.",
+    "45:42 J, you got a college degree? Man, don't lie, you ain't got no college degree. What y'all degreein' in?",
+    "45:53 What you got a degree in, chat? Education. Finance. Okay. Business. Yeah, y'all, y'all, y'all, y'all just,"
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C5",
+   "start": "1:07:01",
+   "end": "1:07:40",
+   "start_s": 4021,
+   "end_s": 4060,
+   "dur_s": 39,
+   "score": 8,
+   "type": "opinion",
+   "why": "Hilarious heated argument about driving rules ending in a legendary quote concede.",
+   "hook_a": "arguing with chat about driving rules",
+   "hook_b": "it is impossible to argue with stupid",
+   "heuristic": 13.4,
+   "lines": [
+    "1:07:01 Have you ever in your life driven before?",
+    "1:07:05 You could go right on red, bruh.",
+    "1:07:06 I'm not saying, yeah, me personally, I would have waited for them to go ahead and turn,",
+    "1:07:09 but you can go right on red.",
+    "1:07:11 You're not expecting a person with a green arrow to go two lanes over, they still gotta go in their lane.",
+    "1:07:16 No, you can't. Oh, you're the stupid then.",
+    "1:07:26 Best quote I've ever heard in my life applies every day when we watch these videos when there's a simpleton in here.",
+    "1:07:34 It's hard to argue with a smart person, it's impossible to argue with a stupid person, so you know what? I concede. You win."
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C4",
+   "start": "55:17",
+   "end": "56:00",
+   "start_s": 3317,
+   "end_s": 3360,
+   "dur_s": 43,
+   "score": 7,
+   "type": "opinion",
+   "why": "Relatable take on road rage backed by funny driving footage reaction.",
+   "hook_a": "why road rage actually happens",
+   "hook_b": "why people get so mad driving",
+   "heuristic": 14.3,
+   "lines": [
+    "55:00 Chat, what is y'all's reaction when you get into a near collision event?",
+    "55:17 Do you get angry or just straight up shook?",
+    "55:21 Or is your first reaction anger?",
+    "55:23 I don't know what it is about, like, car things happening.",
+    "55:33 I think the reason people get so mad on the road is because you realize that your entire",
+    "55:38 I think your entire life could have been ended because of somebody's stupidity. So that in turn makes you irrationally angry. I think that's what it is. That's got to be what it is.",
+    "55:59 That is a good thing. Crazy horn restraint too right there. That is great horn restraint. Some of the best I've seen."
+   ]
+  }
+ ]
+}
