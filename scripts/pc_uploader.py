@@ -9,7 +9,11 @@ HOW IT WORKS
       {"id": "<queue id>", "account": "dailystreamdosehq", "caption": "...",
        "slot": "2026-12-10T23:00:00+01:00" (or "now"), "media_url": "https://...mp4",
        "video_file": "C:\\\\...\\\\clip.mp4" (optional, a local file wins over media_url),
-       "facebook": true/false, "share_to_feed": true}
+       "facebook": true/false, "share_to_feed": true,
+       "instagram": true (default; false = no Instagram part, e.g. a Buffer-only job),
+       "buffer": [ {"channel_id": "<Buffer channel id>", "service": "youtube" | "instagram",
+                    "title": "<YouTube title>", "category_id": "20", "text": "<optional, default caption>",
+                    "media_url": "<optional, default the job's media_url>", "first_comment": "<optional>"} ]}
   From 2 minutes before its slot, the job is published. A job more than 3 hours past its slot is not posted
   (result ok false, "expired") so the Chrome poster's fallback can take it.
 
@@ -19,6 +23,10 @@ HOW IT WORKS
   state/published/<id>.json on the repo's main branch (same format as the publish-ig workflow), so the Chrome
   poster reads it exactly as before. Needs <SECRETS>\\gh_token.txt for that (fine-grained token, this repo only,
   Contents read/write); without it the result is only kept locally in outbox\\done.
+
+  Buffer parts (any mode; needs the Buffer API key file, see SECRETS): each "buffer" entry is scheduled through
+  Buffer's API for the job's slot (or shared now if the slot is about to pass): the clip goes to Buffer from its
+  media_url, then createPost. Results: "buffer" list in the result, and state/published/<id>.buffer.json on GitHub.
 
   Mode "github" (no ig_tokens.json): the job is committed to the outbox branch (media_url, or the local mp4 in
   the same commit) and the publish-ig workflow publishes it, as the Instagram API pusher task did. Needs gh_token.txt.
@@ -30,6 +38,7 @@ SECRETS (env CLIPPER_SECRETS or C:\\Users\\clipper\\clipper-secrets)
   ig_tokens.json  {"<instagram username>": "<token>"}     same JSON as the IG_TOKENS repo secret
   fb_page_tokens.json  {"<instagram username>": "<token>"}  same JSON as FB_PAGE_TOKENS (optional)
   gh_token.txt   GitHub fine-grained token
+  buffer_api_key.txt (or any *buffer*.txt)  Buffer personal API key (Buffer → Settings → API)
 
 USAGE
   python pc_uploader.py              one run (what Task Scheduler calls)
@@ -59,6 +68,9 @@ GRAPH = os.environ.get("PCU_GRAPH", "https://graph.facebook.com")
 IGGRAPH = os.environ.get("PCU_IGGRAPH", "https://graph.instagram.com")
 RUPLOAD = os.environ.get("PCU_RUPLOAD", "https://rupload.facebook.com")
 GH_API = os.environ.get("PCU_GH_API", "https://api.github.com")
+BUFFER_API = os.environ.get("PCU_BUFFER_API", "https://api.buffer.com")
+BUFFER_UPLOADS = os.environ.get("PCU_BUFFER_UPLOADS", "https://uploads.buffer.com")
+BUFFER_ORG = os.environ.get("BUFFER_ORG_ID", "6afef8e4668f7d3c7badb0ee")
 POLL_S = float(os.environ.get("PCU_POLL_SECONDS", "10"))
 
 EARLY = timedelta(minutes=2)     # publish this long before the slot at the earliest
@@ -141,6 +153,23 @@ def load_gh_token():
         return None
     _SECRETS_SEEN.append(t)
     return t or None
+
+
+def load_buffer_key():
+    names = ["buffer_api_key.txt", "buffer_key.txt", "buffer_token.txt", "buffer.txt"]
+    try:
+        names += sorted(n for n in os.listdir(SECRETS) if "buffer" in n.lower() and n.lower().endswith(".txt"))
+    except OSError:
+        pass
+    for n in names:
+        try:
+            k = open(os.path.join(SECRETS, n), encoding="utf-8-sig").read().strip()
+        except OSError:
+            continue
+        if k:
+            _SECRETS_SEEN.append(k)
+            return k
+    return None
 
 
 def parse_slot(slot):
@@ -323,6 +352,93 @@ def fb_publish(job, video_path, media_url, token):
     return {"fb_video_id": vid, "fb_permalink": link or None, "fb_page": page.get("name")}
 
 
+# ---------------------------------------------------------------- Buffer (personal API key, GraphQL)
+
+def buffer_gql(query, variables, key, where="buffer graphql"):
+    h = {"Authorization": f"Bearer {key}", "Content-Type": "application/json"}
+    r = http("POST", BUFFER_API, data=json.dumps({"query": query, "variables": variables}).encode(),
+             headers=h, where=where)
+    if r.get("errors"):
+        raise RuntimeError(f"{where}: {json.dumps(r['errors'])[:300]}")
+    return r.get("data") or {}
+
+
+def buffer_asset(url, name, key):
+    """Buffer fetches the video from its public URL; returns the asset id once it is ready."""
+    h = {"Authorization": f"Bearer {key}", "Content-Type": "application/json", "Prefer": "wait=60"}
+    a = http("POST", f"{BUFFER_UPLOADS}/uploads/url", timeout=120, headers=h, where="buffer upload",
+             data=json.dumps({"url": url, "metadata": {"name": name, "organizationId": BUFFER_ORG}}).encode())
+    aid, status = a.get("id"), a.get("status")
+    if not aid:
+        raise RuntimeError(f"buffer upload: no asset id ({json.dumps(a)[:200]})")
+    wait = 5
+    deadline = time.time() + 600
+    while status != "ready":
+        if status == "failed":
+            raise RuntimeError("buffer could not process the video (asset failed)")
+        if time.time() > deadline:
+            raise RuntimeError(f"buffer asset still {status} after 10 min")
+        time.sleep(min(wait, 60) * POLL_S / 10)
+        wait *= 2
+        d = buffer_gql("query A($input: AssetsInput!) { assets(input: $input) { edges { node { id status } } } }",
+                       {"input": {"organizationId": BUFFER_ORG, "ids": [aid]}}, key, where="buffer asset status")
+        edges = ((d.get("assets") or {}).get("edges")) or []
+        status = edges[0]["node"].get("status") if edges else status
+    return aid
+
+
+CREATE_POST = """mutation P($input: CreatePostInput!) { createPost(input: $input) {
+  __typename ... on PostActionSuccess { post { id status dueAt } } ... on MutationError { message } } }"""
+
+
+def buffer_post(job, entry, key, slot):
+    service = entry.get("service")
+    if service not in ("youtube", "instagram"):
+        raise RuntimeError(f"unsupported Buffer service {service!r}")
+    media_url = entry.get("media_url") or job.get("media_url")
+    if not media_url:
+        raise RuntimeError("no media_url for the Buffer post")
+    aid = buffer_asset(media_url, safe_name(job["id"]) + f"_{service}.mp4", key)
+    inp = {"channelId": entry["channel_id"], "schedulingType": "automatic",
+           "text": entry.get("text") if entry.get("text") is not None else job.get("caption", ""),
+           "assets": [{"video": {"id": aid}}]}
+    if slot is not None and slot > now_utc() + timedelta(seconds=90):
+        inp.update(mode="customScheduled", dueAt=slot.isoformat(timespec="seconds"))
+    else:
+        inp["mode"] = "shareNow"
+    if service == "youtube":
+        title = (entry.get("title") or job.get("caption", "").split("\n")[0])[:100]
+        inp["metadata"] = {"youtube": {"type": "short", "title": title, "categoryId": str(entry.get("category_id") or "20"),
+                                       "privacy": "public", "madeForKids": False, "notifySubscribers": True}}
+    else:
+        ig = {"type": "reel", "shouldShareToFeed": True}
+        if entry.get("first_comment"):
+            ig["firstComment"] = entry["first_comment"]
+        inp["metadata"] = {"instagram": ig}
+    d = buffer_gql(CREATE_POST, {"input": inp}, key, where="buffer createPost")
+    r = d.get("createPost") or {}
+    if not r.get("post"):
+        raise RuntimeError(f"buffer refused the post ({r.get('__typename')}): {r.get('message')}")
+    return {"post_id": r["post"]["id"], "status": r["post"].get("status"), "due_at": r["post"].get("dueAt"),
+            "mode": inp["mode"]}
+
+
+def publish_buffer(job, key, slot):
+    out = []
+    for entry in job.get("buffer") or []:
+        item = {"channel_id": entry.get("channel_id"), "service": entry.get("service")}
+        try:
+            if not key:
+                raise RuntimeError("no Buffer API key file in the secrets folder")
+            item.update(buffer_post(job, entry, key, slot), ok=True)
+            log(f"  buffer {item['service']} ok: post {item['post_id']} ({item['mode']})")
+        except Exception as e:  # noqa: BLE001
+            item.update(ok=False, error=scrub(e)[:400])
+            log(f"  buffer {item.get('service')} FAILED: {item['error']}")
+        out.append(item)
+    return out
+
+
 # ---------------------------------------------------------------- GitHub (results + github mode)
 
 def gh(method, path, token, payload=None, where=None):
@@ -421,6 +537,10 @@ def publish_direct(job, ig_tokens, fb_tokens):
     except Exception as e:  # noqa: BLE001
         res.update(ok=False, error=scrub(e)[:500])
         log(f"  instagram FAILED: {res['error']}")
+    return finish_meta(job, res, video, media_url, fb_tokens)
+
+
+def finish_meta(job, res, video, media_url, fb_tokens):
     if job.get("facebook"):
         try:
             token = (fb_tokens or {}).get(job["account"])
@@ -468,14 +588,14 @@ def finish(job, res, src):
         pass
 
 
-def save_result_on_github(job, res, gh_token):
+def save_result_on_github(job, res, gh_token, suffix=""):
     if not gh_token:
         log("  no gh_token.txt: result kept only in outbox\\done (the Chrome poster won't see it on GitHub)")
         return
-    path = f"state/published/{job['id']}.json"
+    path = f"state/published/{job['id']}{suffix}.json"
     try:
         if gh_exists(path, gh_token):
-            path = f"state/published/{job['id']}-pc.json"
+            path = f"state/published/{job['id']}{suffix}-pc.json"
             log(f"  {job['id']}.json already on GitHub; writing {path} instead")
         gh_commit("main", {path: (json.dumps(res, ensure_ascii=False) + "\n").encode()},
                   f"pc-uploader: {job['id']}", gh_token)
@@ -529,7 +649,8 @@ def run(dry=False):
 
     if dry:
         print(f"mode: {mode}; tokens: instagram {sorted((ig_tokens or {}).keys())}, "
-              f"facebook {sorted((fb_tokens or {}).keys())}, github {'yes' if gh_token else 'no'}")
+              f"facebook {sorted((fb_tokens or {}).keys())}, github {'yes' if gh_token else 'no'}, "
+              f"buffer {'yes' if load_buffer_key() else 'no'}")
         for slot, job, _ in jobs:
             due = slot is None or now_utc() >= slot - EARLY
             late = slot is not None and now_utc() > slot + LATE
@@ -538,14 +659,11 @@ def run(dry=False):
         return
 
     recover_stale()
-    if mode == "none" and jobs:
-        log("no ig_tokens.json and no gh_token.txt in the secrets folder: nothing can be published")
+    buffer_key = load_buffer_key()
     for slot, job, p in jobs:
         n = now_utc()
         if slot is not None and n < slot - EARLY:
             continue
-        if mode == "none":
-            break
         work = os.path.join(WORKING, os.path.basename(p))
         try:
             os.replace(p, work)  # claim it: a second run (or a crash) never posts it twice
@@ -553,28 +671,49 @@ def run(dry=False):
             continue
         job["_claimed_at"] = iso(n)
         write_json(work, job)
-        log(f"{job['id']}: {job.get('account')}, slot {job.get('slot')}, mode {mode}")
+        wants_ig = job.get("instagram", True) is not False
+        has_buffer = bool(job.get("buffer"))
+        log(f"{job['id']}: {job.get('account')}, slot {job.get('slot')}, mode {mode}"
+            f"{'' if wants_ig else ', no instagram'}{', buffer' if has_buffer else ''}")
+        marker = f"state/published/{job['id']}{'.json' if wants_ig else '.buffer.json'}"
         if slot is not None and n > slot + LATE:
             res = dict(result_base(job), ok=False, error=f"expired: more than {LATE} past the slot, not posted")
+            if has_buffer:
+                res["buffer"] = [{"channel_id": e.get("channel_id"), "service": e.get("service"), "ok": False,
+                                  "error": "expired, not posted"} for e in job["buffer"]]
             log("  expired, not posted")
-        elif gh_token and gh_exists(f"state/published/{job['id']}.json", gh_token):
-            res = dict(result_base(job), ok=None, note="already published (state/published exists); skipped")
+        elif gh_token and gh_exists(marker, gh_token):
+            res = dict(result_base(job), ok=None, note=f"already published ({marker} exists); skipped")
             log("  already has a result on GitHub; skipped")
             finish(job, res, work)
             status["handled"].append({"id": job["id"], "ok": None, "note": "skipped"})
             continue
-        elif mode == "direct":
-            res = publish_direct(job, ig_tokens, fb_tokens)
         else:
-            try:
-                res = publish_via_github(job, gh_token)
-            except Exception as e:  # noqa: BLE001
-                res = dict(result_base(job), ok=False, error=f"github hand-off failed: {scrub(e)[:400]}")
+            if not wants_ig:
+                res = dict(result_base(job), ok=None, note="no instagram part in this job")
+                if job.get("facebook") and fb_tokens:
+                    res = finish_meta(job, res, get_video(job), job.get("media_url"), fb_tokens)
+            elif mode == "direct":
+                res = publish_direct(job, ig_tokens, fb_tokens)
+            elif mode == "github":
+                try:
+                    res = publish_via_github(job, gh_token)
+                except Exception as e:  # noqa: BLE001
+                    res = dict(result_base(job), ok=False, error=f"github hand-off failed: {scrub(e)[:400]}")
+                    log(f"  FAILED: {res['error']}")
+            else:
+                res = dict(result_base(job), ok=False,
+                           error="no ig_tokens.json and no gh_token.txt on the clipper PC: Instagram not posted")
                 log(f"  FAILED: {res['error']}")
-        if mode == "direct" or res.get("ok") is False:
+            if has_buffer:
+                res["buffer"] = publish_buffer(job, buffer_key, slot)
+        if wants_ig and (mode == "direct" or res.get("ok") is False):
             save_result_on_github(job, res, gh_token)
+        if has_buffer:
+            save_result_on_github(job, dict(result_base(job), buffer=res.get("buffer")), gh_token, suffix=".buffer")
         finish(job, res, work)
-        status["handled"].append({k: res.get(k) for k in ("id", "ok", "permalink", "error", "fb_ok", "handed_to")})
+        status["handled"].append({k: res.get(k) for k in ("id", "ok", "permalink", "error", "fb_ok", "handed_to")}
+                                 | ({"buffer_ok": [b.get("ok") for b in res["buffer"]]} if res.get("buffer") else {}))
 
     prev = read_json(STATUS, {}) or {}
     history = (status["handled"] + prev.get("recent", []))[:30]
@@ -605,6 +744,17 @@ def check_tokens():
             print(f"facebook {user}: OK (Page {page.get('name')})")
         except Exception as e:  # noqa: BLE001
             print(f"facebook {user}: NOT OK: {scrub(e)[:300]}")
+    bkey = load_buffer_key()
+    if bkey:
+        try:
+            d = buffer_gql('query { channels(input: {organizationId: "%s"}) { id name service } }' % BUFFER_ORG,
+                           {}, bkey, where="buffer channels")
+            chans = ", ".join(f"{c['name']} {c['service']} {c['id']}" for c in d.get("channels") or [])
+            print(f"buffer: OK ({chans})")
+        except Exception as e:  # noqa: BLE001
+            print(f"buffer: NOT OK: {scrub(e)[:300]}")
+    else:
+        print("buffer: no key file (Buffer parts of jobs would fail)")
     if gh_token:
         try:
             gh("GET", "", gh_token)

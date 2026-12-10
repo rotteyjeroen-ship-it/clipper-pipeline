@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy · Clipper Pipeline</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Privacy Policy</h1>
+<p>Last updated: 10 December 2026</p>
+<nav><a href="index.html">Home</a><a href="terms.html">Terms of Service</a></nav>
+<p>Clipper Pipeline ("the tool") is a private tool run by one individual developer ("the operator") to publish
+short clips to the operator's own YouTube channels. It has no other users.</p>
+<h2>YouTube API Services</h2>
+<p>The tool uses YouTube API Services. By using the tool you agree to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of data is described in the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>What data the tool accesses</h2>
+<ul>
+<li><strong>Google account authorization:</strong> when the channel owner signs in, Google returns an OAuth refresh
+token for the scope <code>https://www.googleapis.com/auth/youtube.upload</code>. It is used only to upload videos
+to that owner's channel.</li>
+<li><strong>Public video statistics</strong> (view, like and comment counts) of the operator's own videos, read with an
+API key.</li>
+</ul>
+<p>The tool does not read private data of any YouTube user, does not access other people's channels, and does not
+collect personal information from viewers.</p>
+<h2>How data is used, stored and shared</h2>
+<ul>
+<li>The refresh token is stored only on the operator's own computer, in a local folder that is not synced or shared.
+It is never sent anywhere except to Google to obtain access tokens.</li>
+<li>Public statistics are stored in the operator's private working files to plan posting times, for no longer than
+the YouTube API Services policies allow, and are refreshed or deleted accordingly.</li>
+<li>No data is sold, shared with or disclosed to third parties. No cookies or tracking are used on this website.</li>
+</ul>
+<h2>Revoking access and deleting data</h2>
+<p>Access can be revoked at any time on the
+<a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. Revoking it
+makes the stored token useless; the operator then deletes the local token file. To request deletion of any stored
+data, open an issue at <a href="https://github.com/rotteyjeroen-ship-it/clipper-pipeline/issues">the project's
+contact page</a>; data is deleted within 7 days.</p>
+<h2>Changes</h2>
+<p>Changes to this policy are published on this page with a new "last updated" date.</p>
+<footer><a href="index.html">Clipper Pipeline</a> · <a href="terms.html">Terms of Service</a></footer>
+</body></html>

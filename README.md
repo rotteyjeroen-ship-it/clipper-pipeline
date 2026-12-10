@@ -83,9 +83,18 @@ Page, then writes `state/published/<id>.json` here (same fields as publish-ig pl
 Jobs more than 3 h past their slot are not posted (ok false, "expired"), and a job is never retried after a crash,
 so nothing is posted twice. Without `ig_tokens.json` (the normal setup) it commits the job to the outbox branch and publish-ig posts it from
 the job's media_url with the IG_TOKENS / FB_PAGE_TOKENS repo secrets; then the PC only needs gh_token.txt. Secrets live only on the PC in `C:\Users\clipper\clipper-secrets`
-(ig_tokens.json, fb_page_tokens.json, gh_token.txt). `python pc_uploader.py --check` tests the tokens, `--dry-run`
+(ig_tokens.json, fb_page_tokens.json, gh_token.txt). A job can also carry `"buffer"` entries (YouTube or Instagram via
+Buffer's API with the personal key in clipper-secrets, any `*buffer*.txt`): the clip goes to Buffer from its
+media_url and is scheduled for the slot; results in `state/published/<id>.buffer.json`. `"instagram": false` makes a
+Buffer-only job. `python pc_uploader.py --check` tests the tokens, `--dry-run`
 lists waiting jobs. Log: `uploader.log`, last run: `status.json` (both in the uploader folder). Setup: batch 10 in
 prompts/APPLY_ON_CLIPPER_PC.md.
+
+### YouTube Data API uploads (waiting for YouTube's audit, prepared 10 Dec 2026)
+`scripts/yt_upload.py` uploads a Short to one of the own channels (OAuth, scope youtube.upload, refresh token per
+channel in clipper-secrets). Until the API project passes YouTube's compliance audit, uploads are locked to private.
+The project website for the audit form (privacy policy, terms) is in `docs/` and served by GitHub Pages at
+https://rotteyjeroen-ship-it.github.io/clipper-pipeline/.
 
 ### Facebook Page reels (built 7 Dec 2026, inactive until the Page token exists)
 A job with "facebook": true is also published as a Reel on that account's Facebook Page (scripts/publish_fb.py,

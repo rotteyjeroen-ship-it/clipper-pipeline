@@ -21,6 +21,8 @@ tokens already stored in the IG_TOKENS repo secret. So the only thing the PC nee
 - Do NOT create ig_tokens.json: without it the uploader stays in github mode. (Direct mode, uploading straight from
   the PC, is only an option if you ever have the Meta tokens at hand again; it's not needed.)
 - Facebook Page reels: when the Page token exists, put it in the FB_PAGE_TOKENS repo secret; github mode uses it.
+- Buffer: the Buffer API key (done 10 Dec 2026) must be a .txt file in clipper-secrets with "buffer" in its name,
+  e.g. buffer_api_key.txt, containing only the key. The uploader then schedules the Buffer posts itself.
 - After K1: double-click C:\Users\clipper\Clipper\uploader\install_uploader.cmd. It creates the scheduled task
   "Clipper uploader" (every 5 min while clipper is logged in) and runs a check. Wanted: "github: OK"
   ("ig_tokens.json: missing (uploader would use github mode)" is expected and fine).
@@ -41,7 +43,14 @@ ISO with offset, or now>", "media_url": "<the item's media_url (Instagram varian
 ISO>" on the item. The clipper PC's uploader publishes it from 2 min before the slot and writes
 state/published/<queue id>.json on GitHub. Never push to the outbox branch yourself. If the file can't be written,
 leave ig_state unset (the Chrome poster's fallback covers it). Posting right now ('now' items): same file with
-slot "now"; it goes out within 5 minutes."
+slot "now"; it goes out within 5 minutes.
+BUFFER PARTS: when the item's YouTube goes through Buffer (leonidadashcam123 YouTube, Buffer channel
+6afefa30ece6dfde5f1ea11f) or its Instagram goes through Buffer (fallback), don't call Buffer create_post yourself: add
+to the same job file "buffer": [{"channel_id": "<Buffer channel id>", "service": "youtube", "title": "<yt_title>",
+"media_url": "<yt_media_url>", "category_id": "20"}] (Instagram: {"channel_id", "service": "instagram",
+"first_comment": "<optional>"}), and "instagram": false if the job has no Instagram API part. Write the item's
+buffer_job "<queue id>". The uploader schedules it in Buffer for the slot and writes
+state/published/<queue id>.buffer.json {buffer: [{service, ok, post_id | error}]}."
 
 ### K3. Chrome poster
 In "INSTAGRAM THROUGH THE API", treat ig_state "local_outbox" exactly like "pushed": poll
@@ -49,6 +58,9 @@ state/published/<ig_job>.json every 60 s up to 10 min after the slot (results fr
 "via": "pc_uploader" and the same fields: ok, permalink | error, fb_ok, fb_permalink | fb_error). Not there 10 min
 after the slot → check C:\Users\clipper\Clipper\uploader\outbox\done\<queue id>.json (local copy of the result);
 still nothing → fallback as now, and note "uploader: no result" so Jeroen hears about it.
+Items with buffer_job: don't create the Buffer post. Read state/published/<buffer_job>.buffer.json (from the slot
+time on): ok true → the post is in Buffer (post_id); get its link from Buffer as before (get_post / list_posts) for
+post_urls and the Content Rewards submission. ok false or no file 10 min after the slot → create it yourself as before.
 
 ### K4. Instagram API pusher (cloud task)
 After the first post that went out through the uploader (a state/published file with "via": "pc_uploader"):
