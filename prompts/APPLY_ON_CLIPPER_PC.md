@@ -1,6 +1,6 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
-## BATCH 10: written 10 Dec 2026 13:45, STATUS: K1-K3 APPLIED on 10 Dec 2026 (14:21-14:27 Brussels) from a chat on the clipper PC; J0 waits for Jeroen (gh_token.txt + install_uploader.cmd); K4 waits for the first pc_uploader post. Daily clip batch unchanged (it queues no Instagram data/queue/chrome items, only gta_de YouTube).
+## BATCH 10: written 10 Dec 2026 13:45, STATUS: K1-K3 APPLIED on 10 Dec 2026 (14:21-14:27 Brussels) from a chat on the clipper PC; J0 done 14:37 (github: OK after the trailing-slash fix in pc_uploader.py); K4 waits for the first pc_uploader post. Daily clip batch unchanged (it queues no Instagram data/queue/chrome items, only gta_de YouTube).
 
 Why: Jeroen (10 Dec 2026, "yes"): publish queued clips with a plain Python script on the clipper PC instead of a Claude
 task. scripts/pc_uploader.py runs every 5 minutes from Windows Task Scheduler (zero tokens). It takes job files from
