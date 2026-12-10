@@ -332,7 +332,8 @@ def gh(method, path, token, payload=None, where=None):
     data = json.dumps(payload).encode() if payload is not None else None
     if data is not None:
         h["Content-Type"] = "application/json"
-    return http(method, f"{GH_API}/repos/{REPO}/{path}", data=data, headers=h, timeout=300,
+    url = f"{GH_API}/repos/{REPO}" + (f"/{path}" if path else "")  # no trailing slash: GitHub rejects it
+    return http(method, url, data=data, headers=h, timeout=300,
                 where=where or f"github {method} {path.split('?')[0]}")
 
 
@@ -609,7 +610,7 @@ def check_tokens():
             gh("GET", "", gh_token)
             print("github: OK")
         except Exception as e:  # noqa: BLE001
-            print(f"github: NOT OK: {scrub(e)[:200]}")
+            print(f"github: NOT OK: {scrub(e)[:300]}")
     else:
         print("github: gh_token.txt missing (results stay local only)")
 
