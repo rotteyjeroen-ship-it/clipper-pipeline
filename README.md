@@ -11,7 +11,7 @@ Claude's scheduled tasks only read the results and make the creative decisions.
 | `clip-stats` | 10:10 and 15:10 Brussels | Pulls post stats for every account in `config/accounts.json` → `state/stats_summary.md` (per account: medians, dead posts, slots, streamers, skip rate, repost candidates, followers). YouTube from the free YouTube Data API (secret `YT_API_KEY`), Instagram from the Instagram API with Instagram Login (secret `IG_TOKENS` = `{"<username>": "<token>"}`). Windsor.ai (`WINDSOR_API_KEY`) is only a fallback for an account without a key/token. |
 | `ig-token-refresh` | Mondays 07:20 Brussels | Refreshes the Instagram tokens (they expire after 60 days otherwise) and saves them back into `IG_TOKENS`. Needs `GH_SECRETS_PAT` (fine-grained token, this repo only, Secrets: read and write). |
 | `shortlist` | inside `watch-streams` (every hour, only for VODs without one); manual rerun via Actions → shortlist | **Pre-digest**: a free model picks the top 5 clips of each ready VOD, tightens start/end and drafts two hooks → `vods/<streamer>/<vod>/shortlist.md` (+ `.json`), ~1K tokens instead of candidates.txt's ~6K. See "Pre-digest" below. |
-| `publish-ig` | on every push to the `outbox` branch | Publishes Instagram Reels through the Instagram API (no Chrome), results in `state/published/<id>.json`, then empties the outbox branch. See "Instagram publishing without Chrome". |
+| `publish-ig` | on every push to the `outbox` branch | Publishes Instagram Reels through the Instagram API (no Chrome) from an mp4 on the branch or the job's `media_url`, results in `state/published/<id>.json`, then empties the outbox branch. See "Instagram publishing without Chrome". |
 | `de-scout` | hourly at :35 UTC; shortlist Mondays 06:50 Brussels | Samples every German-language GTA 6 stream on Twitch (viewers, daily follower totals) → `state/de_scout/daily/`. Mondays it ranks streamers with 30–1,000 avg viewers on growth, consistency and competition (other YouTube channels already posting their GTA 6 clips) → `state/de_scout/shortlist.md`. Secrets `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET` (Twitch dev app "ViceCityClipsDEHQ"), `YT_API_KEY`. For the German lane / collab outreach. |
 
 ## For Claude's tasks (read-only, plain HTTPS, no login needed)
@@ -72,6 +72,20 @@ YouTube is not done through the API on purpose: uploads from unaudited API proje
 Status 7 Dec 2026: live. Test posts worked on both accounts with "trial": false (trial reels are refused: both
 accounts are below Instagram's follower minimum). B3 applied to the Chrome poster: Instagram goes through this
 workflow first, Chrome (leonidadashcam123) / Buffer (dailystreamdosehq) only as fallback.
+
+### Local uploader on the clipper PC (built 10 Dec 2026)
+`scripts/pc_uploader.py`, run every 5 minutes by Windows Task Scheduler on the clipper PC (install with
+`scripts/install_uploader.cmd`), publishes without any Claude session. Claude's clip tasks drop a job file
+`C:\Users\clipper\Clipper\uploader\outbox\<queue id>.json` {id, account, caption, slot, media_url, facebook,
+share_to_feed}; from 2 minutes before the slot the script uploads the clip straight from the PC to Instagram
+(resumable upload to rupload.facebook.com, the media_url as fallback) and, with "facebook": true, to the Facebook
+Page, then writes `state/published/<id>.json` here (same fields as publish-ig plus `"via": "pc_uploader"`).
+Jobs more than 3 h past their slot are not posted (ok false, "expired"), and a job is never retried after a crash,
+so nothing is posted twice. Without `ig_tokens.json` it commits the job to the outbox branch instead and publish-ig
+posts it from the job's media_url. Secrets live only on the PC in `C:\Users\clipper\clipper-secrets`
+(ig_tokens.json, fb_page_tokens.json, gh_token.txt). `python pc_uploader.py --check` tests the tokens, `--dry-run`
+lists waiting jobs. Log: `uploader.log`, last run: `status.json` (both in the uploader folder). Setup: batch 10 in
+prompts/APPLY_ON_CLIPPER_PC.md.
 
 ### Facebook Page reels (built 7 Dec 2026, inactive until the Page token exists)
 A job with "facebook": true is also published as a Reel on that account's Facebook Page (scripts/publish_fb.py,

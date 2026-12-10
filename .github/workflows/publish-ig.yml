@@ -49,8 +49,13 @@ jobs:
           for job in outbox-branch/outbox/*.json; do
             id=$(basename "$job" .json)
             [ -f "main/state/published/$id.json" ] && { echo "$id already published, skipping"; continue; }
-            [ -f "outbox-branch/outbox/$id.mp4" ] || { echo "$id: no $id.mp4 next to the job"; continue; }
-            url="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${sha}/outbox/$id.mp4"
+            if [ -f "outbox-branch/outbox/$id.mp4" ]; then
+              url="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${sha}/outbox/$id.mp4"
+            else
+              # pc_uploader.py (github mode) sends only the job when the clip is already online (Buffer media URL)
+              url=$(python -c "import json,sys; print(json.load(open(sys.argv[1])).get('media_url') or '')" "$job")
+              [ -n "$url" ] || { echo "$id: no $id.mp4 and no media_url in the job"; continue; }
+            fi
             RESULT_FILE="main/state/published/$id.json" python main/scripts/publish_ig.py "$job" "$url" || true
             if python -c "import json,sys; sys.exit(0 if json.load(open(sys.argv[1])).get('facebook') else 1)" "$job"; then
               python main/scripts/publish_fb.py "$job" "$url" "main/state/published/$id.json" || true

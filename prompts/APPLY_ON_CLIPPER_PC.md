@@ -1,5 +1,61 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 10: written 10 Dec 2026 13:45, STATUS: NOT APPLIED YET (local API uploader on the clipper PC)
+
+Why: Jeroen (10 Dec 2026, "yes"): publish queued clips with a plain Python script on the clipper PC instead of a Claude
+task. scripts/pc_uploader.py runs every 5 minutes from Windows Task Scheduler (zero tokens). It takes job files from
+C:\Users\clipper\Clipper\uploader\outbox\, uploads each clip straight from the PC to Instagram (Meta resumable upload;
+the hosted media_url as fallback) and, for share_facebook items, to the Daily Stream Dose Page, and writes
+state/published/<queue id>.json on GitHub in the same format as publish-ig, so the Chrome poster reads it as before.
+It replaces the cloud "Instagram API pusher" task. Without ig_tokens.json it hands jobs to the publish-ig workflow
+instead (github mode). YouTube stays on Buffer/Studio (API uploads from unaudited projects are locked to private).
+Apply: in a chat on the clipper PC say "apply batch 10 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
+
+### J0. One-time setup (Jeroen, ~10 min, at the PC or through Chrome Remote Desktop)
+- In C:\Users\clipper\clipper-secrets (never paste tokens in chat):
+  - ig_tokens.json = the same JSON as the IG_TOKENS repo secret: {"leonidadashcam123": "EAA...", "dailystreamdosehq": "EAA..."}.
+    GitHub can't show a secret back: generate the tokens again in the Meta app (same Unified-login configuration),
+    or copy them from where you saved them. If you make new ones, update IG_TOKENS too.
+  - gh_token.txt = the fine-grained GitHub token from batch 9 I0 (repo clipper-pipeline only, Contents read/write).
+  - fb_page_tokens.json (optional, later) = {"dailystreamdosehq": "<Page or system-user token>"}, same as FB_PAGE_TOKENS.
+- After K1: double-click C:\Users\clipper\Clipper\uploader\install_uploader.cmd. It creates the scheduled task
+  "Clipper uploader" (every 5 min while clipper is logged in; auto-login keeps that true) and runs a token check.
+  Wanted: "instagram leonidadashcam123: OK", "instagram dailystreamdosehq: OK", "github: OK".
+
+### K1. Files (Claude, in the clipper-PC chat)
+Put scripts/pc_uploader.py and scripts/install_uploader.cmd from main into C:\Users\clipper\Clipper\uploader\
+(curl the raw URLs into that folder through the connected C:\Users\clipper mount in device_bash, or
+device_commit_files). Create C:\Users\clipper\Clipper\uploader\outbox\ too. Then ask Jeroen to do J0.
+
+### K2. Live clip maker + Daily clip batch (and any other task that queues data/queue/chrome items)
+Add this paragraph right after the step that writes the data/queue/chrome item:
+"LOCAL UPLOADER (since 10 Dec 2026): for a queued item with "instagram" in platforms and account
+leonidadashcam123 or dailystreamdosehq, also write the job file
+C:\Users\clipper\Clipper\uploader\outbox\<queue id>.json (through the connected C:\Users\clipper folder) with
+{"id": "<queue id>", "account": "<account>", "caption": <exactly the item's caption>, "slot": "<the item's slot,
+ISO with offset, or now>", "media_url": "<the item's media_url (Instagram variant)>", "facebook": <share_facebook>,
+"share_to_feed": true}. Then set ONLY ig_state "local_outbox", ig_job "<queue id>", ig_pushed_at "<the slot as
+ISO>" on the item. The clipper PC's uploader publishes it from 2 min before the slot and writes
+state/published/<queue id>.json on GitHub. Never push to the outbox branch yourself. If the file can't be written,
+leave ig_state unset (the Chrome poster's fallback covers it). Posting right now ('now' items): same file with
+slot "now"; it goes out within 5 minutes."
+
+### K3. Chrome poster
+In "INSTAGRAM THROUGH THE API", treat ig_state "local_outbox" exactly like "pushed": poll
+state/published/<ig_job>.json every 60 s up to 10 min after the slot (results from the uploader carry
+"via": "pc_uploader" and the same fields: ok, permalink | error, fb_ok, fb_permalink | fb_error). Not there 10 min
+after the slot → check C:\Users\clipper\Clipper\uploader\outbox\done\<queue id>.json (local copy of the result);
+still nothing → fallback as now, and note "uploader: no result" so Jeroen hears about it.
+
+### K4. Instagram API pusher (cloud task)
+After the first post that went out through the uploader (a state/published file with "via": "pc_uploader"):
+disable it (update_trigger enabled false; this works from any chat). Until then it does no harm: it only picks up
+items with no ig_state, and items handled by the uploader have ig_state "local_outbox".
+
+Reply one line per step: changed / unchanged / failed (why).
+
+---
+
 ## BATCH 9: written 7 Dec 2026 09:40, STATUS: NOT APPLIED YET (YouTube source footage via the clipper PC)
 
 Why: fetch-source failed on 7 Dec 2026 08:41 for the Antonio Brown Kick campaign footage (https://youtu.be/FeoonaMGWiM):
