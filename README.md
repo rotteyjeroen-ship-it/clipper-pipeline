@@ -81,8 +81,8 @@ share_to_feed}; from 2 minutes before the slot the script uploads the clip strai
 (resumable upload to rupload.facebook.com, the media_url as fallback) and, with "facebook": true, to the Facebook
 Page, then writes `state/published/<id>.json` here (same fields as publish-ig plus `"via": "pc_uploader"`).
 Jobs more than 3 h past their slot are not posted (ok false, "expired"), and a job is never retried after a crash,
-so nothing is posted twice. Without `ig_tokens.json` it commits the job to the outbox branch instead and publish-ig
-posts it from the job's media_url. Secrets live only on the PC in `C:\Users\clipper\clipper-secrets`
+so nothing is posted twice. Without `ig_tokens.json` (the normal setup) it commits the job to the outbox branch and publish-ig posts it from
+the job's media_url with the IG_TOKENS / FB_PAGE_TOKENS repo secrets; then the PC only needs gh_token.txt. Secrets live only on the PC in `C:\Users\clipper\clipper-secrets`
 (ig_tokens.json, fb_page_tokens.json, gh_token.txt). `python pc_uploader.py --check` tests the tokens, `--dry-run`
 lists waiting jobs. Log: `uploader.log`, last run: `status.json` (both in the uploader folder). Setup: batch 10 in
 prompts/APPLY_ON_CLIPPER_PC.md.

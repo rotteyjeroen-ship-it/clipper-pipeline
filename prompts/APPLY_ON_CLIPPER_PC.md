@@ -11,16 +11,19 @@ It replaces the cloud "Instagram API pusher" task. Without ig_tokens.json it han
 instead (github mode). YouTube stays on Buffer/Studio (API uploads from unaudited projects are locked to private).
 Apply: in a chat on the clipper PC say "apply batch 10 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
 
-### J0. One-time setup (Jeroen, ~10 min, at the PC or through Chrome Remote Desktop)
-- In C:\Users\clipper\clipper-secrets (never paste tokens in chat):
-  - ig_tokens.json = the same JSON as the IG_TOKENS repo secret: {"leonidadashcam123": "EAA...", "dailystreamdosehq": "EAA..."}.
-    GitHub can't show a secret back: generate the tokens again in the Meta app (same Unified-login configuration),
-    or copy them from where you saved them. If you make new ones, update IG_TOKENS too.
-  - gh_token.txt = the fine-grained GitHub token from batch 9 I0 (repo clipper-pipeline only, Contents read/write).
-  - fb_page_tokens.json (optional, later) = {"dailystreamdosehq": "<Page or system-user token>"}, same as FB_PAGE_TOKENS.
+### J0. One-time setup (Jeroen, ~5 min). No Meta tokens needed.
+The uploader runs in **github mode**: it hands each job to the publish-ig workflow, which publishes with the Instagram
+tokens already stored in the IG_TOKENS repo secret. So the only thing the PC needs is one GitHub token:
+- github.com → Settings → Developer settings → Fine-grained tokens → Generate new token: repository
+  rotteyjeroen-ship-it/clipper-pipeline only, permissions Contents: read and write (+ Actions: read and write, so
+  batch 9 can use the same token), expiry 1 year. Save it as C:\Users\clipper\clipper-secrets\gh_token.txt
+  (the file batch 9 I0 asks for; never paste it in chat). Lost it later? Just make a new one, nothing else changes.
+- Do NOT create ig_tokens.json: without it the uploader stays in github mode. (Direct mode, uploading straight from
+  the PC, is only an option if you ever have the Meta tokens at hand again; it's not needed.)
+- Facebook Page reels: when the Page token exists, put it in the FB_PAGE_TOKENS repo secret; github mode uses it.
 - After K1: double-click C:\Users\clipper\Clipper\uploader\install_uploader.cmd. It creates the scheduled task
-  "Clipper uploader" (every 5 min while clipper is logged in; auto-login keeps that true) and runs a token check.
-  Wanted: "instagram leonidadashcam123: OK", "instagram dailystreamdosehq: OK", "github: OK".
+  "Clipper uploader" (every 5 min while clipper is logged in) and runs a check. Wanted: "github: OK"
+  ("ig_tokens.json: missing (uploader would use github mode)" is expected and fine).
 
 ### K1. Files (Claude, in the clipper-PC chat)
 Put scripts/pc_uploader.py and scripts/install_uploader.cmd from main into C:\Users\clipper\Clipper\uploader\
