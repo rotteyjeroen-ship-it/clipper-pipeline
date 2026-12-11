@@ -1,0 +1,102 @@
+{
+ "vod_id": "2955323009",
+ "streamer": "CaseOh",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2955323009",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "CaseOh brings high energy comedic rants while playing indie horror games, reacting to chat rules, and bantering about food.",
+ "made_at": "2026-12-11T13:10:55+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C8",
+   "start": "2:12:54",
+   "end": "2:13:45",
+   "start_s": 7974,
+   "end_s": 8025,
+   "dur_s": 51,
+   "score": 9,
+   "type": "funny",
+   "why": "CaseOh passionately rants about banning chatters and catching newly made creeper emojis slipping past mod filters.",
+   "hook_a": "Minecraft is permanently banned in my chat",
+   "hook_b": "He caught a creeper emoji slipping through",
+   "heuristic": 22.5,
+   "lines": [
+    "2:12:11 I look through all the unban requests, THOUSANDS, THOUSANDS, copy mic, when I looked through the chat mogs, they had been spamming it for like 30 minutes, denied, denied, denied, not only did I personally ban about a thousand people, I denied about a thousand unban requests, big dog, I was one step away from calling the police on you, I was so mad that night, oh,",
+    "2:12:54 My goodness, it was, you can't type Minecraft in this chat today. The repercussions of the great",
+    "2:13:04 Minecraft apocalypse of 24 are still felt today. You still cannot type Minecraft in here regularly.",
+    "2:13:10 You can't just type Minecraft. It gets blocked because of that. You can't put a creeper emoji",
+    "2:13:19 in here. You can't put a, you can't put a Steve emoji in here. You can't do none of that.",
+    "2:13:23 Try to put a creeper emoji in here. Chat, try to put, try to put a creeper emoji in a chat real",
+    "2:13:29 I don't see none. Where they at? One of them slipped through, there's a new one. Mods, there's a new one, get it, block that one too, you got me messed up. Mods, they came out with some new ones, we ain't got them blocked yet, get those out of here. One slipped through the cracks, nah, they're releasing new variants, nah, get that one blocked too, you got me messed up, I will never look at another creeper emoji to chat again for as long as I live. I swear! Y'all wanna see what happens when you're trying to put a creeper emoji or a"
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C14",
+   "start": "3:23:44",
+   "end": "3:24:15",
+   "start_s": 12224,
+   "end_s": 12255,
+   "dur_s": 31,
+   "score": 8,
+   "type": "opinion",
+   "why": "CaseOh defends eating an entire large pizza alone before accidentally making an awkward comment.",
+   "hook_a": "Can you finish a large pizza alone",
+   "hook_b": "CaseOh defends eating a whole pizza",
+   "heuristic": 15.9,
+   "lines": [
+    "3:23:44 All right, get this, get this plate washed off. Chad, if you get a, like, a medium-sized pizza,",
+    "3:23:48 you eatin' the whole thing at once, be honest. I'm not gonna lie, bro, I've got large pizzas before",
+    "3:23:55 whole thing gone. You know what, people, people think that eating a large pizza on your own",
+    "3:24:05 It's like an absolutely crazy feat, and I like feet, nah, I'm playing though, I don't, I really, I actually do not like feet at all, um, but bro, eating a large pizza on its own is actually not even that crazy, chipmunk, wait, why are you a chipmunk? What y'all talking about? What?"
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C1",
+   "start": "27:53",
+   "end": "28:22",
+   "start_s": 1673,
+   "end_s": 1702,
+   "dur_s": 29,
+   "score": 8,
+   "type": "wild",
+   "why": "CaseOh makes an outrageous promise about what he will do if Red Dead 3 gets announced.",
+   "hook_a": "What if they announced Red Dead 3",
+   "hook_b": "CaseOh made an insane promise",
+   "heuristic": 15.2,
+   "lines": [
+    "27:53 What about Red Dead 3? If they announced Red Dead 3 here, I would get naked and get banned on stream, I'm dead serious this time.",
+    "27:58 What ifs, weren't what ifs at all. Learn more at Google.com.",
+    "28:03 Like I actually get naked, like I'm like no joke, I get naked if they look.",
+    "28:06 If I'm being real, the thing I'd want to see most out of here is that they announced either"
+   ]
+  },
+  {
+   "rank": 4,
+   "candidate": "C7",
+   "start": "1:44:50",
+   "end": "1:45:29",
+   "start_s": 6290,
+   "end_s": 6329,
+   "dur_s": 39,
+   "score": 7,
+   "type": "funny",
+   "why": "CaseOh arrogantly claims he can master Spanish in just a couple of weeks.",
+   "hook_a": "CaseOh tries to learn Spanish",
+   "hook_b": "He claims he can learn it instantly",
+   "heuristic": 15.9,
+   "lines": [
+    "1:44:50 What is the best software for learning language? I'm about to fully learn Spanish in my free time.",
+    "1:44:55 I need an extension cord to plug in the Christmas lights, what I thought we was doing the show first.",
+    "1:45:02 Duolingo, I'm about to learn Spanish for real, no joke. I'm gonna pop out in about six months if I'm still alive and be speaking Spanish on y'all.",
+    "1:45:09 Don't play with me. Are we gonna pick up the clothes first? Okay, I'll do that.",
+    "1:45:14 Boom.",
+    "1:45:16 There we go. Not even six months, like two months, no, a couple weeks.",
+    "1:45:24 Couple weeks if I'm still alive, I'm gonna know full Spanish."
+   ]
+  }
+ ]
+}

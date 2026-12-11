@@ -1,0 +1,58 @@
+{
+ "vod_id": "01a2626b-02f0-75c1-b36c-362d737a2d9f",
+ "streamer": "xQc",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://kick.com/xqc/videos/01a2626b-02f0-75c1-b36c-362d737a2d9f",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "xQc brainstorming game concepts and interacting with AI prompts; candidate C2 provides a standout funny standalone personality moment.",
+ "made_at": "2026-12-11T13:09:25+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C2",
+   "start": "4:22:46",
+   "end": "4:23:06",
+   "start_s": 15766,
+   "end_s": 15786,
+   "dur_s": 20,
+   "score": 7,
+   "type": "funny",
+   "why": "xQc's hilarious rant defining why parents know him through sheer aura rather than fame.",
+   "hook_a": "xQc explains his neighborhood aura",
+   "hook_b": "it is not fame it is aura",
+   "heuristic": 12.6,
+   "lines": [
+    "4:22:46 Your dad knows me?",
+    "4:22:47 Yeah, but yeah, but that's because, okay, there's something past fame, it's called aura.",
+    "4:22:51 Your parents, everybody in your neighborhood, they know me.",
+    "4:22:54 That's just pure aura though.",
+    "4:22:56 They know because they feel it.",
+    "4:23:00 It's in the vibrations, you know what I mean?",
+    "4:23:02 It's in the atmosphere.",
+    "4:23:03 It's something you can't really teach or anything like that. Anyway, what else do I do with this chat?"
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C3",
+   "start": "4:28:56",
+   "end": "4:29:35",
+   "start_s": 16136,
+   "end_s": 16175,
+   "dur_s": 39,
+   "score": 6,
+   "type": "opinion",
+   "why": "xQc frantically pitches his concept for a Purge style survival neighborhood game.",
+   "hook_a": "xQc cooks up a wild game idea",
+   "hook_b": "the ultimate purge game concept",
+   "heuristic": 12.9,
+   "lines": [
+    "4:28:56 Things during the day to make your house and make income. At night, you can defend home or",
+    "4:29:10 invade others' homes. Let me cook now. Let me cook now. Let me cook now. Execution is everything.",
+    "4:29:25 I have some things about this execution. Calm, neighborhood, kind of cool, everybody has all",
+    "4:29:29 No, no, low house or whatever, bang, chat, no, okay, anyway, okay, so that's one of the ideas,"
+   ]
+  }
+ ]
+}
