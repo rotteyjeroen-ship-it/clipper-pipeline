@@ -1,23 +1,23 @@
-# Clip stats 2026-12-10 16:54 Brussels (last 21 days; YouTube Data API, Instagram API)
+# Clip stats 2026-12-11 11:50 Brussels (last 21 days; YouTube Data API, Instagram API)
 
-Accounts: instagram/dailystreamdosehq followers 6, media_count 10; instagram/leonidadashcam123 followers 0, media_count 42; youtube/Vice City Clips DE HQ subscribers 0, total_views 2560, videos 4; youtube/dailystreamdosehq subscribers 1, total_views 12728, videos 11; youtube/leonidadashcam123 subscribers 4, total_views 12973, videos 36
+Accounts: instagram/dailystreamdosehq followers 6, media_count 12; instagram/leonidadashcam123 followers 0, media_count 42; youtube/Vice City Clips DE HQ subscribers 0, total_views 2560, videos 4; youtube/dailystreamdosehq subscribers 1, total_views 14011, videos 13; youtube/leonidadashcam123 subscribers 4, total_views 12976, videos 36
 
-## instagram dailystreamdosehq: 10 posts, 14-day median views 142, total views 1343
-- median skip rate (left in first 3 s) 31%, median avg watch 10.6 s
-- engagement (likes+comments+shares / views) 0.37% (campaigns want 0.8%+)
+## instagram dailystreamdosehq: 12 posts, 14-day median views 136, total views 1464
+- median skip rate (left in first 3 s) 31%, median avg watch 10.2 s
+- engagement (likes+comments+shares / views) 0.41% (campaigns want 0.8%+)
 - DEAD (0 views after 12 h+): 1: 2026-12-08 slot 23:00
 - repost candidates (3-10 d old, >=2x median and >=500): none
-- by slot (median views of live posts, n): 14:00 185 (n=1); 02:00 182 (n=2); 07:00 141 (n=1); 23:00 129 (n=3)
-- by streamer (median views of live posts, n): Jynxzi 185 (n=1); other 178 (n=2); Kai Cenat 151 (n=1); CaseOh 129 (n=3)
+- by slot (median views of live posts, n): 14:00 185 (n=1); 02:00 182 (n=2); 07:00 141 (n=1); 22:00 131 (n=1); 23:00 129 (n=3); 01:00 122 (n=1)
+- by streamer (median views of live posts, n): Jynxzi 185 (n=1); other 178 (n=2); Kai Cenat 151 (n=1); CaseOh 129 (n=5)
 - top 3: 214 views: #ad Antonio Brown offers $50K to whoever gets him a six-pack 💀 | 185 views: Jynxzi finds out his duo was secretly engaged and didn't even tell his | 151 views: Kai Cenat says his Marvel dream is actually happening 🥹
 
-## instagram leonidadashcam123: 42 posts, 14-day median views 126, total views 4442
-- median skip rate (left in first 3 s) 33%, median avg watch 8.2 s
-- engagement (likes+comments+shares / views) 0.23% (campaigns want 0.8%+)
-- DEAD (0 views after 12 h+): 9: 2026-12-03 slot 02:00, 2026-12-02 slot 02:00, 2026-12-01 slot 23:00, 2026-11-30 slot 23:00, 2026-11-28 slot 02:00, 2026-11-26 slot 23:00, 2026-11-26 slot 18:00, 2026-11-25 slot 23:00, 2026-11-19 slot 18:00
+## instagram leonidadashcam123: 40 posts, 14-day median views 127, total views 4270
+- median skip rate (left in first 3 s) 33%, median avg watch 8.1 s
+- engagement (likes+comments+shares / views) 0.21% (campaigns want 0.8%+)
+- DEAD (0 views after 12 h+): 8: 2026-12-03 slot 02:00, 2026-12-02 slot 02:00, 2026-12-01 slot 23:00, 2026-11-30 slot 23:00, 2026-11-28 slot 02:00, 2026-11-26 slot 23:00, 2026-11-26 slot 18:00, 2026-11-25 slot 23:00
 - repost candidates (3-10 d old, >=2x median and >=500): none
-- by slot (median views of live posts, n): 02:00 157 (n=3); 21:00 140 (n=7); 18:00 131 (n=5); 16:00 126 (n=2); 23:00 125 (n=1); 14:00 117 (n=3)
-- by streamer (median views of live posts, n): Dom 140 (n=3); Boeshi 130 (n=18)
+- by slot (median views of live posts, n): 02:00 157 (n=3); 21:00 136 (n=6); 18:00 131 (n=5); 16:00 126 (n=2); 23:00 125 (n=1); 14:00 117 (n=3)
+- by streamer (median views of live posts, n): Dom 140 (n=3); Boeshi 129 (n=17)
 - top 3: 219 views: One overtake too many. GTA 6 crash physics are something else. | 193 views: Watch KreekCraft on YouTube and Twitch #GTA6 #KreekCraft #GrandTheftAu | 176 views: KreekCraft tries the GTA 6 money glitch and it actually works 😱
 
 ## youtube Vice City Clips DE HQ: 4 posts, 14-day median views 634, total views 2560
@@ -27,36 +27,40 @@ Accounts: instagram/dailystreamdosehq followers 6, media_count 10; instagram/leo
 - by streamer (median views of live posts, n): Dom 648 (n=2); Boeshi 632 (n=2)
 - top 3: 1287 views: Dom lehnt den GTA 6 Geld-Glitch ab und grindet lieber 💀 #shorts #Dom | 1259 views: Boeshi merkt: In GTA 6 kann man NPCs bedrohen 😭 gta 6 npc bedrohen #sh | 8 views: Dom merkt: Seekühe sind in GTA 6 unsterblich 😭 gta 6 seekuh #shorts #D
 
-## youtube dailystreamdosehq: 11 posts, 14-day median views 1252, total views 13993
-- engagement (likes+comments+shares / views) 0.86% (campaigns want 0.8%+)
-- repost candidates (3-10 d old, >=2x median and >=500): none
-- by slot (median views of live posts, n): 02:00 2029 (n=5); 23:00 1210 (n=4)
-- by streamer (median views of live posts, n): Jynxzi 2264 (n=2); Kai Cenat 1266 (n=1); CaseOh 1248 (n=3); other 1214 (n=3)
-- top 3: 2498 views: Jynxzi finds out his duo was secretly engaged for 2 months 😭 #jynxzi # | 2057 views: Antonio Brown offers $50K for a six-pack 💀 #AntonioBrown #AntonioBrown | 2029 views: Jynxzi catches his own pro player vaping mid-match 😭 #jynxzi #shorts
+## youtube dailystreamdosehq: 13 posts, 14-day median views 1248, total views 16499
+- engagement (likes+comments+shares / views) 0.78% (campaigns want 0.8%+)
+- repost candidates (3-10 d old, >=2x median and >=500): https://youtube.com/shorts/LsIRLxC3se4 (2498)
+- by slot (median views of live posts, n): 02:00 1652 (n=6); 23:00 1207 (n=5)
+- by streamer (median views of live posts, n): Jynxzi 2264 (n=2); Kai Cenat 1275 (n=1); CaseOh 1216 (n=5); other 1213 (n=3)
+- top 3: 2498 views: Jynxzi finds out his duo was secretly engaged for 2 months 😭 #jynxzi # | 2074 views: Antonio Brown offers $50K for a six-pack 💀 #AntonioBrown #AntonioBrown | 2030 views: Jynxzi catches his own pro player vaping mid-match 😭 #jynxzi #shorts
 
-## youtube leonidadashcam123: 35 posts, 14-day median views 402, total views 12971
+## youtube leonidadashcam123: 33 posts, 14-day median views 422, total views 12950
 - engagement (likes+comments+shares / views) 0.66% (campaigns want 0.8%+)
 - DEAD (0 views after 12 h+): 10: 2026-12-07 slot 02:00, 2026-11-28 slot 21:00, 2026-11-27 slot 23:00, 2026-11-27 slot 21:00, 2026-11-27 slot 18:00, 2026-11-24 slot 18:00, 2026-11-24 slot 12:00, 2026-11-22 slot 18:00, 2026-11-22 slot 12:00, 2026-11-21 slot 12:00
-- repost candidates (3-10 d old, >=2x median and >=500): https://youtube.com/shorts/CufhCXvURfs (1057), https://youtube.com/shorts/2guD_eiMbJU (1093), https://youtube.com/shorts/eIrJswSAyc8 (951), https://youtube.com/shorts/X5n1oYjswU4 (838), https://youtube.com/shorts/456eaTziVXo (997), https://youtube.com/shorts/qPWnpi3W-qU (989), https://youtube.com/shorts/9C13RrEBMrQ (1000), https://youtube.com/shorts/NcGl7t2Sup0 (942), https://youtube.com/shorts/IE96ktjdgVk (911)
-- by slot (median views of live posts, n): 23:00 1018 (n=2); 21:00 974 (n=6); 18:00 913 (n=4); 16:00 911 (n=1); 02:00 371 (n=6); 14:00 4 (n=2)
-- by streamer (median views of live posts, n): Dom 881 (n=4); Boeshi 838 (n=17)
-- top 3: 1279 views: Chat says Boeshi sounds like Lucia in GTA 6, so he flexes 💪 #gta6 #Boe | 1093 views: Dom says GTA 6 Jason is useless during the jewelry store robbery 😭 #gt | 1057 views: Dom finds out you can't kill a manatee in GTA 6 😭 gta 6 manatee #gta6 
+- repost candidates (3-10 d old, >=2x median and >=500): https://youtube.com/shorts/CufhCXvURfs (1064), https://youtube.com/shorts/2guD_eiMbJU (1093), https://youtube.com/shorts/eIrJswSAyc8 (951), https://youtube.com/shorts/456eaTziVXo (997), https://youtube.com/shorts/qPWnpi3W-qU (989)
+- by slot (median views of live posts, n): 23:00 1018 (n=2); 21:00 997 (n=5); 18:00 913 (n=4); 16:00 911 (n=1); 02:00 371 (n=6); 14:00 4 (n=2)
+- by streamer (median views of live posts, n): Dom 884 (n=4); Boeshi 874 (n=16)
+- top 3: 1279 views: Chat says Boeshi sounds like Lucia in GTA 6, so he flexes 💪 #gta6 #Boe | 1093 views: Dom says GTA 6 Jason is useless during the jewelry store robbery 😭 #gt | 1064 views: Dom finds out you can't kill a manatee in GTA 6 😭 gta 6 manatee #gta6 
 
 Posts (newest first): date Brussels | platform | account | views | skip | watch s | likes/comm | line 1
-12-10 02:03 | yo | dailystreamd | 1219 | - | - | 20/0 | CaseOh finds out the staff waited outside his door #shorts
-12-10 01:59 | in | dailystreamd | 122 | 39% | 7.5 | 0/0 | CaseOh: the staff here is crazy 😭 caseoh horror game
+12-11 02:22 | yo | dailystreamd | 1415 | - | - | 4/0 | xQc slopped his own AI game so badly he can't play it #shorts
+12-11 01:59 | in | dailystreamd | 0 | 0% | 7.2 | 0/0 | xQc admits he slopped his own AI game so badly he can't even play it 💀
+12-10 23:02 | yo | dailystreamd | 1068 | - | - | 2/0 | xQc: I was just as happy dirt broke #shorts
+12-10 22:58 | in | dailystreamd | 121 | 53% | 6.6 | 1/0 | xQc: I was just as happy dirt broke 💸
+12-10 02:03 | yo | dailystreamd | 1216 | - | - | 20/0 | CaseOh finds out the staff waited outside his door #shorts
+12-10 01:59 | in | dailystreamd | 122 | 39% | 7.4 | 0/0 | CaseOh: the staff here is crazy 😭 caseoh horror game
 12-09 23:28 | yo | dailystreamd | 1 | - | - | 0/0 | CaseOh says chat has Post-Jason Syndrome 😭 #caseoh #twitchclips #shorts
 12-09 22:58 | in | dailystreamd | 131 | 43% | 6.9 | 0/0 | CaseOh says chat has Post-Jason Syndrome after that voice 😭
 12-09 02:06 | in | dailystreamd | 151 | 31% | 21.9 | 0/0 | Kai Cenat says his Marvel dream is actually happening 🥹
-12-09 02:03 | yo | dailystreamd | 1266 | - | - | 12/0 | Kai Cenat: his Marvel dream is actually happening 🥹 #kaicenat #twitchclips #shor
+12-09 02:03 | yo | dailystreamd | 1275 | - | - | 13/0 | Kai Cenat: his Marvel dream is actually happening 🥹 #kaicenat #twitchclips #shor
 12-08 23:07 | in | dailystreamd | 0 | 0% | - | 0/0 | #ad Antonio Brown runs into guys from Lauderhill who knew him before he was famo
 12-08 23:03 | yo | dailystreamd | 2 | - | - | 0/0 | Antonio Brown meets guys who knew him before he was famous #AntonioBrown #Antoni
 12-08 02:06 | in | dailystreamd | 214 | 27% | 13.2 | 1/0 | #ad Antonio Brown offers $50K to whoever gets him a six-pack 💀
-12-08 02:03 | yo | dailystreamd | 2057 | - | - | 11/0 | Antonio Brown offers $50K for a six-pack 💀 #AntonioBrown #AntonioBrownClips #sho
+12-08 02:03 | yo | dailystreamd | 2074 | - | - | 12/0 | Antonio Brown offers $50K for a six-pack 💀 #AntonioBrown #AntonioBrownClips #sho
 12-08 02:01 | yo | leonidadashc | 361 | - | - | 2/0 | Boeshi blows his GTA 6 stealth mission in seconds 💀 #gta6 #Boeshi
 12-07 23:08 | in | dailystreamd | 143 | 36% | 10.2 | 1/0 | #ad Antonio Brown gets surprised with the whole GTA 6 album 😱
-12-07 23:03 | yo | dailystreamd | 1214 | - | - | 13/0 | Antonio Brown gets the whole GTA 6 album 😱 #AntonioBrown #AntonioBrownClips #sho
-12-07 18:04 | in | leonidadashc | 17 | 38% | 5.2 | 0/0 | #ad Boeshi blows his GTA 6 stealth mission in seconds 😭 gta 6 stealth mission
+12-07 23:03 | yo | dailystreamd | 1213 | - | - | 13/0 | Antonio Brown gets the whole GTA 6 album 😱 #AntonioBrown #AntonioBrownClips #sho
+12-07 18:04 | in | leonidadashc | 17 | 38% | 5.1 | 0/0 | #ad Boeshi blows his GTA 6 stealth mission in seconds 😭 gta 6 stealth mission
 12-07 14:28 | in | leonidadashc | 6 | 40% | 6.5 | 0/0 | #ad Boeshi gets wasted in GTA 6 and spits on his monitor 💀 gta 6 wasted
 12-07 14:27 | in | dailystreamd | 185 | 31% | 12.4 | 0/0 | Jynxzi finds out his duo was secretly engaged and didn't even tell his mom 💀 jyn
 12-07 02:01 | yo | leonidadashc | 0 | - | - | 0/0 | Boeshi finds out GTA 6 cops just give up if you leave their range #gta6 #Boeshi
@@ -69,7 +73,7 @@ Posts (newest first): date Brussels | platform | account | views | skip | watch 
 12-05 23:02 | in | dailystreamd | 127 | 30% | 7.5 | 0/0 | CaseOh says a packed Waffle House is a war zone and he could never work there 💀
 12-05 18:03 | yo | Vice City Cl | 1259 | - | - | 7/0 | Boeshi merkt: In GTA 6 kann man NPCs bedrohen 😭 gta 6 npc bedrohen #shorts #Boes
 12-05 18:02 | in | leonidadashc | 152 | 25% | 11.8 | 0/0 | #ad Boeshi bribes an NPC for the trap house, gets refused, then learns you can t
-12-04 21:02 | yo | leonidadashc | 1057 | - | - | 12/1 | Dom finds out you can't kill a manatee in GTA 6 😭 gta 6 manatee #gta6 #dasgasdom
+12-04 21:02 | yo | leonidadashc | 1064 | - | - | 12/1 | Dom finds out you can't kill a manatee in GTA 6 😭 gta 6 manatee #gta6 #dasgasdom
 12-04 02:01 | in | leonidadashc | 157 | 28% | 11.7 | 0/0 | #ad Dom tries to hurt a manatee in GTA 6 and finds out they're immortal 😭 gta 6 
 12-03 23:02 | yo | leonidadashc | 1093 | - | - | 10/0 | Dom says GTA 6 Jason is useless during the jewelry store robbery 😭 #gta6 #dasgas
 12-03 18:05 | yo | leonidadashc | 705 | - | - | 11/0 | Dom refuses the GTA 6 money glitch and would rather grind #gta6 #dasgasdom3
@@ -79,7 +83,3 @@ Posts (newest first): date Brussels | platform | account | views | skip | watch 
 12-03 02:02 | in | leonidadashc | 0 | 0% | - | 0/0 | #ad Dom refuses the GTA 6 money glitch: "I'd rather hard work for it" 💀 gta 6 mo
 12-02 21:03 | yo | leonidadashc | 951 | - | - | 4/0 | Boeshi's Jason goes paralyzed mid boat chase, GTA 6 glitch #gta6 #Boeshi
 12-02 21:03 | in | leonidadashc | 140 | 29% | 10.0 | 0/0 | #ad Dom robs a GTA 6 jewelry store while Jason just stands there doing nothing 😭
-12-02 18:05 | yo | leonidadashc | 838 | - | - | 7/0 | Boeshi gets busted for a fist fight in GTA 6 😭 #gta6 #Boeshi
-12-02 18:04 | yo | Vice City Cl | 1287 | - | - | 8/0 | Dom lehnt den GTA 6 Geld-Glitch ab und grindet lieber 💀 #shorts #Dom
-12-02 02:05 | yo | dailystreamd | 2029 | - | - | 8/0 | Jynxzi catches his own pro player vaping mid-match 😭 #jynxzi #shorts
-12-02 02:02 | in | leonidadashc | 0 | 0% | - | 0/0 | Boeshi robs a GTA 6 store and turns $250 into $880 in seconds 💰 gta 6 store robb
