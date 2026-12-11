@@ -13,7 +13,10 @@ HOW IT WORKS
        "instagram": true (default; false = no Instagram part, e.g. a Buffer-only job),
        "buffer": [ {"channel_id": "<Buffer channel id>", "service": "youtube" | "instagram",
                     "title": "<YouTube title>", "category_id": "20", "text": "<optional, default caption>",
-                    "media_url": "<optional, default the job's media_url>", "first_comment": "<optional>"} ]}
+                    "media_url": "<optional, default the job's media_url>", "first_comment": "<optional>"} ],
+       "youtube": [ {"channel": "leonidadashcam123" | "dailystreamdosehq" | "ViceCityClipsDE", "title": "<title>",
+                     "description": "<optional, default caption>", "category_id": "20",
+                     "media_url": "<optional, default the job's media_url>"} ]}
   From 2 minutes before its slot, the job is published. A job more than 3 hours past its slot is not posted
   (result ok false, "expired") so the Chrome poster's fallback can take it.
 
@@ -28,6 +31,12 @@ HOW IT WORKS
   Buffer's API for the job's slot (or shared now if the slot is about to pass): the clip goes to Buffer from its
   media_url, then createPost. Results: "buffer" list in the result, and state/published/<id>.buffer.json on GitHub.
 
+  YouTube parts (any mode, since 11 Dec 2026; YouTube no longer locks API uploads from unaudited projects to
+  private): each "youtube" entry is uploaded as a public Short straight from this PC with yt_upload.py (must sit next
+  to this script; one-time sign-in per channel: python yt_upload.py --auth <channel>). Results: "youtube" list in the
+  result, and state/published/<id>.youtube.json on GitHub. An upload that comes back not public is reported as
+  ok true with a "warning" (the video exists, so no fallback should post it again).
+
   Mode "github" (no ig_tokens.json): the job is committed to the outbox branch (media_url, or the local mp4 in
   the same commit) and the publish-ig workflow publishes it, as the Instagram API pusher task did. Needs gh_token.txt.
 
@@ -39,11 +48,12 @@ SECRETS (env CLIPPER_SECRETS or C:\\Users\\clipper\\clipper-secrets)
   fb_page_tokens.json  {"<instagram username>": "<token>"}  same JSON as FB_PAGE_TOKENS (optional)
   gh_token.txt   GitHub fine-grained token
   buffer_api_key.txt (or any *buffer*.txt)  Buffer personal API key (Buffer → Settings → API)
+  yt_client_secret.json + yt_oauth_<channel>.json   YouTube (see yt_upload.py)
 
 USAGE
   python pc_uploader.py              one run (what Task Scheduler calls)
   python pc_uploader.py --dry-run    show mode, tokens found and which jobs are due; changes nothing
-  python pc_uploader.py --check      test each Instagram / Facebook token (no posting)
+  python pc_uploader.py --check      test each Instagram / Facebook / Buffer / YouTube token (no posting)
 Never prints or logs a token.
 """
 import base64
@@ -439,6 +449,65 @@ def publish_buffer(job, key, slot):
     return out
 
 
+# ---------------------------------------------------------------- YouTube (yt_upload.py next to this script)
+
+def yt_module():
+    here = os.path.dirname(os.path.abspath(__file__))
+    if here not in sys.path:
+        sys.path.insert(0, here)
+    import yt_upload  # noqa: PLC0415
+    yt_upload.SECRETS = SECRETS
+    return yt_upload
+
+
+def yt_channels():
+    try:
+        return sorted(n[len("yt_oauth_"):-5] for n in os.listdir(SECRETS)
+                      if n.startswith("yt_oauth_") and n.endswith(".json"))
+    except OSError:
+        return []
+
+
+def publish_youtube(job):
+    out = []
+    local = None
+    for entry in job.get("youtube") or []:
+        item = {"channel": entry.get("channel")}
+        try:
+            ytu = yt_module()
+            if not item["channel"] or not entry.get("title"):
+                raise RuntimeError("youtube entry needs channel and title")
+            if item["channel"] not in yt_channels():
+                raise RuntimeError(f"channel {item['channel']} not signed in on this PC "
+                                   f"(run: python yt_upload.py --auth {item['channel']})")
+            url = entry.get("media_url") or job.get("media_url")
+            if entry.get("media_url") and entry["media_url"] != job.get("media_url"):
+                path = get_video({"id": f"{job['id']}-yt-{item['channel']}", "media_url": url})
+            else:
+                local = local or get_video(job)
+                path = local
+            if not path:
+                raise RuntimeError("could not get the clip on this PC (no video_file, media_url download failed)")
+            r = ytu.upload(item["channel"], path, entry["title"],
+                           entry.get("description", job.get("caption", "")), entry.get("category_id", "20"), "public")
+            item.update(r, ok=True)
+            if r.get("privacy") != "public":
+                item["warning"] = f"uploaded but YouTube set it to {r.get('privacy')}; check the channel's upload defaults"
+            log(f"  youtube {item['channel']} ok: {item['url']} ({r.get('privacy')})")
+            if path != local and path and path.startswith(TMP):
+                os.remove(path)
+        except Exception as e:  # noqa: BLE001
+            item.update(ok=False, error=scrub(e)[:400])
+            log(f"  youtube {item.get('channel')} FAILED: {item['error']}")
+        out.append(item)
+    if local and local.startswith(TMP):
+        try:
+            os.remove(local)
+        except OSError:
+            pass
+    return out
+
+
 # ---------------------------------------------------------------- GitHub (results + github mode)
 
 def gh(method, path, token, payload=None, where=None):
@@ -650,7 +719,7 @@ def run(dry=False):
     if dry:
         print(f"mode: {mode}; tokens: instagram {sorted((ig_tokens or {}).keys())}, "
               f"facebook {sorted((fb_tokens or {}).keys())}, github {'yes' if gh_token else 'no'}, "
-              f"buffer {'yes' if load_buffer_key() else 'no'}")
+              f"buffer {'yes' if load_buffer_key() else 'no'}, youtube {yt_channels()}")
         for slot, job, _ in jobs:
             due = slot is None or now_utc() >= slot - EARLY
             late = slot is not None and now_utc() > slot + LATE
@@ -673,14 +742,18 @@ def run(dry=False):
         write_json(work, job)
         wants_ig = job.get("instagram", True) is not False
         has_buffer = bool(job.get("buffer"))
+        has_yt = bool(job.get("youtube"))
         log(f"{job['id']}: {job.get('account')}, slot {job.get('slot')}, mode {mode}"
-            f"{'' if wants_ig else ', no instagram'}{', buffer' if has_buffer else ''}")
-        marker = f"state/published/{job['id']}{'.json' if wants_ig else '.buffer.json'}"
+            f"{'' if wants_ig else ', no instagram'}{', buffer' if has_buffer else ''}{', youtube' if has_yt else ''}")
+        marker = f"state/published/{job['id']}{'.json' if wants_ig else '.buffer.json' if has_buffer else '.youtube.json'}"
         if slot is not None and n > slot + LATE:
             res = dict(result_base(job), ok=False, error=f"expired: more than {LATE} past the slot, not posted")
             if has_buffer:
                 res["buffer"] = [{"channel_id": e.get("channel_id"), "service": e.get("service"), "ok": False,
                                   "error": "expired, not posted"} for e in job["buffer"]]
+            if has_yt:
+                res["youtube"] = [{"channel": e.get("channel"), "ok": False, "error": "expired, not posted"}
+                                  for e in job["youtube"]]
             log("  expired, not posted")
         elif gh_token and gh_exists(marker, gh_token):
             res = dict(result_base(job), ok=None, note=f"already published ({marker} exists); skipped")
@@ -707,13 +780,18 @@ def run(dry=False):
                 log(f"  FAILED: {res['error']}")
             if has_buffer:
                 res["buffer"] = publish_buffer(job, buffer_key, slot)
+            if has_yt:
+                res["youtube"] = publish_youtube(job)
         if wants_ig and (mode == "direct" or res.get("ok") is False):
             save_result_on_github(job, res, gh_token)
         if has_buffer:
             save_result_on_github(job, dict(result_base(job), buffer=res.get("buffer")), gh_token, suffix=".buffer")
+        if has_yt:
+            save_result_on_github(job, dict(result_base(job), youtube=res.get("youtube")), gh_token, suffix=".youtube")
         finish(job, res, work)
         status["handled"].append({k: res.get(k) for k in ("id", "ok", "permalink", "error", "fb_ok", "handed_to")}
-                                 | ({"buffer_ok": [b.get("ok") for b in res["buffer"]]} if res.get("buffer") else {}))
+                                 | ({"buffer_ok": [b.get("ok") for b in res["buffer"]]} if res.get("buffer") else {})
+                                 | ({"youtube_ok": [y.get("ok") for y in res["youtube"]]} if res.get("youtube") else {}))
 
     prev = read_json(STATUS, {}) or {}
     history = (status["handled"] + prev.get("recent", []))[:30]
@@ -755,6 +833,15 @@ def check_tokens():
             print(f"buffer: NOT OK: {scrub(e)[:300]}")
     else:
         print("buffer: no key file (Buffer parts of jobs would fail)")
+    chans = yt_channels()
+    if not chans:
+        print("youtube: no yt_oauth_<channel>.json yet (run: python yt_upload.py --auth <channel>)")
+    for ch in chans:
+        try:
+            yt_module().access_token(ch)
+            print(f"youtube {ch}: OK (token refreshes; upload scope)")
+        except Exception as e:  # noqa: BLE001
+            print(f"youtube {ch}: NOT OK: {scrub(e)[:300]}")
     if gh_token:
         try:
             gh("GET", "", gh_token)

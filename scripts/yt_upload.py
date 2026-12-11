@@ -18,7 +18,9 @@ UPLOAD:
   --url https://...mp4 instead of --file downloads the clip first.
   Prints one JSON line: {"ok": true, "video_id": "...", "url": "https://youtube.com/shorts/<id>"} or {"ok": false, "error"}.
 
-Note: until the API project has passed YouTube's compliance audit, YouTube locks API uploads to private.
+Note: since 2 Nov 2026 YouTube no longer locks uploads from unaudited API projects to private (revision history);
+the audit request was closed by Google on 11 Dec 2026. Always pass privacy explicitly; the upload result shows the
+privacy YouTube actually set. pc_uploader.py imports this file for the "youtube" parts of outbox jobs.
 """
 import argparse
 import http.server

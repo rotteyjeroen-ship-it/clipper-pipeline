@@ -1,5 +1,67 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 11: written 11 Dec 2026 14:35, STATUS: NOT APPLIED YET (YouTube uploads through the API)
+
+Why: Google closed the YouTube API audit request on 11 Dec 2026: since 2 Nov 2026 YouTube no longer locks uploads
+from unaudited API projects to private, so the "Clipper Pipeline" Google Cloud project can post public Shorts now.
+Jeroen (11 Dec 2026, "yes"): let the clipper PC's uploader post YouTube through the API, like Instagram.
+Done in the repo: pc_uploader.py takes a "youtube" list in outbox jobs and uploads each part with yt_upload.py
+(public, not made for kids); results go to state/published/<queue id>.youtube.json. Buffer, YouTube Studio and
+Chrome stay as the fallback only. Apply: in a chat on the clipper PC say
+"apply batch 11 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
+
+### M0. One-time setup (Jeroen, ~10 min)
+- Google Cloud console (second Google account, project "Clipper Pipeline") → APIs & Services → Credentials →
+  the Desktop OAuth client → Download JSON. Save it as C:\Users\clipper\clipper-secrets\yt_client_secret.json
+  (never paste it in chat).
+- After M1, sign in once per channel in a command prompt on the clipper PC (a browser opens; pick the right
+  channel in Google's account/channel chooser; "Google hasn't verified this app" → Advanced → continue, that's
+  expected for your own unverified app):
+      cd C:\Users\clipper\Clipper\uploader
+      python yt_upload.py --auth leonidadashcam123     (channel id UCW58SKjFfMux8tFnkxEjo7g, the one Buffer posts to)
+      python yt_upload.py --auth dailystreamdosehq
+      python yt_upload.py --auth ViceCityClipsDE       (Vice City Clips DE HQ)
+  Each saves yt_oauth_<name>.json in clipper-secrets. Use exactly these three names.
+- Check: python pc_uploader.py --check → wanted "youtube <name>: OK" for all three.
+
+### M1. Files (Claude, in the clipper-PC chat)
+Download the current scripts/pc_uploader.py and scripts/yt_upload.py from main into
+C:\Users\clipper\Clipper\uploader\ (same way as K1; pc_uploader.py overwrites the old one, yt_upload.py must sit
+next to it). Then ask Jeroen to do M0.
+
+### M2. Test post (Claude + Jeroen)
+After M0, put one real clip for the German channel in the outbox as a YouTube-only job (slot "now"):
+{"id": "yttest-20261211", "account": "gta_de", "caption": "<caption>", "slot": "now", "instagram": false,
+ "media_url": "<clip mp4>", "youtube": [{"channel": "ViceCityClipsDE", "title": "<yt title>"}]}
+Within 5 min: outbox\done\yttest-20261211.json should show youtube ok true, privacy "public". Jeroen checks it in
+YouTube Studio. If privacy is not public: stop, the channel's upload defaults need changing first.
+Only go on with M3-M4 after a public test post.
+
+### M3. Live clip maker + Daily clip batch: add the YOUTUBE PARTS paragraph
+Add right after the BUFFER PARTS paragraph (batch 10b L2), keep everything else word for word:
+"YOUTUBE PARTS (since 11 Dec 2026): every YouTube post of a queued item, for leonidadashcam123
+(channel leonidadashcam123), dailystreamdosehq (channel dailystreamdosehq) and the German channel (channel
+ViceCityClipsDE), goes in the same outbox job file as "youtube": [{"channel": "<channel>", "title": "<yt_title>",
+"description": "<yt description, or leave out for the caption>", "category_id": "20", "media_url":
+"<yt_media_url, if different from the job's media_url>"}], and NOT through Buffer, YouTube Studio or Chrome.
+A YouTube-only item gets "instagram": false. Write the item's yt_job "<queue id>". The uploader posts it as a
+public Short from 2 min before the slot and writes state/published/<queue id>.youtube.json
+{youtube: [{channel, ok, video_id, url, privacy, warning? | error}]}. Posting limits stay as they are (1 clip per
+channel per day unless there's a really interesting paying campaign); the old 2-per-24-h cap was Buffer's, not
+YouTube's."
+
+### M4. Chrome poster: add the yt_job rule
+Add right after the "Items with buffer_job:" paragraph (batch 10b L3):
+"Items with yt_job: don't post the YouTube part. From the slot time on, read state/published/<yt_job>.youtube.json
+(or C:\Users\clipper\Clipper\uploader\outbox\done\<yt_job>.json): ok true → use its url for post_urls and the
+Content Rewards submission; a "warning" (not public) → tell Jeroen, don't post again. ok false or no file 10 min
+after the slot → post it the old way (leonidadashcam123 through Buffer, the others through YouTube Studio) and note
+"youtube api: <error>" so Jeroen hears about it. An error with "quotaExceeded" → same fallback for the rest of the day."
+
+Reply one line per step: changed / unchanged / failed (why).
+
+---
+
 ## BATCH 10b: written 10 Dec 2026 18:50, STATUS: APPLIED on 10 Dec 2026 (19:17-19:20 Brussels) from a chat on the clipper PC: L1 pc_uploader.py updated, --check gave "buffer: OK (dailystreamdosehq instagram, leonidadashcam123 youtube, leonidadashcam123 instagram)" and "github: OK"; L2 Live clip maker and L3 Chrome poster prompts updated (Buffer posts through the uploader)
 
 Why: batch 10 was applied at 14:21-14:37; the Buffer part of the uploader was added afterwards (16:37). Jeroen made
@@ -33,7 +95,7 @@ C:\Users\clipper\Clipper\uploader\outbox\, uploads each clip straight from the P
 the hosted media_url as fallback) and, for share_facebook items, to the Daily Stream Dose Page, and writes
 state/published/<queue id>.json on GitHub in the same format as publish-ig, so the Chrome poster reads it as before.
 It replaces the cloud "Instagram API pusher" task. Without ig_tokens.json it hands jobs to the publish-ig workflow
-instead (github mode). YouTube stays on Buffer/Studio (API uploads from unaudited projects are locked to private).
+instead (github mode). YouTube stays on Buffer/Studio (API uploads from unaudited projects are locked to private; lifted, see batch 11).
 Apply: in a chat on the clipper PC say "apply batch 10 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
 
 ### J0. One-time setup (Jeroen, ~5 min). No Meta tokens needed.
