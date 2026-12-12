@@ -214,8 +214,9 @@
   "status": "done"
  },
  "Kai Cenat/2956017265": {
-  "status": "live",
-  "since": "2026-12-11T22:11:32+00:00"
+  "status": "processing",
+  "tries": 1,
+  "error": "transcript nearly empty (0 words for 4.0 h): muted or broken audio?"
  },
  "xQc/01a2676d-9e98-72ff-9889-0a9285168dce": {
   "status": "done"
@@ -226,5 +227,9 @@
  },
  "dasgasd3m/01a268ae-a630-7f07-92a7-8a1fb81b209c": {
   "status": "done"
+ },
+ "Kai Cenat/2956741889": {
+  "status": "live",
+  "since": "2026-12-12T17:08:21+00:00"
  }
 }
