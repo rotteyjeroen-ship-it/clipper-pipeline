@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a2676d-9e98-72ff-9889-0a9285168dce",
+  "streamer": "xQc",
+  "platform": "kick",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://kick.com/xqc/videos/01a2676d-9e98-72ff-9889-0a9285168dce",
+  "title": "🦺LIVE🦺ALERT🦺DRAMA🦺NEWS🦺VIDEOS🦺REACTS🦺VIBE CODE IDEAS🦺COOKING🦺NEW PROJECTS HAPPENING🦺DISCOVERING🦺NEW POWERS🦺NO ANTI-CLANKERS🦺",
+  "duration_s": 30880,
+  "stream_start_utc": "2026-12-11T23:26:07+00:00",
+  "processed_at": "2026-12-12T09:58:29+00:00",
+  "processing_s": 2147,
+  "transcribed_last_hours": 4,
+  "path": "vods/xQc/01a2676d-9e98-72ff-9889-0a9285168dce"
+ },
+ {
   "vod_id": "2955962691",
   "streamer": "Jynxzi",
   "platform": "twitch",

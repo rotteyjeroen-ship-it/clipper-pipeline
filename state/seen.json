@@ -218,12 +218,11 @@
   "since": "2026-12-11T22:11:32+00:00"
  },
  "xQc/01a2676d-9e98-72ff-9889-0a9285168dce": {
-  "status": "live",
-  "since": "2026-12-12T00:02:22+00:00"
+  "status": "done"
  },
  "Boeshi/2956331207": {
-  "status": "live",
-  "since": "2026-12-12T05:22:08+00:00"
+  "status": "skipped",
+  "why": "title"
  },
  "dasgasd3m/01a268ae-a630-7f07-92a7-8a1fb81b209c": {
   "status": "live",

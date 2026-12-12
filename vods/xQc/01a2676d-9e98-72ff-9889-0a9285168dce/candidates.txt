@@ -1,0 +1,265 @@
+# 20 candidates from 8:34:30 of VOD, lane streamer_irl (window 45s, context +-15s). Pick from these; open transcript.txt only around a time if you need more.
+
+## C1 4:41:15-4:42:00 score 13.1 [irl1 react4 opinion2 disc2 q3]
+ 4:40:33 when they come back home, so they'll smack into the wall, maybe like a miniature, like, grace period, like, maybe on the ground we add a little bit of a start zone, you know what I mean, like, when we go into the strip, which will act as a slow down pad on the way back down, when they come back in, and swarm all of us, okay, um, how are we doing on the models, can I see, go see the models, why don't I slow down, uh, new cars, this is shit, I think the robots should be able to move
+>4:41:38 I'm gonna go around in their enclosure, just like the other ones. Like, we need to humanize them a little bit.
+>4:41:47 Oh, I need to start the test, right?
+>4:41:51 You can't work, why not?
+>4:41:52 Oh, you want me to stop this stuff, okay?
+>4:41:55 I stopped the play currently, um, you can re-hijack the main and push the updates.
+ 4:42:11 I wanna see all the new updates.
+ 4:42:13 I don't know if we're still working on it or if we ever had it or whatever, but the criticism I had about your new robots,
+
+## C2 4:43:30-4:44:15 score 11.5 [irl1 react9 opinion2 q4]
+ 4:42:51 guys, let me get it, let me get, is it in the get, what is get? Oh my god, they're all working,
+ 4:43:16 hold on, oh wait, this is gonna cost, this is gonna cost a crazy amount, yep, it drained
+>4:43:32 it, okay, I'm reloading it, wait, what happened with Astra, it refilled? Wait, Astra refilled
+>4:43:51 on nature high, h-how is it possible?
+>4:43:55 Okay, chat, I was a big clawed glazer, but I think Asha might be the best model of all time.
+>4:44:04 Wha-I mean, what's happenin'?
+>4:44:05 How is he doing so much and...
+>4:44:08 It resented it.
+>4:44:09 Uh, what's Tybo?
+ 4:44:22 So what's Tybo?
+
+## C3 4:45:00-4:45:45 score 15.4 [game2 irl6 react6 opinion2 q4]
+ 4:44:43 Okay, there's only four though.
+ 4:44:47 They should evolve way past this, they should evolve all the way to
+ 4:44:50 one, two, three, four, five, six, all these are the last ones, no?
+>4:45:01 TiVo is Lauren's partner, okay.
+>4:45:03 Timbo's like, wait, he's in chat? Actually? Wait, actually. Okay, chat, what do I want here? No, he's not, okay. It's all good.
+>4:45:22 I feel like if you get a max win, chat, I think if you get a unique, or even a cosmic, one of these, it should be massive.
+>4:45:33 Just like in the other games we played today, it should be like gigantic, it should take the whole map, it should bug, like,
+>4:45:40 I don't get it, it's just lag in the stream. If somebody in the server has, well, it just bugged the game. Like, it should be huge. Wait, hold on. Chat. Idea. Since we made a nice circle, the upgrades that you buy should go backwards. You should go sideways, a little bit sideways, a little bit backwards, plus the spots. So that they can walk around. Because I wanted, I think they should be able to walk around. Wait, what?
+
+## C4 4:46:30-4:47:15 score 16.0 [game1 irl7 react6 opinion4 q2]
+ 4:45:40 I don't get it, it's just lag in the stream. If somebody in the server has, well, it just bugged the game. Like, it should be huge. Wait, hold on. Chat. Idea. Since we made a nice circle, the upgrades that you buy should go backwards. You should go sideways, a little bit sideways, a little bit backwards, plus the spots. So that they can walk around. Because I wanted, I think they should be able to walk around. Wait, what?
+>4:46:32 um, wait, this looks good! Chat, I think it's getting close to the release, lowkey, any functionality, why is it always shit?
+>4:47:14 Chat, I think the functionalities are very bad, uh, currently not working, uh, I think we'll have to just play the game, and just gotta get the feel for it though.
+ 4:47:24 Chat, I think the balancing math, why don't we just copy it from other people?
+
+## C5 5:10:00-5:10:45 score 11.2 [game1 irl3 react6 opinion1 q5]
+ 5:09:40 can't use Astra, it's an open, yeah, yeah, but I already installed the Git and the bullshit,
+ 5:09:46 I used the Codex, the Git, the bullshit, uploading the 10, retry, the failed digger, what is
+>5:10:04 What is that? I know what that is. That sounds scary. What is that? What is that? Is it a car?
+>5:10:16 He says, on it, Azure gets visual work and code jobs now in a big batch, checking how the Azure
+>5:10:21 launcher picks its model so I can lock it to the one you said. Chat, are you seeing this?
+>5:10:31 It's still prompting everything to this model. Fuck it, might as well. I mean, I don't care,
+>5:10:39 whatever, chat, are these models, I think these models are being made in Claude, that's a problem,
+ 5:10:59 no?
+
+## C6 5:15:45-5:16:30 score 13.9 [irl4 react8 opinion2 q4]
+ 5:15:21 What the f- Wait, he came up with this on the fly? Wait, how?
+>5:15:47 Okay, chat, I think we're- chat, this is literally the future.
+>5:15:56 Chat, I think they feel- I feel like we're like a hundred years into the future.
+>5:16:02 Buddy, he made a functional fucking, like, view of what Astra, a complete different model is working on, like, live abated.
+>5:16:13 Like, you understand? Like, that's pretty impressive, no?
+>5:16:16 Like, chat, I have a- it's like I have a corporate warehouse, I have cubicles, and it's easy to make like a live view
+>5:16:29 of my employees top-down on what they're doing, dude, they've got so many models, dude, this
+ 5:16:44 has got to be crunching tokens, how, dude, how is all this, and it's not doing any token damage,
+
+## C7 5:29:45-5:30:30 score 13.8 [irl6 react6 opinion2 disc1 q1]
+ 5:29:20 things that change the world, not bunnies, and swarm extra, okay, chat, this is getting odd,
+ 5:29:38 this is, chat, I feel like we're getting into the weird zone, like what? Yo, Claude, did you
+>5:29:45 Ok, ok, Claude, listen, I consider you a friend at this point, you're a friend, ok, what you
+>5:29:54 have been cooking is lowkey shit, I know it's old, I know it's old models, but what you cook
+>5:30:02 compared to Astra in terms of like the actual models is pretty much shit, offload mostly off
+>5:30:10 off of Astra and stop, just stop it, no offense, holy shit, chat, what if, what if you could
+>5:30:26 PVP your titans like Pokemon in a side game and use their elemental modifiers as like the
+ 5:30:39 type that they are, as like a side modifier, okay, these titans are fucking insane, okay,
+
+## C8 5:52:00-5:52:45 score 13.7 [irl2 react9 opinion3 q5]
+ 5:51:33 wait, so is he trying it? Knowing is Azure on Medium, why not?
+ 5:51:46 Fuck it, I'll go with the max. Why don't you just swarm 100 agents on one model until you like it
+ 5:51:52 and then you can reference swarms to create variants of the Titan model you like?
+ 5:51:57 How is this not the highest colex, I mean, is this not the highest colex model? Oh, what is it doing? What is it doing?
+>5:52:15 Tell it to add a click and save feature to the local site. Oh, it's not one percent, but it's not. What's happening?
+>5:52:21 It's warm on that site. I
+>5:52:23 Can't mute it. Wait. I can't mute it
+>5:52:33 What game are we building for?
+>5:52:36 Dude, dude, dude. I need to stop talking with them
+>5:52:40 I think I need to just call him to talk to him, cause I think he's not getting context.
+ 5:52:45 Okay.
+ 5:52:51 Use your computer to use for codecs.
+ 5:52:53 If this works with Ored Astra, then have him render a bunch of mega swarm, like have him
+
+## C9 5:57:45-5:58:30 score 12.6 [game1 irl1 react8 opinion1 disc1 q6]
+ 5:57:25 But it is the wrong version of the game, whatever, just, just have fun with it, I can't give a shit
+ 5:57:36 I think he's doing the wrong instance for it then, okay, okay, how do you do the, look, the phone thing, what do you mean?
+>5:57:49 Like, like, like, what combo? I don't see it there, new chat
+>5:57:59 Please turn off their nose. I'm tired of-
+>5:58:02 Oh, and then what?
+>5:58:10 Hey, hey, good to see you. What's new in your world?
+>5:58:14 I've got a really good feeling about his team now.
+>5:58:20 I'm ready to hit-
+>5:58:21 Hey, what's up?
+>5:58:22 Yo, how's it going? I've got time to talk, if you do.
+>5:58:28 Hello, nice to meet you. I'm here to help-
+ 5:58:30 Hey.
+ 5:58:31 I've got a really good feeling about-
+ 5:58:33 Hey there.
+ 5:58:34 Hi, sweetheart. How can I help you today?
+ 5:58:38 Hello, I can help in Japanese, too. Hi, I can help in Mexican Spanish, too. Hello, nice to meet you. I'm ready to hit the ground. Hey, what's up?
+
+## C10 6:16:30-6:17:15 score 11.0 [react2 opinion4 q5]
+ 6:15:30 remove it, eradicate it entirely. Understood, I'm checking how to do that now. Can you slide back
+ 6:16:17 uh the chat gpt window back to my main monitor and continue what we're doing please? I'll check
+ 6:16:23 that now. Thanks for waiting, I'll move the window once I can reach it, then continue.
+>6:16:32 No, no, stop, stop, stop, what are you doing? I'll take care of it, I see it, banners, sounds, no, hold on, can you, let me take over, okay, no, no, no notifications, don't know, is that it right there? Did I remove that?
+>6:17:02 I'm here.
+>6:17:04 Okay, now push one, now push one, push one, push one.
+>6:17:07 Alright, sending one now.
+>6:17:11 I know that you don't give a shit about my feedback, okay? Because you're hard-coded, but let me tell you what the problem was. I think that there was a delay. When you say I'm gonna push one, and then you say boop later, right? It was the same instance, like that boop was the one that you were sending before. So, whatever, I don't give a shit. Let's just keep going with the handoff.
+
+## C11 7:12:00-7:12:45 score 12.6 [irl4 react4 opinion1 disc2 q1]
+ 7:10:59 There should be collisions with, um, the monsters, and also, I mean not the monsters, I'm gonna be hitting it, like Victor's walking around and he's like invincible, like, like fix that shit, um, yeah, like, like, the, the models should be physical, and you should be able to face through them, yo Vic, how about this, we tell them to fuck off, and we should reset the test, and maybe there's a bug out, and then apply it, dude, seriously?
+>7:12:03 Okay, wrong chat, I didn't use a single chat for orchestration, okay, I thought I was asking earlier
+>7:12:14 Okay, can we angle up all these chats with a master chat, and that's gonna be like the main directory that I'm gonna sneak with you
+>7:12:21 so that you can orchestrate from there and send tasks to other people
+>7:12:24 I think now I'm like speaking only to one chat, I wanna speak to all the, like, I wanna speak to the orchestrator, which is you
+>7:12:29 You are the orchestrator
+>7:12:31 Dude, it's on medium fast, it's just brain dead
+ 7:12:49 Like, I'm not even trying to be rude, like, it's just, it's slow, it's clunky, it's unresponsive,
+ 7:12:58 I mean, Astra's good at modelling and shit like that, but Claude, way better with multitasking,
+
+## C12 7:15:30-7:16:15 score 12.2 [irl4 react7 opinion1 q3]
+ 7:15:13 as soon as it's dictating, it will produce worse results, wait, really, anything one man doesn't
+>7:15:34 know, how are we doing on the bug fix, mega ultra swarm this, fix this instantly then give
+>7:15:45 me an instance of the game that has the fix ready to go so I can play the game, okay, we're
+>7:16:03 We're going to be going over to them. Okay, good. Jynxzi, let me see your vision. Like, what happened with Claude? Like Claude was better. Gosh darn it. Yeah, the models on Claude were garbage though. Today we were supposed to use like fucking five, did a project and go crazy and it's fine, tomorrow then. I think this is, um, go back to Claude and do everything and just make another account. Why? Wait, what do you mean, DM? Roblox Operations is preparing to play a playable copy.
+
+## C13 7:26:00-7:26:45 score 11.3 [react4 disc4 q3]
+ 7:25:42 normal that it's, okay, we should add a headlight. Add a headlight to the cars, so that there's
+ 7:25:55 an event and it's very dark, you can see something, a very nice, cool, functional headlight, okay.
+>7:26:00 Run, buddy. I like that. It's red under you when you're-
+>7:26:24 Yeah, how do you- how do you do the sounds? How do you put sounds in this?
+>7:26:27 Maybe I'll roll it in here.
+>7:26:38 New to the- why is there some- where's the audio?
+
+## C14 7:31:30-7:32:15 score 10.6 [irl6 react4 opinion1 q3]
+ 7:30:53 Claude. Like, you bugged it. Why am I so slow? Dude, she keeps doing that with my computer.
+>7:31:32 Like, can't you not talk with Claude without the chat, maybe I need to play him the Git?
+>7:31:58 Like I don't really get it, man, I'm confused.
+>7:32:02 Hits register now it seems, okay.
+>7:32:03 The game is not bad, the game is not garbage, just play it.
+>7:32:08 The game is not trash, like come on man, be nice.
+>7:32:11 So why do the crazy people go transparent whenever you pick them up?
+
+## C15 7:43:15-7:44:00 score 14.0 [irl3 react5 opinion4 q5]
+ 7:42:55 Let me get like one Raracrate right here.
+ 7:43:00 Just one, the rare one.
+ 7:43:02 Uh, that, that, I mean that was good enough, no pink.
+ 7:43:05 Should have the rarities, or too hard to see right now.
+ 7:43:13 Wait, is orange better? No, no, I think it's just a biome, right?
+>7:43:18 Fuck it, send it. Wait, where is the robots?
+>7:43:23 They're protected.
+>7:43:25 What the fuck?
+>7:43:26 Also, there should always be at least one robot at a crate, always, like a guard, like, I think
+>7:43:38 I asked you for some feedback last time, yeah, also wait, I'm giving you an old version, I'm
+>7:43:42 giving you feedback on the old version, can you just give me the newest version of my play
+>7:43:45 desk please, like with all the fics, I don't have anything on my face, what fics do I do?
+>7:43:58 Also I think chat, you should be, now I'm thinking about chat, I think maybe the bombs
+
+## C16 8:15:00-8:15:45 score 14.8 [irl5 react5 opinion1 disc2 q3]
+ 8:14:00 Now chat, I need to do this event, you get modifiers now, on the crates, I can be wrong though, I don't know where the tennis are at, I don't know, I think they're rare, but I didn't know this rare, oh it's 5% chance, yeah they're close to knowing it, I mean, I didn't know it was bad, so where the good one's at, chat, I'm gonna do a unity game, or a UE5 game, we're moving on to bigger things, I'll probably just, I'll probably always cook, that one's good by the way, red one is good, no matter,
+>8:15:06 Whoa, whoa, whoa, whoa, wait, you go there, you go and get him man. Take the scraps, I'm about to go to the max mode.
+>8:15:13 Wait, how is this so slow?
+>8:15:34 What?
+>8:15:36 Yeah, they're bugged it, they're bugged it.
+>8:15:44 The math, all of it is bugged it, all of the math is bad. Wait, I can get more, I forgot, I have multiple, right?
+
+## C17 8:17:30-8:18:15 score 10.9 [irl2 react8 opinion1 q6]
+ 8:17:00 It's a bug dip. Maybe because I'm full. Wait, he's worth 3 mil? It's an old bottle. How is
+>8:17:35 this done in the game? What's the noise you had to be, what is that? Are they crazy to be
+>8:18:00 fiddling at all? I think it needs a lot of polishing. Publish this game real quick and test it on
+>8:18:10 the real Roblox player, it'll look way better. Wait, why? Why would it look better? Make
+ 8:18:24 make it easier to get good items up the rarity, we can barely get shared right now, also put
+
+## C18 8:27:30-8:28:15 score 10.7 [irl4 react2 opinion2 q3]
+ 8:27:19 Uh, okay, let's go to the shop over there. We'll watch a video or just shop. It's actually really late though. Wait, time flew by it.
+>8:27:30 What even happened with time, man? It just disappeared. Like 3am? I have to be up early as well. I added some of these before streaming, and then I can stream early.
+>8:27:54 I mean, I love to burn the fixes by itself while I'm not playing, right? Okay, okay. Okay, chat, tomorrow, I'll chat, I'm, uh, okay, okay, tomorrow Major Goldchat is running multiple computers.
+>8:28:10 running multiple 3D, Unity games, actual traditional games, not like Roblox games anymore, like, I feel like if I, maybe I'm wrong, I think if I spend enough time just doing the correct prompts with the glitches, I think this will be publishable and playable, like, I feel like it's, my hand is here, and the prize is right there, right, like, I can make it a game that's like playable,
+
+## C19 8:29:15-8:30:00 score 11.1 [irl2 react1 opinion4 disc1 q1]
+ 8:28:49 Unroll blocks, but I don't think that means much because the game is really made to be, to make playable games, right. I think the real test is gonna be to see if you can make a decent UE5 or Unity game. I'll publish this and let you guys know.
+>8:29:19 The guy faces his past test with parked cars to put his name in the same spot. Each team now gets separate unit pursuits.
+>8:29:29 Oh, God. Yeah. What is Godot?
+>8:29:45 I think Quinn ran into an issue of more code he had. Yeah, add, it made the code more and more complicated.
+>8:29:59 Yeah, I think that's called context. Like, I could be wrong, but I think that the more convoluted shit he gets,
+ 8:30:05 if it's not decompressed, whatever, the code gets real heavy and it has true or false, that's
+
+## C20 8:30:45-8:31:30 score 11.5 [game1 irl5 react2 opinion1 disc2]
+ 8:30:30 shit now, no that is for chat, he has to remind it some new shit, and that makes sense, you
+ 8:30:40 if you want other positions, okay.
+>8:30:46 Well, chat so far, chat, 8k down,
+>8:30:49 and nothing really was finished,
+>8:30:52 but I think that a lot of those were made
+>8:30:58 remaking the same game over and over again,
+>8:31:00 just because I didn't have an idea of what I wanted first.
+>8:31:05 I feel like you can super optimize this
+>8:31:07 and make probably do all this for free, this goodness.
+>8:31:09 If you know the lengths of your stuff,
+>8:31:11 if you've played it with it enough
+>8:31:13 that you know the correct prompts,
+>8:31:15 If you're probably in garbage, you're gonna get garbage, like, but it's still very responsive
+>8:31:21 at figuring out what you want to do, but the real challenge is going to be a real game.
+>8:31:27 I feel like I've learned enough about game making now that I can make more optimized,
+ 8:31:31 better props off of rip, and the real challenge is going to be making something that isn't
+ 8:31:35 complete dog shit, that is like a real game.
+ 8:31:39 You know, I've learned enough to like make better props when I'm in, not make good ones,
+
+# D-list: discovery moments ("you can / did you know") for the discovery series. Already above: C1, C11, C13, C16. New ones:
+
+## D1 6:31:00-6:31:45 score 8.1 [irl2 react2 disc3 q2]
+ 6:30:45 Every time I hear it, it makes me goddamn angry.
+ 6:30:48 So, is there a way I can hardcode a rule that any prop that we do, any conversion, any project
+ 6:30:55 that we work on, it doesn't matter what we do, you never say that.
+>6:31:01 Okay, I'll see what we can do.
+>6:31:03 Yes, I'll skip that phrase and similar filler from now on.
+>6:31:07 Codex also has global instructions for future chats, though voice may handle them a bit differently.
+>6:31:13 Okay, now, is the full handoff completed? Are you now the super orchestrator of the Roblox game operation or not?
+>6:31:21 You can make this a saved preference in chat GPT under settings, personalization, custom instructions.
+>6:31:30 On Codex projects on this PC, you can add it to your personal instructions.
+>6:31:34 Here's some suggested wording you can try.
+>6:31:37 As for orchestration, I'm running the Roblox handover, but I'll confirm completion after the last results come in.
+
+## D2 6:34:30-6:35:15 score 7.6 [irl1 disc3 q1]
+ 6:34:02 dot, and the Roblox handover is complete, no uploads, retries, or publishing by Codex, yes,
+ 6:34:17 come straight to me with what you want built, you don't need to coordinate anyone else, good,
+ 6:34:28 So, we wanna- I'll check that. The handover is complete, and here-
+>6:34:40 Here's the lineup again so you don't have to scroll.
+>6:34:43 You're in Titan Studio, the visual review is linked, and I'm running coordination from here.
+>6:34:49 Good, good.
+>6:34:51 Is there a way that you can push all of the titans, all of them, in a nice line, in one
+>6:34:58 of the studio windows so I can see them in game?
+>6:35:03 I want to see all the models, I want to see their aura, I want to see all of them lined
+>6:35:08 I'll check that. I'll set up a separate studio test window with the full lineup so you can
+ 6:35:18 walk past each model, the main game stays untouched, and I'll ask before any upload.
+ 6:35:26 I'm severely considering not using voice mode with you anymore, and just going with the microphone
+
+## D3 8:13:30-8:14:15 score 5.9 [irl5 opinion1 disc2]
+ 8:13:14 That means that the monsters are gonna have the volcano multiplier now, right?
+ 8:13:26 The guard patch is coming up, let me just open this up first, come on, sporkaboom, okay,
+>8:14:00 Now chat, I need to do this event, you get modifiers now, on the crates, I can be wrong though, I don't know where the tennis are at, I don't know, I think they're rare, but I didn't know this rare, oh it's 5% chance, yeah they're close to knowing it, I mean, I didn't know it was bad, so where the good one's at, chat, I'm gonna do a unity game, or a UE5 game, we're moving on to bigger things, I'll probably just, I'll probably always cook, that one's good by the way, red one is good, no matter,
+
+## D4 8:31:00-8:31:45 score 8.3 [game1 irl4 react2 disc3]
+ 8:30:40 if you want other positions, okay.
+ 8:30:46 Well, chat so far, chat, 8k down,
+ 8:30:49 and nothing really was finished,
+ 8:30:52 but I think that a lot of those were made
+ 8:30:58 remaking the same game over and over again,
+>8:31:00 just because I didn't have an idea of what I wanted first.
+>8:31:05 I feel like you can super optimize this
+>8:31:07 and make probably do all this for free, this goodness.
+>8:31:09 If you know the lengths of your stuff,
+>8:31:11 if you've played it with it enough
+>8:31:13 that you know the correct prompts,
+>8:31:15 If you're probably in garbage, you're gonna get garbage, like, but it's still very responsive
+>8:31:21 at figuring out what you want to do, but the real challenge is going to be a real game.
+>8:31:27 I feel like I've learned enough about game making now that I can make more optimized,
+>8:31:31 better props off of rip, and the real challenge is going to be making something that isn't
+>8:31:35 complete dog shit, that is like a real game.
+>8:31:39 You know, I've learned enough to like make better props when I'm in, not make good ones,
+ 8:31:48 make better ones, or at least have a better chain of command, or chain, like a logical, logical chain of development,
+ 8:31:55 okay, that was really fun, I enjoyed it a lot, okay, chat, I'll see you guys tomorrow, um, yeah, shoot, crash today,
