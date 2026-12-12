@@ -1,12 +1,12 @@
 {
  "Boeshi": {
-  "live": true,
-  "title": "Back to being a resident of evil 2026-12-12 05:22",
+  "live": false,
+  "title": null,
   "lane": "gta",
   "campaign": "boeshi-gta6",
-  "live_since": "2026-12-12T05:22:08+00:00",
-  "last_vod": "2956331207",
-  "checked_at": "2026-12-12T05:22:48+00:00"
+  "live_since": null,
+  "last_vod": null,
+  "checked_at": "2026-12-12T07:29:26+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2955323009",
-  "checked_at": "2026-12-12T05:22:49+00:00"
+  "checked_at": "2026-12-12T07:29:27+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,34 +24,34 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2955962691",
-  "checked_at": "2026-12-12T05:22:52+00:00"
+  "checked_at": "2026-12-12T07:29:28+00:00"
  },
  "xQc": {
   "live": true,
-  "title": "🦺LIVE🦺ALERT🦺DRAMA🦺NEWS🦺VIDEOS🦺REACTS🦺VIBE CODE IDEAS🦺COOKING🦺NEW PROJECTS HAPPENING🦺DISCOVERING🦺NEW POWERS🦺NO ANTI-CLANKERS🦺 2026-12-12 05:22",
+  "title": "🦺LIVE🦺ALERT🦺DRAMA🦺NEWS🦺VIDEOS🦺REACTS🦺VIBE CODE IDEAS🦺COOKING🦺NEW PROJECTS HAPPENING🦺DISCOVERING🦺NEW POWERS🦺NO ANTI-CLANKERS🦺 2026-12-12 07:29",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": "2026-12-12T00:02:22+00:00",
   "last_vod": "01a2676d-9e98-72ff-9889-0a9285168dce",
-  "checked_at": "2026-12-12T05:22:53+00:00"
+  "checked_at": "2026-12-12T07:29:29+00:00"
  },
  "Kai Cenat": {
   "live": true,
-  "title": "🍿 WATCHING EVERY MARVEL MOVIE ON STREAM NEXT: The Fantastic Four: First Steps (2025) 🍿 2026-12-12 05:22",
+  "title": "🍿 WATCHING EVERY MARVEL MOVIE ON STREAM NEXT: The Fantastic Four: First Steps (2025) 🍿 2026-12-12 07:29",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": "2026-12-10T00:01:14+00:00",
   "last_vod": "2956017265",
-  "checked_at": "2026-12-12T05:22:56+00:00"
+  "checked_at": "2026-12-12T07:29:32+00:00"
  },
  "dasgasd3m": {
   "live": true,
-  "title": "Clock in in 2026-12-12 05:22",
+  "title": "Clock in in *VIVADA GAMBLING 18+ 2026-12-12 07:29",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
   "live_since": "2026-12-12T05:22:17+00:00",
   "last_vod": "01a268ae-a630-7f07-92a7-8a1fb81b209c",
-  "checked_at": "2026-12-12T05:22:57+00:00"
+  "checked_at": "2026-12-12T07:29:33+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2954975761",
-  "checked_at": "2026-12-12T05:22:59+00:00"
+  "checked_at": "2026-12-12T07:29:35+00:00"
  }
 }
