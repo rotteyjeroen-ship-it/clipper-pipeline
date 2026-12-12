@@ -214,9 +214,8 @@
   "status": "done"
  },
  "Kai Cenat/2956017265": {
-  "status": "processing",
-  "tries": 2,
-  "error": "transcript nearly empty (0 words for 4.0 h): muted or broken audio?"
+  "status": "skipped",
+  "why": "failed twice"
  },
  "xQc/01a2676d-9e98-72ff-9889-0a9285168dce": {
   "status": "done"
@@ -229,11 +228,14 @@
   "status": "done"
  },
  "Kai Cenat/2956741889": {
-  "status": "live",
-  "since": "2026-12-12T17:08:21+00:00"
+  "status": "done"
  },
  "Neskanell/2956872084": {
   "status": "live",
   "since": "2026-12-12T19:05:07+00:00"
+ },
+ "Jynxzi/2956889035": {
+  "status": "live",
+  "since": "2026-12-12T20:24:51+00:00"
  }
 }
