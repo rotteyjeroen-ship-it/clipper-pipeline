@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": null,
-  "checked_at": "2026-12-12T12:07:08+00:00"
+  "checked_at": "2026-12-12T14:27:33+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": null,
-  "checked_at": "2026-12-12T12:07:09+00:00"
+  "checked_at": "2026-12-12T14:27:34+00:00"
  },
  "Jynxzi": {
   "live": false,
-  "title": null,
+  "title": "[710/730] ♟️ CHESS w/ LEVY -> NEW FORTNITE SEASON #AD -> SOLO Q TO DIAMOND ♟️",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": null,
-  "last_vod": null,
-  "checked_at": "2026-12-12T12:07:10+00:00"
+  "last_vod": "2955962691",
+  "checked_at": "2026-12-12T14:27:35+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,25 +33,25 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2676d-9e98-72ff-9889-0a9285168dce",
-  "checked_at": "2026-12-12T12:07:10+00:00"
+  "checked_at": "2026-12-12T14:27:35+00:00"
  },
  "Kai Cenat": {
   "live": true,
-  "title": "🍿 WATCHING EVERY MARVEL MOVIE ON STREAM NEXT: The Fantastic Four: First Steps (2025) 🍿 2026-12-12 12:07",
+  "title": "🍿 WATCHING EVERY MARVEL MOVIE ON STREAM NEXT: The Fantastic Four: First Steps (2025) 🍿 2026-12-12 14:27",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": "2026-12-10T00:01:14+00:00",
   "last_vod": "2956017265",
-  "checked_at": "2026-12-12T12:07:12+00:00"
+  "checked_at": "2026-12-12T14:27:38+00:00"
  },
  "dasgasd3m": {
-  "live": true,
-  "title": "CLOCK IN ON UMINGLE 2026-12-12 12:07",
+  "live": false,
+  "title": "CLOCK IN ON UMINGLE",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
-  "live_since": "2026-12-12T05:22:17+00:00",
+  "live_since": null,
   "last_vod": "01a268ae-a630-7f07-92a7-8a1fb81b209c",
-  "checked_at": "2026-12-12T12:07:13+00:00"
+  "checked_at": "2026-12-12T14:27:39+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2954975761",
-  "checked_at": "2026-12-12T12:07:14+00:00"
+  "checked_at": "2026-12-12T14:27:40+00:00"
  }
 }
