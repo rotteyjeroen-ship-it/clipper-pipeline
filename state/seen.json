@@ -215,7 +215,7 @@
  },
  "Kai Cenat/2956017265": {
   "status": "processing",
-  "tries": 1,
+  "tries": 2,
   "error": "transcript nearly empty (0 words for 4.0 h): muted or broken audio?"
  },
  "xQc/01a2676d-9e98-72ff-9889-0a9285168dce": {
@@ -231,5 +231,9 @@
  "Kai Cenat/2956741889": {
   "status": "live",
   "since": "2026-12-12T17:08:21+00:00"
+ },
+ "Neskanell/2956872084": {
+  "status": "live",
+  "since": "2026-12-12T19:05:07+00:00"
  }
 }
