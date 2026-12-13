@@ -1,12 +1,12 @@
 {
  "Boeshi": {
-  "live": false,
-  "title": "Back to being a resident of evil",
+  "live": true,
+  "title": "Back to being a resident of evil 2026-12-13 05:59",
   "lane": "gta",
   "campaign": "boeshi-gta6",
-  "live_since": null,
-  "last_vod": "2956331207",
-  "checked_at": "2026-12-13T03:43:31+00:00"
+  "live_since": "2026-12-13T05:59:22+00:00",
+  "last_vod": "2957351101",
+  "checked_at": "2026-12-13T05:59:22+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2955323009",
-  "checked_at": "2026-12-13T03:43:32+00:00"
+  "checked_at": "2026-12-13T05:59:23+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2956889035",
-  "checked_at": "2026-12-13T03:43:33+00:00"
+  "checked_at": "2026-12-13T05:59:25+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2676d-9e98-72ff-9889-0a9285168dce",
-  "checked_at": "2026-12-13T03:43:34+00:00"
+  "checked_at": "2026-12-13T05:59:25+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2956741889",
-  "checked_at": "2026-12-13T03:43:35+00:00"
+  "checked_at": "2026-12-13T05:59:26+00:00"
  },
  "dasgasd3m": {
-  "live": false,
-  "title": "CLOCK IN ON UMINGLE",
+  "live": true,
+  "title": "UFC ROBLOX ETC 2026-12-13 05:59",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
-  "live_since": null,
-  "last_vod": "01a268ae-a630-7f07-92a7-8a1fb81b209c",
-  "checked_at": "2026-12-13T03:43:36+00:00"
+  "live_since": "2026-12-13T05:59:27+00:00",
+  "last_vod": "01a26d88-f570-7b5a-84c0-bf675eaf9691",
+  "checked_at": "2026-12-13T05:59:27+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2956872084",
-  "checked_at": "2026-12-13T03:43:37+00:00"
+  "checked_at": "2026-12-13T05:59:28+00:00"
  }
 }
