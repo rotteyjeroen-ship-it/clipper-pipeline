@@ -1,12 +1,12 @@
 {
  "Boeshi": {
   "live": false,
-  "title": null,
+  "title": "Back to being a resident of evil",
   "lane": "gta",
   "campaign": "boeshi-gta6",
   "live_since": null,
-  "last_vod": null,
-  "checked_at": "2026-12-13T09:44:41+00:00"
+  "last_vod": "2957351101",
+  "checked_at": "2026-12-13T11:18:15+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2955323009",
-  "checked_at": "2026-12-13T09:44:42+00:00"
+  "checked_at": "2026-12-13T11:18:16+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2956889035",
-  "checked_at": "2026-12-13T09:44:44+00:00"
+  "checked_at": "2026-12-13T11:18:17+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,33 +33,33 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2676d-9e98-72ff-9889-0a9285168dce",
-  "checked_at": "2026-12-13T09:44:45+00:00"
+  "checked_at": "2026-12-13T11:18:18+00:00"
  },
  "Kai Cenat": {
   "live": false,
-  "title": "MEETING THE AVENGERS ON STREAM",
+  "title": null,
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": null,
-  "last_vod": "2956741889",
-  "checked_at": "2026-12-13T09:44:46+00:00"
+  "last_vod": null,
+  "checked_at": "2026-12-13T11:18:19+00:00"
  },
  "dasgasd3m": {
   "live": true,
-  "title": "UFC ROBLOX ETC 2026-12-13 09:44",
+  "title": "UFC ROBLOX ETC 2026-12-13 11:18",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
   "live_since": "2026-12-13T05:59:27+00:00",
   "last_vod": "01a26d88-f570-7b5a-84c0-bf675eaf9691",
-  "checked_at": "2026-12-13T09:44:47+00:00"
+  "checked_at": "2026-12-13T11:18:20+00:00"
  },
  "Neskanell": {
   "live": false,
-  "title": null,
+  "title": "69% STORY - Kapitel 4 🔴 WIR MACHEN DEN ENTSPANNTEN 🔴TAG 16 🔴 !dc !ig !tt !yt !socials",
   "lane": "lang_de",
   "campaign": null,
   "live_since": null,
-  "last_vod": null,
-  "checked_at": "2026-12-13T09:44:49+00:00"
+  "last_vod": "2956872084",
+  "checked_at": "2026-12-13T11:18:21+00:00"
  }
 }
