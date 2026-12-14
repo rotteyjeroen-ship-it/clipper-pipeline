@@ -25,7 +25,7 @@ Reply one line per step: changed / unchanged / failed (why).
 
 ---
 
-## BATCH 12: written 14 Dec 2026 19:00, STATUS: NOT APPLIED YET (scripts take over the mechanical parts of the Clipping HQ check)
+## BATCH 12: written 14 Dec 2026 19:00, STATUS: N2 APPLIED on 14 Dec 2026 (19:00 Brussels) from a chat on the clipper PC; N1 files + cr_urls.txt (4 campaigns) in place, waiting for Jeroen to run install_housekeeping.cmd; NOTE: the Clipping HQ check has no C:\Users\clipper folder attached, so it can only read latest.md once Jeroen adds that folder in the task settings (scripts take over the mechanical parts of the Clipping HQ check)
 
 Why: Jeroen (14 Dec 2026, "go"): automate what a program can do, keep AI for notes and advice, keep money and notes in
 the private artifact. Done in the repo: scripts/build_public.py runs in the clip-stats Action and writes the public
