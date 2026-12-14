@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2958325042",
-  "checked_at": "2026-12-14T18:17:57+00:00"
+  "checked_at": "2026-12-14T20:18:49+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2958269581",
-  "checked_at": "2026-12-14T18:17:58+00:00"
+  "checked_at": "2026-12-14T20:18:51+00:00"
  },
  "Jynxzi": {
-  "live": false,
-  "title": "[712/730] ♟️ WITTY ALIEN vs GOTHAM CHESS @ 3PM ET ♟️",
+  "live": true,
+  "title": "[713/730] 🔴 CHESS -> FANMAIL @ 4PM ET -> RAINBOW SIX SIEGE 🔴 2026-12-14 20:18",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "2957922346",
-  "checked_at": "2026-12-14T18:17:59+00:00"
+  "live_since": "2026-12-14T20:18:53+00:00",
+  "last_vod": "2958752265",
+  "checked_at": "2026-12-14T20:18:53+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a270cd-fac8-71fa-94f6-f3f3c0af0ee8",
-  "checked_at": "2026-12-14T18:18:00+00:00"
+  "checked_at": "2026-12-14T20:18:54+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,7 +42,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2956741889",
-  "checked_at": "2026-12-14T18:18:01+00:00"
+  "checked_at": "2026-12-14T20:18:56+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,7 +51,7 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a272be-0328-7444-be68-1e6696bcec72",
-  "checked_at": "2026-12-14T18:18:02+00:00"
+  "checked_at": "2026-12-14T20:18:56+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2957754201",
-  "checked_at": "2026-12-14T18:18:03+00:00"
+  "checked_at": "2026-12-14T20:18:58+00:00"
  }
 }
