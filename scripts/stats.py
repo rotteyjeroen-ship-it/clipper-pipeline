@@ -9,6 +9,8 @@ Sources (all free):
   YouTube   YouTube Data API v3, secret YT_API_KEY (public counts: views, likes, comments).
   Instagram Instagram API with Instagram Login, secret IG_TOKENS = JSON {"<username>": "<token>"}.
             An Instagram account without a token falls back to Windsor.ai (secret WINDSOR_API_KEY).
+  Facebook  Graph API (Page reels + video_insights), secret FB_PAGE_TOKENS = JSON {"<account name>": "<token>"}
+            (same secret publish_fb.py uses; Page token or a user token that sees the Page).
 --from-json: use saved answers ({"data": [...]}, Windsor field names) instead of the APIs (for testing).
 A source that fails is reported in the summary and skipped; the rest still gets written."""
 import sys, os, json, statistics, urllib.request, urllib.error, urllib.parse, re
@@ -164,13 +166,97 @@ def instagram_rows(acc, token, days):
     return rows, i
 
 
+# ---------- Facebook Page reels (Graph API; Page token from FB_PAGE_TOKENS, same as publish_fb.py) ----------
+import publish_fb  # GRAPH, req() with OAuth header, page_token() (Page token or user token -> Page token)
+FB_LAST_ERR = {}
+
+
+def fb_insights(vid, token):
+    """All lifetime reel/video metrics the API gives for this video, as {name: value}.
+    Asked without a metric list, so metrics Meta renames or retires don't break the job."""
+    try:
+        d = publish_fb.req("GET", f"{publish_fb.GRAPH}/{vid}/video_insights", token)
+    except RuntimeError as e:
+        FB_LAST_ERR["err"] = str(e)[:300]
+        return {}
+    out = {}
+    for m in d.get("data", []):
+        vals = m.get("values") or [{}]
+        out[m["name"]] = vals[-1].get("value")
+    return out
+
+
+def _num(v):
+    if isinstance(v, dict):  # e.g. reactions by type {"REACTION_LIKE": 3, ...}
+        return sum(x for x in v.values() if isinstance(x, (int, float)))
+    return v if isinstance(v, (int, float)) else None
+
+
+def _first(ins, *names):
+    for n in names:
+        v = _num(ins.get(n))
+        if v is not None:
+            return v
+    return None
+
+
+def facebook_rows(acc, token, days):
+    token, page = publish_fb.page_token(token)
+    pid = page["id"]
+    G = publish_fb.GRAPH
+    pinfo = {}
+    try:
+        pinfo = publish_fb.req("GET", f"{G}/{pid}", token, {"fields": "name,followers_count,fan_count"})
+    except RuntimeError as e:
+        FB_LAST_ERR["page"] = str(e)[:200]
+    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+    fields = "id,description,created_time,permalink_url,length"
+    url, params, rows = f"{G}/{pid}/video_reels", {"fields": fields, "limit": 50}, []
+    try:
+        d = publish_fb.req("GET", url, token, params)
+    except RuntimeError:  # older Pages / versions: reels are listed as uploaded videos
+        url = f"{G}/{pid}/videos"
+        d = publish_fb.req("GET", url, token, {"fields": fields, "type": "uploaded", "limit": 50})
+    while True:
+        old = False
+        for v in d.get("data", []):
+            dt = datetime.strptime(v["created_time"], "%Y-%m-%dT%H:%M:%S%z")
+            if dt < cutoff:
+                old = True
+                continue
+            ins = fb_insights(v["id"], token)
+            sa = ins.get("post_video_social_actions") or {}
+            sa = sa if isinstance(sa, dict) else {}
+            link = v.get("permalink_url") or f"https://www.facebook.com/reel/{v['id']}"
+            if link.startswith("/"):
+                link = "https://www.facebook.com" + link
+            rows.append({"timestamp": v["created_time"], "permalink": link, "caption": v.get("description") or "",
+                         "views": _first(ins, "fb_reels_total_plays", "blue_reels_play_count",
+                                         "post_video_views", "total_video_views"),
+                         "reach": _first(ins, "post_impressions_unique", "total_video_impressions_unique"),
+                         "likes": _first(ins, "post_video_likes_by_reaction_type", "post_video_reactions"),
+                         "comments": _num(sa.get("COMMENT")), "shares": _num(sa.get("SHARE")),
+                         "avg_watch_ms": _first(ins, "post_video_avg_time_watched", "total_video_avg_time_watched"),
+                         "account": acc["name"], "metrics_seen": sorted(ins)})
+        nxt = d.get("paging", {}).get("next")
+        if old or not nxt:
+            break
+        d = publish_fb.req("GET", nxt, token)
+    i = {"page": pinfo.get("name") or page.get("name"), "followers": pinfo.get("followers_count"),
+         "likes": pinfo.get("fan_count"), "reels": len(rows)}
+    if rows and all(r["views"] is None for r in rows):
+        i["insights_error"] = FB_LAST_ERR.get("err") or "video_insights gave no play count (metrics: " + \
+            ", ".join(rows[0]["metrics_seen"][:12]) + ")"
+    return rows, i
+
+
 def load_accounts():
     return json.load(open(os.path.join(ROOT, "config", "accounts.json")))
 
 
 def pull(days):
-    """Returns ig rows, yt rows, per-account info, and a list of problems."""
-    cfg, ig, yt, info, problems = load_accounts(), [], [], {}, []
+    """Returns ig rows, yt rows, fb rows, per-account info, and a list of problems."""
+    cfg, ig, yt, fb, info, problems = load_accounts(), [], [], [], {}, []
     key = os.environ.get("YT_API_KEY")
     for acc in cfg.get("youtube", []):
         if not key:  # until the key is set, keep using Windsor for YouTube
@@ -214,7 +300,24 @@ def pull(days):
                     problems.append(f"Instagram {n}: no token in IG_TOKENS and not in Windsor")
         except Exception as e:
             problems.append(f"Instagram {', '.join(need_windsor)}: no token in IG_TOKENS, Windsor fallback failed ({e})")
-    return ig, yt, info, problems
+    try:
+        fb_tokens = json.loads(os.environ.get("FB_PAGE_TOKENS") or "{}")
+    except ValueError:
+        fb_tokens, _ = {}, problems.append("Facebook: FB_PAGE_TOKENS secret is not valid JSON")
+    for acc in cfg.get("facebook", []):
+        tok = fb_tokens.get(acc["name"])
+        if not tok:
+            problems.append(f"Facebook {acc['name']}: no token in FB_PAGE_TOKENS")
+            continue
+        try:
+            rows, i = facebook_rows(acc, tok, days)
+            fb += rows
+            info[f"facebook/{acc['name']}"] = i
+            if i.get("insights_error"):
+                problems.append(f"Facebook {acc['name']}: no play counts (insights failed): {i['insights_error']}")
+        except Exception as e:
+            problems.append(f"Facebook {acc['name']}: {e}")
+    return ig, yt, fb, info, problems
 
 
 def skip_frac(v):
@@ -245,13 +348,13 @@ def med(xs):
 
 def main():
     days = int(sys.argv[sys.argv.index("--days") + 1]) if "--days" in sys.argv else 21
-    info, problems = {}, []
+    info, problems, fb = {}, [], []
     if "--from-json" in sys.argv:
         i = sys.argv.index("--from-json")
         ig = json.load(open(sys.argv[i + 1])).get("data", [])
         yt = json.load(open(sys.argv[i + 2])).get("data", []) if len(sys.argv) > i + 2 else []
     else:
-        ig, yt, info, problems = pull(days)
+        ig, yt, fb, info, problems = pull(days)
     now = datetime.now(timezone.utc)
     posts = []
     for r in ig:
@@ -284,6 +387,16 @@ def main():
                       "line1": title[:110], "streamer": streamer_of(title),
                       "views": int(r.get("video_view_count") or 0), "likes": int(r.get("video_like_count") or 0),
                       "comments": int(r.get("video_comment_count") or 0), "shares": 0})
+    for r in fb:
+        dt = datetime.strptime(r["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        cap = r.get("caption") or ""
+        posts.append({"platform": "facebook", "account": r.get("account"), "url": r.get("permalink"),
+                      "posted_utc": dt.isoformat(), "slot": slot_of(dt), "age_d": round((now - dt).total_seconds() / 86400, 1),
+                      "line1": cap.split("\n")[0][:110], "streamer": streamer_of(cap),
+                      "views": int(r.get("views") or 0), "reach": int(r.get("reach") or 0),
+                      "likes": int(r.get("likes") or 0), "comments": int(r.get("comments") or 0),
+                      "shares": int(r.get("shares") or 0),
+                      "avg_watch_s": round((r.get("avg_watch_ms") or 0) / 1000, 1)})
     merged = {}
     for p in posts:  # one row per post; keep the highest count if a source repeats a post
         k = p["url"]
@@ -291,7 +404,7 @@ def main():
             merged[k] = p
     posts = sorted(merged.values(), key=lambda p: p["posted_utc"], reverse=True)
 
-    lines = [f"# Clip stats {now.astimezone(BXL):%Y-%m-%d %H:%M} Brussels (last {days} days; YouTube Data API, Instagram API)", ""]
+    lines = [f"# Clip stats {now.astimezone(BXL):%Y-%m-%d %H:%M} Brussels (last {days} days; YouTube Data API, Instagram API, Facebook Graph API)", ""]
     if problems:
         lines += ["PROBLEMS (stats below are incomplete):"] + [f"- {x}" for x in problems] + [""]
     if info:
@@ -299,7 +412,7 @@ def main():
             f"{k} " + ", ".join(f"{a} {b}" for a, b in v.items() if b is not None) for k, v in sorted(info.items())))
         lines.append("")
     groups = sorted({(p["platform"], p.get("account") or "?") for p in posts})
-    for plat, acct in groups or [("instagram", "-"), ("youtube", "-")]:
+    for plat, acct in groups or [("instagram", "-"), ("youtube", "-"), ("facebook", "-")]:
         ps = [p for p in posts if p["platform"] == plat and (p.get("account") or "?") == acct]
         if not ps:
             lines += [f"## {plat}: no data", ""]
@@ -312,6 +425,9 @@ def main():
             aw = [p["avg_watch_s"] for p in recent if p.get("avg_watch_s") and p["avg_watch_s"] < 120]
             lines.append(f"- median skip rate (left in first 3 s) {med(sk):.0%}, median avg watch {med(aw):.1f} s")
         eng = sum(p["likes"] + p["comments"] + p["shares"] for p in ps) / max(sum(p["views"] for p in ps), 1)
+        if plat == "facebook":
+            aw = [p["avg_watch_s"] for p in recent if p.get("avg_watch_s") and p["avg_watch_s"] < 120]
+            lines.append(f"- median avg watch {med(aw):.1f} s")
         lines.append(f"- engagement (likes+comments+shares / views) {eng:.2%} (campaigns want 0.8%+)")
         dead = [p for p in ps if p["views"] == 0 and p["age_d"] >= 0.5]
         if dead:

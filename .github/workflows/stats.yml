@@ -21,10 +21,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Pull stats (YouTube Data API, Instagram API, Windsor as fallback)
+      - name: Pull stats (YouTube Data API, Instagram API, Facebook Graph API, Windsor as fallback)
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           IG_TOKENS: ${{ secrets.IG_TOKENS }}
+          FB_PAGE_TOKENS: ${{ secrets.FB_PAGE_TOKENS }}
           WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
         run: python scripts/stats.py --days 21
       - name: Which Instagram tokens can publish (state/publish_ready.json)
