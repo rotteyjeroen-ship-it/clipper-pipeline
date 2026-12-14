@@ -22,7 +22,41 @@ Usage:
 import html, json, os, re, subprocess, sys, time, urllib.request, urllib.error
 from datetime import datetime, timezone, timedelta
 from html.parser import HTMLParser
-from zoneinfo import ZoneInfo
+from datetime import tzinfo
+
+
+class _Brussels(tzinfo):
+    """Europe/Brussels without the tzdata package (Windows Python has no time-zone database): CET/CEST, EU rule
+    (summer time from the last Sunday of March 01:00 UTC to the last Sunday of October 01:00 UTC)."""
+    @staticmethod
+    def _last_sunday(y, m):
+        d = datetime(y, m, 31 if m in (3, 10) else 30)
+        return d - timedelta(days=(d.weekday() + 1) % 7)
+
+    def _dst_utc(self, utc_naive):
+        y = utc_naive.year
+        return self._last_sunday(y, 3).replace(hour=1) <= utc_naive < self._last_sunday(y, 10).replace(hour=1)
+
+    def utcoffset(self, dt):
+        # dt is local time here; good enough except in the hour around the switch
+        return timedelta(hours=2) if self._dst_utc(dt.replace(tzinfo=None) - timedelta(hours=1)) else timedelta(hours=1)
+
+    def dst(self, dt):
+        return self.utcoffset(dt) - timedelta(hours=1)
+
+    def tzname(self, dt):
+        return "CEST" if self.dst(dt) else "CET"
+
+    def fromutc(self, dt):
+        u = dt.replace(tzinfo=None)
+        return (u + (timedelta(hours=2) if self._dst_utc(u) else timedelta(hours=1))).replace(tzinfo=self)
+
+
+try:
+    from zoneinfo import ZoneInfo
+    _BXL = _BXL
+except Exception:  # no tzdata on Windows: use the built-in rule
+    _BXL = _Brussels()
 
 HOME = os.environ.get("CLIPPER_HOME", r"C:\Users\clipper")
 BASE = os.environ.get("HK_DIR", os.path.join(HOME, "Clipper", "housekeeping"))
@@ -33,7 +67,7 @@ BUFFER_API = "https://api.buffer.com"
 BUFFER_ORG = os.environ.get("BUFFER_ORG_ID", "6afef8e4668f7d3c7badb0ee")
 CHANNELS = {"6afef955ece6dfde5f1e9729": "Instagram leonidadashcam123", "6b12972a8541f09ecb411a79": "Instagram dailystreamdosehq",
             "6afefa30ece6dfde5f1ea11f": "YouTube leonidadashcam123"}
-SLOTS = {"18:00", "21:00", "23:00", "02:00"}   # Brussels slots the clip tasks use (batch 7/8); others get flagged
+SLOTS = {"18:00", "21:00", "02:00"}   # Brussels slots the clip tasks use (23:00 dropped 11 Dec 2026); others get flagged
 SUBMISSIONS = "https://contentrewards.com/c/submissions"
 DRY = "--dry-run" in sys.argv
 
