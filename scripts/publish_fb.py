@@ -41,12 +41,24 @@ def req(method, url, token, params=None, headers=None):
 def page_token(token):
     """Accepts a Page token, or a user / system-user token (Facebook Login for Business configuration)
     that has the Page as an asset: then the Page's own token comes from /me/accounts."""
+    # Daily Stream Dose: its user token's /me/accounts comes back empty (granular Page access), but asking the
+    # Page by id with the user token does give the Page token. A Page token itself just skips this.
+    pid = os.environ.get("FB_PAGE_ID") or "1424791927388315"
+    try:
+        p = req("GET", f"{GRAPH}/{pid}", token, {"fields": "id,name,access_token"})
+        if p.get("access_token"):
+            return p["access_token"], {"id": p["id"], "name": p.get("name")}
+    except RuntimeError:
+        pass
     try:
         pages = req("GET", f"{GRAPH}/me/accounts", token, {"fields": "id,name,access_token"}).get("data", [])
     except RuntimeError:
         pages = []  # a Page token can't list accounts: it already is the Page
     if not pages:
-        return token, req("GET", f"{GRAPH}/me", token, {"fields": "id,name"})
+        me = req("GET", f"{GRAPH}/me", token, {"fields": "id,name"})
+        if me.get("id") != pid and "Daily" not in (me.get("name") or ""):
+            raise RuntimeError(f"token belongs to {me.get('name')}, not a Page, and gives no Page token for {pid}")
+        return token, me
     want = (os.environ.get("FB_PAGE_NAME") or "Daily Stream Dose").lower()
     match = [p for p in pages if (p.get("name") or "").lower() == want] or (pages if len(pages) == 1 else [])
     if not match:
