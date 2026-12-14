@@ -1,16 +1,12 @@
-# Clip stats 2026-12-14 15:04 Brussels (last 21 days; YouTube Data API, Instagram API, Facebook Graph API)
+# Clip stats 2026-12-14 15:06 Brussels (last 21 days; YouTube Data API, Instagram API, Facebook Graph API)
 
 PROBLEMS (stats below are incomplete):
-- Facebook dailystreamdosehq: no play counts (insights failed): GET video_insights: HTTP 403 {"error":{"message":"(#200) read_insights permission missing (https:\/\/developers.facebook.com\/docs\/permissions\/reference\/read_insights)","type":"OAuthException","code":200,"fbtrace_id":"AaKgPo1NMCi_qz0BN7zgH63"}}
+- Facebook dailystreamdosehq: no play counts (insights failed): the Page token lacks the read_insights permission: plays/reach/watch time unknown, likes and comments still counted. Fix: new Page token with read_insights added, into FB_PAGE_TOKENS
 
-Accounts: facebook/dailystreamdosehq page Daily Stream Dose, followers 1, likes 1, reels 4, insights_error GET video_insights: HTTP 403 {"error":{"message":"(#200) read_insights permission missing (https:\/\/developers.facebook.com\/docs\/permissions\/reference\/read_insights)","type":"OAuthException","code":200,"fbtrace_id":"AaKgPo1NMCi_qz0BN7zgH63"}}; instagram/dailystreamdosehq followers 6, media_count 14; instagram/leonidadashcam123 followers 0, media_count 44; youtube/Vice City Clips DE HQ subscribers 0, total_views 4186, videos 6; youtube/dailystreamdosehq subscribers 1, total_views 19180, videos 15; youtube/leonidadashcam123 subscribers 4, total_views 13909, videos 38
+Accounts: facebook/dailystreamdosehq page Daily Stream Dose, followers 1, likes 1, reels 4, insights_error the Page token lacks the read_insights permission: plays/reach/watch time unknown, likes and comments still counted. Fix: new Page token with read_insights added, into FB_PAGE_TOKENS; instagram/dailystreamdosehq followers 6, media_count 14; instagram/leonidadashcam123 followers 0, media_count 44; youtube/Vice City Clips DE HQ subscribers 0, total_views 4186, videos 6; youtube/dailystreamdosehq subscribers 1, total_views 19180, videos 15; youtube/leonidadashcam123 subscribers 4, total_views 13909, videos 38
 
-## facebook dailystreamdosehq: 4 posts, 14-day median views 1, total views 0
-- median avg watch 0.0 s
-- engagement (likes+comments+shares / views) 0.00% (campaigns want 0.8%+)
-- DEAD (0 views after 12 h+): 4: 2026-12-14 slot 02:00, 2026-12-13 slot 02:00, 2026-12-11 slot 01:00, 2026-12-10 slot 22:00
-- repost candidates (3-10 d old, >=2x median and >=500): none
-- top 3: 0 views: Jynxzi's random teammate asks who sounds like Jynxzi… and it's him 😭 | 0 views: Marvel actors tell Kai Cenat to his face that he's a really bad actor  | 0 views: xQc admits he slopped his own AI game so badly he can't even play it 💀
+## facebook dailystreamdosehq: 4 posts, plays unknown (no insights access); likes 1, comments 0
+- 2026-12-14 0/0: Jynxzi's random teammate asks who sounds like Jynxzi… and it | 2026-12-13 0/0: Marvel actors tell Kai Cenat to his face that he's a really  | 2026-12-11 0/0: xQc admits he slopped his own AI game so badly he can't even | 2026-12-10 1/0: xQc: I was just as happy dirt broke 💸
 
 ## instagram dailystreamdosehq: 14 posts, 14-day median views 129, total views 1630
 - median skip rate (left in first 3 s) 36%, median avg watch 7.5 s
@@ -30,21 +26,21 @@ Accounts: facebook/dailystreamdosehq page Daily Stream Dose, followers 1, likes 
 - by streamer (median views of live posts, n): Dom 148 (n=2); Boeshi 118 (n=10)
 - top 3: 176 views: KreekCraft tries the GTA 6 money glitch and it actually works 😱 | 167 views: Kai Cenat got greedy in the GTA 6 money race vs Speed and lost $500K i | 163 views: Boeshi finds Lucia's pic with her personal trainer on her GTA 6 phone 
 
-## youtube Vice City Clips DE HQ: 6 posts, 14-day median views 1160, total views 4527
+## youtube Vice City Clips DE HQ: 6 posts, 14-day median views 1160, total views 4495
 - engagement (likes+comments+shares / views) 0.51% (campaigns want 0.8%+)
 - repost candidates (3-10 d old, >=2x median and >=500): none
 - by slot (median views of live posts, n): 14:00 1160 (n=1); 18:00 634 (n=4)
 - by streamer (median views of live posts, n): other 1160 (n=1); Dom 648 (n=2); Boeshi 634 (n=2)
 - top 3: 1287 views: Dom lehnt den GTA 6 Geld-Glitch ab und grindet lieber 💀 #shorts #Dom | 1260 views: Boeshi merkt: In GTA 6 kann man NPCs bedrohen 😭 gta 6 npc bedrohen #sh | 1160 views: Neskanell: „Die sind mir nur 3 von 4“ – GTA 6 Beziehung vor dem Heist 
 
-## youtube dailystreamdosehq: 15 posts, 14-day median views 1250, total views 20806
+## youtube dailystreamdosehq: 15 posts, 14-day median views 1250, total views 20808
 - engagement (likes+comments+shares / views) 0.74% (campaigns want 0.8%+)
 - repost candidates (3-10 d old, >=2x median and >=500): none
-- by slot (median views of live posts, n): 02:00 1924 (n=8); 23:00 1210 (n=6)
+- by slot (median views of live posts, n): 02:00 1925 (n=8); 23:00 1210 (n=6)
 - by streamer (median views of live posts, n): Jynxzi 2265 (n=2); xQc 1664 (n=2); Kai Cenat 1592 (n=2); CaseOh 1215 (n=5); other 1213 (n=3)
 - top 3: 2498 views: Jynxzi finds out his duo was secretly engaged for 2 months 😭 #jynxzi # | 2102 views: xQc slopped his own AI game so badly he can't play it #shorts | 2086 views: Antonio Brown offers $50K for a six-pack 💀 #AntonioBrown #AntonioBrown
 
-## youtube leonidadashcam123: 31 posts, 14-day median views 912, total views 14512
+## youtube leonidadashcam123: 31 posts, 14-day median views 912, total views 14520
 - engagement (likes+comments+shares / views) 0.61% (campaigns want 0.8%+)
 - DEAD (0 views after 12 h+): 7: 2026-12-07 slot 02:00, 2026-11-28 slot 21:00, 2026-11-27 slot 23:00, 2026-11-27 slot 21:00, 2026-11-27 slot 18:00, 2026-11-24 slot 18:00, 2026-11-24 slot 12:00
 - repost candidates (3-10 d old, >=2x median and >=500): none
@@ -57,11 +53,11 @@ Posts (newest first): date Brussels | platform | account | views | skip | watch 
 12-14 02:00 | in | dailystreamd | 161 | 35% | 11.1 | 4/0 | Jynxzi's random teammate asks who sounds like Jynxzi… and it's him 😭
 12-14 02:00 | yo | dailystreamd | 1536 | - | - | 15/0 | Jynxzi's teammate has no idea it's Jynxzi 😭 #Jynxzi #shorts
 12-13 21:00 | in | leonidadashc | 126 | 42% | 8.7 | 0/0 | Boeshi is nearly dead in GTA 6 and has to swap to Jason just to grab a first aid
-12-13 21:00 | yo | leonidadashc | 636 | - | - | 1/0 | Boeshi swaps characters to grab a first aid kit in GTA 6 😭 gta 6 first aid #gta6
-12-13 18:00 | yo | Vice City Cl | 804 | - | - | 4/0 | Jynxzis Duo ist seit 2 Monaten verlobt – und sagt es keinem 😭 #jynxzi #shorts
+12-13 21:00 | yo | leonidadashc | 644 | - | - | 1/0 | Boeshi swaps characters to grab a first aid kit in GTA 6 😭 gta 6 first aid #gta6
+12-13 18:00 | yo | Vice City Cl | 772 | - | - | 4/0 | Jynxzis Duo ist seit 2 Monaten verlobt – und sagt es keinem 😭 #jynxzi #shorts
 12-13 02:01 | fa | dailystreamd | 0 | - | - | 0/0 | Marvel actors tell Kai Cenat to his face that he's a really bad actor 😭
 12-13 02:01 | in | dailystreamd | 1 | 100% | 0.6 | 0/0 | Marvel actors tell Kai Cenat to his face that he's a really bad actor 😭
-12-13 02:00 | yo | dailystreamd | 1816 | - | - | 11/0 | Marvel actors tell Kai Cenat he's a really bad actor 😭 #kaicenat #twitchclips #s
+12-13 02:00 | yo | dailystreamd | 1818 | - | - | 11/0 | Marvel actors tell Kai Cenat he's a really bad actor 😭 #kaicenat #twitchclips #s
 12-12 02:02 | in | leonidadashc | 22 | 48% | 5.3 | 0/0 | #ad Boeshi panics at the GTA 6 mission timer, crashes his bike and fails the mis
 12-11 21:02 | yo | leonidadashc | 914 | - | - | 3/0 | Boeshi panics at the GTA 6 timer, crashes and fails the mission 💀 #gta6 #Boeshi
 12-11 14:41 | yo | Vice City Cl | 1160 | - | - | 4/0 | Neskanell: „Die sind mir nur 3 von 4“ – GTA 6 Beziehung vor dem Heist 😭 #shorts
@@ -69,7 +65,7 @@ Posts (newest first): date Brussels | platform | account | views | skip | watch 
 12-11 01:59 | fa | dailystreamd | 0 | - | - | 0/0 | xQc admits he slopped his own AI game so badly he can't even play it 💀
 12-11 01:59 | in | dailystreamd | 0 | 0% | 7.2 | 0/0 | xQc admits he slopped his own AI game so badly he can't even play it 💀
 12-10 23:02 | yo | dailystreamd | 1227 | - | - | 2/0 | xQc: I was just as happy dirt broke #shorts
-12-10 22:58 | fa | dailystreamd | 0 | - | - | 0/0 | xQc: I was just as happy dirt broke 💸
+12-10 22:58 | fa | dailystreamd | 0 | - | - | 1/0 | xQc: I was just as happy dirt broke 💸
 12-10 22:58 | in | dailystreamd | 121 | 53% | 6.6 | 1/0 | xQc: I was just as happy dirt broke 💸
 12-10 02:03 | yo | dailystreamd | 1215 | - | - | 20/0 | CaseOh finds out the staff waited outside his door #shorts
 12-10 01:59 | in | dailystreamd | 122 | 39% | 7.4 | 0/0 | CaseOh: the staff here is crazy 😭 caseoh horror game

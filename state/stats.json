@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T14:04:39+00:00",
+ "generated_utc": "2026-12-14T14:06:45+00:00",
  "accounts": {
   "youtube/leonidadashcam123": {
    "subscribers": 4,
@@ -29,11 +29,11 @@
    "followers": 1,
    "likes": 1,
    "reels": 4,
-   "insights_error": "GET video_insights: HTTP 403 {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AaKgPo1NMCi_qz0BN7zgH63\"}}"
+   "insights_error": "the Page token lacks the read_insights permission: plays/reach/watch time unknown, likes and comments still counted. Fix: new Page token with read_insights added, into FB_PAGE_TOKENS"
   }
  },
  "problems": [
-  "Facebook dailystreamdosehq: no play counts (insights failed): GET video_insights: HTTP 403 {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AaKgPo1NMCi_qz0BN7zgH63\"}}"
+  "Facebook dailystreamdosehq: no play counts (insights failed): the Page token lacks the read_insights permission: plays/reach/watch time unknown, likes and comments still counted. Fix: new Page token with read_insights added, into FB_PAGE_TOKENS"
  ],
  "posts": [
   {
@@ -50,6 +50,7 @@
    "likes": 0,
    "comments": 0,
    "shares": 0,
+   "plays_unknown": true,
    "avg_watch_s": 0.0
   },
   {
@@ -111,7 +112,7 @@
    "age_d": 0.8,
    "line1": "Boeshi swaps characters to grab a first aid kit in GTA 6 😭 gta 6 first aid #gta6 #Boeshi",
    "streamer": "Boeshi",
-   "views": 636,
+   "views": 644,
    "likes": 1,
    "comments": 0,
    "shares": 0
@@ -125,7 +126,7 @@
    "age_d": 0.9,
    "line1": "Jynxzis Duo ist seit 2 Monaten verlobt – und sagt es keinem 😭 #jynxzi #shorts",
    "streamer": "Jynxzi",
-   "views": 804,
+   "views": 772,
    "likes": 4,
    "comments": 0,
    "shares": 0
@@ -144,6 +145,7 @@
    "likes": 0,
    "comments": 0,
    "shares": 0,
+   "plays_unknown": true,
    "avg_watch_s": 0.0
   },
   {
@@ -173,7 +175,7 @@
    "age_d": 1.5,
    "line1": "Marvel actors tell Kai Cenat he's a really bad actor 😭 #kaicenat #twitchclips #shorts",
    "streamer": "Kai Cenat",
-   "views": 1816,
+   "views": 1818,
    "likes": 11,
    "comments": 0,
    "shares": 0
@@ -252,6 +254,7 @@
    "likes": 0,
    "comments": 0,
    "shares": 0,
+   "plays_unknown": true,
    "avg_watch_s": 0.0
   },
   {
@@ -297,9 +300,10 @@
    "streamer": "xQc",
    "views": 0,
    "reach": 0,
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "shares": 0,
+   "plays_unknown": true,
    "avg_watch_s": 0.0
   },
   {
@@ -1196,7 +1200,7 @@
    "url": "https://youtube.com/shorts/ztIn-8ALyyY",
    "posted_utc": "2026-11-29T20:04:59+00:00",
    "slot": "21:00",
-   "age_d": 14.7,
+   "age_d": 14.8,
    "line1": "Chat says Boeshi sounds like Lucia in GTA 6, so he flexes 💪 #gta6 #Boeshi",
    "streamer": "Boeshi",
    "views": 1279,
@@ -1734,7 +1738,7 @@
    "url": "https://www.instagram.com/reel/DgGMZWQDTUa/",
    "posted_utc": "2026-11-23T20:04:52+00:00",
    "slot": "21:00",
-   "age_d": 20.7,
+   "age_d": 20.8,
    "line1": "KreekCraft finds a streamer doing the GTA 6 trunk challenge 😭",
    "streamer": "KreekCraft",
    "views": 161,
