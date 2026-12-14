@@ -10,24 +10,15 @@ tokens = json.loads(os.environ.get("IG_TOKENS") or "{}")
 if not tokens:
     sys.exit("refresh: IG_TOKENS secret is empty")
 out, failed, changed = {}, [], False
-WARN_DAYS = 14
 
 
-def eaa_status(tok):
-    """Expiry of a Unified-login token via debug_token (a token may inspect itself). Returns text, or raises."""
-    import time
-    q = urllib.parse.urlencode({"input_token": tok, "access_token": tok})
-    with urllib.request.urlopen(f"https://graph.facebook.com/v27.0/debug_token?{q}", timeout=60) as r:
-        d = json.load(r).get("data", {})
-    if not d.get("is_valid", False):
-        raise ValueError("token is no longer valid")
-    exp = int(d.get("expires_at") or 0)
-    if exp == 0:
-        return "never expires"
-    days = (exp - time.time()) / 86400
-    if days < WARN_DAYS:
-        raise ValueError(f"expires in {days:.0f} days")
-    return f"{days:.0f} days left"
+def eaa_status(user, tok):
+    """Checks a Unified-login token still works by resolving its Instagram account (same call the uploader uses).
+    Meta doesn't let these tokens read their own expiry (debug_token needs an app token), so this is a live check."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import ig_api
+    ig_api.resolve(tok, user)
+    return "token works"
 
 
 for user, tok in tokens.items():
@@ -36,8 +27,8 @@ for user, tok in tokens.items():
         # whether it expires is set in the dashboard configuration. Kept as is, but its expiry is checked.
         out[user] = tok
         try:
-            print(f"{user}: Unified-login token, no refresh needed; {eaa_status(tok)}")
-        except (urllib.error.HTTPError, urllib.error.URLError, ValueError) as e:
+            print(f"{user}: Unified-login token, no refresh needed; {eaa_status(user, tok)}")
+        except (urllib.error.HTTPError, urllib.error.URLError, ValueError, RuntimeError, KeyError) as e:
             msg = e.read().decode("utf-8", "replace")[:200] if isinstance(e, urllib.error.HTTPError) else str(e)
             failed.append(user)
             print(f"{user}: Unified-login token check FAILED ({msg})")
