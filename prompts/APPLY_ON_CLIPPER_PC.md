@@ -1,6 +1,6 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
-## BATCH 13: written 14 Dec 2026 19:00, STATUS: NOT APPLIED YET (campaign scout without Chrome)
+## BATCH 13: written 14 Dec 2026 19:00, STATUS: APPLIED on 14 Dec 2026 (19:39 Brussels) from a chat on the clipper PC: O1 changed (scout reads state/cr/summary.md, Chrome only to join/check one campaign; failing job or summary >8 h old → one note and stop; scout stays paused), O2 unchanged
 
 Why: Jeroen (14 Dec 2026, "go"): take Content Rewards campaign checks out of Chrome. The discover page loads its
 campaigns from a public JSON API (no login). The GitHub workflow `cr-campaigns` (every 3 h) reads it with
