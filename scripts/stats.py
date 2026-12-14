@@ -210,7 +210,8 @@ def facebook_rows(acc, token, days):
     except RuntimeError as e:
         FB_LAST_ERR["page"] = str(e)[:200]
     cutoff = datetime.now(timezone.utc) - timedelta(days=days)
-    fields = "id,description,created_time,permalink_url,length"
+    # likes/comments summaries work with pages_read_engagement alone (play counts need read_insights)
+    fields = "id,description,created_time,permalink_url,length,likes.limit(0).summary(true),comments.limit(0).summary(true)"
     url, params, rows = f"{G}/{pid}/video_reels", {"fields": fields, "limit": 50}, []
     try:
         d = publish_fb.req("GET", url, token, params)
@@ -234,8 +235,11 @@ def facebook_rows(acc, token, days):
                          "views": _first(ins, "fb_reels_total_plays", "blue_reels_play_count",
                                          "post_video_views", "total_video_views"),
                          "reach": _first(ins, "post_impressions_unique", "total_video_impressions_unique"),
-                         "likes": _first(ins, "post_video_likes_by_reaction_type", "post_video_reactions"),
-                         "comments": _num(sa.get("COMMENT")), "shares": _num(sa.get("SHARE")),
+                         "likes": _first(ins, "post_video_likes_by_reaction_type", "post_video_reactions")
+                         or (v.get("likes") or {}).get("summary", {}).get("total_count"),
+                         "comments": _num(sa.get("COMMENT")) if "COMMENT" in sa
+                         else (v.get("comments") or {}).get("summary", {}).get("total_count"),
+                         "shares": _num(sa.get("SHARE")),
                          "avg_watch_ms": _first(ins, "post_video_avg_time_watched", "total_video_avg_time_watched"),
                          "account": acc["name"], "metrics_seen": sorted(ins)})
         nxt = d.get("paging", {}).get("next")
@@ -245,7 +249,11 @@ def facebook_rows(acc, token, days):
     i = {"page": pinfo.get("name") or page.get("name"), "followers": pinfo.get("followers_count"),
          "likes": pinfo.get("fan_count"), "reels": len(rows)}
     if rows and all(r["views"] is None for r in rows):
-        i["insights_error"] = FB_LAST_ERR.get("err") or "video_insights gave no play count (metrics: " + \
+        e = FB_LAST_ERR.get("err") or ""
+        if "read_insights" in e:
+            e = ("the Page token lacks the read_insights permission: plays/reach/watch time unknown, "
+                 "likes and comments still counted. Fix: new Page token with read_insights added, into FB_PAGE_TOKENS")
+        i["insights_error"] = e or "video_insights gave no play count (metrics: " + \
             ", ".join(rows[0]["metrics_seen"][:12]) + ")"
     return rows, i
 
@@ -395,7 +403,7 @@ def main():
                       "line1": cap.split("\n")[0][:110], "streamer": streamer_of(cap),
                       "views": int(r.get("views") or 0), "reach": int(r.get("reach") or 0),
                       "likes": int(r.get("likes") or 0), "comments": int(r.get("comments") or 0),
-                      "shares": int(r.get("shares") or 0),
+                      "shares": int(r.get("shares") or 0), "plays_unknown": r.get("views") is None,
                       "avg_watch_s": round((r.get("avg_watch_ms") or 0) / 1000, 1)})
     merged = {}
     for p in posts:  # one row per post; keep the highest count if a source repeats a post
@@ -417,6 +425,12 @@ def main():
         if not ps:
             lines += [f"## {plat}: no data", ""]
             continue
+        if all(p.get("plays_unknown") for p in ps):
+            lines.append(f"## {plat} {acct}: {len(ps)} posts, plays unknown (no insights access); "
+                         f"likes {sum(p['likes'] for p in ps)}, comments {sum(p['comments'] for p in ps)}")
+            lines.append("- " + " | ".join(f"{p['posted_utc'][:10]} {p['likes']}/{p['comments']}: {p['line1'][:60]}" for p in ps[:6]))
+            lines.append("")
+            continue
         recent = [p for p in ps if p["age_d"] <= 14 and p["age_d"] >= 1]
         m = med([p["views"] for p in recent]) or 1
         lines.append(f"## {plat} {acct}: {len(ps)} posts, 14-day median views {m:.0f}, total views {sum(p['views'] for p in ps)}")
@@ -429,7 +443,7 @@ def main():
             aw = [p["avg_watch_s"] for p in recent if p.get("avg_watch_s") and p["avg_watch_s"] < 120]
             lines.append(f"- median avg watch {med(aw):.1f} s")
         lines.append(f"- engagement (likes+comments+shares / views) {eng:.2%} (campaigns want 0.8%+)")
-        dead = [p for p in ps if p["views"] == 0 and p["age_d"] >= 0.5]
+        dead = [p for p in ps if p["views"] == 0 and p["age_d"] >= 0.5 and not p.get("plays_unknown")]
         if dead:
             lines.append(f"- DEAD (0 views after 12 h+): {len(dead)}: " + ", ".join(
                 f"{p['posted_utc'][:10]} slot {p['slot']}" for p in dead))
