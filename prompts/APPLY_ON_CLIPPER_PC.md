@@ -1,5 +1,30 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 13: written 14 Dec 2026 19:00, STATUS: NOT APPLIED YET (campaign scout without Chrome)
+
+Why: Jeroen (14 Dec 2026, "go"): take Content Rewards campaign checks out of Chrome. The discover page loads its
+campaigns from a public JSON API (no login). The GitHub workflow `cr-campaigns` (every 3 h) reads it with
+scripts/cr_campaigns.py → state/cr/summary.md: shortlists per lane (GTA, Streamer & IRL, film/TV/music) with $/1K on
+IG/YT/FB, budget left, days of budget left at the current burn rate, ★ for new campaigns, and rule flags (application,
+pre-approval, must use their sound, link in bio, logo). Public market data only; our own campaigns stay with
+pc_housekeeping.py (batch 12). Fits with batch 12, apply after it.
+Apply: in a chat on the clipper PC say "apply batch 13 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
+
+### O1. Content Rewards campaign scout (paused since 3 Dec; change the prompt now so it is cheap when resumed)
+Replace its "browse contentrewards.com/discover" part with: "Read
+https://raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/state/cr/summary.md (shortlists per lane;
+state/cr/discover.json has the full list, read it only if no shortlist fits). Don't browse the discover page. Open
+Chrome only for a campaign you are about to join (to read its hidden rules), and only one not in data/cr/scouted yet.
+PROBLEMS other than "none" or a summary older than 8 h → one note 'cr-campaigns job on GitHub is failing' and stop."
+Film/TV/music stays alert-only (batch 1, section 3). Leave it paused unless Jeroen says otherwise.
+
+### O2. Clipping HQ check and other tasks
+No change.
+
+Reply one line per step: changed / unchanged / failed (why).
+
+---
+
 ## BATCH 12: written 14 Dec 2026 19:00, STATUS: NOT APPLIED YET (scripts take over the mechanical parts of the Clipping HQ check)
 
 Why: Jeroen (14 Dec 2026, "go"): automate what a program can do, keep AI for notes and advice, keep money and notes in

@@ -1,0 +1,38 @@
+name: cr-campaigns
+
+# Content Rewards campaigns from the public API (no login, no Chrome): state/cr/summary.md + json.
+# Fails (GitHub emails Jeroen) when the API format changes; the summary then has a PROBLEMS line.
+on:
+  schedule:
+    - cron: "20 */3 * * *"    # every 3 h at :20 UTC (away from watch-streams :05 and de-scout :35)
+  workflow_dispatch:
+
+concurrency:
+  group: cr-campaigns
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  campaigns:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch campaigns
+        id: fetch
+        run: python scripts/cr_campaigns.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "clipper-bot"
+          git config user.email "clipper-bot@users.noreply.github.com"
+          [ -d state/cr ] || exit 0
+          git add state/cr
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "cr-campaigns: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase -X ours && git push -q && break; sleep 5; done

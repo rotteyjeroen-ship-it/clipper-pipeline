@@ -13,6 +13,7 @@ Claude's scheduled tasks only read the results and make the creative decisions.
 | `shortlist` | inside `watch-streams` (every hour, only for VODs without one); manual rerun via Actions → shortlist | **Pre-digest**: a free model picks the top 5 clips of each ready VOD, tightens start/end and drafts two hooks → `vods/<streamer>/<vod>/shortlist.md` (+ `.json`), ~1K tokens instead of candidates.txt's ~6K. See "Pre-digest" below. |
 | `publish-ig` | on every push to the `outbox` branch | Publishes Instagram Reels through the Instagram API (no Chrome) from an mp4 on the branch or the job's `media_url`, results in `state/published/<id>.json`, then empties the outbox branch. See "Instagram publishing without Chrome". |
 | `de-scout` | hourly at :35 UTC; shortlist Mondays 06:50 Brussels | Samples every German-language GTA 6 stream on Twitch (viewers, daily follower totals) → `state/de_scout/daily/`. Mondays it ranks streamers with 30–1,000 avg viewers on growth, consistency and competition (other YouTube channels already posting their GTA 6 clips) → `state/de_scout/shortlist.md`. Secrets `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET` (Twitch dev app "ViceCityClipsDEHQ"), `YT_API_KEY`. For the German lane / collab outreach. |
+| `cr-campaigns` | every 3 h at :20 UTC | Content Rewards campaigns from the public API the discover page uses (no login): `state/cr/summary.md` (scout shortlists per lane: $/1K on IG/YT/FB, budget left, days of budget left, rule flags), full list in `state/cr/discover.json`. Public market data only: which campaigns we joined stays out of this repo (`config/cr_watch.json` is git-ignored, optional for local runs; our campaigns are checked logged in by `pc_housekeeping.py`). Fails loudly when the API format changes. |
 
 ## For Claude's tasks (read-only, plain HTTPS, no login needed)
 - Who is live: `https://raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/state/live.json`
@@ -22,6 +23,7 @@ Claude's scheduled tasks only read the results and make the creative decisions.
 - Which Instagram accounts can publish through the API: `.../main/state/publish_ready.json`
 - Stats: `.../main/state/stats_summary.md`
 - German streamer scout: `.../main/state/de_scout/shortlist.md`
+- Content Rewards scout shortlists: `.../main/state/cr/summary.md`
 
 ## Scripts (also used inside Claude's cloud workspace)
 - `scripts/find_moments.py <vod url> <out dir>`: 160p download + chunked transcription
