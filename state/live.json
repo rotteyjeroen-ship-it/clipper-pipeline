@@ -1,21 +1,21 @@
 {
  "Boeshi": {
-  "live": true,
-  "title": "These Evile Residents Mane 2026-12-14 05:47",
+  "live": false,
+  "title": "These Evile Residents Mane",
   "lane": "gta",
   "campaign": "boeshi-gta6",
-  "live_since": "2026-12-14T05:47:37+00:00",
+  "live_since": null,
   "last_vod": "2958325042",
-  "checked_at": "2026-12-14T05:47:37+00:00"
+  "checked_at": "2026-12-14T08:16:51+00:00"
  },
  "CaseOh": {
-  "live": true,
+  "live": false,
   "title": "🟨LOSING MY MIND🟨",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-14T03:36:44+00:00",
-  "last_vod": "2955323009",
-  "checked_at": "2026-12-14T05:47:38+00:00"
+  "live_since": null,
+  "last_vod": "2958269581",
+  "checked_at": "2026-12-14T08:16:54+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,16 +24,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2957922346",
-  "checked_at": "2026-12-14T05:47:39+00:00"
+  "checked_at": "2026-12-14T08:16:56+00:00"
  },
  "xQc": {
-  "live": true,
-  "title": "🛜LIVE🛜ALERT🛜LOCKIN🛜BIG🛜DAY🛜DRAMA🛜NEWS🛜VIDEOS🛜HYPERCODING🛜REAL VIDEO GAMES🛜FOR EVERYONE🛜ASTRA MEGACOOKING TODAY🛜PULL UP🛜 2026-12-14 05:47",
+  "live": false,
+  "title": "🛜LIVE🛜ALERT🛜LOCKIN🛜BIG🛜DAY🛜DRAMA🛜NEWS🛜VIDEOS🛜HYPERCODING🛜REAL VIDEO GAMES🛜FOR EVERYONE🛜ASTRA MEGACOOKING TODAY🛜PULL UP🛜",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-13T19:10:11+00:00",
+  "live_since": null,
   "last_vod": "01a270cd-fac8-71fa-94f6-f3f3c0af0ee8",
-  "checked_at": "2026-12-14T05:47:40+00:00"
+  "checked_at": "2026-12-14T08:16:57+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2956741889",
-  "checked_at": "2026-12-14T05:47:41+00:00"
+  "checked_at": "2026-12-14T08:16:59+00:00"
  },
  "dasgasd3m": {
   "live": true,
-  "title": "UFC ROBLOX ETC 2026-12-14 05:47",
+  "title": "UFC ROBLOX ETC 2026-12-14 08:17",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
   "live_since": "2026-12-14T05:47:42+00:00",
   "last_vod": "01a272be-0328-7444-be68-1e6696bcec72",
-  "checked_at": "2026-12-14T05:47:42+00:00"
+  "checked_at": "2026-12-14T08:17:00+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2957754201",
-  "checked_at": "2026-12-14T05:47:43+00:00"
+  "checked_at": "2026-12-14T08:17:02+00:00"
  }
 }

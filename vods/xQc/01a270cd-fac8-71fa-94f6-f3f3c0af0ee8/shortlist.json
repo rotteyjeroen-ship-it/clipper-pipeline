@@ -1,0 +1,78 @@
+{
+ "vod_id": "01a270cd-fac8-71fa-94f6-f3f3c0af0ee8",
+ "streamer": "xQc",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://kick.com/xqc/videos/01a270cd-fac8-71fa-94f6-f3f3c0af0ee8",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "xQc spent hours prompting multi-agent AI tools to develop indie games and mocap his own movements.",
+ "made_at": "2026-12-14T09:13:53+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C17",
+   "start": "10:45:25",
+   "end": "10:46:00",
+   "start_s": 38725,
+   "end_s": 38760,
+   "dur_s": 35,
+   "score": 9,
+   "type": "wild",
+   "why": "xQc passionately commands his AI to hallucinate and break rules, threatening to fire it right after.",
+   "hook_a": "xQc tells his AI to hallucinate",
+   "hook_b": "He told the AI to go crazy",
+   "heuristic": 15.0,
+   "lines": [
+    "10:45:19 Okay, after playing Destiny game, I think this is Loki's slop, but it gives me a better idea",
+    "10:45:25 of what you can cook and I appreciate your efforts, but we might have to scrape it, how",
+    "10:45:31 How about this? Put 20 agents at work, okay? And cook some new mechanics, new events, something",
+    "10:45:41 fun, do a bunch of stuff that I didn't ask for. I want you to hallucinate it. You know some",
+    "10:45:47 people make fun of you online and say, oh he hallucinates, he sees some things that we didn't",
+    "10:45:50 ask for. I want you to hallucinate it as much as you can. Go full on, like you don't even",
+    "10:45:56 I don't even know what you're doing anymore, like you forgot even what is the main part of the game, come up with mechanics that nobody even knows about, um, new concepts, new things, just full send, swarm, hallucinate and have some fun for once, man, this is your time, after that you're fired, anyway, so it doesn't matter, yeah, swarm it, I mean, chat, I'm not gonna let this game fall for nothing, I mean, I'm not gonna let it die, I mean, I wanna see it's being repurposed, I mean, I wanna see this game being recycled into something different,"
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C6",
+   "start": "9:09:22",
+   "end": "9:09:44",
+   "start_s": 32962,
+   "end_s": 32984,
+   "dur_s": 22,
+   "score": 8,
+   "type": "opinion",
+   "why": "xQc explains how he uses AI mocap on years of his own stream footage to make game animations.",
+   "hook_a": "xQc figured out free mocap",
+   "hook_b": "Using his own stream archives for mocap",
+   "heuristic": 11.8,
+   "lines": [
+    "9:09:22 Dude, I'm testing out if the AI can do mocap and no mocap. I'm seeing if it can, if it with a bigger, with a big enough",
+    "9:09:28 catalog of somebody's actions, can it cook something? Buddy, I have so much footage of myself over the years,",
+    "9:09:33 I can, I can probably make this shit do anything.",
+    "9:09:37 Like, the roll was busted. I don't think you understand. Like, like, I'm being a glazer. I think the roll was literally one-to-one."
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C20",
+   "start": "11:07:19",
+   "end": "11:07:45",
+   "start_s": 40039,
+   "end_s": 40065,
+   "dur_s": 26,
+   "score": 7,
+   "type": "funny",
+   "why": "Chat gives xQc a devious idea to feed negative Steam reviews into AI to build a game.",
+   "hook_a": "Chats diabolical game idea",
+   "hook_b": "How to make a game with AI",
+   "heuristic": 12.0,
+   "lines": [
+    "11:06:57 Ball X Pit, how do you make Ball X Pit better? Maybe you're a character and you're 3%? Um,",
+    "11:07:19 you can't, why not? Download the Steam reviews of it, what do you mean by that? What do you",
+    "11:07:30 mean, download the negative reviews and slam it in and just do this game, but with their",
+    "11:07:35 advice, I mean, that sounds diabolical, Loki, what about the Suica game? What about the Suica game?"
+   ]
+  }
+ ]
+}
