@@ -104,3 +104,10 @@ Instagram result. To switch it on, Jeroen: in the Meta app's Facebook Login for 
 permissions pages_show_list, pages_read_engagement, pages_manage_posts, publish_video (+ business_management if
 offered). Log in once with that configuration and put the token in repo secret
 FB_PAGE_TOKENS = {"dailystreamdosehq": "<token>"}; a Page token works too.
+
+## Public dashboard and housekeeping (batch 12, 14 Dec 2026)
+- `scripts/build_public.py` (clip-stats Action) → `docs/dashboard.html` + `docs/data/stats.json` (public stats on GitHub Pages:
+  https://rotteyjeroen-ship-it.github.io/clipper-pipeline/dashboard.html), `state/history.json`, `state/digest.md` (what the
+  Clipping HQ check reads) and `state/campaign_posts.json` (campaign clips in the private artifact's format). No money here.
+- `scripts/pc_housekeeping.py` (clipper PC, daily 09:30, installed by `install_housekeeping.cmd`): Content Rewards pages via
+  headless Chrome and Buffer cleanup, written to a local file only.

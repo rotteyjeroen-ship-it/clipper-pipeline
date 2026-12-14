@@ -1,5 +1,42 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 12: written 14 Dec 2026 19:00, STATUS: NOT APPLIED YET (scripts take over the mechanical parts of the Clipping HQ check)
+
+Why: Jeroen (14 Dec 2026, "go"): automate what a program can do, keep AI for notes and advice, keep money and notes in
+the private artifact. Done in the repo: scripts/build_public.py runs in the clip-stats Action and writes the public
+dashboard (docs/dashboard.html + docs/data/stats.json, live at
+https://rotteyjeroen-ship-it.github.io/clipper-pipeline/dashboard.html), state/history.json, state/digest.md (1-2 KB,
+replaces stats_summary.md for the check) and state/campaign_posts.json (only clips that can count for a campaign,
+already in the artifact's data/stats/posts format). The private artifact keeps notes, campaigns, clips close to
+paying, the Buffer queue and the message box, with a link to the public page. scripts/pc_housekeeping.py runs on the
+clipper PC daily at 09:30: reads the Content Rewards pages with Chrome itself (headless, own profile, no AI) and
+cleans up Buffer (deletes failed posts whose slot passed 12 h+, max 5 a run), writing housekeeping\latest.md.
+Apply: in a chat on the clipper PC say "apply batch 12 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
+
+### N1. Install the housekeeping script (Claude + Jeroen, ~3 min)
+Download scripts/pc_housekeeping.py and scripts/install_housekeeping.cmd from main into
+C:\Users\clipper\Clipper\housekeeping\ (same way as K1). Write C:\Users\clipper\Clipper\housekeeping\cr_urls.txt with
+one line "<id> <url>" per Content Rewards campaign doc in the Clipping HQ artifact (data/cr/campaigns) whose status
+doesn't start with "Ended". Then Jeroen double-clicks install_housekeeping.cmd: it creates the daily 09:30 task
+"Clipper housekeeping", opens a Chrome window with a separate profile where he signs in to Content Rewards once
+(then closes it), and does a dry run.
+Check latest.md: every campaign line "ok" (no LOGIN NEEDED / FAILED) and a "## Buffer" section without FAILED.
+If Chrome is blocked or a page stays FAILED: tell Jeroen, leave the task in place (the check falls back to Chrome).
+If Buffer says "Delete FAILED" with a GraphQL error about deletePost, report the error text so the mutation can be fixed.
+
+### N2. Clipping HQ check: new prompt
+Replace the task prompt with prompts/clipping_hq_check.txt from main. Before saving, compare with the live prompt:
+keep any rule the live one has that the new one doesn't cover, EXCEPT the old stats copying (data/stats/daily,
+stats_summary.md every run) and the Buffer list_posts step, which are replaced on purpose. Keep the schedule (Mondays +
+Thursdays) and use Sonnet for this task if it isn't already.
+
+### N3. Other tasks
+No change. The Clip link submitter and Chrome poster still use Chrome for Content Rewards submissions.
+
+Reply one line per step: changed / unchanged / failed (why).
+
+---
+
 ## BATCH 11: written 11 Dec 2026 14:35, STATUS: NOT APPLIED YET (YouTube uploads through the API)
 
 Why: Google closed the YouTube API audit request on 11 Dec 2026: since 2 Nov 2026 YouTube no longer locks uploads

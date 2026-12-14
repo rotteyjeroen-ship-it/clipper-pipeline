@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Clip stats</title>
+<style>
+:root{--bg:#faf9f5;--panel:#fff;--fg:#1f1e1c;--muted:#6b6a65;--line:#e6e3da;--ok:#2f7d4f;--warn:#b26a00;--bad:#b3261e;
+ --c1:#3b6fd8;--c2:#d9480f;--c3:#2f9e44;--c4:#ae3ec9;--c5:#0c8599;--c6:#c99a00;}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1b19;--panel:#262522;--fg:#ecebe6;--muted:#a3a19a;--line:#3a3934;--ok:#5fbf85;--warn:#e0a03a;--bad:#ef6b62;}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:20px}
+h1{font:400 30px Georgia,serif;margin:0}h2{font-size:17px;font-weight:600;margin:0 0 10px}
+.muted{color:var(--muted);font-size:13px}.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}
+.plat{display:flex;align-items:center;gap:8px;font-weight:600;margin-bottom:10px}.dot{width:10px;height:10px;border-radius:50%}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}.kl{font-size:12px;color:var(--muted)}.kv{font:20px Georgia,serif;font-variant-numeric:tabular-nums}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{text-align:left;font-weight:600;color:var(--muted);font-size:12px;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer}
+td{padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}td.n,th.n{text-align:right}td.t{white-space:normal;min-width:220px}
+a{color:inherit}select{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:4px 8px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:8px}
+.chart{position:relative}.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted);margin-bottom:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
+.tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:4px 8px;font-size:12px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+svg text{fill:var(--muted);font-size:11px}
+</style></head><body><main>
+<header>
+ <h1>Clip stats</h1>
+ <p class="muted">Public numbers of the clipping channels, built by GitHub Actions from the YouTube, Instagram and Facebook APIs. Times in Brussels time. Campaigns and earnings are not on this page.</p>
+ <p id="fresh" class="muted">Loading…</p>
+ <p id="problems" class="warn" hidden></p>
+</header>
+
+<section><h2>Per page</h2><div class="grid" id="cards"></div>
+<p class="muted">Interaction = (likes + comments + shares) / views, goal 0.8%. Zero-view = clips older than 12 h with 0 views. "Left in 3 s" = share of viewers who swiped away in the first 3 seconds (Instagram only; lower is better).</p></section>
+
+<section class="card"><h2>Evolution</h2>
+ <div class="row"><label for="metric" class="muted">Show</label>
+  <select id="metric"><option value="views">Views (last 3 weeks)</option><option value="followers">Followers / subscribers</option><option value="clips_online">Clips online</option></select></div>
+ <div class="chart" id="evo"></div>
+ <p class="muted">One point per day. Points before 14 Dec 2026 come from the old tracker and are not exactly comparable.</p></section>
+
+<section class="card"><h2>What works</h2>
+ <p class="muted">Median views compared with the median clip of the same page (1.00 = normal). Groups under 3 clips are marked early.</p>
+ <div class="two"><div class="wrap" id="by-streamer"></div><div class="wrap" id="by-slot"></div></div></section>
+
+<section class="card"><h2>Repost candidates</h2><p id="repost-line"></p><div class="wrap" id="repost"></div>
+ <p class="muted">Instagram clips 3 to 10 days old with at least 500 views and at least twice their page's median.</p></section>
+
+<section class="card"><h2>Every clip</h2>
+ <div class="row"><label for="acct" class="muted">Page</label><select id="acct"><option value="all">All pages</option></select></div>
+ <div class="wrap" id="clips"></div><p class="muted">Newest first, last 3 weeks. Click a column title to sort.</p></section>
+</main>
+<script>
+const COLORS={ig_leo:'var(--c1)',ig_dsd:'var(--c2)',fb_dsd:'var(--c3)',yt_leo:'var(--c4)',yt_dsd:'var(--c5)',yt_de:'var(--c6)'};
+const DOT={instagram:'#E1306C',facebook:'#1877F2',youtube:'#FF0000'};
+const fmtN=(v)=>v==null||isNaN(v)?'—':Math.round(v).toLocaleString('en-US');
+const when=(iso)=>iso?new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Brussels',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}).format(new Date(iso)):'—';
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
+const link=(url,label)=>{if(/^https?:\/\//.test(url||'')){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener';return a;}return document.createTextNode(label);};
+const median=(a)=>{a=a.filter(x=>x!=null).sort((x,y)=>x-y);if(!a.length)return null;const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2;};
+let D=null;
+
+function table(host,cols,rows,sortKey,desc=true){
+  let key=sortKey,dsc=desc;
+  const draw=()=>{
+    const t=el('table'),hd=el('tr');
+    cols.forEach(c=>{const th=el('th',c.label+(c.key===key?(dsc?' ↓':' ↑'):''),c.num?'n':'');th.onclick=()=>{dsc=c.key===key?!dsc:true;key=c.key;draw();};hd.append(th);});
+    const th=el('thead');th.append(hd);t.append(th);const tb=el('tbody');
+    const sorted=[...rows].sort((a,b)=>{const x=a[key],y=b[key];if(x==null)return 1;if(y==null)return -1;return (x<y?-1:x>y?1:0)*(dsc?-1:1);});
+    if(!sorted.length){const tr=el('tr'),td=el('td','Nothing yet.','muted');td.colSpan=cols.length;tr.append(td);tb.append(tr);}
+    sorted.forEach(r=>{const tr=el('tr');cols.forEach(c=>{const td=el('td',null,(c.num?'n ':'')+(c.wrap?'t':''));const v=c.render?c.render(r):r[c.key];if(v instanceof Node)td.append(v);else td.textContent=v==null?'—':v;if(c.cls)td.className+=' '+(c.cls(r)||'');tr.append(td);});tb.append(tr);});
+    t.append(tb);host.replaceChildren(t);
+  };draw();
+}
+
+function cards(){
+  const host=document.getElementById('cards');host.replaceChildren();
+  D.accounts.forEach(a=>{
+    const plat=a.acct.startsWith('ig')?'instagram':a.acct.startsWith('fb')?'facebook':'youtube';
+    const c=el('div',null,'card'),p=el('div',null,'plat'),dot=el('span',null,'dot');dot.style.background=DOT[plat];p.append(dot,a.name);c.append(p);
+    const old=D.history.filter(r=>r.acct===a.acct&&r.followers!=null).sort((x,y)=>x.date<y.date?-1:1);
+    const ref=old.filter(r=>Date.parse(r.date)<=Date.now()-6.5*864e5).pop();
+    const delta=ref&&a.followers!=null?a.followers-ref.followers:null;
+    const k=el('div',null,'kpis');
+    const add=(l,v,cls)=>{const d=el('div');d.append(el('div',l,'kl'),el('div',v,'kv '+(cls||'')));k.append(d);};
+    add(plat==='youtube'?'Subscribers (7 d)':'Followers (7 d)',fmtN(a.followers)+(delta==null?'':' ('+(delta>=0?'+':'')+delta+')'));
+    add('Clips online',fmtN(a.clips_online));add('Posted last 7 days',fmtN(a.posted_7d));add('Views, last 3 weeks',fmtN(a.views));
+    add('Median views',fmtN(a.median_views));
+    add('Interaction',a.engagement_pct==null?'—':a.engagement_pct.toFixed(2)+'%',a.engagement_pct==null?'':a.engagement_pct>=0.8?'ok':'warn');
+    if(a.skip_pct!=null)add('Left in 3 s (median)',a.skip_pct+'%',a.skip_pct<=25?'ok':a.skip_pct>45?'bad':'warn');
+    if(a.watch_s!=null)add('Avg watch (median)',a.watch_s.toFixed(1)+' s');
+    add('Zero-view clips',fmtN(a.dead),a.dead?'warn':'');
+    c.append(k);host.append(c);
+  });
+}
+
+function evo(){
+  const host=document.getElementById('evo'),key=document.getElementById('metric').value;host.replaceChildren();
+  const names=Object.fromEntries(D.accounts.map(a=>[a.acct,a.name]));
+  const pts=D.history.filter(r=>r[key]!=null&&names[r.acct]).map(r=>({acct:r.acct,t:Date.parse(r.date+'T12:00:00Z'),v:+r[key],date:r.date}));
+  if(!pts.length){host.textContent='No data yet.';return;}
+  const leg=el('div',null,'legend');Object.keys(names).forEach(a=>{if(pts.some(p=>p.acct===a)){const s=el('span'),i=el('i');i.style.background=COLORS[a];s.append(i,names[a]);leg.append(s);}});host.append(leg);
+  const W=host.clientWidth||600,H=260,m={t:10,r:14,b:24,l:48};
+  const t0=Math.min(...pts.map(p=>p.t)),t1=Math.max(...pts.map(p=>p.t))||t0+1,vmax=Math.max(1,...pts.map(p=>p.v));
+  const step=Math.pow(10,Math.floor(Math.log10(vmax)));const top=Math.ceil(vmax/step)*step;
+  const x=t=>m.l+(t1===t0?0:(t-t0)/(t1-t0))*(W-m.l-m.r),y=v=>H-m.b-(v/top)*(H-m.t-m.b);
+  const NS='http://www.w3.org/2000/svg',svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('width','100%');
+  const mk=(n,at)=>{const e=document.createElementNS(NS,n);for(const k in at)e.setAttribute(k,at[k]);svg.append(e);return e;};
+  for(let i=0;i<=4;i++){const v=top*i/4;mk('line',{x1:m.l,x2:W-m.r,y1:y(v),y2:y(v),stroke:'var(--line)'});const tx=mk('text',{x:m.l-6,y:y(v)+4,'text-anchor':'end'});tx.textContent=v>=1000?(v/1000)+'k':v;}
+  const days=[...new Set(pts.map(p=>p.date))].sort();const every=Math.max(1,Math.ceil(days.length/Math.max(2,Math.floor(W/80))));
+  days.forEach((d,i)=>{if(i%every)return;const tx=mk('text',{x:x(Date.parse(d+'T12:00:00Z')),y:H-6,'text-anchor':'middle'});tx.textContent=new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short'});});
+  const tip=el('div',null,'tip');tip.style.opacity=0;
+  Object.keys(names).forEach(a=>{const arr=pts.filter(p=>p.acct===a).sort((p,q)=>p.t-q.t);if(!arr.length)return;
+    mk('path',{d:arr.map((p,i)=>(i?'L':'M')+x(p.t)+','+y(p.v)).join(''),fill:'none',stroke:COLORS[a],'stroke-width':2});
+    arr.forEach(p=>{const c=mk('circle',{cx:x(p.t),cy:y(p.v),r:4,fill:COLORS[a]});
+      c.addEventListener('pointerenter',ev=>{const r=host.getBoundingClientRect();tip.textContent=names[a]+': '+fmtN(p.v)+' on '+p.date;tip.style.left=Math.min(ev.clientX-r.left+8,W-240)+'px';tip.style.top=(ev.clientY-r.top-10)+'px';tip.style.opacity=1;});
+      c.addEventListener('pointerleave',()=>tip.style.opacity=0);});});
+  host.append(svg,tip);
+}
+
+function groups(){
+  const med={};D.accounts.forEach(a=>med[a.acct]=a.median_views);
+  const live=D.clips.filter(c=>(c.age_d||0)>=0.5&&!c.plays_unknown);
+  const by=(k)=>{const g={};live.forEach(c=>{const m=med[c.acct];(g[c[k]||'other']=g[c[k]||'other']||[]).push({v:c.views||0,n:m?(c.views||0)/m:0});});
+    return Object.entries(g).map(([key,v])=>({key:key+(v.length<3?' (early)':''),n:v.length,views:median(v.map(x=>x.v)),norm:Math.round(100*median(v.map(x=>x.n)))/100,zero:v.filter(x=>x.v===0).length,early:v.length<3}));};
+  const cols=(label)=>[{key:'key',label},{key:'n',label:'Clips',num:1},{key:'views',label:'Median views',num:1,render:r=>fmtN(r.views)},
+    {key:'norm',label:'vs normal',num:1,render:r=>r.norm.toFixed(2),cls:r=>r.early?'muted':r.norm>=1.2?'ok':r.norm<0.8?'bad':'warn'},{key:'zero',label:'Zero-view',num:1}];
+  table(document.getElementById('by-streamer'),cols('Streamer'),by('streamer'),'norm');
+  table(document.getElementById('by-slot'),cols('Posting time'),by('slot'),'key',false);
+}
+
+function repost(){
+  const med={};D.accounts.forEach(a=>med[a.acct]=a.median_views||0);
+  const rows=D.clips.filter(c=>c.platform==='instagram'&&c.age_d>=3&&c.age_d<=10).map(c=>({...c,median:med[c.acct],times:med[c.acct]?Math.round(100*c.views/med[c.acct])/100:0,
+    cand:med[c.acct]>0&&c.views>=500&&c.views>=2*med[c.acct]}));
+  const c=rows.filter(r=>r.cand).sort((a,b)=>b.times-a.times),best=[...rows].sort((a,b)=>b.times-a.times)[0];
+  document.getElementById('repost-line').textContent=c.length?c.length+' clip(s) qualify. Best: '+c[0].line+' ('+fmtN(c[0].views)+' views).':'No repost candidate right now.'+(best?' Closest: '+best.line+' ('+fmtN(best.views)+' views, '+best.times+'x the page median).':'');
+  const names=Object.fromEntries(D.accounts.map(a=>[a.acct,a.name]));
+  table(document.getElementById('repost'),[{key:'line',label:'Clip',wrap:1,render:r=>link(r.url,r.line||'—')},{key:'acct',label:'Page',render:r=>names[r.acct]},
+    {key:'age_d',label:'Age (d)',num:1},{key:'views',label:'Views',num:1,render:r=>fmtN(r.views)},{key:'times',label:'x median',num:1},
+    {key:'cand',label:'Verdict',render:r=>r.cand?'Repost':'Not yet',cls:r=>r.cand?'ok':'muted'}],rows.slice(0,10),'times');
+}
+
+function clips(){
+  const v=document.getElementById('acct').value,names=Object.fromEntries(D.accounts.map(a=>[a.acct,a.name]));
+  const rows=D.clips.filter(c=>v==='all'||c.acct===v);
+  table(document.getElementById('clips'),[{key:'line',label:'Clip',wrap:1,render:r=>link(r.url,r.line||'—')},{key:'acct',label:'Page',render:r=>names[r.acct]},
+    {key:'posted_utc',label:'Posted',render:r=>when(r.posted_utc)},{key:'views',label:'Views',num:1,render:r=>fmtN(r.views),cls:r=>r.views===0&&r.age_d>=0.5?'bad':''},
+    {key:'likes',label:'Likes',num:1},{key:'comments',label:'Comments',num:1},
+    {key:'skip_pct',label:'Left in 3 s',num:1,render:r=>r.skip_pct==null?'—':r.skip_pct+'%',cls:r=>r.skip_pct==null?'':r.skip_pct<=25?'ok':r.skip_pct>45?'bad':'warn'},
+    {key:'watch_s',label:'Avg watch',num:1,render:r=>r.watch_s==null?'—':r.watch_s.toFixed(1)+' s'}],rows,'posted_utc');
+}
+
+fetch('data/stats.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(d=>{
+  D=d;const h=Math.round((Date.now()-Date.parse(d.generated_utc))/36e5);
+  const f=document.getElementById('fresh');f.textContent='API numbers from '+when(d.generated_utc)+' ('+h+' h ago)'+(h>12?': older than 12 h, the stats job may be failing.':'.');if(h>12)f.className='warn';
+  if(d.problems&&d.problems.length){const p=document.getElementById('problems');p.hidden=false;p.textContent='Problems: '+d.problems.join('; ');}
+  const sel=document.getElementById('acct');d.accounts.forEach(a=>sel.append(new Option(a.name,a.acct)));
+  cards();evo();groups();repost();clips();
+  document.getElementById('metric').onchange=evo;sel.onchange=clips;let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(evo,150);});
+}).catch(e=>{document.getElementById('fresh').textContent='Could not load the stats: '+e.message;});
+</script>
+</body></html>
