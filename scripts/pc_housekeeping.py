@@ -54,7 +54,7 @@ class _Brussels(tzinfo):
 
 try:
     from zoneinfo import ZoneInfo
-    _BXL = _BXL
+    _BXL = ZoneInfo("Europe/Brussels")
 except Exception:  # no tzdata on Windows: use the built-in rule
     _BXL = _Brussels()
 
@@ -62,7 +62,7 @@ HOME = os.environ.get("CLIPPER_HOME", r"C:\Users\clipper")
 BASE = os.environ.get("HK_DIR", os.path.join(HOME, "Clipper", "housekeeping"))
 SECRETS = os.environ.get("PCU_SECRETS", os.path.join(HOME, "clipper-secrets"))
 PROFILE = os.path.join(SECRETS, "cr-chrome-profile")
-BXL = ZoneInfo("Europe/Brussels")
+BXL = _BXL
 BUFFER_API = "https://api.buffer.com"
 BUFFER_ORG = os.environ.get("BUFFER_ORG_ID", "6afef8e4668f7d3c7badb0ee")
 CHANNELS = {"6afef955ece6dfde5f1e9729": "Instagram leonidadashcam123", "6b12972a8541f09ecb411a79": "Instagram dailystreamdosehq",
