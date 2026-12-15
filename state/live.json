@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2958325042",
-  "checked_at": "2026-12-15T21:06:56+00:00"
+  "checked_at": "2026-12-15T23:14:44+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,25 +15,25 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2959157269",
-  "checked_at": "2026-12-15T21:06:58+00:00"
+  "checked_at": "2026-12-15T23:14:45+00:00"
  },
  "Jynxzi": {
   "live": true,
-  "title": "[714/730] 🔴 CHESS -> JYNXZI ESPORTS @ 6PM ET 🔴 2026-12-15 21:07",
+  "title": "[714/730] 🔴 CHESS -> JYNXZI ESPORTS @ 6PM ET 🔴 2026-12-15 23:14",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": "2026-12-15T21:07:00+00:00",
   "last_vod": "2959698980",
-  "checked_at": "2026-12-15T21:07:00+00:00"
+  "checked_at": "2026-12-15T23:14:47+00:00"
  },
  "xQc": {
-  "live": false,
-  "title": "🛜LIVE🛜ALERT🛜LOCKIN🛜BIG🛜DAY🛜DRAMA🛜NEWS🛜VIDEOS🛜HYPERCODING🛜REAL VIDEO GAMES🛜FOR EVERYONE🛜ASTRA MEGACOOKING TODAY🛜PULL UP🛜",
+  "live": true,
+  "title": "🐃LIVE🐃ALERT🐃DRAMA🐃NEWS🐃VIDEOS🐃REACTS🐃THINGS🐃LOCK IN🐃SLOP CODDING A LITTLE🐃BIG PROGRESS🐃ON GAME🐃MAYBE RELEASE TODAY?🐃BOOP🐃 2026-12-15 23:14",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "01a270cd-fac8-71fa-94f6-f3f3c0af0ee8",
-  "checked_at": "2026-12-15T21:07:01+00:00"
+  "live_since": "2026-12-15T23:14:48+00:00",
+  "last_vod": "01a27b9c-cb78-77b5-b7ca-409f9e53b393",
+  "checked_at": "2026-12-15T23:14:48+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,7 +42,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2956741889",
-  "checked_at": "2026-12-15T21:07:02+00:00"
+  "checked_at": "2026-12-15T23:14:49+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,7 +51,7 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a27817-7160-78d2-856d-f15e4350c0b0",
-  "checked_at": "2026-12-15T21:07:03+00:00"
+  "checked_at": "2026-12-15T23:14:50+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2957754201",
-  "checked_at": "2026-12-15T21:07:04+00:00"
+  "checked_at": "2026-12-15T23:14:51+00:00"
  }
 }
