@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a27817-7160-78d2-856d-f15e4350c0b0",
+  "streamer": "dasgasd3m",
+  "platform": "kick",
+  "lane": "gta",
+  "campaign": "dasgasd3m-ruckus",
+  "url": "https://kick.com/dasgasd3m/videos/01a27817-7160-78d2-856d-f15e4350c0b0",
+  "title": "UFC ROBLOX ETC",
+  "duration_s": 29458,
+  "stream_start_utc": "2026-12-15T05:05:32+00:00",
+  "processed_at": "2026-12-15T15:10:48+00:00",
+  "processing_s": 5709,
+  "transcribed_last_hours": null,
+  "path": "vods/dasgasd3m/01a27817-7160-78d2-856d-f15e4350c0b0"
+ },
+ {
   "vod_id": "2959157269",
   "streamer": "CaseOh",
   "platform": "twitch",
@@ -870,35 +885,5 @@
   "processing_s": 579,
   "transcribed_last_hours": 4,
   "path": "vods/Jynxzi/2946214158"
- },
- {
-  "vod_id": "2945981026",
-  "streamer": "Boeshi",
-  "platform": "twitch",
-  "lane": "gta",
-  "campaign": "boeshi-gta6",
-  "url": "https://www.twitch.tv/videos/2945981026",
-  "title": "Streaming GTA 6 (gone wrong)",
-  "duration_s": 11402,
-  "stream_start_utc": "2026-12-01T06:59:43+00:00",
-  "processed_at": "2026-12-01T10:46:39+00:00",
-  "processing_s": 432,
-  "transcribed_last_hours": null,
-  "path": "vods/Boeshi/2945981026"
- },
- {
-  "vod_id": "2945860555",
-  "streamer": "CaseOh",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2945860555",
-  "title": "🟨LOSING MY MIND🟨",
-  "duration_s": 14396,
-  "stream_start_utc": "2026-12-01T03:03:28+00:00",
-  "processed_at": "2026-12-01T08:16:45+00:00",
-  "processing_s": 448,
-  "transcribed_last_hours": 4,
-  "path": "vods/CaseOh/2945860555"
  }
 ]

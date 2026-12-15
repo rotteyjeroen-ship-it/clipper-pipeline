@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2958325042",
-  "checked_at": "2026-12-15T11:37:52+00:00"
+  "checked_at": "2026-12-15T13:35:32+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2959157269",
-  "checked_at": "2026-12-15T11:37:53+00:00"
+  "checked_at": "2026-12-15T13:35:33+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2958752265",
-  "checked_at": "2026-12-15T11:37:54+00:00"
+  "checked_at": "2026-12-15T13:35:34+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a270cd-fac8-71fa-94f6-f3f3c0af0ee8",
-  "checked_at": "2026-12-15T11:37:55+00:00"
+  "checked_at": "2026-12-15T13:35:35+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2956741889",
-  "checked_at": "2026-12-15T11:37:55+00:00"
+  "checked_at": "2026-12-15T13:35:36+00:00"
  },
  "dasgasd3m": {
-  "live": true,
-  "title": "UFC ROBLOX ETC 2026-12-15 11:37",
+  "live": false,
+  "title": "UFC ROBLOX ETC",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
-  "live_since": "2026-12-15T05:40:37+00:00",
+  "live_since": null,
   "last_vod": "01a27817-7160-78d2-856d-f15e4350c0b0",
-  "checked_at": "2026-12-15T11:37:56+00:00"
+  "checked_at": "2026-12-15T13:35:37+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2957754201",
-  "checked_at": "2026-12-15T11:37:57+00:00"
+  "checked_at": "2026-12-15T13:35:38+00:00"
  }
 }

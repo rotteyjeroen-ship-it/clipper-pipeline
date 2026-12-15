@@ -1,0 +1,31 @@
+{
+ "vod_id": "01a27817-7160-78d2-856d-f15e4350c0b0",
+ "streamer": "dasgasd3m",
+ "lane": "gta",
+ "campaign": "dasgasd3m-ruckus",
+ "url": "https://kick.com/dasgasd3m/videos/01a27817-7160-78d2-856d-f15e4350c0b0",
+ "backend": "gemini/gemini-flash-lite-latest",
+ "notes": "Streamer plays GTA and reacts to chat ideas and discoveries like sticky bombing a deer.",
+ "made_at": "2026-12-15T15:15:01+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "D1",
+   "start": "2:58:15",
+   "end": "2:58:45",
+   "start_s": 10695,
+   "end_s": 10725,
+   "dur_s": 30,
+   "score": 8,
+   "type": "discovery",
+   "why": "Streamer discovers a funny trick to kill people in the nightclub using sticky bombs and a deer.",
+   "hook_a": "GTA 6 players found a secret kill method",
+   "hook_b": "How to clear a nightclub in GTA 6",
+   "heuristic": 6.8,
+   "lines": [
+    "2:58:04 I'm gonna make a beat with that dead nigga, type shit, alright, he can join whenever, he can join whenever, he looks busy, nah, that's, that's fire though, hell nah, yo, I need to add more soundboards, yo, what the fuck is this, I look you wanna play GTA, I'm only 18 missions from being done with the game, yeah, someone forgot a way to kill people in the night club by attaching sticky bombs to a deer, I wanna do this, bro, creative this, fuck, but how do you get a deer into the club, that fur meat coat,",
+    "2:58:44 Haha, damn, damn that's so fire, how's this nigga Jason not dying, oh yeah he gotta have God Mode on, yeah cuz what the fuck, he would have been toast right there, nah he had to do a mod to get in there, there's no fucking way, that fucking deer is launching, my question is how do you attach that many stinky bombs, and why are people not dying in the club, Jason dies, what are you talking about, just seeing bodies flying,"
+   ]
+  }
+ ]
+}
