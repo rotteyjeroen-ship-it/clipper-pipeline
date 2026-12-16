@@ -1,21 +1,21 @@
 {
  "Boeshi": {
-  "live": true,
-  "title": "These Evile Residents Mane 2026-12-16 06:52",
+  "live": false,
+  "title": "These Evile Residents Mane",
   "lane": "gta",
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2960118040",
-  "checked_at": "2026-12-16T06:52:24+00:00"
+  "checked_at": "2026-12-16T10:53:32+00:00"
  },
  "CaseOh": {
   "live": false,
   "title": "🟨LOSING MY MIND🟨",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-16T03:40:08+00:00",
-  "last_vod": "2959157269",
-  "checked_at": "2026-12-16T06:52:25+00:00"
+  "live_since": null,
+  "last_vod": "2960051141",
+  "checked_at": "2026-12-16T10:53:35+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,16 +24,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2959698980",
-  "checked_at": "2026-12-16T06:52:27+00:00"
+  "checked_at": "2026-12-16T10:53:36+00:00"
  },
  "xQc": {
-  "live": true,
-  "title": "🐃LIVE🐃ALERT🐃DRAMA🐃NEWS🐃VIDEOS🐃REACTS🐃THINGS🐃LOCK IN🐃SLOP CODDING A LITTLE🐃BIG PROGRESS🐃ON GAME🐃MAYBE RELEASE TODAY?🐃BOOP🐃 2026-12-16 06:52",
+  "live": false,
+  "title": "🐃LIVE🐃ALERT🐃DRAMA🐃NEWS🐃VIDEOS🐃REACTS🐃THINGS🐃LOCK IN🐃SLOP CODDING A LITTLE🐃BIG PROGRESS🐃ON GAME🐃MAYBE RELEASE TODAY?🐃BOOP🐃",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-15T23:14:48+00:00",
+  "live_since": null,
   "last_vod": "01a27b9c-cb78-77b5-b7ca-409f9e53b393",
-  "checked_at": "2026-12-16T06:52:28+00:00"
+  "checked_at": "2026-12-16T10:53:37+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2959980078",
-  "checked_at": "2026-12-16T06:52:30+00:00"
+  "checked_at": "2026-12-16T10:53:39+00:00"
  },
  "dasgasd3m": {
   "live": true,
-  "title": "live till 8am 2026-12-16 06:52",
+  "title": "live till 8am 2026-12-16 10:53",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
   "live_since": "2026-12-16T03:40:14+00:00",
   "last_vod": "01a27ced-8a80-73e9-aee2-1277e8df073c",
-  "checked_at": "2026-12-16T06:52:31+00:00"
+  "checked_at": "2026-12-16T10:53:40+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2957754201",
-  "checked_at": "2026-12-16T06:52:33+00:00"
+  "checked_at": "2026-12-16T10:53:41+00:00"
  }
 }
