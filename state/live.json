@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2960118040",
-  "checked_at": "2026-12-16T18:41:06+00:00"
+  "checked_at": "2026-12-16T19:36:44+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2960051141",
-  "checked_at": "2026-12-16T18:41:07+00:00"
+  "checked_at": "2026-12-16T19:36:45+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2959698980",
-  "checked_at": "2026-12-16T18:41:09+00:00"
+  "checked_at": "2026-12-16T19:36:46+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,16 +33,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a27b9c-cb78-77b5-b7ca-409f9e53b393",
-  "checked_at": "2026-12-16T18:41:09+00:00"
+  "checked_at": "2026-12-16T19:36:47+00:00"
  },
  "Kai Cenat": {
   "live": false,
-  "title": "🎂BIRTHDAY STREAM🎂",
+  "title": null,
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": null,
-  "last_vod": "2959980078",
-  "checked_at": "2026-12-16T18:41:11+00:00"
+  "last_vod": null,
+  "checked_at": "2026-12-16T19:36:48+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,7 +51,7 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a27ced-8a80-73e9-aee2-1277e8df073c",
-  "checked_at": "2026-12-16T18:41:12+00:00"
+  "checked_at": "2026-12-16T19:36:48+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2957754201",
-  "checked_at": "2026-12-16T18:41:13+00:00"
+  "checked_at": "2026-12-16T19:36:49+00:00"
  }
 }
