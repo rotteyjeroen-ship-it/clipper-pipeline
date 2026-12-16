@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a27ced-8a80-73e9-aee2-1277e8df073c",
+  "streamer": "dasgasd3m",
+  "platform": "kick",
+  "lane": "gta",
+  "campaign": "dasgasd3m-ruckus",
+  "url": "https://kick.com/dasgasd3m/videos/01a27ced-8a80-73e9-aee2-1277e8df073c",
+  "title": "live till 8am",
+  "duration_s": 28364,
+  "stream_start_utc": "2026-12-16T03:37:52+00:00",
+  "processed_at": "2026-12-16T15:45:59+00:00",
+  "processing_s": 5458,
+  "transcribed_last_hours": null,
+  "path": "vods/dasgasd3m/01a27ced-8a80-73e9-aee2-1277e8df073c"
+ },
+ {
   "vod_id": "01a27b9c-cb78-77b5-b7ca-409f9e53b393",
   "streamer": "xQc",
   "platform": "kick",
@@ -885,35 +900,5 @@
   "processing_s": 417,
   "transcribed_last_hours": 4,
   "path": "vods/Jynxzi/2947333912"
- },
- {
-  "vod_id": "01a233fe-0840-76cf-9492-50c3ae1dc676",
-  "streamer": "xQc",
-  "platform": "kick",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://kick.com/xqc/videos/01a233fe-0840-76cf-9492-50c3ae1dc676",
-  "title": "🐺LIVE🐺CLICK🐺HERE🐺LOCK IN🐺DRAMA🐺NEWS🐺VIDEOS🐺GAMES🐺REACTS🐺DOING STUFF🐺IDK🐺JUST LOCK IN LITTLE BUDDY🐺",
-  "duration_s": 39601,
-  "stream_start_utc": "2026-12-01T23:43:36+00:00",
-  "processed_at": "2026-12-02T12:37:39+00:00",
-  "processing_s": 506,
-  "transcribed_last_hours": 4,
-  "path": "vods/xQc/01a233fe-0840-76cf-9492-50c3ae1dc676"
- },
- {
-  "vod_id": "2946899875",
-  "streamer": "Boeshi",
-  "platform": "twitch",
-  "lane": "gta",
-  "campaign": "boeshi-gta6",
-  "url": "https://www.twitch.tv/videos/2946899875",
-  "title": "Streaming GTA 6 (gone wrong)",
-  "duration_s": 13338,
-  "stream_start_utc": "2026-12-02T06:47:09+00:00",
-  "processed_at": "2026-12-02T12:29:12+00:00",
-  "processing_s": 449,
-  "transcribed_last_hours": null,
-  "path": "vods/Boeshi/2946899875"
  }
 ]
