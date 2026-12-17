@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2960118040",
-  "checked_at": "2026-12-17T15:38:35+00:00"
+  "checked_at": "2026-12-17T16:39:16+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2960941087",
-  "checked_at": "2026-12-17T15:38:37+00:00"
+  "checked_at": "2026-12-17T16:39:18+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2960593112",
-  "checked_at": "2026-12-17T15:38:38+00:00"
+  "checked_at": "2026-12-17T16:39:19+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,25 +33,25 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2819f-75e8-7a5f-aa76-bbb6d787dd5f",
-  "checked_at": "2026-12-17T15:38:39+00:00"
+  "checked_at": "2026-12-17T16:39:20+00:00"
  },
  "Kai Cenat": {
   "live": false,
-  "title": "🎂BIRTHDAY STREAM🎂",
+  "title": null,
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": null,
-  "last_vod": "2959980078",
-  "checked_at": "2026-12-17T15:38:41+00:00"
+  "last_vod": null,
+  "checked_at": "2026-12-17T16:39:21+00:00"
  },
  "dasgasd3m": {
-  "live": false,
-  "title": "streamer brawl with the boys",
+  "live": true,
+  "title": "litterally only live because of lil uzi vans 2026-12-17 16:39",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
-  "live_since": null,
-  "last_vod": "01a2820a-0728-7468-9f35-34cb0c198e33",
-  "checked_at": "2026-12-17T15:38:41+00:00"
+  "live_since": "2026-12-17T16:39:22+00:00",
+  "last_vod": "01a284ad-8cc0-72d6-8655-13455a7bbedc",
+  "checked_at": "2026-12-17T16:39:22+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2957754201",
-  "checked_at": "2026-12-17T15:38:43+00:00"
+  "checked_at": "2026-12-17T16:39:23+00:00"
  }
 }
