@@ -1,3 +1,6 @@
 yt-dlp>=2026.11.23
 faster-whisper>=1.1
 numpy
+# story_cut.py narration (batch 14)
+kokoro-onnx
+soundfile

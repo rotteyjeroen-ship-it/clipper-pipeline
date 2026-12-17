@@ -441,6 +441,9 @@ def buffer_post(job, entry, key, slot):
             "mode": inp["mode"]}
 
 
+STORY_OK = set()  # accounts whose "format": "story" jobs may post on Instagram despite the pause (batch 14 P5)
+
+
 def paused_instagram():
     names = set()
     try:
@@ -451,7 +454,9 @@ def paused_instagram():
     try:
         req = urllib.request.Request(PAUSE_URL, headers={"Cache-Control": "no-cache"})
         with urllib.request.urlopen(req, timeout=20) as r:
-            names |= set(json.loads(r.read().decode()).get("instagram") or [])
+            cfg = json.loads(r.read().decode())
+            names |= set(cfg.get("instagram") or [])
+            STORY_OK.clear(); STORY_OK.update(cfg.get("instagram_story_ok") or [])
     except Exception as e:  # noqa: BLE001  (repo unreachable: only the local file counts)
         log(f"pause.json not read ({scrub(e)[:120]})")
     return names
@@ -460,6 +465,9 @@ def paused_instagram():
 def apply_pause(job, paused):
     """Strip the Instagram and Buffer-Instagram parts of a job for a paused account."""
     if not paused or not ("*" in paused or job.get("account") in paused):
+        return False
+    if job.get("format") == "story" and job.get("account") in STORY_OK:
+        log(f"{job.get('id')}: story cut for {job.get('account')}: allowed on Instagram despite the pause")
         return False
     job["instagram"] = False
     job["buffer"] = [b for b in job.get("buffer") or [] if b.get("service") != "instagram"]
