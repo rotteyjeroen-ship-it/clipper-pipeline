@@ -9,11 +9,11 @@
   "checked_at": "2026-12-17T02:44:11+00:00"
  },
  "CaseOh": {
-  "live": false,
+  "live": true,
   "title": "🟨LOSING MY MIND🟨",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
+  "live_since": "2026-12-17T03:42:37+00:00",
   "last_vod": "2960051141",
   "checked_at": "2026-12-17T02:44:12+00:00"
  },
@@ -45,8 +45,8 @@
   "checked_at": "2026-12-17T02:44:16+00:00"
  },
  "dasgasd3m": {
-  "live": false,
-  "title": "live till 8am",
+  "live": true,
+  "title": "auction jacket came in 2026-12-17 03:43",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
