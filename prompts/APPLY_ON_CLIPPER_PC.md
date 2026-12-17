@@ -12,6 +12,9 @@ Done in the repo: scripts/pc_uploader.py reads config/pause.json from main (and 
 C:\Users\clipper\Clipper\uploader\pause_instagram.txt) every run; listed accounts get no Instagram and no
 Buffer-Instagram post, YouTube/Facebook/other Buffer parts still go out, result note "instagram paused ... no fallback".
 config/pause.json now lists both accounts. To resume an account later: remove it from config/pause.json (no PC needed).
+UPDATE 17 Dec 2026 13:55 (Jeroen): dailystreamdosehq becomes the test account. After P4 Jeroen deletes its flagged
+reels himself (he decides per reel; P4 marks which ones still earn from a campaign), then the new "story cut" format
+(P5) is tried there first. leonidadashcam123 stays paused and untouched until its appeal (11 Dec) is answered.
 Apply: in a chat on the clipper PC say "apply batch 14 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
 
 ### P0. Jeroen first (1 min): log Instagram back in in the clipper PC's Chrome
@@ -52,9 +55,11 @@ Not raw clips. Each Instagram reel must be clearly made by us:
 - AI text-to-speech narration over the cards/transitions (short, factual, no fake quotes of the streamer);
 - our own captions styled per channel, plus credit "@streamer" in caption and on screen;
 - 1 reel a day per account at most while recovering; never the same cut that went to YouTube as a raw clip.
-Make ONE sample per account with render_clip.py (add a "story" mode if needed; TTS via a free voice, edge-tts or
-similar, no paid service) and send it to Jeroen. Instagram stays paused (P1) until he OKs a sample and removes the
-account from config/pause.json.
+Make ONE sample for dailystreamdosehq (the test account) with render_clip.py (add a "story" mode if needed; TTS via a free voice, edge-tts or
+similar, no paid service) and send it to Jeroen. Instagram stays paused (P1) until he OKs the sample; then Claude (any chat with the repo) removes
+dailystreamdosehq from config/pause.json and the Live clip maker / Daily clip batch make 1 story cut a day for its
+Instagram (raw clips keep going to YouTube and the Facebook Page). Judge after 2-3 weeks via Profile status and reach
+before touching leonidadashcam123.
 
 Reply one line per step: changed / unchanged / failed (why).
 
