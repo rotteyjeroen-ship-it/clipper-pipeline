@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2960593112",
+  "streamer": "Jynxzi",
+  "platform": "twitch",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://www.twitch.tv/videos/2960593112",
+  "title": "[715/730] 🔴 JYNXZI ESPORTS GAME DAY @ 8PM ET 🔴",
+  "duration_s": 23616,
+  "stream_start_utc": "2026-12-16T19:38:37+00:00",
+  "processed_at": "2026-12-17T03:39:46+00:00",
+  "processing_s": 3327,
+  "transcribed_last_hours": 4,
+  "path": "vods/Jynxzi/2960593112"
+ },
+ {
   "vod_id": "01a27ced-8a80-73e9-aee2-1277e8df073c",
   "streamer": "dasgasd3m",
   "platform": "kick",
@@ -885,20 +900,5 @@
   "processing_s": 514,
   "transcribed_last_hours": 4,
   "path": "vods/CaseOh/2947692748"
- },
- {
-  "vod_id": "2947333912",
-  "streamer": "Jynxzi",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2947333912",
-  "title": "[693/730] 🟡 OPENING 200 ALPHA PACKS @ 3:30 PM ET 🟡 NEW PACKS NEW SEASON 🟡 FLYIN TO VEGAS TMR 🟡",
-  "duration_s": 18202,
-  "stream_start_utc": "2026-12-02T19:38:36+00:00",
-  "processed_at": "2026-12-03T02:22:38+00:00",
-  "processing_s": 417,
-  "transcribed_last_hours": 4,
-  "path": "vods/Jynxzi/2947333912"
  }
 ]
