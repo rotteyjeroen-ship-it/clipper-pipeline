@@ -98,6 +98,14 @@ LOCK = os.path.join(HOME, "uploader.lock")
 
 _SECRETS_SEEN = []  # every token we loaded, so error texts can be scrubbed
 
+# Instagram pause (17 Dec 2026, both IG accounts flagged non-original): accounts listed here get no Instagram
+# or Buffer-Instagram part; YouTube, the Facebook Page reel and other Buffer parts still go out. Two sources, merged:
+#   <UPLOADER HOME>\pause_instagram.txt   one username per line ("*" = all), lines starting with # ignored
+#   config/pause.json on the repo's main branch  {"instagram": ["<username>", ...]}  (so it can be set remotely)
+PAUSE_FILE = os.path.join(HOME, "pause_instagram.txt")
+PAUSE_URL = os.environ.get("PCU_PAUSE_URL",
+                           f"https://raw.githubusercontent.com/{REPO}/main/config/pause.json")
+
 
 # ---------------------------------------------------------------- small helpers
 
@@ -433,6 +441,32 @@ def buffer_post(job, entry, key, slot):
             "mode": inp["mode"]}
 
 
+def paused_instagram():
+    names = set()
+    try:
+        with open(PAUSE_FILE, encoding="utf-8") as f:
+            names |= {ln.strip() for ln in f if ln.strip() and not ln.strip().startswith("#")}
+    except OSError:
+        pass
+    try:
+        req = urllib.request.Request(PAUSE_URL, headers={"Cache-Control": "no-cache"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            names |= set(json.loads(r.read().decode()).get("instagram") or [])
+    except Exception as e:  # noqa: BLE001  (repo unreachable: only the local file counts)
+        log(f"pause.json not read ({scrub(e)[:120]})")
+    return names
+
+
+def apply_pause(job, paused):
+    """Strip the Instagram and Buffer-Instagram parts of a job for a paused account."""
+    if not paused or not ("*" in paused or job.get("account") in paused):
+        return False
+    job["instagram"] = False
+    job["buffer"] = [b for b in job.get("buffer") or [] if b.get("service") != "instagram"]
+    job["_instagram_paused"] = True
+    return True
+
+
 def publish_buffer(job, key, slot):
     out = []
     for entry in job.get("buffer") or []:
@@ -729,6 +763,9 @@ def run(dry=False):
 
     recover_stale()
     buffer_key = load_buffer_key()
+    paused = paused_instagram()
+    if paused:
+        log(f"instagram paused for: {', '.join(sorted(paused))}")
     for slot, job, p in jobs:
         n = now_utc()
         if slot is not None and n < slot - EARLY:
@@ -739,6 +776,8 @@ def run(dry=False):
         except OSError:
             continue
         job["_claimed_at"] = iso(n)
+        if apply_pause(job, paused):
+            log(f"{job['id']}: instagram paused for {job.get('account')}: only YouTube / other Buffer parts are posted")
         write_json(work, job)
         wants_ig = job.get("instagram", True) is not False
         has_buffer = bool(job.get("buffer"))
@@ -763,7 +802,9 @@ def run(dry=False):
             continue
         else:
             if not wants_ig:
-                res = dict(result_base(job), ok=None, note="no instagram part in this job")
+                res = dict(result_base(job), ok=None,
+                           note=("instagram paused (pause_instagram.txt / config/pause.json): not posted, "
+                                 "no fallback") if job.get("_instagram_paused") else "no instagram part in this job")
                 if job.get("facebook") and fb_tokens:
                     res = finish_meta(job, res, get_video(job), job.get("media_url"), fb_tokens)
             elif mode == "direct":

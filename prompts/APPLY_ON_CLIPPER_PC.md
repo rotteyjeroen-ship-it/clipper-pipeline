@@ -1,5 +1,65 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 14: written 17 Dec 2026 12:30, STATUS: NOT APPLIED YET (Instagram pause + new Instagram format)
+
+Why: Jeroen (17 Dec 2026, "ok to all"): both Instagram accounts (leonidadashcam123, dailystreamdosehq) are flagged for
+non-original content. Instagram makes an account eligible for recommendations again only when most of its reels in a
+rolling 30-day window are original, so every new raw clip keeps the flag alive. Decision: stop raw-clip posting on
+Instagram now, keep YouTube (doing fine) and the Daily Stream Dose Facebook Page reel, delete nothing yet (campaign
+views/payouts, and the leonidadashcam123 appeal of 11 Dec is still open), and restart Instagram only with a new,
+clearly transformed format. AI text-to-speech narration is allowed for that format (not Jeroen's own voice).
+Done in the repo: scripts/pc_uploader.py reads config/pause.json from main (and a local
+C:\Users\clipper\Clipper\uploader\pause_instagram.txt) every run; listed accounts get no Instagram and no
+Buffer-Instagram post, YouTube/Facebook/other Buffer parts still go out, result note "instagram paused ... no fallback".
+config/pause.json now lists both accounts. To resume an account later: remove it from config/pause.json (no PC needed).
+Apply: in a chat on the clipper PC say "apply batch 14 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
+
+### P0. Jeroen first (1 min): log Instagram back in in the clipper PC's Chrome
+On 17 Dec 2026 Claude's account switch on instagram.com logged both accounts out of that Chrome (the APIs are not
+affected). Log in to leonidadashcam123 and dailystreamdosehq again (account switcher) before P4.
+
+### P1. Update the uploader
+Download scripts/pc_uploader.py from main over C:\Users\clipper\Clipper\uploader\pc_uploader.py (same way as batch 10b
+L1). Run "python pc_uploader.py --dry-run" (must still list the waiting jobs) and then wait for one scheduled run:
+uploader.log must show "instagram paused for: dailystreamdosehq, leonidadashcam123". If it shows "pause.json not
+read", also write both usernames (one per line) into C:\Users\clipper\Clipper\uploader\pause_instagram.txt.
+
+### P2. Live clip maker + Daily clip batch
+Add: "INSTAGRAM PAUSE: read https://raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/config/pause.json.
+For accounts listed under instagram: still make the clip for YouTube (and the dailystreamdosehq Facebook Page), but
+don't write Instagram captions, don't add Buffer instagram entries, and don't count Instagram toward the 1-clip-a-day
+goal. The uploader strips Instagram parts anyway." Keep everything else word for word.
+
+### P3. Chrome poster (results checker) + Clip link submitter
+Add: "A result with note 'instagram paused' is not a failure: never post it to Instagram via Chrome or Buffer as a
+fallback. For campaign submissions, submit only the YouTube (and Facebook, if the campaign counts it) links of such
+clips." Keep everything else word for word.
+
+### P4. Flagged-reel list (Claude, Chrome, read only, after P0)
+For each Instagram account: instagram.com → Settings → Profile status → "Limits to your reach" and "Removed content",
+plus the app-only reel labels if Jeroen sends screenshots. Write data/ig/flagged.md in the Clipping HQ artifact: per
+account the eligibility status and every reel named as not recommendable (date, caption start, link), and for each
+whether it is submitted to a Content Rewards campaign that still pays (data/cr). DELETE NOTHING: Jeroen decides per reel.
+Note: on 17 Dec 2026 dailystreamdosehq's Profile status on the web said "You don't have limits to your profile
+reach", so for that account the flags may be per reel only; check that first.
+
+### P5. New Instagram format "story cut" (spec only; first sample goes to Jeroen before any Instagram post)
+Not raw clips. Each Instagram reel must be clearly made by us:
+- 3-5 moments from one or more streams around one theme ("Every streamer who found X in GTA 6", "Top 5 fails this
+  week", "What Kai found out about ..."), not one continuous clip;
+- our own structure: hook card (0-1.5 s), numbered/titled segments with our own on-screen text, an outro card;
+- reframed (punch-ins/zooms, 9:16 crop that differs from the source), cut to a length that differs from any source;
+- AI text-to-speech narration over the cards/transitions (short, factual, no fake quotes of the streamer);
+- our own captions styled per channel, plus credit "@streamer" in caption and on screen;
+- 1 reel a day per account at most while recovering; never the same cut that went to YouTube as a raw clip.
+Make ONE sample per account with render_clip.py (add a "story" mode if needed; TTS via a free voice, edge-tts or
+similar, no paid service) and send it to Jeroen. Instagram stays paused (P1) until he OKs a sample and removes the
+account from config/pause.json.
+
+Reply one line per step: changed / unchanged / failed (why).
+
+---
+
 ## BATCH 13: written 14 Dec 2026 19:00, STATUS: APPLIED on 14 Dec 2026 (19:39 Brussels) from a chat on the clipper PC: O1 changed (scout reads state/cr/summary.md, Chrome only to join/check one campaign; failing job or summary >8 h old → one note and stop; scout stays paused), O2 unchanged
 
 Why: Jeroen (14 Dec 2026, "go"): take Content Rewards campaign checks out of Chrome. The discover page loads its
