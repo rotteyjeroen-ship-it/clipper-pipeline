@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a2860c-f5b0-7acd-9379-5dc46be9efbe",
+  "streamer": "xQc",
+  "platform": "kick",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://kick.com/xqc/videos/01a2860c-f5b0-7acd-9379-5dc46be9efbe",
+  "title": "🦺LIVE🦺DRAMA🦺NEWS🦺VIDEOS🦺REACTS🦺VIBE DEV🦺HANK FINALE🦺TRYING TO GET THIS GAME FINISHED🦺AND OTHER PROJECTS🦺",
+  "duration_s": 36737,
+  "stream_start_utc": "2026-12-17T22:08:46+00:00",
+  "processed_at": "2026-12-18T09:23:38+00:00",
+  "processing_s": 2117,
+  "transcribed_last_hours": 4,
+  "path": "vods/xQc/01a2860c-f5b0-7acd-9379-5dc46be9efbe"
+ },
+ {
   "vod_id": "2961812377",
   "streamer": "CaseOh",
   "platform": "twitch",
@@ -915,20 +930,5 @@
   "processing_s": 557,
   "transcribed_last_hours": null,
   "path": "vods/Boeshi/2948712868"
- },
- {
-  "vod_id": "01a23dec-9ab0-7c76-8848-3eebb6d3ec5f",
-  "streamer": "xQc",
-  "platform": "kick",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://kick.com/xqc/videos/01a23dec-9ab0-7c76-8848-3eebb6d3ec5f",
-  "title": "🐧LIVE🐧CLICK🐧LOCK IN🐧DRAMA🐧NEWS🐧VIDEOS🐧GAMES🐧REACTS🐧IMPORTANT BROADCAST🐧PULL UP🐧QUICKLY🐧ALERT🐧RED ALERT🐧",
-  "duration_s": 35446,
-  "stream_start_utc": "2026-12-03T22:00:46+00:00",
-  "processed_at": "2026-12-04T09:17:43+00:00",
-  "processing_s": 649,
-  "transcribed_last_hours": 4,
-  "path": "vods/xQc/01a23dec-9ab0-7c76-8848-3eebb6d3ec5f"
  }
 ]

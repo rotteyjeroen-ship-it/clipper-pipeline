@@ -1,0 +1,890 @@
+6:12:17 Amber, and that, what this does is that it lets you unlock signature talent into the tree, okay,
+6:12:41 so you can level up the talent trees of this amount, and big ones you can only unlock via
+6:12:48 a mega Amber, okay, so then, you also accumulate, there should only be a finite amount of monsters
+6:13:03 So they can spawn total in a spot, you should get more points if you do it fast, right?
+6:13:08 But basically, you are getting fossils per dino, okay?
+6:13:19 So let's say the first stage spawns in 6 dino at a time, per waves, 4 waves, okay?
+6:13:33 One, one fossil per catch, per kill. Those can only be traded at stores, okay? Now, every three
+6:13:50 stages before the boss, he will be entering the stone hut. The stone hut will have the shaman
+6:14:02 Shaman Lady, wearing a shamanic mask with feathers and whatnot, and Shaman Lady exchanges fossils
+6:14:17 4 items, she can sell ambers, she can sell weapon upgrade, HP potion, armor, and hold it, no potions,
+6:14:57 she sells cured meat, dinosaur T-bones, that have been dry aged, okay, instead, it gives you HP, okay, um, yep, so she's random, she's random, but has a certain loophole that will be discussed at a later time, okay, yeah, just cook with this for now, just cook with this for now, uh, swarm the whole process so that you get this going,
+6:15:38 swam the fuck out of it, um, and use the visual references given to you, and all the lists of
+6:15:47 visual references from earlier.
+6:15:49 The game now looks a little bit unpolished, and I want you to use a little bit more like
+6:15:54 a cel-shading, cel-shading art type, okay?
+6:16:00 It's too etched, the planes, the sides to be colored are too interrupted, they're too noisy,
+6:16:25 I want them to be a little bit more painted in, gosh darn it, polished, do all that, swim
+6:16:39 I mean, chat, I don't know, yeah, chat, what else are we at? Overcooking it before building
+6:16:57 core mechanics, what do you want for core mechanics? They're not already cooked to core mechanics?
+6:17:03 I'm working on polishing one map, if I get one map good, easy to expand on that because if
+6:17:15 I really like the initial product, the first map, I can easily branch out and make it look
+6:17:21 beautiful, but I need one map, I don't think I'm being too harsh, wanting one map, golly,
+6:17:29 chat, the boomerang is a hit, I think the boomerang should be an unlockable weapon you get after,
+6:17:38 let's say, doing, killing two main bosses, or something, and then you can start a new run
+6:17:46 with boomerang, that shit's hard, maybe it's random, maybe, out of two runs, you get, yeah,
+6:18:04 why do I trip your boss, wait, what, they don't need to give you, just a little bit, so um,
+6:18:13 yo, yeah, I don't want to do PR Andy, but you guys are gonna get some flack from the people
+6:18:20 on the internet, they're gonna tell you, say, oh my god, my account is wait limited, because
+6:18:25 you're giving all the credits to this guy, I'm barely using it, you know what I mean, like,
+6:18:31 just some crumbs, I'll be good, thank you though, I appreciate it very much, people were saying
+6:18:38 that I was the cause for all of Astra slowing down, or whatever, or their threshold being
+6:18:44 limited because I'm using all the tokens, buddy, I'm not, okay, I'm using a lot of tokens but
+6:18:49 it's not that many, like golly, it's not like a zero sum game, after this, I'm ready
+6:19:02 ready to test the game, boot it up whenever you're ready, um, dialogue, balance, video, turntable,
+6:19:14 auto engine, we forgot the audios, so the audios should be very sharp and cool, chat, thoughts,
+6:19:28 um, also darkness, chat, um, ok, astra, I have something to admit, this project, even though
+6:19:46 I feel kind of simple, is a lot on my mind, it's very expansive, and I feel overwhelmed, it's
+6:20:00 so much, what would you do if you feel overwhelmed at this stage of design?
+6:20:06 Oh, first and foremost, whoa, whoa, step back, you're calling this product simple, but look
+6:20:25 at what you've built, you have an interconnected office narrative, characters storytelling, acting
+6:20:31 I agree with that, I agree with that, boot the game from the very beginning and let me just
+6:21:12 Just try it and see how it feels Also, I want you to come up with 11 labs, ambient
+6:21:22 sounds and songs that are just kind of a filler for whenever you get to the office, talking
+6:21:30 to the guys, the art's ominous and scary, the game is always scary, we want the player to
+6:21:34 kind of feel at home and then feel like it's being taken away from him by his being rug-pulled
+6:21:44 Ambient songs with no percussin, no percussin, yes, please, and give me 5 options per, come
+6:22:04 up with new ideas within this framework for 5 of them, 5 ambience and 5 songs that are like
+6:22:15 neutral, 15 agents for a fossil game, I mean, we cannot be serious, 15, 15 agents for a fossil
+6:22:32 game and it's cr- oh, I went down to music yet, so yeah, they're not telling me to get
+6:22:59 better fonts for the tutorials. Buddy, who are you? Whoa, whoa, whoa, whoa, whoa, whoa,
+6:23:46 Get back up, this is crazy, buddy. Back at it already. Yeah, I've got a lot to do by the end of the day. I'd better get to it. Well, don't let me keep you. Well, I told you to stop doing that. I guess it is another thing. What? What? What's up? I'm just chilling. I don't know what's happening. I'm just gonna go to work. Do some work a little bit. Yep.
+6:24:52 What's up? It's looking pretty empty in here lately. Another round of layoffs? Actually,
+6:25:00 quite the opposite. People are getting promoted. Good morning, everyone on the main floor. I have
+6:25:11 an announcement to make. Please make your way to the briefing room, room 02. I guess the walk me
+6:25:47 I'll keep this brief, Ben, this concerns you, as of this morning, you've been promoted, me?
+6:26:04 Your badge now gives you access to the upper floor, you'll have an office of your own up
+6:26:08 there, wow, thanks, Hank, come along, Ben, I'll show you the way, see you guys upstairs,
+6:26:18 calling me about the promotions, can't get out because of the cutscene, we'll have to find some filler thingy in here then, oh, we have to get back to work, uh, so then he gets back to work, right, and then he's supposed to get new work now though, like, uh, like new, uh, mini games to do, that correspond to the games that we're gonna get downstairs, kind of, but, uh, it's all filler for now, but-
+6:27:18 That's the main functionality, I think, I mean, it's working, like, see, I, okay, um, can I drink coffee? Where's my email?
+6:27:47 Yeah, I forgot what to do to get the email. I think it's just time, right? Buddy!
+6:28:23 I think I glitched it.
+6:28:25 Nah, there's not supposed to be like this, this is just bugged.
+6:28:43 I was supposed to be sitting here. No, no, yeah, I need to get the email before this. So, can I not drink the coffee?
+6:28:52 Nothing? Where is the email one? Alright, let's get outta here. Oh, he got confused. Ah, he didn't
+6:29:24 bridge this part of the story with the other one. I understand. I don't want to have a flashlight
+6:29:35 either. Yeah, this is just bad. Uh, where's Hank? Hank bugged him. Jeez. Okay, um, back
+6:30:01 to fossil. Let's give it a shot. I mean, it's not bad at all. Well, that is not big for
+6:31:27 Alright, they're monsters, but I mean, I shouldn't have these items enough, um, this is ugly, ugly,
+6:31:42 terribly ugly, a tree of a thing, um, one amber, um, the moon, okay, wait, the minute, and an
+6:32:11 elite, wait, it used my, my, that's good, okay, yeah, the terrain, okay, the terrain is still
+6:32:40 level generating, yeah, fucking five polygonical dog shit, explain it, I literally give it a reference
+6:32:49 bottle, what is it doing, I don't get it, I think gameplay is great, I mean, I think it's
+6:32:58 perfect, but it's not perfect, it's simple for now, but it will be more elaborate, I did
+6:33:07 I'll give it a reference, um, no amber, okay, that's about it, I mean, chat with a few problems,
+6:33:47 this is fixable, um, chat, I think we have to break this down into a, uh, almost like a moodboard
+6:34:04 or like a storyboard, where let's say, this monster does what, um, small attack, small
+6:34:13 So, um, the same way as every monster has its own HP, timer, move speed, turn rate, oh I have
+6:34:28 to go through the ages, um, if you go through the ages though, I feel like it would lose its
+6:34:34 flare though, like if you go into medieval times, come on brother, no, well, what if there's like
+6:34:56 armored monsters, uh, comin' in, they have a thicker hide, like a, chat, there's so many dinosaurs
+6:35:03 out there, like, we have infinite monsters to work with, we have infinite content, nobody
+6:35:08 can DMC dinosaurs, yo, we can get like, like, triceratops, um, like, teresuonorus, rex, devilzor,
+6:35:23 I'd like the UI to be more Diablo, right? It's very good, very more real, and the game is more
+6:35:45 cel-shaded. And now it's very static and chunked. Yeah. Wait, wait, wait. This is Slop. See,
+6:36:09 When I talk about, when people talk about AI slop, right, I agree with them when it comes to this shit like this, like that slop, why is the AI so far up?
+6:36:24 That's good though, that's good, so what about secret areas? Sometimes a map had them, what if the map, what if I generated it with this mother sucker, like hundreds of iterations of these maps?
+6:36:56 you just choose like a random one, uh, some of them have, uh, so, so you almost never have the, let me know if you
+6:37:02 almost never have the same playthrough, you know, it's the same map, it's not, well, procedurally
+6:37:08 generated could be good, but, I mean, I guess, okay, um, chat, I want to be feel proud of the
+6:37:22 I mean, this is shit, man, TBR texture, tell you AI to use Nanobanana 3 for UI and 3D art,
+6:37:49 okay, the art style is currently absolute garbanzo, okay, what I mean by that is, it's shit, okay,
+6:38:01 Our hero is now too simple and not memorable, I doubted you earlier, I have to get back, you
+6:38:13 know what, chat, this was better, wait it's the same thing, hold on, chat, this was good,
+6:38:36 Like, that was actually a cooked map. Why is it? Wait, what was it? No, you're wrong. This
+6:38:47 is actually the map. If it wasn't so zoomed in, as we're going to do, we are going to go
+6:39:06 Go back to Unreal Engine 5.9 and Blender, Blender 2.5D using realistic, cel-shaded PBR materials
+6:39:45 Inspired by the game ADs, I want you to do a deep research on that as a reference, and in terms
+6:39:54 of the visuals, I want you to hill, climb, loop, swarmed with self-auditing new agents until
+6:40:14 The new agent cannot tell the difference between the reference material and the original new material it made, okay?
+6:40:31 Also, use previously linked file lighting global illumination thing, file, slam that in, I want the
+6:40:53 The main character to be a mid-twenties adult with muscular tone and a warrior style pose
+6:41:16 with a long spear with a stone at the end.
+6:41:21 I want him to make him kind of simple, but he's a hero.
+6:41:26 He is a hero.
+6:41:27 his name is Teo, okay, do not make him low polygon, earlier when I asked for blender render, for
+6:41:47 blender modeling, you guys gave me a really weird like almost like the guy was like made
+6:41:54 that a crystals, we don't want that, we don't want that, otherwise I'm gonna go back to the
+6:42:00 Trippio guys, hey, here's what we're gonna do, you're also gonna open another chat, and
+6:42:09 you're gonna say the exact same thing that I just said, but instead you're gonna use
+6:42:15 Trippio, and all we're gonna do...
+6:42:17 Q, I will be the human at the end of the line, and I will judge your work against his work,
+6:42:25 and whoever wins keeps my business, do all that, and super swarm it, here comes, okay, all good,
+6:42:45 um, that's good, they did not say no percussion, ambient sounds are good, but the music's so
+6:44:13 you're going to go back into 11 labs, you're gonna get all the boys cooking, okay?
+6:44:19 I want 20 new songs, no percussion, none of that, okay?
+6:44:28 Office style music for background, for normal store development, and swarm all of it so that we don't wait.
+6:44:41 Get everybody working, I'm using one triple HD 3.5, 4K textures and PBR maps, I had a discussion
+6:45:11 about you earlier, about the price of the credits and not to bring it up anymore, I don't care
+6:45:18 how many credits you must use to generate this, you will get to work without talking back and
+6:45:24 and you are going to swarm this process until I'm happy with the results, golly, I mean it's
+6:45:38 the 4th time I said it, 55 credits, I mean, buddy, what is he doing, he's doing the same
+6:45:53 thing, that's the same guy, it's the same thing, oh, he's viewing an image, okay, all good, this
+6:46:10 7 agents, I want you to open up an office space, ok, make it look kinda real, ok, and every time
+6:46:28 you have agents working, based on what they're working on, I want you to make some cubicles
+6:46:32 like way back in the days, ok, and I wanna see what agents are working on, like a command
+6:46:40 and I wanna see their update screenshots on what they're working on, I want progress reports
+6:46:47 in terms of visuals when I click on them, I don't want these guys running wild, sometimes
+6:46:53 I have these guys that you're hiring, turntable, nobody knows what this guy is doing, I wanna
+6:46:59 see what he's doing, I wanna monitor that, and if this guy is using credits for no reason,
+6:47:04 we must get rid of him, some people are going rogue and I want to see what they're doing,
+6:47:09 magnetic dashboard, swarm that as well, yeah, I need a standard prompt, I need a standard prompt
+6:47:21 that englobes basic things I always want, like a copy paste, like a parameter, like a Bible,
+6:47:27 like a dictionary, like a term or a skill, good, do all that, 16 workers on that? Ah, we're
+6:47:42 here it comes, no, no, no, maybe menu music, nope, ruined it, did I not say percussion, no
+6:48:44 percussion, did I not say that, okay, okay, you get one last problem buddy, now it's you
+6:50:01 and your own computer, it's your last chance, whatever you're gonna do next, okay, this is
+6:50:07 is all you get, whatever you just cooked is absolute garbage, there was nothing good about it, I
+6:50:16 didn't even pause one time to get a second listen, or maybe I liked that, it was all bad, so whatever
+6:50:25 you did, these parameters, trash it, the music is too happy, the music is too upbeat, the music
+6:50:33 nothing to do with offices and I said no percussion, I said no percussion, I said that, okay, less
+6:50:45 happy, less energy, more background, more kind of suggestive, like we don't know what's gonna
+6:51:00 I know it's gonna happen, but it's not like positive or negative, it's almost like pensive, you're at the office, name one human that at the office feels the way that you just did those songs, nobody, not one human, not one, I know you're not human so you can't get that, nobody, out there, feels the way that those songs feel at the office, so don't come back to me with this shit, study deep learning of the
+6:51:33 what of the type of music that I want, and I will not give you a reference, if I give you
+6:51:46 a reference I feel like you're going to scum me, I want you to create, I want you
+6:51:53 to put things together and make something that isn't a full reference and loop it if
+6:52:02 If you have to, that sounds good to you, oh my god, New York Laker, just do it, also swarm
+6:52:11 all that, I want 20 new ones, I will have a meeting with you in 3 minutes, I want mass swarm
+6:52:20 so that I get full tracks, it's not horrible, this guy is, what the fuck is that, okay, what
+6:52:58 The fuck is he cooking? I can't, I can't do it anymore. I'm about, you know what, fuck this shit.
+6:53:11 DM sent me all you want, I'm gonna get the rock, I'm gonna, I'm gonna get the rock from the mummy,
+6:53:19 the rock mummy, and you're gonna model the rock, and I can't, what else can I do? It's terrible,
+6:53:37 like look at this, I mean what is he doing? That one is good, that one is good, nope, oh,
+6:54:00 Oh, oh, oh, I know what I want. Brad Pitt from Troy. That's what I want. That's what I actually just wanted Troy, but it's all good. Um, Brad Pitt, Tori. No, fuck this, just need to see in the south, man, I don't know, I can't, like, dude, really? Uh, where is he? No, no, nope, and nope. Yep. Well, I'm lagging badly, chat. Where? Chat, where's the fight?
+6:55:11 Where the fuck is my fight? Why was this all- did they get the MCA? I mean, I just watched this all the time, man.
+6:55:25 That's what I want! That's what I want! With the spear! But it's low quality.
+6:55:39 I guess, well, I guess they removed the scene from each of, uh, GG's.
+6:55:56 Him.
+6:56:01 Like that. Like that. Get me a Brad Pitt from Troy, fuck yeah.
+6:56:05 That's what I want.
+6:56:07 Wait, is the fish cooking?
+6:56:14 Jynx, Jynx, Jynx, Jynx, there's nothing more heterosexual than acknowledging the handsomeness
+6:56:26 of another man, it's truly being in touch with your masculinity, because you don't want to
+6:56:36 be with him, you don't want to do all that, but you can still see that he's a well-sculpted
+6:56:41 man, wow, that is attractive, and if I loved that, I would love that, but I can appreciate
+6:56:50 it.
+6:57:06 Okay, the body of what, what, what, what, the body of the character you built is a little
+6:57:17 No, that's too wide.
+6:57:17 Now I'm gonna give you some references, I want you to gauntlet loop that sucker until he looks
+6:57:27 almost one to one, but with the visual parameters that I have established for you, using PBR materials
+6:57:42 as well, chat, oh I'm lagging, bad, this is a cereal box game, this is the game that you
+6:58:29 If you gain the cereal box, you launch it on your computer, then you kick it down the stairs,
+6:58:36 I mean, what is the man doing?
+6:58:41 Boobang is busted.
+6:59:47 Wait, umm, better, it's still not great.
+7:00:09 Change the whole art, okay.
+7:00:12 What if you had a more, umm, chat?
+7:00:19 What if we moved on from this art style, what would you do for art style?
+7:00:23 Make it 3D, but what would make it 3D though?
+7:00:39 So what if we came up with a new type of gameplay that would make the Hades style revolutionary?
+7:00:51 Let me think, what if you found a cliff that was on the side and when you climbed it,
+7:01:07 right, now you're over the shoulder third person like this, because you're on top, he comes up to the camera, let me try this, this is a 3.4D, okay, this, okay, let's say, it's at the end of the level right, and there's a cliff here, okay, there's a cliff, he goes up the cliff,
+7:02:08 no wrong wrong just wrong I mean just wrong okay the cliff is like here hold it
+7:02:26 hold on you can you can change the camera just to get the cliff by changing the
+7:02:34 direction which is looking at it okay and he goes under okay hold on under once
+7:02:42 One's prompted, climbs up to the camera, swaps around, now you're over the shoulder third person,
+7:03:09 open a new chat and we're gonna call this one over, no, we're gonna call that one experimental,
+7:03:19 okay, we're gonna do a mix of PvP, the game core's functionalities are going to change,
+7:03:32 Let's say that, um, when you're playing, let's say, I don't know, like, like Dota, okay, you're playing, um, forget about that, forget about that, you're playing, um, Punisher, um, in mob rattles, the character is, is in, um, is in, uh, third person, right, into his, uh, gun, right, when he gets onto the chair, or onto, onto, onto the, uh, um, his E, right,
+7:04:04 first person, like a mode, and the mechanics change, now here's what we're gonna do, in this
+7:04:13 new chat, I want you to get the game's functionalities, right, so that the character, sometimes there's
+7:04:21 a cliff on the map, so I want you to make a map on a cliff, that is direction towards
+7:04:27 the player, he goes up to the corner, and he, with the prompt, interacts with the wall, climbs
+7:04:36 up the wall where you can't see him anymore, right? Goes up, up until the, even the face
+7:04:45 is a good sense of the screen, then he rises above the camera, the camera will turn and
+7:04:55 and Ryze, up until he's now in 3rd person, now we'll no longer do a bird's eye view game anymore,
+7:05:04 he's going into 3rd person mode for a special combat, now when he's facing an elite, he goes
+7:05:15 into 3rd person combat mode and the game's core mechanics have a twist to them, where
+7:05:24 but he now has to aim properly in a third-person aiming way, 3-dimensional aiming instead of 2-dimensional,
+7:05:39 I want to try that, I will record my screen and show you, this is me recording, this is
+7:05:49 the player, I'm the red dot, walks over here, and there's a big cliff, it's a 3D cliff,
+7:06:02 so like this, yeah, sorry, the clip will be in blue, apologies, now this one is very much like
+7:06:14 this is the top of the clip, you see, then he will go all the way under the clip, he's gonna
+7:06:22 climb it, right, and then to the point where he sees the top of his head, like this, right,
+7:06:31 and then he's going to climb up and as he's climbing up to go outside the camera, the camera
+7:06:40 will do a 180 degrees and it will follow him like a cutscene, it will follow him and then
+7:06:48 and you're gonna see the game, right, in a fully three dimensional third person view of his view
+7:07:01 for an elite combat, try that, with the PBR materials, all the digital techniques from
+7:07:13 from previous iterations, and Super Swarm, and I want you to let loop this until it looks pristine,
+7:07:22 like the reference material. Oh, I forgot to show in the source material. Oh yeah, it's
+7:07:41 the recording as well, fuck. Please lock in. Like, like, like, like, make this work. Chat,
+7:07:54 I didn't do what the finale was, I didn't do what the finale was. That's elite combats.
+7:08:00 that comes down to boss combat, he jumps like that, on the screen, with a big leap, you go
+7:08:14 over the shoulders, into his eyes, first person, now you're first person against the boss, and
+7:08:22 sometimes he punches your weapon away, and you have to fucking punch him, bang, bang,
+7:08:27 that's what we do, that's how we innovate, well buddy, that's what I want, I don't give
+7:08:37 If it sucks, that's what I want, launch the game so I can play it, well if it's garbage,
+7:08:51 I mean, then it's fun, he's gonna get it, chat, I don't think he's gonna get it, I don't think
+7:08:59 he's gonna understand what I'm trying to do, let's just try both, this arch style he's gotta
+7:09:15 go, I mean chat, I don't think he's gonna get it, I'll play this, I'll play this, he's
+7:10:01 not dynamic enough in his movements, I want him to go, oooh, I think that the biggest
+7:10:59 This problem is the visuals. Like, this art style is not for me. Like, I think Hades did it right,
+7:11:08 but I think so much Hades that I'm over it. Well, the combat mechanics are fine. It's the
+7:11:25 first level. I think I'm gonna let it loop overnight and ask for 500 types of different
+7:11:36 art for this and just fucking choose one. Who the fuck is this? Yeah, I'm done. Okay. Chat,
+7:11:59 what about a reference of a game? A game that has a visuals that you like, for a game like
+7:12:05 P-O-E, but why would you play this game and not-
+7:12:17 I think PoE has too much detail, it's visually annoying to look at, it's abrasive, I want the
+7:12:28 eyes to look and you know what's going on, the rising megabomb, it's not bad but it's gonna
+7:13:13 have to work with the, now this will work like every other game, it's not bad, I mean this
+7:13:28 This will be like, you already played this game. You're gonna look at the game and be like, I already played it like 10 times, I'm not playing this shit.
+7:13:33 Um, what about the Rayman? Rayman? That could be fun, dynamic, cool. Rayman. Did Rayman fall off so hard that you can't even see?
+7:13:57 uhh, the recent game, right, can you load it, crash bandicoot, that's what it is, nope, ratchet
+7:14:34 and clank, yep, that's good, that works, that actually works, it's not bad, chat, for this
+7:15:01 type of game, it'll work, what does he want from me man, wait, that's fucking insane, what,
+7:15:24 What the fuck? Huh? Wait, how? Wait, that's insane. Chat, what's the program that came up with this?
+7:15:33 Was that Tripeal? Okay, now we're getting stupid, I mean, that's literally just Brad Pitta, I mean,
+7:15:39 we're cooked. Um, but, that's fucking stupid insane, it made a model look so good though, no?
+7:15:47 I misled you. I misled you into doing something that you should, you should not have done.
+7:16:08 okay, the face, we cannot use that, okay, we have to use an equally handsome and well modeled face, use, um,
+7:16:19 use mine, you can use mine, it's all good, model it after, um, me, now I'm gonna give you a good
+7:16:27 picture of myself, hold on, and you're just gonna change only the face, uh, you wanna have one good
+7:16:44 xQc, I mean, this is good, um, um, um, um, um, um, I see it, that one, no, no, no, that one,
+7:17:08 but, that one, but the, the other one, that one, um, you, you're gonna try it to me, that
+7:17:19 one, but the other one, that one, like, it was a set of three pictures, like that, click
+7:17:33 on it, it doesn't have the ones, got it, okay, now model this, replace his face, and, uh,
+7:18:02 the same exact creative process that you use, but make sure to match his, like, only the model
+7:18:15 will change, the rest of the shading and all the whatever, like suntan, keep all that, like
+7:18:24 Keep all that. Yeah. Now, once again, loop it the same way you did earlier with this until
+7:18:40 it looks good. Perfect, indistinguishable from source material. Okay, but chat. Now what if,
+7:18:58 Honestly, look, this is terrible. What in the fuck is this? Okay, that's looking good. Chat, that's not bad.
+7:19:29 We'll have to play this. I'm gonna try this game. The art style is ruining it. Sorry, I said it. Boot up this game. I want to try it.
+7:19:48 He's playing without me. I mean, dude, that's just lame. Yeah, the hero model is terrible, though.
+7:20:00 Also, while we're gonna, um, can you, uh, GIT this and then work on a new model, um, or new art technique, the cell shading is trash.
+7:20:11 Okay, and shoot. Okay, there's some potential there. You're not seeing it. There's some potential there.
+7:20:59 Well, this is fun, I mean, it wasn't fun there, um, cause I was too focused on the visuals and shit like that.
+7:21:36 I think we might have to go back to getting, skip all that, skip all that, skip everything, go back to old model, let's use, I don't even know anymore, let's go back to the earlier version of all this from way back in the days, let's use version,
+7:22:53 and do all that, but, like, is it good? No, it's shit. Okay, chat. What about this? It's like
+7:23:10 the division, but nah, I'm done. I'm critically bankrupt today, I think I've extended all my
+7:23:20 brain tokens, I think I'm running out, megabonk, megabonk, I think you're saying that because
+7:23:32 the song kinda sound like it, I feel like it's easier, I feel like this program cooks, AI is
+7:23:53 so strong, it cooks so fast, that it's always a problem, I don't really get to develop my
+7:24:00 ideas as the idea comes through, and by the time the idea is already cooked, I'm low key
+7:24:07 running low on ideas, it's too fast, I'm not ready for another round of ideas, it's too
+7:24:20 Too fast.
+7:24:26 Now this is so, um, awful, um, is what we're gonna do.
+7:24:40 I wanna go back to version number one entirely.
+7:24:46 We're gonna work with version number one of this game, the first get of this game, and
+7:24:50 um, we're gonna start fresh.
+7:24:59 Most of my games are a hit on version one, and it's only getting worse.
+7:25:10 I'm bored and out of ideas, and when I play this game, I feel like I'm reinvigorating my energy
+7:25:16 on a creative mindset, launch this game, so I get to um, launch this game, chat, what about
+7:25:36 if it was like, kind of um, I was gonna say anime style, but there's so many games like
+7:25:40 that, it's just gonna ruin it, um, it's gonna be like dog shit, it's gonna be like uh, the
+7:25:44 You need to go back to Blender and then do Ratchet and Clank. Tripeo is the problem.
+7:27:17 to start scaling up, like you have to play the game a lot, like you have to scale it, the map
+7:27:24 isn't simple as like, oh, do math, whatever, like it's margins of best player of all time
+7:27:33 slash whatever you're gonna come up with and do, like, and then as you scale up, it isn't
+7:27:39 broken, but if you're behind, you can catch up, but if you're bad and behind, you can still
+7:27:44 still play the game, like, it's hard math, it actually is, you're not thinking about it because
+7:27:51 the games that you play are probably good.
+7:27:56 Now with the same visual technique as what you're doing right now, I want you to cook up some
+7:28:03 maps that looked similarly to the ones of the versions that were the sequels, versions, like
+7:28:15 the one with the jungle, with the oasis, with the water, do that in this style, and loop it
+7:28:24 heavy with PBR materials, so they had to play this with a bunch of different play styles.
+7:28:37 Okay.
+7:28:38 Anyway, I'm going to balance it with D. What if a player has a bad build and bad aim and
+7:28:48 and it hits at 50% of the time. Do playthroughs like this, where he's limited like this, and
+7:28:54 see where he's at after 100 runs, right? Did he succeed? Did he not? All that. Or how many
+7:29:04 times? And then you kind of crunch the map down, you can do that. So these are good, but
+7:29:12 yep, yep, now do this, in this style we have a winner. Chat thoughts? Chat, I think that
+7:29:22 This style with these ideas is a winner. What is a Maze Runner? I don't know what that is.
+7:29:43 Full movie. Oh yeah, this movie is gonna whatever. Well, nothing to think about it.
+7:30:00 What if you spawned in a maze like that? And it was like a co-op.
+7:30:06 Co-op, it was like a co-op, rogue-lite, co-op, you have to beat the machines, right?
+7:30:38 But instead, we're not co-op-a, but it's, yo, but low key, it's like dark and darker, and
+7:31:00 shit, PvP, okay?
+7:31:05 Like Rob Run, where you bring shit back to your squad and you exit the lobby.
+7:31:11 chat, lowkey, lowkey, I forgot what the beast looks like, did they show it?
+7:31:45 Sweden's not it, I need something with no story or ending, well yeah that's what I'm saying,
+7:32:08 like some Rob Run bullshit, but it's like dark and darker, so you load into it like
+7:32:13 a loadout, or with some bullshit, kill some mobs, you can kill no players and get the
+7:32:19 the fuck out if you want to, but then, but then, you're lonely with the boys, right, get some
+7:32:26 loot, get some loot, right, the map changes, some mobs appear, like you're in a trap, PvP
+7:32:33 or some shit, like, you have the old PvP and PvE, and PvE environment, like the map, and
+7:32:41 then you fuck off with some loot, like Rob Run, but without the bullshit fucking only
+7:32:51 gun that thing, we actually have to fight, with like, it's called Swarm Runner, so that's what
+7:33:17 it's gonna go. Why are the maps just always a fucking slab? Okay, you're doing really good,
+7:33:32 so do that, but why are all the maps a fucking slab? There should be some paths and different
+7:34:36 get the maps like, dynamic, okay, Marauders, I mean Marauders was gonna shit, let's be honest,
+7:34:52 it would be cool though, if in this Maze winner bullshit game, right, you have to get your ship,
+7:34:57 and maybe you have a ship, and you drive it out, and you can get ambushed on the way out,
+7:35:01 and you can get full squatted, ambushed, and they hijack your ship, no ship in that game,
+7:35:13 in that movie, I thought it was a ship, this is just bad, we're not playing all that, we'll have to play this one more time, I forgot what it's like, just send it,
+7:35:38 dragon hatching game in 3D where you have a home base and go on a darkest dungeon type runs to hatch egg, what's the point though, yeah but then the dragon hatches and then what?
+7:36:51 Sh-it's not bad!
+7:37:04 You don't like it?
+7:37:06 Okay, this isn't terrible.
+7:38:21 Uh, it has a lot of problems, but, I mean...
+7:38:27 Yeah, this is very AI sloppy.
+7:38:30 I mean, this is about as AI slopp as it gets, like...
+7:38:34 It's like, I think the type of art that it is doesn't really do it any favors.
+7:38:39 Samurai Jack, what the fuck is that?
+7:39:02 Um, why the fuck would we want that for art? This is terrible.
+7:39:06 It's terrible. Art-wise, it's terrible.
+7:39:22 Okay, um, but Hank, uh, Hank's being made, but by now I'm, um, like Hank takes a lot of creative, um, kind of battery,
+7:39:55 I've given all I've got for today, I told the maker of Hank that I needed to pause, this is just awful, maps are way too big again, like there's supposed to be like rooms, like it's like a room, it's like very small, like the game is more about the monsters coming in than the actual map size, you know what I mean, like you should be able to go from top to bottom of a map,
+7:40:37 in, like, 8 or 10 seconds, you know what I mean, like, this is what this model, also, this looks very typical AI shit, um, yeah, I'm gonna give you one more chance, we're gonna use a Ratchet and Clank type of, um, visuals, and you're gonna cook what we got, okay, and you're going to, um, gauntlet loop,
+7:41:13 with PBR materials, and all previously, um, wait, where is it, um, what is it, so where is the
+7:41:43 file that has all my shit in it, we'll see it, we're good, um, you are going to use, as
+7:42:07 a reference, um, this Ratchet and Clank type of, um, reference for art, okay,
+7:42:18 You are going to gauntlet loop this until you get agents to self-audit your own work until it looks 1 to 1 to the reference material one, and swarm all of it, and the maps, and you're gonna do all of this in, um, chat, Trippio, or, uh, you're gonna do it once in Trippio, all of that,
+7:43:08 and one in Blender. Okay, I remember, we're still using a caveman with a stick and a stone tip,
+7:43:30 but we're referencing the visual style. Okay, good luck, swarm it hard, use like 50 agents,
+7:43:40 For $5.99, get the Jurassic Park meal at McDonald's, included as a procedurally generated, artificial
+7:43:53 intelligence system designed game inside.
+7:44:02 I miss that plot.
+7:44:20 Pixel art with gambling, you mean like Megaloot?
+7:44:22 Megaloot's great.
+7:44:25 You remember Megaloot?
+7:44:26 I actually enjoyed that game, that was really good, that's a lot of math and shit, right?
+7:44:52 This isn't too bad.
+7:44:53 Wait, this isn't too bad, maybe we can work over that, what? It's not bad at all, um, I told him to work on two of them, it's not an image, he made that, did he not make that? I think he made that, no, he made that shit, but he even has Amber, um, open another chat, uh, without interrupting what we are doing right now, and um, chat, is he even gonna do both in this chat, like, I don't think he is, is he
+7:45:58 What are you doing both? I'm trying to make sure everything is going to be very, like, that's, that's a sizable, that's a huge project. I didn't understand how big of a part of that is. Like, I have to commit to the idea, I mean, like, that's huge, that's massive.
+7:46:24 Um...
+7:46:38 Chat.
+7:46:44 chat, do you think people want to play a co-op slash pvp, extraction shooter third person with
+7:46:59 melee combats, what if, everybody loves, everybody likes to say they go online, people like to
+7:47:16 go online and type, oh dude, I'm the goat at dark souls pvp, what if there's a game like
+7:47:22 It's dark souls PvP with gear, people die, they drop their gear, extraction souls like it, I
+7:47:34 mean dude, it's an extraction souls like it, it's not D&D, D&D is very static, D&D is very
+7:47:56 static, like in D&D you see a squad, if they have a certain comp, you look at them, you
+7:48:01 lost the game, it's already over, it's just, it's over, they slam you in the pool, bullet
+7:48:06 because you get fucking dusted and fucking frozen and whatever the fuck, you're cooked after some
+7:48:12 bullshit, it's lame, it's lame, they ruined the game, it's no longer PVP, uh, bonk bonk,
+7:48:20 now it's some bullshit, souls like PVP with extraction, that sounds hard, what the fuck
+7:48:40 is a Mistfall Hunter. If I can get that one more time, I'm gonna lose my mind. Mistfall Hunter.
+7:48:46 What is that?
+7:48:47 Mistfall Hunter is a PvPVE extraction experience with a crazy cool looking world and souls like
+7:48:57 gameplay. It's a wild concept and one that I was looking forward to testing out. However,
+7:49:02 it had a bit of a rocky start back when it launched over the summer, and I decided to
+7:49:07 give it some time to cook. And when the developers of Mistfall Hunter reached out to me to
+7:49:11 to take a look at their game. Now, Mistfall Hunter absolutely took Preacher of the Sun follower,
+7:49:17 and then the actual Preacher of the Sun final boss. You have to kill the follower to activate
+7:49:22 the summoning room to get to the map. My idea is better. You don't need to cook this hard
+7:49:33 to cook this little. My idea is better. Random to be a wildfire forbidden zone, and these
+7:49:38 bases are locked for a certain amount of time, or you can find a certain item to unlock
+7:49:43 the gates early, and when you're in the base, well, he accumulates on you over time, eventually
+7:49:47 causing you to burn and take damage if you don't go to the prayer sh...
+7:49:57 Is he gonna cook my shit, or is he just gonna troll him?
+7:50:02 You know what?
+7:50:03 I'm gonna let it cook him.
+7:50:04 I feel like he's cooking, chat, I feel like I'm talking it, and while I'm talking, he's
+7:50:10 cooking it an actual masterpiece.
+7:50:13 This is the next one.
+7:50:21 10,000 triangles, is that normal for a character, really, okay, maze on a PvE, but why PvE though,
+7:50:45 people will quit the game, PvE is kinda lame though, unless, unless, unless it's PvE, but
+7:51:00 you can try PvE if you want, it's not bad, it's going through the shaders, it's going
+7:51:17 through the process of layering, it should be good. Okay, I mean, I can give it a shot, but
+7:51:31 what does that look like, though? Is it like a procedurally generated, like, maze with some
+7:51:37 shit? Like, what would make it fun? Astra needs to use a smart UV and to retro-pologize the
+7:51:48 the model, in Blender, what is that? Is this a real term? Retro-pologize, boot up the game,
+7:52:19 it's like a plate whenever you're done, it looks bad but I'll give it a shot, oh god, is he going
+7:52:41 to open it? Chat, what is retro-pologize? I think I'm being told. Retopologize, reduce
+7:53:07 reduce the dot count on a mesh to make the math easier, a heckler alert, a heckler in the chat
+7:53:18 has said the whatever I just wrote in caps lock, get whatever we got and do that, what is that,
+7:53:42 who made this, buddy I'm not buying your shit, I'm not gonna buy your shit, is it gonna boot
+7:54:06 the game, re-topologize, okay, in this tutorial I'll show you how to do re-topology and blender
+7:54:27 for beginners. Now, if you don't know what retopology is, retopology is where you recreate a high poly
+7:54:32 mesh and you recreate the mesh so that the topology is more clean and the poly count is
+7:54:37 lower. And as well as lowering the poly count and making the geometry more clean, the retopologized
+7:54:42 model will also work much better for uvn wrapping, texture painting, rigging, and even animation.
+7:54:48 So retopology is commonly used for a digital sculpt or something like a photo scan where
+7:54:53 So basically, you just break it into a more digestible mesh. So this is a character face
+7:55:04 that I sculpted, and if I go into edit mode, you can see that the poly is moved, the plane
+7:55:09 is actually selected, so I can fill. AI will do this for me. Sorry, I don't use my brain,
+7:55:17 and I use AI, my buddy, lock it in, I'm not doing all that, buddy, I can learn what it does
+7:55:24 and use it when I need it to, right, but I'm not gonna use my brain, nobody's gonna make
+7:55:30 me use my brain, I've stopped doing this a few days ago, I use AI, buddy, okay, fuck it,
+7:55:41 I'm doing it.
+7:55:47 I want you to come up and make a Unreal Engine 5.9 game using, as reference, Maze Runner, it's
+7:56:17 It's going to be a PvE, solo slash co-op, and maybe PvP, dame with procedurally generated
+7:56:33 maps that have modular interchangeable segments randomized every time for a different experience.
+7:56:56 Evolving maps with dynamic loot and varying difficulty with timed events. It's a difficult skill-based
+7:57:16 with advanced co-
+7:57:17 combat game with high replayability, chat, do we not like this?
+7:57:29 54 months, now welcome to the jungle.
+7:57:35 Okay, wait, I like that it could use the deadlock movement.
+7:57:53 Hold on, hold on, nah, that's good.
+7:57:58 To go over the hard terrain and there's going to be tears of difficulty of parkouring.
+7:58:07 Parkouring, and then some part of the map can have parkour, if you just choose it into the path that you want to, right, but parkour, thoughts, I feel like if I tell it and I ask it to study deadlock movement, my pieces go to blow up, I mean, I think that it's a risk that I'm on the edge about taking mine out, I mean, I want you to do a deep level study,
+7:59:03 on deadlock movements, okay, to integrate into the more, like, parkour, difficult terrain of
+7:59:47 the game. I want you to hill climb loop the general player movement of the game until you self-audit
+8:00:08 and cannot find any differences. And I want you to do a deep study on the movie
+8:00:21 Maze Runner, and, um, in, in, um, Check out these placeholder, placeholder, placeholder art for now,
+8:00:37 in Blender, nope, in Trippio.
+8:00:59 I wanted you to do a deep study about the visual aesthetics and references of a maze runner,
+8:01:30 the first movie, and the books, and use it as a reference when making the game in hyper-realistic
+8:01:43 photo, realistic, fully rigged, animated, skeletal, body, PBR, materials, GIT, the whole process,
+8:01:55 I want you to have 5 prototypes in terms of visual and art, 5 entire different game prototypes,
+8:02:11 all swarmed on multiple chats, you are going to level the chats 1 to 5, and generate all
+8:02:21 of this, right, come up with some generic map, but overall I want to start off with the movement,
+8:02:31 and the base visual, start with the main character, and all that, and also make a chat above all
+8:02:38 All this with a command center for this whole project with a snapshot of all five studios
+8:02:48 working in tandem.
+8:02:49 I want to have screenshots of all five art departments.
+8:02:55 I want to have screenshots of all five studios, other departments.
+8:03:01 And I want to have a live meter usage of tokens on all AI platforms being used.
+8:03:08 Remember, photorealistic PBR materials, real life anatomy, fully rigged, human models, chat, give me a, give me a tweet that has all the visual shit that I like, I got it, what's a ZBrush, chat, this, chat, this, ironically, will, will be like, 6 billion tokens, uh,
+8:03:59 probably more, also all art and visuals must and use the processes that I am going
+8:04:17 to put here like I said I want everything swarmed I want 30 agents per studio and
+8:04:37 and do not come back until you have fruitful results, okay, chat, chat, this, this, I mean it's really gonna suck up an entire lake in like five minutes, we're at 2.2, here comes, it's gonna go under 2 mil within 30 minutes, and it's probably gonna crash the stream anyway.
+8:05:40 I get one. Starting 5 studios, ok? Cinderworks, Salk Digital, Sounding, Verdant Lock, and a White
+8:05:58 Array. Here it comes, ok, let's do this.
+8:06:29 Now I want you to open five more departments in every studio and they will
+8:06:37 be working on audio only. All of the fully art, sounds, music, every footsteps,
+8:06:49 everything. I want everything in RTX, Path Traced, Ray Tracing Audio, Echo Location,
+8:06:59 3D Audio Spatial Accuracy, 8D Audio, in 11 Labs, I want you to come up with 100 distinct sounds
+8:07:21 per prototype, minimum, working around all types of body movement, we're going to focus only
+8:07:32 on the character, such as, footsteps on, uh, a bunch of surfaces, right? Um, I don't even
+8:07:52 know anymore. Oh my god, oh my god, oh my god, chat, you guys, geez, geez, chat, the other
+8:08:10 studios, they need to start working on the game, only one is working on it, right? The
+8:08:13 other ones are still orchestrating, hey, my computer's already on fire. Do you hear it?
+8:08:19 I just got off the phone with Sam Altman himself, and he told me that if you welcome me to the jungle, Astra 6.7 Juicemode will activate a 3D print hank.
+8:08:37 I want music for main menu, bass music, ambient music, wind sounds, I want grass sounds, sand sounds, mud sounds,
+8:08:49 I want a shoe on brick, a shoe on mud, all types of material, PBR, hyper-realistic material, fully artist-generated, type audio on 11 labs, swarm, swarm all processes, chat, something good will come out of all this, I swear
+8:09:33 I am trying to just, I'm trying, the first movement tuning past 2500 parameter sets, and I also
+8:10:08 want to get early development, like, sound bites for me to try and listen to, yeah, Pizzi's
+8:10:23 gonna crash probably, especially since this fucking game is on his screen, but I mean you
+8:10:28 and you never know, right? Let's see if we got it.
+8:10:30 You sound like a fucking rapper in the studio talking to this clanker.
+8:10:34 Shade Hollow?
+8:10:36 One fucking game, xQcL.
+8:10:58 A game. Chat, this is the type of game you play your dreams when you've had too much Benadryl.
+8:11:05 I mean, I don't even know what the fuck this is.
+8:11:08 This is awful.
+8:11:13 Yeah, I'm multiplying it. It's lagging as well. It's crushing my computer.
+8:11:21 Okay. Why do I have 22 agents only working on this?
+8:11:24 I have five studios. Just the audio should be more than 20.
+8:11:51 Chat, where is the conventioner?
+8:11:56 Buddy, buddy
+8:12:26 You know, this is, it's generating the audio thing, it's trying to show a snapshot, but since it's completing the job, it's condensing it into a finalized prop that isn't ready yet, you'll see
+8:12:40 11 Labs does this in Astra, where it comes up with like some snapshots of audio, but since it's going so fast, I can't even see them
+8:12:52 And then, when it's finished, it'll just pull up the full sheets with all the audios ready.
+8:12:58 I mean, I asked five studios to make fucking a hundred sounds each, I mean, ugh.
+8:13:05 This is gonna be 500 sounds coming up, literally 500.
+8:13:09 I don't know why we do that, I just want to.
+8:13:25 If you can hear the sound, you can see the scenery.
+8:13:30 If you can hear and see, you can almost plain feel.
+8:13:35 Once you have the three, you have a trifecta. You can see, you can hear, you can play. I want all the three at the same time.
+8:13:53 Swarmed heavy. This is gonna crash. How are they done? No, no.
+8:14:08 Does it think that it's all only by the audio? Huh? I don't understand it. Wait.
+8:14:30 What's happening? No, no.
+8:14:34 Forget about the audio, what about the initial prompt? Where is it? Movement, started working, character, cinema, textures, enemies
+8:14:52 They probably still need to plan it, I think they're still studying the game, studying the movie and coming up with a plan of what they need to make before they do the tasks
+8:15:11 audio is easy, at the beginning it said 30 agent total max, okay, without stopping to work on
+8:15:27 anything yet, okay, in parallel, I want you to create my dashboard that I asked for years
+8:15:35 ago, okay, so I can monitor the progress, I want to visually see it in a live dashboard
+8:15:42 on top of which, um, I want you to find a way to increase the cap to 128 agents, like
+8:16:07 Every day I wake up, I ask for 120 agents, you always give me 30, like break the cap, man, like break it, which I think I forgot to use on Nanite and all the shit for the Global Illumination, no, but no, no, this project is an early draft that isn't fully layered yet, cause I think Nanite and Lumen is in the script that I gave it already, wait, 20 bucks, that's it,
+8:17:03 The 500 sounds, fuck it, wind whistling, xQc, L. So, Teddy Studios, did they just stop working?
+8:17:32 The light is running, oh here it comes, now we can see all, oh here it comes, this is Studio
+8:17:44 1, Studio 2, Studio 3, Studio 4, Studio 5, 138 mil tokens, it's not too bad actually, um, 1 or 5, if I make the 5 of them, do 5 levels, we have 25, dude fuck it, why stop there, why don't you just fucking swarm the fuck out of it on virtual machines and instead just make so many levels that nobody
+8:18:30 XQc, Felix, iamutii1000 sent back from the future by John Connor. His mother, Sarah Connor, is wishing for you to stop this. You don't know it yet, but you are laying the groundwork for Skynet and will end up eliminating all life from Earth. If you continue, Sarah Connor will take matters into her own hands.
+8:19:06 This is good chat, chat, chat, chat, chat.
+8:19:10 Start with getting the game design down before any actual development.
+8:19:15 I think it's doing good.
+8:19:16 Confusing it by getting too far ahead before you know what you want.
+8:19:20 It's for concept art workflows.
+8:19:23 Progression systems focus on creating skilled files that will maintain a sense of structure
+8:19:27 and the agents' decision making you're repating yourself.
+8:19:31 Don't know, don't know.
+8:19:32 The thing is that I don't know what I want.
+8:19:35 Gamers don't know what they want, okay?
+8:19:38 I will cook some bullshit that is trash and unfinished, I have an idea, a bazillion times, until something strikes me, and by then, by then, I would have generated so much garbage, that I will have some knowledge around what to prompt, what I want
+8:19:56 And I'll be able to get it to the, to the, at least a point where I like it, okay? Like, this isn't totally a waste, I'm learning some things, I'm learning what I like, I'm learning what I don't like, I'm learning some new prodding concepts, like, I'm learning some shit.
+8:20:12 I'm brute forcing the un-brute forcible, okay, I am, all ideas, false ended, and suddenly we'll, suddenly we'll strike, I think one and five are really good, four is good, but needs, um, cops.
+8:20:34 Just moved in from roundabout city now, the ocean is drained also, you need a home base for players, and for PVP have a combat arena there.
+8:20:42 yes the point is I think if you play PvE I think you start off at a spot and you can
+8:20:51 only get materials like metal and shit that isn't organic in the maze okay gonna
+8:20:58 get fucking metal whatever build some shit at home right fragments all that
+8:21:06 cook at home all the things that are like food fabric shit like that you
+8:21:13 Do that at home base, like Rust, should I launch a bro's hyper?
+8:21:34 It's still making audios, okay, why, okay, that, that, that, that's, I'm literally gonna get
+8:22:01 fucking dms in the middle of the stream, that's crazy, that movement is, is, yeah, okay, give
+8:22:11 give me a debug panel across all five prototypes that can change some of the camera stuff, some
+8:22:19 of the visual stuff, some of the graphics and all of that.
+8:22:25 I want a very, very comprehensive debug panel that has almost every system with sliders because
+8:22:34 right now the camera is inverted and I can't change it and it's annoying me.
+8:22:38 So do all that and swarm all of that hard. Wait, it almost used no credits. What? Huh? Next.
+8:24:23 Yeah, they just came up with the same thing. They just came up with the same thing over
+8:24:42 and over again. It's not like they cooked anything. Change sector. Wait, what? What's up with these
+8:25:28 audios, man? Oh, what? I mean, it's not terrible. We're supposed to go. We're supposed to go
+8:26:24 Up, extract, actually with what?
+8:27:17 tier 3, chat, this is tier 3, this should be very hard monsters, this is awful, I mean, this
+8:28:02 isn't just bad, this is like, next, uh, well movement is good because it's fucking, it's
+8:28:10 straight copied, um, I feel like the um, to make it more immersive and more janky, it
+8:28:20 He probably needs a closer camera, like, maybe like, uh, the division?
+8:28:49 I hope he already had this though, it's still doing sounds, I mean, let's just stop it.
+8:28:56 It's so many sounds, this is crazy. Yeah, let's stop with the sounds. I'm gonna do, I don't think we're gonna use any of this. Okay, even if I made an FPS, FPS is like such a bad, what would make the FPS better? What if I spent every ounce of my life making FPS, what would it be different than any other FPS that are out right now? Don't set anything aside, just stop making the noises, just stop with the 11 labs.
+8:29:57 Spamming, you just stop everything. Um, um, I think I stopped everything as I'm like, it's
+8:30:45 actually stopping me. Wow, what is that? All studios, what is this? Oh my god, is that gonna
+8:31:08 play it? Oh, the pending is gonna be generated over there. Um, what is this? I mean, if it
+8:31:33 It was like this, it'd be kind of decent, I guess. Well, not a thing, but it's a... Well, I mean, yoink.
+8:32:03 If the project was big enough, 11 enough, I mean, it could be cool. If there was like, big ass, like, I don't know, like, buildings and shit, like, type of monsters inside or whatever, like, maybe like, small little spiders, maybe out of, like, metal and shit, like, um, like, big bosses inside of, like, the buildings and whatnot, like, it could be decent.
+8:32:31 What if all things are verticality, we're like in tears, like you can't go up even one thing,
+8:32:59 um, if you're not like, at least invested into the game, because you're like always down the ground,
+8:33:03 and as you get bigger, maybe you unlock some shit like ropes and whatnot, or like, um,
+8:33:11 ladders, or whatever. The part that looks good in this game, why is this game so bad?
+8:33:26 It's good, chat, if companies can make all this shit without AI, whatever, I mean, them with
+8:34:00 AI is like busted, like OP, this looky looks fun for an hour, I feel like I'm ADHD movement
+8:34:29 parkour shit, I mean, okay, I'm done with it, see, there's something about, maybe it's
+8:34:40 because it's a MOBA, but it's really about deadlock, like, once you start becoming good
+8:34:46 at deadlock movement, like, you never get out of it, you always want to do it, like, it's
+8:34:49 It's like, uh, you become addicted to it, and whatever you're doing, you're doing movement
+8:34:54 in fucking, in training room, in whatever, it's busted, like, if the game has that, it's W.
+8:35:03 Trick shot mechanics.
+8:35:04 Well, PPP's more rewarding, you're not wrong.
+8:35:10 It's what I'm telling you, that PPP, chat, I don't know, uh, yeah, we need to finish
+8:35:19 Hank though, that's for sure, uh, boot, the most recent playable version of the game.
+8:35:25 Also, start modelling new characters from scratch using Trippio AI and I want you to hill climb
+8:35:41 loop the fuck out of it and swarm it until it's a one-to-one, what's the blasphemous art?
+8:35:56 Park 2 slop game that's online with unlimited server size, we can all race up at the same time with voice chat on
+8:36:13 Umm...
+8:36:15 Skills files!
+8:36:17 Like I said, movie game is good, but I feel like it's going to be really hard to animate some shit that's realistic.
+8:36:28 I think I need, like, I need at least, like, 40 hours of propping if I can get some good 3D models to be like, humans that isn't uncanny valley.
+8:36:39 I think I see some good ones on Twitter, but that shit looks out of reach for me.
+8:36:53 With real life, I want hyper-realistic, photorealistic, um, um, yeah, chat, I need a model, chat, I
+8:37:19 need a model, um, to start with, um, like, Kirito's face, Kirito's face, um, that isn't gonna sue
+8:37:33 me.
+8:37:42 game of the year, my guy. It's uh, it's uh, yeah, I mean, it's coming. I have a good one.
+8:38:00 I referenced somebody in the prompt, I want you to, like I said, loop it until you hire
+8:38:29 A new agent, every time, every loop, and you self audit, and stop when the new agent cannot
+8:38:42 tell the difference between the reference and the model that you made.
+8:38:46 I need a better photo, the photo has more HD, I need something in HD, uh, hold on, hold it,
+8:39:39 bang, tell it, yeah, for the model, ignore the background and focus on the, uh, human
+8:39:51 I'm getting some side profiles real quick, hold it, hold it, he doesn't have a lot of them, I
+8:40:26 can't make it once, he's always fun to find.
+8:40:40 It's easier to just only work with men initially, because of the fucking hitboxes, the everything
+8:40:44 and whatever, like, I mean, it's like a complete different thing, it's like, you have to full, different, I forgot how good this game looks overall, chat, what better, chat, when the models are better, I think it'll be, it'll, it'll reinvigorate my, my will to make this game actually good. I think I was gonna, every time I see the character, I get this
+8:41:38 And I'm my CEO, I mean, look at this, I mean, buddy, like it just makes me angry, it demotivates
+8:41:46 me.
+8:41:47 What's up, were a little close.
+8:42:03 What's up, what's up with his hair?
+8:42:10 I did good, it did good with the eyes and shit, though.
+8:42:15 Like some of it's very good.
+8:42:19 Dude, dude, why do I have like this weird? Why am I like I
+8:42:25 Make the characters really good in a straw, but it takes a lot of time. We'll publish it
+8:42:30 What is it you when I when they're sound and you when it's not sounded?
+8:42:47 Okay, let's just go through the loop
+8:43:17 Please sit down, at least sit down, let me step back, sit in the IP, I mean, like, the terminal is being changed to the one that's upstairs, and that's what's left, the roof, and that's what's left, I mean, is it enough from the original work, you won't be able to tell at all
+8:43:46 Hey, what's up?
+8:43:49 It's all moddable different materials and shit then.
+8:44:03 Everyone on the mission board, I have an announcement to make.
+8:44:08 Please make your way to the briefing room, room 02.
+8:44:16 Okay, well, um, I mean, it's working.
+8:44:47 Do you want?
+8:44:55 Mr. Destructor.
+8:44:56 Yeah, I think you should have a pretty, like, a more standard, like, kind of, um,
+8:45:00 main menu on the terminal, so that you can kind of go through, like, other, like, lore shit,
+8:45:03 you know what I mean?
+8:45:04 I'll keep this brief.
+8:45:09 Ben, this concerns you. As of this morning, you've been promoted. Your badge now gives you access
+8:45:18 to the upper floor. You'll have an office of your own up there. Wow. Thanks, Hank. Come along, Ben.
+8:45:26 I'll show you the way. See you guys upstairs. I know why, I'm like, the lounge is useless right now,
+8:45:47 but the whole point is that, like, I made the AI studio in a tent, but all the mechanics are
+8:45:53 Here's how to make extremely realistic hands, link also, here's a GitHub link, you can feed
+8:47:39 Codex and it'll use the skills within it to generate the perfect head models. Link.
+8:47:46 Umm, dude, how? Yeah, it's just, I have to do this terminal thing. What the fuck is it
+8:48:00 doing? I guess it's early progress or some shit. I mean, what is this? How many people
+8:48:18 More work on this, I think. Four. We'll see. I mean, it's, it's, it's something. Um, that's
+8:48:39 really good bit in Claude. It uses less tokens overall, I think, uh, for my experience, but
+8:48:43 I'm not the biggest token, uh, lord. Um, for big tasks, I think that Claude was cooking,
+8:48:53 but there again, we were doing, uh, Robloxing at the time, so it's kinda hard to tell. Yeah,
+8:49:02 This game died. Chat, I think this game had potential. There's so much junk on this PC now. Like, so much actual junk. Like, is there any other way that actually works? Oh, I guess it just... That's so many credits. Whatever. It's fine. So I'm just wondering why it didn't generate, like, more of a game, you know what I mean? It just kinda stopped. I told it to stop because it was anywhere and not use it. I mean, it's getting better, slowly, no? Chat, it's giving it a lot. Okay.
+8:49:59 While you're working on the models, I want you to fix the terminal, right now the main story
+8:50:05 quest can't continue, because I'm not getting the email from Ben, okay, also, add a, okay,
+8:50:24 I want you to add in the game, what is this, dude, that's crazy, that's diabolical, that's
+8:50:38 that's diabolical, what? Okay, that's diabolical work, I don't know what he's doing. I'm gonna
+8:50:59 give you a reference for a vending machine, okay? What I want to do, okay, we're gonna,
+8:51:07 we're going to modernize the gameplay loop and make it more engaging, okay? When making
+8:51:13 in the game game, you'll get some money, you get some money, you can transfer the funds to
+8:51:25 your keycard, okay, and you can go to the vending machine and buy stuff, yep, I'll give you a
+8:51:34 reference from the vending machine that you're going to heal the client loop until perfect,
+8:51:39 Okay, and then, some of these items will be necessary to progress throughout the game at various stages, okay, anytime that you think you're stuck, you go back to the machine, and you can probably get an item that can help you progress, such as maybe a battery, such as maybe, just stuff like that, and swarming into a process, hard, okay, I won't like the big ones, maybe, um, this?
+8:52:32 Hold on, I'm trying to get a better picture. He wants a better picture. Why is this so bad?
+8:53:13 Dude, is it not using the correct tripio? Dude. I mean, it's crazy work. Mmm. So just let me
+8:53:39 have a cleaner of a machine. This is not bad. Oh, Japanese vending machine? Hold on. Japanese
+8:53:59 vending machine, um, these actually might be so advanced they'll look like dystopian in the
+8:54:16 game, lowkey, it's not like something that like Americans are used to, I think it might
+8:54:21 be too far, uh, over in America we got some bullshit that you fucking kick, this is fun,
+8:54:38 I want you to put that in the office room, um, and in another picture of Tramax, copy
+8:54:52 image, for the previous reference, here's his face, hold it, I mean, chat, is it using the
+8:55:30 correct triple version? It should, right? Dude, okay. No, it's barely using any credits, I mean,
+8:55:49 it's, the usage has been pretty good, like none of this is, and it's also being swarmed,
+8:56:01 keep swarming all these policies as much as possible, like go nuts with swarming, like,
+8:56:06 like, Megaswarm, all, everybody, full set, um, well the game has scared moments, but I'm not focused on it by now, I think these are easy, like, really easy to put in
+8:56:25 but like, I feel like the story and the flow is better, it's more important than the fucking jumpscare, you put that anywhere and it'll work, like, that's just bullshit
+8:56:33 but like, I can't do that anytime
+8:56:35 like, making a scary game, making a scary game with tact is not the same ballgame
+8:56:43 umm, if you think about, umm, if you think about like a non-massacre, that shit's the bomb, like,
+8:56:56 it really builds that suspense, did I mean? Even though you know the jump state is coming,
+8:57:02 you still get jump scared. I mean, yeah, the audio's really loud too, but, yeah. Umm, yeah,
+8:57:12 also, umm, the fuse box is completely...
+8:57:20 It's just poorly positioned, okay? Add another side door, with a wooden door, that has like a maintenance closet, and in there, put a fuse box, gray one this time around, and that's where you're gonna change the fuse, use PPR materials, and all visual things we've been talking about for days, swarm that too by the way, and don't start working on the other stuff, keep working on everything.
+8:57:58 Also, are we using triple 3.5? We better. Oh my god, okay
+8:58:19 Redo the whole process of the modeling using triple 3.5 and make that the standard that we're gonna use
+8:58:26 Gosh, darn it. Oh
+8:58:29 You mother-sucking clanker. I can't believe it
+8:58:37 Cancel the modeling not in 3.5 and then restart with 3.5 and ultra swarm it
+8:58:43 Alright, MegaDankSwarm, we're good, what the fuck, Python, Python install, what am I gonna
+8:59:16 be Python for, I think we have an MCP for triple note, do I need it, but do I need it all, I'm
+8:59:56 opening the installer, oh, chat, why do I have to use this command prompt to do that, press
+9:00:13 Why? Do I have the latest runtime? Yes. Do I install and I'll get it? I don't understand. What do we do now? Now what? Okay, can we resume the work now with 2.5? MCP? Yeah, it should have checked, checked, it should have verified MCP connections first, right? As big as it's in context, we've been talking about this for days. Am I wrong?
+9:01:36 It used triple locally, oh. Chat, I think that I need to be better at establishing a standard for, like, for this game, we're doing this.
+9:02:00 Okay, make sure that you model all these PBR materials, all visual stuff, I'm gonna repulse that.
+9:02:23 oh wait a minute, I posted it again, just so that you have the reference, and obviously it's very like mega swarmed, like it has to be
+9:02:47 also I'll give you another model, 2 model, using all previous techniques and references I'm putting in right now
+9:03:00 only pixel, no glasses
+9:03:29 can we blow zuapunkle?
+9:03:36 what, chat, this might be too real, low key
+9:04:00 No, it's too real, it looks like it's real life, it's like odd, chat, I feel like triple 3.5 is kinda OP, like now that I'm using it properly, it's gonna look like it's different now, like it's different from the other stuff, like, no, no, no, no, what the fuck are we doing?
+9:04:37 No, no, no, no, no, no, no, no, not, not the, uh, in the middle of the room, I want you to
+9:04:49 connect the door to the outside of the playable area currently, like, put it outwards and also
+9:05:01 it should be in the corridors, not in the middle of the office, like, this is totally incorrect,
+9:05:06 Alright, well I don't know why I would put minions inside the office, am I going to get some of
+9:05:21 these models going?
+9:05:22 I'm going to say for sure, this one here, it knows which one, what, what, what, what is it,
+9:05:40 what did I do wrong, everything's so much, no, I'm not going to use more references from
+9:05:45 the show, I don't give a fuck, the show, the show's reference was literally just to see
+9:05:52 if I could generate a good fucking model, like I don't give a shit about it, like if
+9:05:56 If you want to re-generate an entire new setup for no fucking reason at all, like, like, I don't
+9:06:03 want to wipe, it's such a point, I mean, I don't care, like, it's not the selling point at all,
+9:06:19 I mean, I don't matter, humans, it's good, but it's also trolling, like, I have to trust
+9:06:25 on something new, like, I have to, um, okay, I think it's launching, finally, I mean, what
+9:06:42 How could they be working on it? Did they ever come up with the musics? By the way, did we ever come up with the musics that I asked earlier, by the way?
+9:07:07 I want music. Can I see the, um, 11 Labs, um, musics? No reference for humans is better. Why? Whoa, whoa, whoa, what is this?
+9:07:46 Maybe it's not as loud? Okay, we're gonna use Ambient Morning Shift in the office, and whenever
+9:11:27 you're in a room that isn't the main rooms or the office or the corridors, use Air to
+9:11:34 to the blinds, use that for the archives, use that for maintenance, and for nothing, just those.
+9:12:03 For music, try Can You Cover Me and Open Plan, and kind of like interchange between them, depending
+9:12:10 on the part of the game you're in.
+9:12:12 But for now, just put them like random.
+9:12:17 What's that? Oh, that's it. Dude. It's working really hard to make this model. Like, it's working over time. And models usually take, like, a few minutes. It's really, like, hitched, like, somewhere. With those things in, give me a playable build so I can try it. I mean, dude. I mean, there's limits. I mean, what the fuck is that? I mean, his head looks like one of those dumplings. He's got, like, a dumpling head. Good. See?
+9:13:17 Was that so hard? Kaboom, easy.
+9:13:33 Oh yeah, true.
+9:13:35 Chat, I think that this building needs some love.
+9:13:42 What if it had some windows and we had an outdoors?
+9:13:49 I like the outdoors, okay.
+9:13:51 What about...
+9:13:54 What about...
+9:15:47 Oh yeah, and then you repologize, repologize, bang, there you go, use Metahuman yourself, you
+9:16:17 don't need AI yet, dude, chat, last time we had Metahuman, Metahuman, it was stable, launch
+9:16:34 the game, chat, link the chase, is it good? Mesh is shit, I feel like there's none of these
+9:16:41 These programs are shit, it's just like how you use them. I feel like I've seen the results
+9:16:51 with Meishi, Tripo, ZBrush, Blender, whatever. Dude, launch the game, dude! Okay, cool. I'm
+9:17:15 ready for a playable version of the game. Let's get it. Wait, so this one's from the beginning?
+9:17:42 I don't think he bugged it, I mean, it might be, it's too loud with the ambience, these are
+9:18:08 low poly, machine is nice though, black doesn't fit this aesthetic at all, I think it's gonna
+9:18:29 have to be a mix of cream and blue, here's some feedback, ambient noise in the office is
+9:18:56 2 loud by 80%, cut that out, it's terrible, I want you to repaint the vending machine, vending
+9:19:10 machine, I want you to place it near the kitchenette, because I mean, it's a kitchenette, right, people
+9:19:18 are gonna get food there, right, and reduce some of the items in there, right, to be higher
+9:19:29 They're polygons, they're very low poly, and the paint, I want it to be the same as the scheme,
+9:19:39 we have going for the Paper Shredder, and yeah, make sure that they get a nice matching palette
+9:19:52 color, I mean, I'm over engineering, I mean, I'm making sure that it's cohesive, I mean.
+9:20:11 I mean, this one is the closest for sure. Technically it's flammable from start to finish, on paper.
+9:20:28 The coffee is like a mud, like it doesn't move, maybe shake it, it'd be nice to have a little
+9:20:36 bit of move to it. The caters thumb is still looking like a dick, that's a no go. Like I
+9:20:43 said last time, I think we really need to remodel those guys with the new techniques
+9:20:50 that we have in Trippio, Trippo, 3.5, also, Ben is still standing while typing for no reason
+9:21:12 at all, he needs to do the animation where he sits back down and he gets his chair back
+9:21:17 under his body. Okay. Other than that, let's fix the terminal overall look and functionalities.
+9:21:39 The terminal itself should be kind of closer to a real computer, I guess. But have, yeah,
+9:21:55 Yeah, have it so that there's a little bit of a kind of a dashboard when you get in, right?
+9:22:04 That's like maybe a little bit of a tutorial, if that makes sense, right?
+9:22:08 Because now there's a way to, they need to understand that and get that, okay?
+9:22:14 So I have a tutorial where the character will have to go buy something for food, right?
+9:22:20 Like, want to make it into a job for a dollar, transfer to the keycard, go buy a food at the bitch-ass
+9:22:27 You know what I mean?
+9:22:30 Also, I want you to get everything and try putting the computer terminals with the accent color as an aged plastic beige
+9:22:46 Try that. If not, we'll go back.
+9:23:11 And can I watch? Well, also change the work back to 40. Work task 1 should be 40, not 6. And
+9:23:51 re-add the old games back in as the tasks. Also make it infinite with a leaderboard.
+9:24:13 So the task is completed when the player reaches 40, but if they want to continue they can. No,
+9:24:32 make it 35, but keep going if they want to. And make it so that if they reach 60, they
+9:24:43 There's an intercom announcement, and there's a party inside of the briefing room, and everybody's wearing these birthday hats, and with confetti's, and little toys, and it gets fun.
+9:25:15 40, no, no, no, I said 30 would be 30. 60 is hard, I don't think it's 60, it's hard, that
+9:25:27 is hard. Wait, hold on, I have money now, does it work, I think? What the fuck is my shit
+9:26:02 out there? This piece of shit is for my money? Add a dispenser at the bottom of the vending
+9:26:58 makes the machine fall onto the player and completely ends the playthrough in death,
+9:27:04 it's the rare death machine ending, and swarm all these possibilities.
+9:27:23 It's not bad. This has a problem with noise. What's going on here? Oh, it's a vent, my toilet.
+9:28:33 The balls are being worked on by now. I didn't- they should-
+9:28:43 They should get to the room faster, chat, what if Hank leaves behind like a keycard that you need, like your base keycard?
+9:28:59 We should also replace, Archive is only accessible from the event, yeah.
+9:29:45 Okay, the screwdriver should spawn in randomly, either in that spot that you already designed for its spawn, or in a drawer somewhere, yes, also, make it so that the vent doesn't slide in the bathroom, and the vent itself is actually to the side where you cannot really see it from the, when you get into the bathroom, okay, and also,
+9:30:30 So, add a screw mechanic to the vent so that you need a screwdriver to unscrew the screws
+9:30:40 to get in there.
+9:30:41 Yeah, that's one more bit.
+9:30:50 ATM, interactable, not UI, what do you mean by that?
+9:30:53 You want to get an actual ATM in the original money?
+9:31:00 Oh, and I got a little keypad.
+9:31:06 Um, sure.
+9:31:08 I'm going to add a special code that you find in the archives, it's very rare to find it.
+9:31:18 If you find the code, you put it in the pad, and the game turns into hard mode, lights go completely red, and it enters a hyper hard mode with all the difficulties at like 200,000%
+9:31:30 I don't like the UI at the vending machine, have it so that the items are properly labeled, and you can select the item that you want with a confirmation button on the little TV
+9:32:01 or a little indicator on the keypad. Do all that and you have to model it with all the previous
+9:32:08 agreed upon visual parameters. These are fucking awful. Why did it go back to the old hair with
+9:32:33 the new faces? What's going on? You know what? Get this and make a version that has two, scratch
+9:32:55 5 photo realistic, very well made, like, human models for employees and all that, swarm that,
+9:33:15 and what I want as well, open up a room in the office, in a very, in a spot that has a good
+9:33:28 a lot of room on the outside of the map, okay?
+9:33:31 And I want you to, every time we add a new model,
+9:33:35 or a new prop, I want you to put it in there.
+9:33:38 It's a big room, we're gonna call it R and D,
+9:33:44 like research and development.
+9:33:46 It's only a room for my room, it's my room,
+9:33:48 it's for development, okay?
+9:33:49 And you're gonna put a table,
+9:33:52 every single new model you're going to add, ever!
+9:33:56 From now to the game's completion, you are going to add a model copy onto a table, and you're
+9:34:06 going to put displays just like the ones for Hank, you're going to put every human, new
+9:34:11 one, model, put it on there so I can see everything always being put in, so there's no rogue models
+9:34:21 that I don't like into the game, do all that, swarm all that, and I, activate it, oh, a catalog,
+9:34:33 we could, but seeing it in game is more visceral, like I'm telling you, whenever you see a model
+9:34:38 in the game, it's a lot more impactful than when you see it in a catalog or in an image
+9:34:42 or some shit, how come it's not like, I'm confused, whenever you have some of these
+9:35:05 prepared and finished, launch a preview, I want to try and play it again, y'all are
+9:35:17 I'm trying to do a custom feature you always wanted to do, stuff, use all the time, like,
+9:35:21 Chaterina, what do you mean by that?
+9:35:26 Wait, from my computer?
+9:35:27 Or from the game?
+9:35:28 We're trying to see the game related capabilities of AI in cinema.
+9:35:46 I personally don't care much about functionality.
+9:35:49 Like good functionality things, I'll let another human prompt it, come up with it, and then
+9:35:55 make it in a downloadable format that I'm going to use later on.
+9:35:57 I'm trying to do that shit myself.
+9:35:59 It doesn't interest me, I don't think that functional upgrades to life at the computer, I don't give a shit
+9:36:09 And I'm not trying to be edgy, I just don't care, like, some of you will do it, you know what I mean?
+9:36:21 You know what, I'm bored, make me an Unreal Engine 5, expedited, use photorealistic guy on a platform
+9:36:57 and put a rope that the character can interact with, and the character can run and jump,
+9:37:05 advanced mechanics are studied from Fortnite, okay, like I put some, no, not Fortnite,
+9:37:13 moving mechanics from Mirror's Edge, okay, deep learn that, add it into the game,
+9:37:20 and put a rope that I can jump on and grab onto and make the physics extremely advanced,
+9:37:26 Study, uh, fiber and advanced stretchy material, physics, PBR material, visuals, all of that.
+9:37:35 I just wanna see a guy jump on a rope and hold it like Tarzan, oh yo yo yo, do that and swarm
+9:37:43 it.
+9:37:47 Circuit.
+9:37:48 What?
+9:37:58 No, no, no, no.
+9:38:02 Use meta human.
+9:38:04 Um, one of these projects will be Game of the Year, we're just gonna have to wait and
+9:38:16 If you want to first get it though, I gotta smack it. A lot of people are adding for smack
+9:38:27 it if you release it. Fossil is a high demand game. Where the fuck? Chat, where's, am I crazy,
+9:38:56 chat? Where's the command center for darkness? I don't see it. I don't see it. Alright,
+9:39:21 Alright, sorry, sorry, sorry, sorry, sorry.
+9:39:24 Good! Good!
+9:39:31 Okay, bing, bing bong.
+9:39:33 Good. Now I wanna try in the game myself, launch the game, bruh. Follow the wall?
+9:40:41 What the fuck?
+9:40:55 Trash, trash.
+9:41:07 Okay, here's some feedback for you.
+9:41:09 I'm currently at the machine in the game, okay?
+9:41:12 The camera really doesn't do good.
+9:41:15 Find a way, maybe make the model disappear, but the camera goes inside the body of the character,
+9:41:25 I can't say anything, so that's bad. Also, maybe you have the player actually look at the number,
+9:41:37 and whenever you enter the pad, the camera goes to the pad itself in a slightly zoomed out way,
+9:41:43 I don't know why it says like the batteries and shit like it's just odd it's odd like I don't want to have a visual point at the battery says hey this is a battery this is a battery like
+9:42:17 like, I don't care. In the pad, once selected, it should say what the item is, but in a kind
+9:42:28 of like a, like almost like a Linux, like terminal type thing, you know what I mean? Like make
+9:42:33 it like tech, tech, like old tech, old school shit. And swarm on it. Dude, what the fuck
+9:42:44 What the fuck is that? Chat, I mean, yeah, yeah, I'm game troller, baby. Every day I'm game troller.
+9:43:03 All the facial stuff has been bad. Invoice, what? Um, tab, enter, open. Where the fuck are
+9:43:45 the games? Where are the games? What is happening? Okay. Um, new feedback just kicked in. Um,
+9:44:15 The terminal is completely ruined. Okay, no, just fucking no. Okay, don't brute force the tutorial
+9:44:36 into the terminal. Don't do that. I want you to think about an old school Microsoft Windows,
+9:44:46 like 95. Remove the background entirely, right? And just make it with the aesthetic,
+9:44:55 okay, with a few applications, one is email, one is work, uh, inside of work, then you're gonna see the scores,
+9:45:14 they're gonna be play, or, or, or starts, and scores for all of them, okay, one, two, and three, um,
+9:45:23 Other one, will be, um, it will be, um, Coin, you know what, it'll be, it'll be, it'll be,
+9:45:52 um, it'll be, E-coin, um, and basically that's the virtual wallet of the character, okay,
+9:46:07 E coin, um, and um, in a highlight at the top, um, maybe like a little like tutorial one, or
+9:46:24 um, a little like help one, if you click it, then you get um, sent on like normal quests
+9:46:31 that are gonna be buy this and do that, like make the player make a dollar and then load
+9:46:37 yep, and then in the coin thing, right, then do the total amount of money, transfer the card,
+9:46:59 all that, and I need you to, like I said last time, the UI for the game overall is complete
+9:47:11 Garbage, umm, when I'm looking at the terminal, I see terminal 01, all that is very, very dated
+9:47:22 looking garbage, the font is shit, okay, I want it to be a simple, modern font with no
+9:47:32 background, right, that you can see clearly with an outline, with no HUD, no HUD, with
+9:47:42 Good quality. Also, the vending machine is now blending in, and I don't like it. Repaint the
+9:48:10 top part in a way lighter blue, but still in the same kind of palette that out of the game
+9:48:22 is Spirit. I mean, MetaHuman is showing me. Like, this is fucking awful.
+9:48:47 We're going to the game awards with this one cap
+9:50:08 You know what, I wanna try this game and launch it, I'm bored, launch my fucking game, I just made it, launch it, that looks fun, launch it, do long-term stuff, clean artifacts, organize workspace, tools, okay, I didn't use too many tokens today, dude, launch it man, I think a getting over it type game would be fun to do as well, I'm probably gonna do that, I'll come up with a bunch of prototypes, um, ideas, that like, have like a janky movement type game, who the fuck is that?
+9:51:30 Why does it look better than the models I have right now in the other game? I don't really get it.
+9:52:39 Yeah, why is this fun? I like it! This is fun! Okay, okay, hold on. Okay, this is low-QR best game.
+9:53:05 Fix the game where if your camera is directed in front and you W, you go forward in that direction, okay?
+9:53:14 Also, make it so E holds the rope and Spacebar dismounts the rope, make it so
+9:53:30 So, the role only happens if you jump from high enough, but if you hold space upon landing,
+9:53:39 you start sliding at increasing speed based on how long you've been sliding for.
+9:53:46 add a wall run, add a wall dismount jump, add a double jump, add a come up with elaborate routes
+9:54:04 as you go down the skyscrapers, cool sloping and surf on like in CS Surf, Counter Strike,
+9:54:12 I want you to do a deep dive research of Counter Strike Surf and how it works, I want you to
+9:54:18 just started figuring out a way to glide on the walls by sliding and moving, add motion matching,
+9:54:38 and swarm all of this, it's very fun, this is fun, this is low key cooking, chat, what about
+9:56:45 an advanced movement game, it's just fun, maybe instead of a janky ass mechanic game, it's
+9:56:54 Actually, just a game like, getting over it, but it's, it's the movement- it's hard to learn
+9:56:59 and master, but it's, it's not janky, it's just hard.
+9:57:26 umm, now I can't tell what it was, by a boy or not anymore, whatever dude, just send it, uhh,
+9:57:36 open me a test realm, so I can try it, let me get the game of volume for movement, what's
+9:57:48 that, make it a gauntlet of back to back trials, what do you mean by that, what's that, oh,
+9:58:37 What's so bad? The clothing is weird, like, it's all bad.
+9:59:10 Chat, chat, look how cool this is, though. Like, look at these little models.
+9:59:33 Better, chat, my models are better, I'm gonna train him, I mean, there he is, completely glitched up,
+10:00:03 why does the model I made off of another one, right, why is my model the best out of anything that,
+10:00:10 I don't even get it, I don't get it, it's not rotating, I mean, this is cool, fire it up,
+10:01:37 as it's not a video, start having fun without me, I'm gonna try it in my game too,
+10:01:41 Like, why do you get to have all the fun? Boot the game. Why, he says he's got 21 seconds on record. I can beat that, right?
+10:02:13 Dude, I don't know why I'm so runny these days, man.
+10:02:26 Slop.
+10:02:38 This is not what interests me, and it's not what impresses me either. It's not really like...
+10:02:42 like, I get it, like, you get prop, a prompt mod or whatever, but it's not really, like, the, the, like, I don't even want to do that, like, it doesn't really do much of anything for me
+10:03:01 it's always, like, space, Star Wars, like, bullshit, like, it's like, whatever, dude
+10:03:08 oh, hold on, what?
+10:03:19 You are our happy 35 months, Chief.
+10:05:16 Chat, how do you, how do you go faster than you think?
+10:05:19 Maybe with the roll phone?
+10:05:22 That's better, that's better right now.
+10:06:05 I think I get a better score.
+10:07:04 Hold on.
+10:07:16 So why don't I just slide, is it?
+10:07:41 You know what, this is the end of the game, is it?
+10:08:03 Oh, okay.
+10:08:10 Okay, that was fun.
+10:08:26 Okay, chat, tomorrow will be release, umm, darkness.
+10:08:31 Chat, tomorrow will be release Hank.
+10:08:33 Stop gooning.
+10:08:34 Umm...
+10:08:38 You need to prompt GPT to grab Unreal's free animation packs and hook those up to the U.A. 5 player manager
+10:08:45 I will put-
+10:08:46 It will fix all this bad movement
+10:08:50 Okay chat, I'm gonna end chat, but um, it'll release
+10:09:00 Okay chat, I think that the um, I think that Hank is going somewhere
+10:09:09 I think it's good, I think Hank is gonna, is gonna make it to the finish line
+10:09:14 I think if I were to restart Hank, it would be a better thing. After Hank is done, I could probably do another one like Hank, but fully stored out before even starting the game.
+10:09:37 I think it'd be cool that I'd get an actual Hades game going, but I can't find a visual that I like. Build one that's good.
+10:09:48 Chat, a Hades game, um, TO was good, um, SmackKits will release on Themagotchis, um, in a few years.
+10:10:06 Yeah, I'll also get cooking on Hank a little bit, uh, I'll put some stuff, uh, I'll put
+10:10:26 some hidden gems in it, and some, I'll put a bunch of, um, like, easter eggs and shit
+10:10:30 like that, so that the experience is unique, most people apply to play it, um, and I'll
+10:10:36 I'll make the game actually playable.
+10:10:39 I'll come up with some lines to check and do.
+10:10:42 The channels, there's a voice acting,
+10:10:43 check and do the lines if they want to.
+10:10:50 Okay, I can't believe we didn't finish the game today.
+10:10:52 But yeah, all right, pick up.
+10:10:53 Well, good games take time and I'm learning more,
+10:10:56 but yeah, pick up, pick up, pick up, pick up chat,
+10:10:59 look at this, yeah, I don't know.
+10:11:04 Chat, it's hard not to feel defeated at times.
+10:11:11 All right, but take care.
+10:11:11 All right, pick up, pick up, pick up chat,
+10:11:13 pick up chat, pick up chat, pick up chat.
+10:11:14 I will learn more about prompting them, it's tough, let me show you how much I want them, take care,
+10:11:24 if you're new here, I'll be doing the same, don't mind, I'll say this more, bye, and until next time, bye.
+10:11:28 Bye, chat.
+10:11:30 I'll talk to everybody on all the socials, uhm, socials, uhm, Twitter Discord, Youtube, I'm trying, I, I, chat, I don't know, I'm very subcritical,
+10:11:40 and I, I, I, like, whatever I do, I do bad, that's what I don't like, it makes me really mad, like, everybody can get mad at me,
+10:11:46 He said that it's bad, I don't look at the shit, like, like, I'm not happy with the product, dude, I get in the mental loop, um, sorry though, sorry, that's the process, it's all good, I'll try to learn some stuff and read some books, alright, there's more channel mate, bye bye

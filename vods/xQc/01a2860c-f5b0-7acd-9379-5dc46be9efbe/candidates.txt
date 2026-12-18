@@ -1,0 +1,217 @@
+# 20 candidates from 10:12:15 of VOD, lane streamer_irl (window 45s, context +-15s). Pick from these; open transcript.txt only around a time if you need more.
+
+## C1 6:53:30-6:54:15 score 10.0 [game1 irl3 react6 q6]
+ 6:53:11 DM sent me all you want, I'm gonna get the rock, I'm gonna, I'm gonna get the rock from the mummy,
+ 6:53:19 the rock mummy, and you're gonna model the rock, and I can't, what else can I do? It's terrible,
+>6:53:37 like look at this, I mean what is he doing? That one is good, that one is good, nope, oh,
+>6:54:00 Oh, oh, oh, I know what I want. Brad Pitt from Troy. That's what I want. That's what I actually just wanted Troy, but it's all good. Um, Brad Pitt, Tori. No, fuck this, just need to see in the south, man, I don't know, I can't, like, dude, really? Uh, where is he? No, no, nope, and nope. Yep. Well, I'm lagging badly, chat. Where? Chat, where's the fight?
+
+## C2 6:55:00-6:55:45 score 12.1 [game1 irl4 react10 q6]
+ 6:54:00 Oh, oh, oh, I know what I want. Brad Pitt from Troy. That's what I want. That's what I actually just wanted Troy, but it's all good. Um, Brad Pitt, Tori. No, fuck this, just need to see in the south, man, I don't know, I can't, like, dude, really? Uh, where is he? No, no, nope, and nope. Yep. Well, I'm lagging badly, chat. Where? Chat, where's the fight?
+>6:55:11 Where the fuck is my fight? Why was this all- did they get the MCA? I mean, I just watched this all the time, man.
+>6:55:25 That's what I want! That's what I want! With the spear! But it's low quality.
+>6:55:39 I guess, well, I guess they removed the scene from each of, uh, GG's.
+ 6:55:56 Him.
+
+## C3 7:15:00-7:15:45 score 10.4 [irl3 react11 q6]
+ 7:14:34 and clank, yep, that's good, that works, that actually works, it's not bad, chat, for this
+>7:15:01 type of game, it'll work, what does he want from me man, wait, that's fucking insane, what,
+>7:15:24 What the fuck? Huh? Wait, how? Wait, that's insane. Chat, what's the program that came up with this?
+>7:15:33 Was that Tripeal? Okay, now we're getting stupid, I mean, that's literally just Brad Pitta, I mean,
+>7:15:39 we're cooked. Um, but, that's fucking stupid insane, it made a model look so good though, no?
+ 7:15:47 I misled you. I misled you into doing something that you should, you should not have done.
+
+## C4 7:27:15-7:28:00 score 15.7 [game1 irl6 react1 opinion1 disc5]
+>7:27:18 to start scaling up, like you have to play the game a lot, like you have to scale it, the map
+>7:27:24 isn't simple as like, oh, do math, whatever, like it's margins of best player of all time
+>7:27:33 slash whatever you're gonna come up with and do, like, and then as you scale up, it isn't
+>7:27:39 broken, but if you're behind, you can catch up, but if you're bad and behind, you can still
+>7:27:44 still play the game, like, it's hard math, it actually is, you're not thinking about it because
+>7:27:51 the games that you play are probably good.
+>7:27:57 Now with the same visual technique as what you're doing right now, I want you to cook up some
+ 7:28:03 maps that looked similarly to the ones of the versions that were the sequels, versions, like
+
+## C5 7:28:45-7:29:30 score 11.0 [game1 irl2 react4 opinion1 disc1 q6]
+ 7:28:24 heavy with PBR materials, so they had to play this with a bunch of different play styles.
+ 7:28:37 Okay.
+ 7:28:38 Anyway, I'm going to balance it with D. What if a player has a bad build and bad aim and
+>7:28:48 and it hits at 50% of the time. Do playthroughs like this, where he's limited like this, and
+>7:28:54 see where he's at after 100 runs, right? Did he succeed? Did he not? All that. Or how many
+>7:29:04 times? And then you kind of crunch the map down, you can do that. So these are good, but
+>7:29:12 yep, yep, now do this, in this style we have a winner. Chat thoughts? Chat, I think that
+>7:29:22 This style with these ideas is a winner. What is a Maze Runner? I don't know what that is.
+ 7:29:43 Full movie. Oh yeah, this movie is gonna whatever. Well, nothing to think about it.
+
+## C6 7:44:15-7:45:00 score 10.0 [irl4 react3 opinion1 q5]
+ 7:43:53 intelligence system designed game inside.
+ 7:44:02 I miss that plot.
+>7:44:20 Pixel art with gambling, you mean like Megaloot?
+>7:44:22 Megaloot's great.
+>7:44:25 You remember Megaloot?
+>7:44:26 I actually enjoyed that game, that was really good, that's a lot of math and shit, right?
+>7:44:52 This isn't too bad.
+>7:44:53 Wait, this isn't too bad, maybe we can work over that, what? It's not bad at all, um, I told him to work on two of them, it's not an image, he made that, did he not make that? I think he made that, no, he made that shit, but he even has Amber, um, open another chat, uh, without interrupting what we are doing right now, and um, chat, is he even gonna do both in this chat, like, I don't think he is, is he
+
+## C7 7:45:15-7:46:00 score 10.3 [irl3 react5 opinion1 q3]
+ 7:44:53 Wait, this isn't too bad, maybe we can work over that, what? It's not bad at all, um, I told him to work on two of them, it's not an image, he made that, did he not make that? I think he made that, no, he made that shit, but he even has Amber, um, open another chat, uh, without interrupting what we are doing right now, and um, chat, is he even gonna do both in this chat, like, I don't think he is, is he
+>7:45:58 What are you doing both? I'm trying to make sure everything is going to be very, like, that's, that's a sizable, that's a huge project. I didn't understand how big of a part of that is. Like, I have to commit to the idea, I mean, like, that's huge, that's massive.
+
+## C8 8:13:30-8:14:15 score 15.8 [game1 irl1 react2 disc7 q3]
+ 8:13:09 I don't know why we do that, I just want to.
+ 8:13:25 If you can hear the sound, you can see the scenery.
+>8:13:30 If you can hear and see, you can almost plain feel.
+>8:13:35 Once you have the three, you have a trifecta. You can see, you can hear, you can play. I want all the three at the same time.
+>8:13:53 Swarmed heavy. This is gonna crash. How are they done? No, no.
+>8:14:08 Does it think that it's all only by the audio? Huh? I don't understand it. Wait.
+
+## C9 8:17:00-8:17:45 score 10.8 [react4 opinion4 q1]
+ 8:16:07 Every day I wake up, I ask for 120 agents, you always give me 30, like break the cap, man, like break it, which I think I forgot to use on Nanite and all the shit for the Global Illumination, no, but no, no, this project is an early draft that isn't fully layered yet, cause I think Nanite and Lumen is in the script that I gave it already, wait, 20 bucks, that's it,
+>8:17:03 The 500 sounds, fuck it, wind whistling, xQc, L. So, Teddy Studios, did they just stop working?
+>8:17:32 The light is running, oh here it comes, now we can see all, oh here it comes, this is Studio
+>8:17:44 1, Studio 2, Studio 3, Studio 4, Studio 5, 138 mil tokens, it's not too bad actually, um, 1 or 5, if I make the 5 of them, do 5 levels, we have 25, dude fuck it, why stop there, why don't you just fucking swarm the fuck out of it on virtual machines and instead just make so many levels that nobody
+
+## C10 8:19:00-8:19:45 score 13.8 [irl7 react5 opinion3 q1]
+ 8:18:30 XQc, Felix, iamutii1000 sent back from the future by John Connor. His mother, Sarah Connor, is wishing for you to stop this. You don't know it yet, but you are laying the groundwork for Skynet and will end up eliminating all life from Earth. If you continue, Sarah Connor will take matters into her own hands.
+>8:19:06 This is good chat, chat, chat, chat, chat.
+>8:19:10 Start with getting the game design down before any actual development.
+>8:19:15 I think it's doing good.
+>8:19:16 Confusing it by getting too far ahead before you know what you want.
+>8:19:21 It's for concept art workflows.
+>8:19:23 Progression systems focus on creating skilled files that will maintain a sense of structure
+>8:19:27 and the agents' decision making you're repating yourself.
+>8:19:31 Don't know, don't know.
+>8:19:32 The thing is that I don't know what I want.
+>8:19:35 Gamers don't know what they want, okay?
+>8:19:38 I will cook some bullshit that is trash and unfinished, I have an idea, a bazillion times, until something strikes me, and by then, by then, I would have generated so much garbage, that I will have some knowledge around what to prompt, what I want
+ 8:19:56 And I'll be able to get it to the, to the, at least a point where I like it, okay? Like, this isn't totally a waste, I'm learning some things, I'm learning what I like, I'm learning what I don't like, I'm learning some new prodding concepts, like, I'm learning some shit.
+
+## C11 8:20:30-8:21:15 score 11.7 [game1 irl4 react1 opinion3 disc1 q1]
+ 8:20:12 I'm brute forcing the un-brute forcible, okay, I am, all ideas, false ended, and suddenly we'll, suddenly we'll strike, I think one and five are really good, four is good, but needs, um, cops.
+>8:20:34 Just moved in from roundabout city now, the ocean is drained also, you need a home base for players, and for PVP have a combat arena there.
+>8:20:42 yes the point is I think if you play PvE I think you start off at a spot and you can
+>8:20:51 only get materials like metal and shit that isn't organic in the maze okay gonna
+>8:20:58 get fucking metal whatever build some shit at home right fragments all that
+>8:21:06 cook at home all the things that are like food fabric shit like that you
+>8:21:13 Do that at home base, like Rust, should I launch a bro's hyper?
+
+## C12 8:28:15-8:29:00 score 11.4 [react4 opinion4 q3]
+ 8:27:18 tier 3, chat, this is tier 3, this should be very hard monsters, this is awful, I mean, this
+ 8:28:02 isn't just bad, this is like, next, uh, well movement is good because it's fucking, it's
+ 8:28:10 straight copied, um, I feel like the um, to make it more immersive and more janky, it
+>8:28:20 He probably needs a closer camera, like, maybe like, uh, the division?
+>8:28:49 I hope he already had this though, it's still doing sounds, I mean, let's just stop it.
+>8:28:56 It's so many sounds, this is crazy. Yeah, let's stop with the sounds. I'm gonna do, I don't think we're gonna use any of this. Okay, even if I made an FPS, FPS is like such a bad, what would make the FPS better? What if I spent every ounce of my life making FPS, what would it be different than any other FPS that are out right now? Don't set anything aside, just stop making the noises, just stop with the 11 labs.
+
+## C13 8:29:15-8:30:00 score 11.5 [react4 opinion5 q2]
+ 8:28:56 It's so many sounds, this is crazy. Yeah, let's stop with the sounds. I'm gonna do, I don't think we're gonna use any of this. Okay, even if I made an FPS, FPS is like such a bad, what would make the FPS better? What if I spent every ounce of my life making FPS, what would it be different than any other FPS that are out right now? Don't set anything aside, just stop making the noises, just stop with the 11 labs.
+>8:29:57 Spamming, you just stop everything. Um, um, I think I stopped everything as I'm like, it's
+
+## C14 8:41:30-8:42:15 score 12.1 [irl4 react5 opinion2 disc1 q1]
+ 8:40:44 and whatever, like, I mean, it's like a complete different thing, it's like, you have to full, different, I forgot how good this game looks overall, chat, what better, chat, when the models are better, I think it'll be, it'll, it'll reinvigorate my, my will to make this game actually good. I think I was gonna, every time I see the character, I get this
+>8:41:38 And I'm my CEO, I mean, look at this, I mean, buddy, like it just makes me angry, it demotivates
+>8:41:46 me.
+>8:41:47 What's up, were a little close.
+>8:42:03 What's up, what's up with his hair?
+>8:42:10 I did good, it did good with the eyes and shit, though.
+ 8:42:15 Like some of it's very good.
+ 8:42:19 Dude, dude, why do I have like this weird? Why am I like I
+ 8:42:25 Make the characters really good in a straw, but it takes a lot of time. We'll publish it
+
+## C15 8:48:30-8:49:15 score 14.8 [irl5 react2 opinion5 q3]
+ 8:48:00 doing? I guess it's early progress or some shit. I mean, what is this? How many people
+ 8:48:18 More work on this, I think. Four. We'll see. I mean, it's, it's, it's something. Um, that's
+>8:48:39 really good bit in Claude. It uses less tokens overall, I think, uh, for my experience, but
+>8:48:43 I'm not the biggest token, uh, lord. Um, for big tasks, I think that Claude was cooking,
+>8:48:53 but there again, we were doing, uh, Robloxing at the time, so it's kinda hard to tell. Yeah,
+>8:49:02 This game died. Chat, I think this game had potential. There's so much junk on this PC now. Like, so much actual junk. Like, is there any other way that actually works? Oh, I guess it just... That's so many credits. Whatever. It's fine. So I'm just wondering why it didn't generate, like, more of a game, you know what I mean? It just kinda stopped. I told it to stop because it was anywhere and not use it. I mean, it's getting better, slowly, no? Chat, it's giving it a lot. Okay.
+
+## C16 8:49:45-8:50:30 score 13.4 [irl6 react5 opinion2 q3]
+ 8:49:02 This game died. Chat, I think this game had potential. There's so much junk on this PC now. Like, so much actual junk. Like, is there any other way that actually works? Oh, I guess it just... That's so many credits. Whatever. It's fine. So I'm just wondering why it didn't generate, like, more of a game, you know what I mean? It just kinda stopped. I told it to stop because it was anywhere and not use it. I mean, it's getting better, slowly, no? Chat, it's giving it a lot. Okay.
+>8:49:59 While you're working on the models, I want you to fix the terminal, right now the main story
+>8:50:05 quest can't continue, because I'm not getting the email from Ben, okay, also, add a, okay,
+>8:50:24 I want you to add in the game, what is this, dude, that's crazy, that's diabolical, that's
+ 8:50:38 that's diabolical, what? Okay, that's diabolical work, I don't know what he's doing. I'm gonna
+
+## C17 8:51:00-8:51:45 score 13.3 [game2 irl5 react1 disc3 q3]
+ 8:50:38 that's diabolical, what? Okay, that's diabolical work, I don't know what he's doing. I'm gonna
+ 8:50:59 give you a reference for a vending machine, okay? What I want to do, okay, we're gonna,
+>8:51:07 we're going to modernize the gameplay loop and make it more engaging, okay? When making
+>8:51:13 in the game game, you'll get some money, you get some money, you can transfer the funds to
+>8:51:25 your keycard, okay, and you can go to the vending machine and buy stuff, yep, I'll give you a
+>8:51:34 reference from the vending machine that you're going to heal the client loop until perfect,
+>8:51:39 Okay, and then, some of these items will be necessary to progress throughout the game at various stages, okay, anytime that you think you're stuck, you go back to the machine, and you can probably get an item that can help you progress, such as maybe a battery, such as maybe, just stuff like that, and swarming into a process, hard, okay, I won't like the big ones, maybe, um, this?
+
+## C18 9:13:15-9:14:00 score 10.4 [irl1 react7 opinion1 q5]
+ 9:12:18 What's that? Oh, that's it. Dude. It's working really hard to make this model. Like, it's working over time. And models usually take, like, a few minutes. It's really, like, hitched, like, somewhere. With those things in, give me a playable build so I can try it. I mean, dude. I mean, there's limits. I mean, what the fuck is that? I mean, his head looks like one of those dumplings. He's got, like, a dumpling head. Good. See?
+>9:13:17 Was that so hard? Kaboom, easy.
+>9:13:33 Oh yeah, true.
+>9:13:35 Chat, I think that this building needs some love.
+>9:13:42 What if it had some windows and we had an outdoors?
+>9:13:49 I like the outdoors, okay.
+>9:13:51 What about...
+>9:13:54 What about...
+
+## C19 9:22:00-9:22:45 score 9.8 [irl3 react1 disc2 q5]
+ 9:21:39 The terminal itself should be kind of closer to a real computer, I guess. But have, yeah,
+ 9:21:55 Yeah, have it so that there's a little bit of a kind of a dashboard when you get in, right?
+>9:22:04 That's like maybe a little bit of a tutorial, if that makes sense, right?
+>9:22:08 Because now there's a way to, they need to understand that and get that, okay?
+>9:22:14 So I have a tutorial where the character will have to go buy something for food, right?
+>9:22:20 Like, want to make it into a job for a dollar, transfer to the keycard, go buy a food at the bitch-ass
+>9:22:27 You know what I mean?
+>9:22:30 Also, I want you to get everything and try putting the computer terminals with the accent color as an aged plastic beige
+ 9:22:46 Try that. If not, we'll go back.
+
+## C20 10:08:30-10:09:15 score 13.3 [irl6 opinion6]
+ 10:08:10 Okay, that was fun.
+ 10:08:26 Okay, chat, tomorrow will be release, umm, darkness.
+>10:08:32 Chat, tomorrow will be release Hank.
+>10:08:33 Stop gooning.
+>10:08:34 Umm...
+>10:08:38 You need to prompt GPT to grab Unreal's free animation packs and hook those up to the U.A. 5 player manager
+>10:08:45 I will put-
+>10:08:46 It will fix all this bad movement
+>10:08:51 Okay chat, I'm gonna end chat, but um, it'll release
+>10:09:00 Okay chat, I think that the um, I think that Hank is going somewhere
+>10:09:09 I think it's good, I think Hank is gonna, is gonna make it to the finish line
+>10:09:14 I think if I were to restart Hank, it would be a better thing. After Hank is done, I could probably do another one like Hank, but fully stored out before even starting the game.
+
+# D-list: discovery moments ("you can / did you know") for the discovery series. Already above: C4, C8, C17, C19. New ones:
+
+## D1 6:12:30-6:13:15 score 7.6 [react1 disc3 q2]
+ 6:12:18 Amber, and that, what this does is that it lets you unlock signature talent into the tree, okay,
+>6:12:41 so you can level up the talent trees of this amount, and big ones you can only unlock via
+>6:12:48 a mega Amber, okay, so then, you also accumulate, there should only be a finite amount of monsters
+>6:13:03 So they can spawn total in a spot, you should get more points if you do it fast, right?
+>6:13:08 But basically, you are getting fossils per dino, okay?
+ 6:13:19 So let's say the first stage spawns in 6 dino at a time, per waves, 4 waves, okay?
+
+## D2 7:02:00-7:02:45 score 9.7 [disc4]
+ 7:01:07 right, now you're over the shoulder third person like this, because you're on top, he comes up to the camera, let me try this, this is a 3.4D, okay, this, okay, let's say, it's at the end of the level right, and there's a cliff here, okay, there's a cliff, he goes up the cliff,
+>7:02:08 no wrong wrong just wrong I mean just wrong okay the cliff is like here hold it
+>7:02:26 hold on you can you can change the camera just to get the cliff by changing the
+>7:02:34 direction which is looking at it okay and he goes under okay hold on under once
+>7:02:42 One's prompted, climbs up to the camera, swaps around, now you're over the shoulder third person,
+
+## D3 7:34:30-7:35:15 score 7.9 [game1 irl3 react1 disc3]
+>7:34:36 get the maps like, dynamic, okay, Marauders, I mean Marauders was gonna shit, let's be honest,
+>7:34:52 it would be cool though, if in this Maze winner bullshit game, right, you have to get your ship,
+>7:34:57 and maybe you have a ship, and you drive it out, and you can get ambushed on the way out,
+>7:35:01 and you can get full squatted, ambushed, and they hijack your ship, no ship in that game,
+>7:35:13 in that movie, I thought it was a ship, this is just bad, we're not playing all that, we'll have to play this one more time, I forgot what it's like, just send it,
+
+## D4 7:49:00-7:49:45 score 5.9 [game1 irl4 react1 disc2]
+ 7:48:40 is a Mistfall Hunter. If I can get that one more time, I'm gonna lose my mind. Mistfall Hunter.
+ 7:48:46 What is that?
+ 7:48:47 Mistfall Hunter is a PvPVE extraction experience with a crazy cool looking world and souls like
+ 7:48:57 gameplay. It's a wild concept and one that I was looking forward to testing out. However,
+>7:49:02 it had a bit of a rocky start back when it launched over the summer, and I decided to
+>7:49:07 give it some time to cook. And when the developers of Mistfall Hunter reached out to me to
+>7:49:11 to take a look at their game. Now, Mistfall Hunter absolutely took Preacher of the Sun follower,
+>7:49:17 and then the actual Preacher of the Sun final boss. You have to kill the follower to activate
+>7:49:22 the summoning room to get to the map. My idea is better. You don't need to cook this hard
+>7:49:33 to cook this little. My idea is better. Random to be a wildfire forbidden zone, and these
+>7:49:38 bases are locked for a certain amount of time, or you can find a certain item to unlock
+>7:49:43 the gates early, and when you're in the base, well, he accumulates on you over time, eventually
+ 7:49:48 causing you to burn and take damage if you don't go to the prayer sh...
+ 7:49:57 Is he gonna cook my shit, or is he just gonna troll him?
