@@ -1,0 +1,83 @@
+{
+ "vod_id": "2961812377",
+ "streamer": "CaseOh",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2961812377",
+ "backend": "gemini/gemini-flash-lite-latest",
+ "notes": "Strong stream session playing a doppelganger/cashier style survival game with peak CaseOh yelling and chat interactions.",
+ "made_at": "2026-12-18T08:26:16+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C15",
+   "start": "3:49:30",
+   "end": "3:50:15",
+   "start_s": 13770,
+   "end_s": 13815,
+   "dur_s": 45,
+   "score": 9,
+   "type": "reaction",
+   "why": "CaseOh gets irrationally defensive at his chat while playing a cashier game, shouting about why they think he did something crazy.",
+   "hook_a": "Why is chat acting like this",
+   "hook_b": "I did nothing wrong here",
+   "heuristic": 20.7,
+   "lines": [
+    "3:49:33 Appreciate it. Got a small plants now. That's cute. Red eye tattoo on his left hand. He does have a red eye tattoo on his left hand. Okay. What? I'm playing. I'm often dressed in black. I mean, yeah, he got a black fit on. Let me scan them real quick with this. I think he's good to go. Yeah, y'all think he's good to go? I think he's good to go. Bro, why y'all always acting like I just did something crazy?",
+    "3:50:09 Crazy, man. Bro, what is wrong with y'all? Bro, y'all always act like I just did something crazy, man. What's wrong with y'all? You did nothing. Oh, they closed it. Anyway, big dog, you good to go. I'm not gonna lie. $17. You have yourself a good night. What is my quota for today? $25. We're good. We're already at 38. How you doing? I like that dress. You ain't ate a wong, though. I'm not gonna lie. You think you're gonna walk in a red dress like you ate a wong. You ain't ate it, but you"
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C8",
+   "start": "1:48:00",
+   "end": "1:48:45",
+   "start_s": 6480,
+   "end_s": 6525,
+   "dur_s": 45,
+   "score": 8,
+   "type": "discovery",
+   "why": "Finding an automatic gun in the shop leads him to hilariously overreact and declare he completely broke the game.",
+   "hook_a": "We just broke the whole game",
+   "hook_b": "Finding this item is actually insane",
+   "heuristic": 15.9,
+   "lines": [
+    "1:47:17 What are you doing, townsfolk? We're here! This is our town now! Chat, are the gas prices getting more and more as time goes on? Oh my lord. Bruh. There ain't no way you out here charging that much. Realism, true, that's the most realistic game ever right here. Okay, load that, let's load this one up here too. Strykup, you love to see it.",
+    "1:48:03 you'll love to see it, sell all, yeah, okay, let's buy a gas can, two of them if possible,",
+    "1:48:14 Song of Bob by the way, what was that? Okay, let's get an auto gun, oh you better",
+    "1:48:25 believe it, oh you better believe it, do you have to put ammo in it or does it do",
+    "1:48:34 Do it on it's own. Oh, that's, that's crazy. That's actually a crazy, a crazy buy right there.",
+    "1:48:39 Swin auto guns? Oh, we won the game. We won the game. We won the game. It's already over. We won."
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C3",
+   "start": "47:57",
+   "end": "48:30",
+   "start_s": 2877,
+   "end_s": 2910,
+   "dur_s": 33,
+   "score": 8,
+   "type": "funny",
+   "why": "CaseOh loots a random house at night, getting overly hyped over finding a lawnmower and shotgun shells.",
+   "hook_a": "You cannot hide loot from me",
+   "hook_b": "Finding the most random items in game",
+   "heuristic": 18.2,
+   "lines": [
+    "47:11 They really thought they was gonna hide that from me, ha ha ha, chat, they really thought they was gonna be able to hide that from me right there, nope, they call me John Exploration Man, what you talk about, you think you're gonna hide that from me, nope, I can use that as fuel, TV, I'm selling that, what, Imma take it with me, why not, Imma take it with me, alright, leave this here, yep, you can nail stuff with Z, just like in Dead Rails 2, you love to see it,",
+    "47:57 for some extra fuel, ooh, what's in here?",
+    "48:01 Lawnmower, ooh, more money, get money!",
+    "48:04 You can't hide it from me, partner.",
+    "48:08 You can't hide it from me.",
+    "48:11 Nope.",
+    "48:13 Mmkay, chair, I don't need that.",
+    "48:15 Let me look at here real quick.",
+    "48:18 Is it getting dark already, hold up.",
+    "48:19 Shotgun shells, wait a minute, is it getting scrap?",
+    "48:23 I'll take that, thank you.",
+    "48:26 Okay, oh, another medkit! Okay, I'm assuming that we need to hit the road and forget the mattress. I ain't worried about that. Let's get out of here."
+   ]
+  }
+ ]
+}
