@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a28769-f188-7f91-b0a5-5970dbad773e",
+  "streamer": "dasgasd3m",
+  "platform": "kick",
+  "lane": "gta",
+  "campaign": "dasgasd3m-ruckus",
+  "url": "https://kick.com/dasgasd3m/videos/01a28769-f188-7f91-b0a5-5970dbad773e",
+  "title": "litterally only live because of bills",
+  "duration_s": 21132,
+  "stream_start_utc": "2026-12-18T04:29:57+00:00",
+  "processed_at": "2026-12-18T12:17:59+00:00",
+  "processing_s": 5753,
+  "transcribed_last_hours": null,
+  "path": "vods/dasgasd3m/01a28769-f188-7f91-b0a5-5970dbad773e"
+ },
+ {
   "vod_id": "01a2860c-f5b0-7acd-9379-5dc46be9efbe",
   "streamer": "xQc",
   "platform": "kick",
@@ -915,20 +930,5 @@
   "processing_s": 521,
   "transcribed_last_hours": 4,
   "path": "vods/CaseOh/2949540970"
- },
- {
-  "vod_id": "2948712868",
-  "streamer": "Boeshi",
-  "platform": "twitch",
-  "lane": "gta",
-  "campaign": "boeshi-gta6",
-  "url": "https://www.twitch.tv/videos/2948712868",
-  "title": "Streaming GTA 6 (gone wrong)",
-  "duration_s": 13701,
-  "stream_start_utc": "2026-12-04T06:41:11+00:00",
-  "processed_at": "2026-12-04T11:07:49+00:00",
-  "processing_s": 557,
-  "transcribed_last_hours": null,
-  "path": "vods/Boeshi/2948712868"
  }
 ]
