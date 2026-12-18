@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2960118040",
-  "checked_at": "2026-12-18T17:34:55+00:00"
+  "checked_at": "2026-12-18T18:43:04+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2961812377",
-  "checked_at": "2026-12-18T17:34:56+00:00"
+  "checked_at": "2026-12-18T18:43:05+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2961411406",
-  "checked_at": "2026-12-18T17:34:58+00:00"
+  "checked_at": "2026-12-18T18:43:06+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,16 +33,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2860c-f5b0-7acd-9379-5dc46be9efbe",
-  "checked_at": "2026-12-18T17:34:58+00:00"
+  "checked_at": "2026-12-18T18:43:07+00:00"
  },
  "Kai Cenat": {
-  "live": false,
-  "title": "🎂BIRTHDAY STREAM🎂",
+  "live": true,
+  "title": "🎄BUILDING A TREEHOUSE WITH AMP AGAIN🎄CLICK HERE🎄DAY 1/7🎄 2026-12-18 18:43",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "2959980078",
-  "checked_at": "2026-12-18T17:35:00+00:00"
+  "live_since": "2026-12-18T18:43:09+00:00",
+  "last_vod": "2962301983",
+  "checked_at": "2026-12-18T18:43:09+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,7 +51,7 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a28769-f188-7f91-b0a5-5970dbad773e",
-  "checked_at": "2026-12-18T17:35:01+00:00"
+  "checked_at": "2026-12-18T18:43:10+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2957754201",
-  "checked_at": "2026-12-18T17:35:02+00:00"
+  "checked_at": "2026-12-18T18:43:11+00:00"
  }
 }
