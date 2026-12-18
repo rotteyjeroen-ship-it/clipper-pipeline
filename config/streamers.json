@@ -47,7 +47,17 @@
    "title_filter": "",
    "enabled": true,
    "min_minutes": 30,
-   "last_hours": 4
+   "last_hours": 6,
+   "hotwords": [
+    "agents",
+    "swarm",
+    "zerg",
+    "Claude",
+    "Codex",
+    "prompt",
+    "vibe code",
+    "Unreal"
+   ]
   },
   {
    "name": "Kai Cenat",
