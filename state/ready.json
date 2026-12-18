@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2961411406",
+  "streamer": "Jynxzi",
+  "platform": "twitch",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://www.twitch.tv/videos/2961411406",
+  "title": "[716/730] 🔴 CHESS + 1 CHAMPION vs 4 SILVERS -> JYNXZI ESPORTS GAME DAY @ 8PM ET 🔴",
+  "duration_s": 24626,
+  "stream_start_utc": "2026-12-17T18:25:10+00:00",
+  "processed_at": "2026-12-18T02:48:06+00:00",
+  "processing_s": 3374,
+  "transcribed_last_hours": 4,
+  "path": "vods/Jynxzi/2961411406"
+ },
+ {
   "vod_id": "01a284ad-8cc0-72d6-8655-13455a7bbedc",
   "streamer": "dasgasd3m",
   "platform": "kick",
@@ -915,20 +930,5 @@
   "processing_s": 418,
   "transcribed_last_hours": 4,
   "path": "vods/CaseOh/2948595916"
- },
- {
-  "vod_id": "2948173299",
-  "streamer": "Jynxzi",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2948173299",
-  "title": "[694/730] 🚨 EARLY STREAM 🚨 NEW RAINBOW 6 SIEGE SEASON DAY 3 🚨 FLYING TO VEGAS LATER TONIGHT 🚨",
-  "duration_s": 11620,
-  "stream_start_utc": "2026-12-03T18:24:09+00:00",
-  "processed_at": "2026-12-03T22:52:44+00:00",
-  "processing_s": 444,
-  "transcribed_last_hours": 4,
-  "path": "vods/Jynxzi/2948173299"
  }
 ]
