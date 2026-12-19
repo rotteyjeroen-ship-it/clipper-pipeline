@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2962784121",
-  "checked_at": "2026-12-19T17:28:07+00:00"
+  "checked_at": "2026-12-19T18:35:12+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2962715366",
-  "checked_at": "2026-12-19T17:28:08+00:00"
+  "checked_at": "2026-12-19T18:35:14+00:00"
  },
  "Jynxzi": {
-  "live": false,
-  "title": "[717/730] ♟️ BIG ANNOUNCEMENT -> JYNXZI vs LUDWIG CHESS 1v1 @ 6PM ET ♟️",
+  "live": true,
+  "title": "[718/730] 🔴 CHESS -> JNX GUESSES YOUR RANK @ 3PM ET -> R6 SOLO TO DIAMOND 🔴 2026-12-19 18:35",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "2962373907",
-  "checked_at": "2026-12-19T17:28:09+00:00"
+  "live_since": "2026-12-19T18:35:16+00:00",
+  "last_vod": "2963221088",
+  "checked_at": "2026-12-19T18:35:16+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2860c-f5b0-7acd-9379-5dc46be9efbe",
-  "checked_at": "2026-12-19T17:28:10+00:00"
+  "checked_at": "2026-12-19T18:35:17+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,7 +42,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2962301983",
-  "checked_at": "2026-12-19T17:28:11+00:00"
+  "checked_at": "2026-12-19T18:35:18+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,15 +51,15 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a28769-f188-7f91-b0a5-5970dbad773e",
-  "checked_at": "2026-12-19T17:28:12+00:00"
+  "checked_at": "2026-12-19T18:35:19+00:00"
  },
  "Neskanell": {
-  "live": false,
-  "title": "GOTY 2026 WIRD GEZOCKT🏆  🔴73% STORY - Kapitel 4🔴 🔴TAG 18 🔴 !dc !ig !tt !yt !socials",
+  "live": true,
+  "title": "GOTY 2026 WIRD GEZOCKT🏆  🔴73% STORY - Kapitel 4🔴 🔴TAG 19 🔴 !dc !ig !tt !yt !socials 2026-12-19 18:35",
   "lane": "lang_de",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "2962355068",
-  "checked_at": "2026-12-19T17:28:13+00:00"
+  "live_since": "2026-12-19T18:35:21+00:00",
+  "last_vod": "2963214793",
+  "checked_at": "2026-12-19T18:35:21+00:00"
  }
 }
