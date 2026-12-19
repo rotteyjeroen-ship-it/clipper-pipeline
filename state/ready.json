@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2962301983",
+  "streamer": "Kai Cenat",
+  "platform": "twitch",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://www.twitch.tv/videos/2962301983",
+  "title": "🎄BUILDING A TREEHOUSE WITH AMP AGAIN🎄CLICK HERE🎄DAY 1/7🎄",
+  "duration_s": 25528,
+  "stream_start_utc": "2026-12-18T18:32:40+00:00",
+  "processed_at": "2026-12-19T02:48:10+00:00",
+  "processing_s": 3370,
+  "transcribed_last_hours": 4,
+  "path": "vods/Kai_Cenat/2962301983"
+ },
+ {
   "vod_id": "2962373907",
   "streamer": "Jynxzi",
   "platform": "twitch",
