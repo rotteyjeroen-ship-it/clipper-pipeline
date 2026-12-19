@@ -1,12 +1,12 @@
 {
  "Boeshi": {
-  "live": true,
-  "title": "Streaming In a 3rd world country 2026-12-19 05:33",
+  "live": false,
+  "title": "Streaming In a 3rd world country",
   "lane": "gta",
   "campaign": "boeshi-gta6",
-  "live_since": "2026-12-19T05:33:51+00:00",
+  "live_since": null,
   "last_vod": "2962784121",
-  "checked_at": "2026-12-19T05:33:51+00:00"
+  "checked_at": "2026-12-19T06:46:07+00:00"
  },
  "CaseOh": {
   "live": true,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": "2026-12-19T04:38:59+00:00",
   "last_vod": "2961812377",
-  "checked_at": "2026-12-19T05:33:52+00:00"
+  "checked_at": "2026-12-19T06:46:09+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2962373907",
-  "checked_at": "2026-12-19T05:33:53+00:00"
+  "checked_at": "2026-12-19T06:46:11+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2860c-f5b0-7acd-9379-5dc46be9efbe",
-  "checked_at": "2026-12-19T05:33:54+00:00"
+  "checked_at": "2026-12-19T06:46:11+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,7 +42,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2962301983",
-  "checked_at": "2026-12-19T05:33:55+00:00"
+  "checked_at": "2026-12-19T06:46:13+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,7 +51,7 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a28769-f188-7f91-b0a5-5970dbad773e",
-  "checked_at": "2026-12-19T05:33:56+00:00"
+  "checked_at": "2026-12-19T06:46:13+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2962355068",
-  "checked_at": "2026-12-19T05:33:57+00:00"
+  "checked_at": "2026-12-19T06:46:15+00:00"
  }
 }
