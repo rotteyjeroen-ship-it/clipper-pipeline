@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2962373907",
+  "streamer": "Jynxzi",
+  "platform": "twitch",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://www.twitch.tv/videos/2962373907",
+  "title": "[717/730] ♟️ BIG ANNOUNCEMENT -> JYNXZI vs LUDWIG CHESS 1v1 @ 6PM ET ♟️",
+  "duration_s": 17331,
+  "stream_start_utc": "2026-12-18T19:56:21+00:00",
+  "processed_at": "2026-12-19T01:40:46+00:00",
+  "processing_s": 2899,
+  "transcribed_last_hours": 4,
+  "path": "vods/Jynxzi/2962373907"
+ },
+ {
   "vod_id": "01a28769-f188-7f91-b0a5-5970dbad773e",
   "streamer": "dasgasd3m",
   "platform": "kick",
