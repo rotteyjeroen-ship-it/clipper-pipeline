@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2963221088",
+  "streamer": "Jynxzi",
+  "platform": "twitch",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://www.twitch.tv/videos/2963221088",
+  "title": "[718/730] 🔴 CHESS -> JNX GUESSES YOUR RANK @ 3PM ET -> R6 SOLO TO DIAMOND 🔴",
+  "duration_s": 19689,
+  "stream_start_utc": "2026-12-19T17:44:14+00:00",
+  "processed_at": "2026-12-20T00:07:26+00:00",
+  "processing_s": 2460,
+  "transcribed_last_hours": 4,
+  "path": "vods/Jynxzi/2963221088"
+ },
+ {
   "vod_id": "2962715366",
   "streamer": "CaseOh",
   "platform": "twitch",
@@ -915,65 +930,5 @@
   "processing_s": 798,
   "transcribed_last_hours": 4,
   "path": "vods/Jynxzi/2950537378"
- },
- {
-  "vod_id": "2950148853",
-  "streamer": "Kai Cenat",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2950148853",
-  "title": "🎄BEAUTIFUL SATURDAY🎄CLICK HERE🎄",
-  "duration_s": 8622,
-  "stream_start_utc": "2026-12-05T18:01:17+00:00",
-  "processed_at": "2026-12-05T20:54:10+00:00",
-  "processing_s": 255,
-  "transcribed_last_hours": 4,
-  "path": "vods/Kai_Cenat/2950148853"
- },
- {
-  "vod_id": "2949717602",
-  "streamer": "Boeshi",
-  "platform": "twitch",
-  "lane": "gta",
-  "campaign": "boeshi-gta6",
-  "url": "https://www.twitch.tv/videos/2949717602",
-  "title": "Streaming GTA 6 (Going To Aldi 6)",
-  "duration_s": 14598,
-  "stream_start_utc": "2026-12-05T08:13:53+00:00",
-  "processed_at": "2026-12-05T13:06:25+00:00",
-  "processing_s": 431,
-  "transcribed_last_hours": null,
-  "path": "vods/Boeshi/2949717602"
- },
- {
-  "vod_id": "2949384961",
-  "streamer": "Jynxzi",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2949384961",
-  "title": "[695/730] ⭐️ LAS VEGAS IRL STREAM ⭐️ DAY 1 of 2 ⭐️",
-  "duration_s": 20371,
-  "stream_start_utc": "2026-12-04T23:59:46+00:00",
-  "processed_at": "2026-12-05T10:06:07+00:00",
-  "processing_s": 632,
-  "transcribed_last_hours": 4,
-  "path": "vods/Jynxzi/2949384961"
- },
- {
-  "vod_id": "2949540970",
-  "streamer": "CaseOh",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2949540970",
-  "title": "🟨LOSING MY MIND🟨",
-  "duration_s": 14489,
-  "stream_start_utc": "2026-12-05T03:00:47+00:00",
-  "processed_at": "2026-12-05T08:59:37+00:00",
-  "processing_s": 521,
-  "transcribed_last_hours": 4,
-  "path": "vods/CaseOh/2949540970"
  }
 ]
