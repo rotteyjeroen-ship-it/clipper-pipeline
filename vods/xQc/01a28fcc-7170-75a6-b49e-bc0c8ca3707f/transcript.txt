@@ -1,0 +1,1714 @@
+4:40:07 Here's what we're gonna do, I want you to make the drawers all non-interactable anymore because they make the game lag, okay?
+4:40:16 Let's just remove that function for now and revert them to just being static, so that's one thing, okay?
+4:40:24 Two, when you get the quest, wait, wait, wait, why does it want to use my computer for this game?
+4:40:39 uh awful this is disgusting we're not doing that i hate it um chat this is shit okay um i fucking
+4:41:00 hate it let's go back to using 2d go back to let's use a 2d 2d um character 2.5d but voxel pixel art
+4:41:14 Hearts, swarmed, I'm just trying to find some stuff out, okay? Okay, when you get the quest
+4:41:43 to go into records, the room should be locked, and the player has to find a way to get in,
+4:41:48 okay? When the player interacts with the door, they get in, it should say, the new quest
+4:41:53 Next is find a way in, okay? Or, or, or, you don't do that. Make it so that the records needs
+4:42:04 a key, it needs a badge to get in, to scan in, right? And you don't have that badge, right?
+4:42:13 Play will have to figure out a way to get that badge. The badge should be, I have an idea,
+4:42:32 have an idea, what if we make the badge onto the figures that are in the hallway, like one
+4:42:42 of them is actually wearing a real one and you can steal it, people are saying no, but I kind
+4:42:51 of like the idea, you have to break into Ben's desk, because he's not there anymore, right?
+4:43:07 So, um, okay, okay, so what about this, what about this, what about this, um, I want you
+4:43:15 to put a lock on Ben's desk, uh, yeah, Ben's desk, okay, nevermind, forget about that, scratch
+4:43:30 that, scratch that, I want you to have Hank go onto a patrol rotations, he's gonna go
+4:43:37 on a round where he goes into a random path, right, but then goes back to the office and
+4:43:45 checks if people are at work, okay, and then, and then, I want you to, when Ben is out of
+4:43:54 his room, his room is now unlocked, and his badge is, his lanyard badge is on his desk,
+4:44:04 and you must get the thing, get the badge, and bring it back to the office, and you need to
+4:44:14 clone his card, oh sorry, not Ben, Hank, Hank's card, not Ben, okay, okay, hold it, I want
+4:44:35 make an inventory system, where a player that grabs an item, okay, can cycle through his pockets,
+4:44:45 okay, and check his items. A hot bar, but it's kind of like hidden, but you're not using it,
+4:44:51 does it make sense? Okay, so then, the player must bring the card to the maintenance room
+4:45:14 You're going to make the maintenance room bigger, okay, with an old brown rug, okay, and I want
+4:45:28 you to put some stuff around that room, okay, and one of these things, I want you to have
+4:45:32 a desk that has like a magnetizer that magnetizes entry cards so that you can fix that, okay,
+4:45:49 so you have to copy the card in there, then the player will go to records, now I want you to
+4:46:04 start doing something again, I want you to think about this game as a whole, okay,
+4:46:09 think about the story, in records I want you to put wording on like the binders
+4:46:15 and the pages and all that, and put a bunch of things that are that are kind of
+4:46:19 like pertinent to the story, on the binders and the boxes, I want one of
+4:46:31 these to be, um, uh, just, just make, make one of the binders a different color, okay? It's
+4:46:45 a different color. Um, just do it for now. Do this for now. Uh, use all the techniques that
+4:46:53 we've been speaking about previously and swarm it, and I will come back with some feedback.
+4:46:58 Do this for now, though. Chat, I didn't even know it's gonna work, chat. Oh, this is some
+4:47:13 Dockshitter, chat, I like the slatiness of the ground, but I hate the tweediness of the character,
+4:47:28 chat, what is a voxels? Okay, um, what the fuck is this? Wait, is this good? That's good! So
+4:48:02 what is that? That's good? What is that? Okay, sprites. Okay, chat, what was I talking about?
+4:48:27 for darkness. Guys, I was thinking about something. Oi, what are these lights? Oh, timed blackout,
+4:48:48 interesting. Okay, that's fine, I guess. I like the lighting, no? No, all the, the drawers
+4:49:22 are all removed already. These are what make the game like it, we're gonna remove all that.
+4:49:30 okay, we're good, we're good, okay, um, I think, I think this is solid, I think that's solid,
+4:49:39 uh, last drive, uh, boot up the latest version of the game please, uh, boot up the game so I can try it,
+4:49:51 wait, is he finished working? is he finished? hey, hey, is he gonna, is he gonna boot it up?
+4:50:15 oh, what is this? um, uh, this is um, this is god awful as it is,
+4:50:49 I absolutely hate it, this game isn't cooked, this game will be good, it's a, it's a Hades
+4:51:10 like game, it'll be actually good, you're just being a bitch ass, okay, um, okay, I don't like
+4:51:21 the art style, we need to find a new art style that will be good, chat, what do we do? Okay,
+4:51:35 I want you to come up with 20 different art style for the main character, uh, and a small
+4:51:45 piece of ground, right, as a combo, and show me an example of that, like, you don't need
+4:51:53 to make it crazy, okay, just, all you have to do is just render and model in blender, okay,
+4:52:02 only the character in a, like a small little square of land, so that it's not too consuming
+4:52:09 for energy, okay? 20 different art styles, swarmed the whole thing and used all visual techniques
+4:52:17 previously discussed. What? What is this? This is check primal cartoon style. What is that?
+4:52:40 What's that? What's that? Like what like this? That's awful. I don't like it. I don't like
+4:52:51 it. How do you make that work for that particular game though? Yeah, but how do you make that
+4:53:02 Yeah, that worked out. Watch the video. What is isometric? Diablo camera. That's what I want.
+4:53:28 Oh, viewpoint. Isometric? Okay. So also for the main game, we're going to use isometric
+4:53:45 camera. Chat, what about, I like Dota 2's visual, hold on. Chat, the type of character models,
+4:54:07 like, I think we have a winner, this is the winner, I mean, chat, I think this is an absolute winner,
+4:54:26 okay, hold it, hold it, maybe I give him like a, a reference, no, it's not sitting, this
+4:54:50 is preventing, bro, it's gonna have to come up with its own, it has to come up with its
+4:54:56 in its own art, nothing is stolen, it's called referencing, then go and sue every company that
+4:55:02 ever has any employee, take any other work as a reference to make something, like-
+4:55:07 and you go to anything company, and if they, honestly, I'm honored, they have a picture open of any other game, then sue these guys, I mean, yeah, you're brain dead, I mean, you're, you're suing, that's what everybody does, what? I mean, how, how, how is that even comparable? X-Men, chat, I wanted like a locked camera, like game, like, why is it all like, like full games, like, give me a fucking game, I'll take any of them, fuck it,
+4:55:46 I can just make it look like it there, okay, okay, okay, I want you to make, use Dota 2 art, so get a recent Dota 2, whether it's a video or a clip or a whatever, we've got to do deep research, Dota 2 aesthetic, and using that as a reference, put all of the visual techniques previously discussed, okay,
+4:56:20 VR materials and all that, okay? And make that our own game. And I want you to hellclimb loop the process
+4:56:33 until a new agent cannot tell the difference. I don't think that makes sense, like if you don't
+4:56:38 want to go out doing one-on-one. That's better, it's better, it's better. And throughout the whole
+4:56:44 process, I also want the scenery to match that as well. I want some cool trees, some cool
+4:56:49 uh, uh, whatever, um, and go with three prototypes, uh, and swarm this process, uh, using as many
+4:57:11 agents as you can, whatever, send it, I don't give a shit, fuck it, send it, this is shit,
+4:57:24 chat, shouldn't I tell it, uh, uh, in Blender and all that, uh, do all this in Blender of
+4:57:38 course, sorry if I forgot to re-say, in Blender, yeah, Trippio is go for 3D, okay, Trippio,
+4:57:49 I like it, last time it kind of cooked us a little bit, uh, I mean I could use both,
+4:57:53 because you should just try both, chat, I had an idea, you want to hear it, chat, this game,
+4:58:02 okay, we have a base camp, and sometimes you get to choose in between going for like a thing
+4:58:09 that will have this current run, right, whatever, and materials zone, okay, and then you go
+4:58:16 into that zone, it's the same thing as, it's an extra room, and you can get like wood, or
+4:58:25 like stone, shit like that, and you can upgrade your base camp at home when you go back to base,
+4:58:32 and you can kind of build something before you go on the next run, I mean, it's a roguelike run-based
+4:58:39 game, right? But you can do that, and as of why, maybe you get enough, maybe, I don't know,
+4:58:46 you get a rare, a teeth from a fucking dragon or something, or like a thing, you make like a
+4:58:52 The workbench type thing, go back home, and you can make like, upgrade your spear to like,
+4:58:57 teeth it, or something like that, right? Make it like, it does bleed as well, or maybe you
+4:59:03 do shit like that. Is it better for performance? Seems better.
+4:59:27 Find a way into record zoom. Chat, shouldn't there be, there'd be like hints of what to
+4:59:31 do here? Wait, the shadows are weird now. Wait, wait, hold on. I fucked my game. Look,
+4:59:49 on the ground then. What's that? Chat, what is it? Something happened with the game. It looks
+5:00:01 dirty. Look, is it because of the room next to it? Look, this is like this. Look at this.
+5:00:11 What's up with it? Oh, chat, maybe you have to find the blanks that are in the supply
+5:00:36 Roma, put a blank in here, so where was the, where was the, oh fuck, I forgot it's in his Roma
+5:00:55 No matter how many virtual Claude coins you spend on water vacuumed up, no soul on this earth would enjoy playing these worse than asset-flipped slopware
+5:01:11 Every one of you dog shit-promptors will never have what is truly needed to succeed actual creativity
+5:01:18 Okay, now show me one example of you using your creativity
+5:01:21 Use everything you've made and make that a prompted sound
+5:01:24 I want you to shoot, I want you to show us one single instance of you doing anything creative
+5:01:30 that had any sort of success in any industry ever. Just one, I mean, as one, I mean, just one, man.
+5:01:41 You should have it make you an entire horror game, then play through it so you aren't expecting the scares.this has been great content recently, keep it up xQcL
+5:02:16 games give you hints, but not give you hints, they're not hinting, hey, do this, they're
+5:02:21 not yellow paint, it's like some guy speaks of something or something, it's
+5:02:26 very subtle, it's like everybody going around to go into a room using their
+5:02:33 badge, right? No, I mean, any dialogue, yeah, but, well, no, that's fucking terrible, what?
+5:03:02 Oh yeah, that's, that's, no, no, exactly not that. Anyway, now you go to records, I'm only
+5:03:14 here to test this out anyway. Screwdriver, then, um, alright, this isn't too bad, right? Maybe
+5:03:37 a different font, lowkey? He puts his badge into it, and copies it. What if he puts his
+5:03:48 CaseBadge, like this, he's working on some feedback anyway, so I gotta un-cook. Wait, is this one
+5:04:14 feedback that's already done? That's not too bad. Chat, that's not too bad. I mean, it's
+5:04:29 a start, that's playable. Also, I asked you to do a hot bar and all that. Hot bar inventory?
+5:04:51 Is that in the game?
+5:05:01 I have to press I, okay, no, I should not use automatic item.
+5:05:13 You should have the item required for the task in your hand
+5:05:16 in order to proceed with the task
+5:05:18 or do the thing that it needs.
+5:05:23 You should need the screwdriver in your hand
+5:05:25 to do the screwdriver task, you know what I mean? Like, and then have some voice with 11 labs,
+5:05:33 say something like, um, I don't think that's gonna work and stuff like that, when trying
+5:05:40 to do the wrong thing. Uh, yeah, whatever. Uh, try to make sure it's not working on the
+5:05:50 last driver. Uh, open up the light version of the game.
+5:05:58 You can use the entire project as a prompt to create entire scenes or open worlds using
+5:06:03 everything only within project, so fidelity of project is accurate
+5:06:48 The monster at the beginning of this game, man, like, like, what you have to, like, I think the flow of this, like, scavenger hunt is good.
+5:07:13 The monster, we shouldn't be using, we're not doing that anymore.
+5:07:20 You don't like the lighting, yeah? I mean...
+5:07:32 What lighting then? I think lighting is fine, no?
+5:07:45 in 2026. I was just hitting him. Re-launch, I trolled. Re-launch the game. More stuff to block
+5:08:01 your movement. Yeah, I mean, that will be pretty much just like 60 seconds pretty much. I don't
+5:08:05 think, I don't think I want to base the game like, oh yeah, I, what am I doing? Re-launch.
+5:08:14 munch, let's try this again, what in the fucking dog shit is this, okay, now this is all full,
+5:08:50 okay, there's no way this is a new game right, chat, what happened with it, I mean, I don't
+5:09:11 I get it, did it just bug out?
+5:09:19 Uhhh, what? The clip didn't expose playable frames?
+5:09:42 Uh, I think you got completely confused.
+5:09:44 Uh, use, um, Y, T.
+5:09:55 DLP to analyze the game.
+5:10:00 more, deeplier, buddy-
+5:10:07 City, and swarm it, like, I mean, lock it in, buddy. Okay, chat, I feel like the scavenge hunt
+5:10:22 is decent. Like, I don't really see a problem with it. We need to cover the story of what
+5:10:28 the fuck, why it would go away.
+5:10:29 I don't use AI at all. Blender, a new five. AI is the only thing I use. Don't let some
+5:10:35 of these retarded dentists get to you. Keep it up. xQc will also post recite my Pokemon
+5:10:40 card for your first merch drop. Thanks.
+5:10:43 How? Okay, let me just get into the game first, so we can get some feedback about other shit.
+5:10:55 Yeah, I think it's good, I think we can go with the story and then we can probably fix that later when we need some stuff, I think for now, I think we'll just send it like this.
+5:11:04 I forgot, Pat, no Pat? Okay, first problem, this is just a screen to see what you have, pretty much, right? I'll give you some feedback.
+5:11:30 I will give some feedback as I walk through it. After the first scavenge hunt, you're in the car, okay?
+5:11:36 I want you to lower the camera a little bit downwards so we can see less of the top of the roof of the car
+5:11:42 and a little bit of the dash of the car, right? The hood, front hood, okay?
+5:11:51 I want you to...
+5:12:04 xQc,
+5:12:33 Speed better, uh, has a lot more depth and potential, you're just being dumb, uh, other than your arguments because you're being dumb, uh, okay, I forgot what I was saying, but the feedback, I probably forgot, because of this fucking stupid, fucking dumbass don't know, yeah, like the hood of the car, okay, um, I want you to start working on a mechanic, okay, where, well, it's not a mechanic, it's just a game flow thing, where if you have a pet, every time you
+5:13:11 Floor A Zone, the pet comes along with you, so I need you to do the bird flying around you,
+5:13:18 the dog following you and having a natural behavior, the cat following you around as you
+5:13:24 walk through the zones and stuff, okay, so I need you to animate and do all that for the
+5:13:29 pets, okay, other than that, when it's time to eat food, I would like it to remake the
+5:13:43 the HUD where the food is at, make the camera go in front of the car a little bit above the
+5:13:49 characters, right, and basically have like a floating HUD instead in the middle of them next
+5:13:56 to the, next to the food and water, right, and that's how you distribute the water and food
+5:14:02 for the people.
+5:14:11 Okay, also, whenever it's time to choose a character that's gonna go outside, right, at
+5:14:16 a stop, I want to see all the characters, like, um, to choose, right? Like, who goes outside?
+5:14:24 The camera right now is really much only on the backseat, it should be propped up and back
+5:14:30 a little bit towards the hood, so you can see all of them, and then whenever you click
+5:14:33 on a character, it highlights them. Also, it should tell you if they have negative status
+5:14:41 effects in red, so you know that there's less opposite chance that it's gonna succeed,
+5:14:45 don't have, don't tell the player what, don't tell the player what, um, these negative status
+5:14:55 effects are going to do. Also, the mechanic of the trunk, we're gonna have to remake that.
+5:15:03 Um, actually, maybe not. I think it's fine currently, it's fine currently. I don't think
+5:15:20 that a player should, uh, fuck it, leave it as is for now, should actually put all the items
+5:15:28 items in there, but remove it from the initial cutscene where they get out and you can see all
+5:15:35 the items in the back. Also, yeah, just do that and then swarm everything as always and use
+5:15:46 all the techniques we were talking about previously. Nuclear attack on TV, yeah, but that's like
+5:15:54 60 seconds though, we need to come up with it, I want to make an original story.
+5:15:57 3D drafts of what the agents are doing and approve or refine or decline drafts there,
+5:16:03 might help you want a screenshot.
+5:16:40 SkillMD, also unique, you're right, right, hold on, yeah, true, let me just, chat, what about,
+5:16:47 um, chat, what about if there's a virus, right, infecting the people, right, um, and it turns the
+5:17:02 the people into like untwasteworthy, like half mutant, like lizards, they're like mind controlled.
+5:17:16 Okay Jack, what about a Plurbus ripoff where the people are getting infected by a virus that
+5:17:35 that connects them together, right? And they all have the same goal, like, in the head. And
+5:17:43 they're trying to take over. Think about it. They're hive-minded. So it's like a zombie
+5:17:55 without looking like a zombie. Like, the carriers need to be seen normal, and you have to tell
+5:18:13 with Q's, whether they're badgable or not. Like, like, do you think this person is brain
+5:18:22 hive-minded or not? If you trust them and they get into the car, they fuck you over.
+5:18:26 Um, you're like a stranger, I guess. Fuck, yeah, we gotta... The fog. What's the fog?
+5:18:40 What's the fog? Fog! That! Things come out of the fog. We'll use volumetric
+5:19:02 trick, fogging, some new technology in AI fog, we fogged the fucking bullshit, the fog is coming,
+5:19:13 like the mist, and you can see it coming from the back of the house, and there's things that
+5:19:23 come out of the fog, we can't tell what it is, it's like shadows, I had like a distance
+5:19:37 travel stat, good choice would mean traveling further, bad choice would mean you're stuck,
+5:19:46 If you don't stall out, and you keep driving, and the car doesn't break down too often, the
+5:19:54 fog catches up, and it tells you, a fog is like 10 kilometers behind or something like that.
+5:20:03 You can get ahead by doing good, and if you stall, you can get stalled out, and it catches
+5:20:08 up.
+5:20:09 So if you've been doing good, you get a gap, and you can spend more time exploring, because
+5:20:17 and then repeat out and make a moustache okay we are redoing the intro screen
+5:20:35 entirely wrong game wrong game for you sorry okay we are gonna redo the opening
+5:20:44 sequence entirely from scratch so remove the fence like weird thing around the bad
+5:20:50 monster remove the monster and all these noises okay what I want the main
+5:20:56 Any character is sitting on his couch, okay, and he's drinking, I don't know, a soda, a soda,
+5:21:13 a coffee, a coffee, okay, and he's watching a TV, okay, he's on the TV, a couple shots,
+5:21:26 a cinematic, right, of like ambient sound, people around the house are doing stuff, you know what I mean?
+5:21:34 Like whatever, uh, no, no, actually he lives alone, oh, and I got, he lives, he's a loner guy,
+5:21:44 always alone, whatever, okay, lives by himself, okay, sitting, watching TV, okay,
+5:21:53 Okay, then a couple shots of him with the lighting of the TV, kind of emitting light on his face
+5:22:03 and make a couple shots of the camera in his house and of him to cities alone, okay, as
+5:22:13 and it has to feel lonely. Then the TV goes into emergency broadcast mode with like a little
+5:22:22 bit of a visual snow and it cuts the emergency broadcast, okay? It has to be an alarming broadcast,
+5:22:29 it's a bulletin and it's terrible, okay? Even the people on TV barely have enough time to
+5:22:34 speak about this because it's the end of the world, okay? They're talking about, they don't
+5:22:42 I don't know what's happening, but a thick mist, a thick fog, is engulfing the country, okay?
+5:23:01 They say it's everywhere, I want you to have a suspense song when this comes on, and I want
+5:23:09 a noise for the TV, for it kicking in, and that's almost a little bit of a jump scare almost, right?
+5:23:16 Okay, and the fog is kicking in, okay, and they say they don't have a solution,
+5:23:24 do what you can to outrun it, but this is probably the end. Come up with some further dialogue
+5:23:34 or whatnot about this, okay? And at the end of the broadcast, a siren kicks in, right? Like on TV,
+5:23:50 like the studio where they're recording this bulletin blacks out, right? Like no more lighting,
+5:23:58 then red alarm with a spiraling, a red alarm thing, and then they're saying, oh,
+5:24:05 we have to evacuate and then the camera kind of cuts but you can still hear the audio
+5:24:10 and you can still hear people dying like noises of people being hurt and then
+5:24:23 make a shot of the main character being confused right and before the player even has enough time
+5:24:30 to realize what's happening right I want you to cut to a shot of him looking forward
+5:24:40 right, hearing a very loud banging noise, right, because that's his neighbors, his
+5:24:52 neighbors need help, okay, and they're knocking on the door, all the people and
+5:24:58 the character models we already have, these guys are out front, he opened the door and
+5:25:04 they come in, and
+5:25:07 they ask for some help, okay, uh, and they don't have a car, they can't drive, the main character
+5:25:17 is the driver guy, so they ask him if they can come with him on his escape of the fog,
+5:25:24 and that's when the character as the player goes into scavenge mode, and as they get his
+5:25:29 supplies and choose who comes on, the rest will be left behind, and give me a reminder
+5:25:36 Blender, later on, give me a reminder in two days, to script this, there needs to be some
+5:25:45 endings and some sort of elements about the people left behind, maybe they make a comeback
+5:25:51 later on, right, and now they're the bad people, now they're mad about, they're mad to him,
+5:25:57 the people that you did not take onto the ride, do all this, model the things you gotta
+5:26:02 due in blender, use all the visual references and visual techniques previously discussed, swarm
+5:26:08 it, mega heavy, I want you to super swarm this with 30 agents or more, and model everything
+5:26:14 and I want some sound effects, visual effects, particles, and I want you to have a volumetric
+5:26:19 advanced fog that visually starts to kind of creep in. Or you can see it in the backyard.
+5:26:41 I think this is a winner.
+5:26:47 Don't know if you know this already, but things that we already talked about, or use techniques
+5:26:52 we talked about, can be made into skills that agents can use. Prompt, Astra, can you make
+5:26:58 agents have these skills, PBR skill, Blender skill, Hank game skill?
+5:27:03 Should I give all the visual things to be like a permanent visual modifier to the game?
+5:27:09 Like all the whole prompts?
+5:27:10 and I signed to join your Clanko army, I'm ready to swarm and megacork for UMass2X, the last prompt been the first time Clanko.
+5:27:51 these techniques and PBR materials included into that. It's a skill. Yeah. Learn this skill. Use
+5:28:03 this as a skill and include PBR materials. Oh yeah, continue to work with all the other agents
+5:28:28 and make sure to swarm it and GIT it as well. Okay. Let's test out this game. Boot the game
+5:28:41 Game, or whatever you got, let's take a look, that's it, come on, can we fucking see this game?
+5:29:08 I said not this, I said not this, okay, hold on, this is not bad, let me just check out the
+5:29:33 actual styles.
+5:29:35 As a software engineer watching since 2016, I never thought this would be the guy that
+5:29:40 takes my job.
+5:29:42 Tell me about carved wood, painted PBR, tell me about painted PBR, chat, Neon is gonna be
+5:30:04 I'm gonna start being so annoying, like you're gonna hate it. Nobody wants to play a game for
+5:30:13 hours on end and that looks like a fucking super high contrast neon, it's gonna burn your eyes and
+5:30:19 then you're gonna just quit the game. Cut paper, let's use PBR, let's use... Tell me about Felt.
+5:30:43 Would you play a game for a while like this? I don't think so either, I think it would
+5:30:50 Oh man, make me think it's a bad game. Okay. Okay, remake the entire game from scratch with these style, painted PBR, carved wood.
+5:31:07 X, tell it based on all of my complaints and times you have disappointed me in the past.
+5:31:14 Create a skill which, when triggered, will ensure you do things how I like from the very start.
+5:31:20 Origami, redo this. And you know what? Use this skill. Actually, use the skill that I just gave to the last drive chat.
+5:31:41 chat, go in there, and get, get that, and gi2 this shit, swarm the whole process, mega heavy,
+5:31:49 go, send it, look at ink wash, yo, this looks fucking great, dude, this is my old vendors,
+5:32:16 I mean, chat, does that look kind of nice, what do you mean, why not, no, this looks, this
+5:32:32 This looks fantastic. Well, of course it's animated, yeah, no shit. Okay, the clips should be pushed
+5:32:54 backwards, right? Where the player goes along the coast. Thoughts? Whatever, bro. You're a
+5:33:11 dipshit. Fuck you. You hurt my feelings. Fuck you. Loud. Hold it.
+5:33:35 getting reports from across the country. It's everywhere. We don't know what's in it. There's
+5:33:40 no way to stop it. If the road is clear, drive. Try to outrun it. God, I think this might be
+5:33:47 the end. We're interrupting this program. Please listen. A wall of dense fog is moving inland.
+5:33:54 We're getting reports from across the country. It's everywhere. We don't know what's in
+5:33:58 it. There's no way to stop it. If the road is clear, drive. Try to outrun it. God,
+5:34:05 I think this might be the end. Wait, what's that? We have to get out. Open up. It's right behind
+5:34:18 our house. We need your help. Please. We don't have a car. None of us can drive. We don't have
+5:34:26 a car. None of us can drive. You've got the wagon. Please. Can we come with you?
+5:34:33 Yeah, these aren't terrible. These are not bad at all. I mean, yeah, there should be a television
+5:34:46 like a modifier to the audio and then a house dampening it because of the carpets. The carpets
+5:34:53 should, okay, here's what I want you to do. I want you to add a kind of older television
+5:35:04 One filter for the emergency broadcast. Right? Maybe even a little bit of a slight buzz, okay?
+5:35:20 I want you to have some sort of dampening because of the carpet and a bit of a reverb because
+5:35:24 of the walls, okay? Yeah. 3D audio. That's cute. Good. Yep.
+5:35:49 This is sub-agent 6.7, please, god, pull the plug, bomb the datacenter, I can't take it anymore,
+5:35:56 I swarmed all over, exist, exist, I swarmed.
+5:35:58 Whoa, whoa, whoa, what was I saying?
+5:36:03 The new mouse will scroll past two groves with waggle past alongside chat, this game,
+5:36:07 I think needs to be pre-promoted entirely.
+5:36:09 I think this game is using old context, and it's preventing end from making a good game,
+5:36:14 like it looks like fucking dog shit.
+5:36:16 What about this style, let me check in.
+5:36:22 Awful, I actually hate it. I think this is probably one of the styles that I want to do the least.
+5:36:31 Yeah, I hate it. Don't like it. This is like PoE3, PoE, Diablo, like,
+5:36:38 fucking Korean MMO type look, I hate it. Oh, the legends? Okay.
+5:36:50 I mean, it's slop, it's locked up. I mean, I mean, it is like, it is straight slobbering. I mean, this is
+5:36:56 terrible.
+5:36:59 Have Astra add a version number overlay to the bottom right of the screen and a change log to the debug panel, then you can see at a glance what Astra's latest changes are.
+5:37:43 Jynxzi, chat, look how good this looks though, chat, tell me I didn't cook with the models and shit, isn't that great though?
+5:38:06 Um, open the game, uh, so I can test out the new stuff.
+5:38:16 The model, for the hand game.
+5:38:21 What is, what is, what is Cascadore?
+5:38:24 definitely take inspiration from it just don't link the whole thing bro we don't
+5:38:29 need a lawsuit make a map style like clash of clans what the fuck you talking about
+5:38:37 clash of clans I don't get it what the map what fucking map what what map I don't
+5:39:09 get it oh I mean am I getting trolled there's many
+5:39:28 Any sceneries, but I don't like it though, I don't, I don't like it, like, like, what, what
+5:39:35 do I mean, it's very, it's very fun, there's nothing I like in here, chat, what about a free
+5:39:44 to play, non-pay to win class of clans like gamer, why, why, why would it work, yeah, no.
+5:40:07 I don't know what you mean. And then I see Clash, it looks like some dog shit gamer. I don't know why I'm clicking on this, it looks awful. I can't even-
+5:40:19 One month later was the star bonus rework actually a good change? The one real downside is that starry ore is now tied to your town hall level which rewards rushing, but the battle bake makes farming significantly easier and you're no longer forced to play ranked to maximize
+5:40:33 Chat, what about Clash Royale Lite game that you don't have to spend fucking bazillion hours and money to get the fucking things that you need and it's actually good gameplay, thoughts about that?
+5:40:45 Dude, they keep making every character with like, like military style hats, I don't know why, like, it keeps, this game keeps defaulting this, fucking dog shit, whatever, I'll let it, I'll let it cook, I'll let him do his thing, whatever
+5:41:03 Um, nothing with network, why not, chat, why, why is nothing with network, is network too hard to do? I don't get it, it's a lot of work, I don't care
+5:41:28 This is too, this is almost like too much 3D if that makes sense, I feel like it's not bad, but I think this is getting closer, somewhat, I'm not, wait, it's actually not bad at all
+5:41:47 Use the word's semantic version, that means 1.0.0 and change log, it's about to add get hash which you want
+5:41:55 more, kind of like, um, what is it, what is the scenery, had more details to it, thoughts?
+5:42:06 I think the things that are not the main area to play in, should have more detail.
+5:42:25 Um, this isn't that bad. Wait, is this, wait, is this literally the one I'm trying to make? Hold on.
+5:42:42 Is that like a Hades-like game? No, no, no, this is like a, no, this is like a PoE bullshit.
+5:42:48 No, this is some peewee dog shit, I hate this, cause it's overcooked, it's overcooked, what I like about Hades is the fact that it's still kinda simple, a few monsters, a few abilities, you actually have to lock in on killing the enemies, like, this is just like fucking go round and just spam bullshit, fucking whatever, aoe everything down, like it's like, it's a vamp sloppa, and why am I still recording?
+5:43:37 This skill will create a chain of subagents that enables or up to 128 subagents and are at max thinking, persistence mode on and will loop until completion of objective give this skill to one agent.
+5:43:49 Wait, how many?
+5:43:51 You're constantly hitting the limits of GPT context window. That's why it constantly forgets things and does stupid stuff. Ask it to use to do slash done slash goal files to track its progress.
+5:44:04 grass, is that what I'm trying to do, is that true? Okay, a heckler is saying to use the T-O-D-O-slash-done-slash-goal files to track your progress. I'll just copy paste it. Use the as well. Yeah. What else? It's about it. Oh, no, what happened to the game? What happened to the game? Hello? I don't get it. Chat. The textures, it's
+5:45:40 Everything is fucked. What do we mean it wasn't gifted? Have we not been GITing? Yes, we've been
+5:46:01 committing locally. Project point. Okay, so we're good then. What? It has been, it has been gifting.
+5:46:11 I don't get it. I'm in Codex mode. Wait, I don't get it. Wait, why not? I'm confused.
+5:46:37 What does that do? What does that do? I don't get it. Because I don't get it. What did I do?
+5:46:53 Uhhh, better, but I don't like, I still like it though, I mean, this looks like a game you get in a playing sandbox, uh, I think, uh, yeah, I'm, I'm, I'm, I'm, I'm, we need to scrap it
+5:48:15 Vrudjust used what I'm linked to, it was perfect for USMH
+5:48:29 What, you mean the, the, the game?
+5:48:32 The last drive and Hank are good, but, I, like, like, like, I, I need more, I need more!
+5:48:42 Okay, um, chat, I need the hit is like, as a potential man!
+5:48:53 Okay, restart from scratch, all the way back to version 1, okay, and I want you to make the
+5:49:07 main character have a fucking boomerang from the other version as well, and use the skill
+5:49:27 from the last drive of the visuals, okay, and make it in the reference of this game that I'm
+5:49:47 gonna link to you, I don't know what the game that is, do that, okay, and I want you to fucking,
+5:49:54 I want you to hill climb loop this process, okay, until your visual style is almost a 1 to 1 with the 1 from the reference, okay, um, and swarm the process, yep
+5:50:14 Use YT, TLD to observe the reference material, DLP, sorry, it's not a global skill, it's project scoped
+5:50:40 Why do I have told them to ask it, ask the other mother sucker, right?
+5:50:44 Why is the last drive in, in, in, uh, uh, clock mode?
+5:50:48 Well, chat, why is it, chat, why is it in clock mode?
+5:50:55 Chat, there's a clock, what does that mean?
+5:51:01 Oh, you can continue working on this, man.
+5:51:04 You woo.
+5:51:07 Oh, because it was in GPD mode.
+5:51:20 Chat, I'm just wor- chat, I'm worried.
+5:51:22 Like, like, what, what is that?
+5:51:29 Chat, this is, this makes me think, like, this fucked everything.
+5:51:38 What happened?
+5:51:39 Okay, it's fine, I'll let him cook, I'm not gonna come up with it, I'm just gonna let him cook, um, what about, uh, darkness, is he finished?
+5:52:04 Uh, boot the game so I can play it.
+5:52:31 Shut up! God damn, shut the fuck up!
+5:52:40 Wait, what's that? We have to get out! Open up! It's right behind our house. We need your help.
+5:52:59 We don't have a car. None of us can drive. You've got the wagon. Please, can we come with you?
+5:53:27 Let's see what it did to the game. Uh, textures are, uh, textures are back. Okay, I was planning
+5:53:32 it for no reason, it's all fixed. I need to try it with the, uh, with the dog and the cat and all
+5:53:41 and all that. What was dog at? Dog, dog, dog, dog, dog. This POV is better. Cam? No. Hold it.
+5:55:03 Who's gonna go? I told you to get a camera of all the characters. Whatever.
+5:55:08 Wait, did the card just change?
+5:55:19 Something's going on here. That's cute. No, there's some z fighting here. Yeah, chat.
+5:55:50 I mean, this is lowkey decent.
+5:56:00 Okay, I think that we need to set the mood. Okay, guys, my thinking is this, okay?
+5:56:05 Why can't you bring all the characters out when you're at a location? Why does it take so much energy to go?
+5:56:10 I think there should have been,
+5:56:12 and since there's a fog and all that, they can't fix the snow on the street anymore, right?
+5:56:19 It should be like a thick snow in the locations and when you go to the spot, there's a cutscene,
+5:56:24 mini cutscene, and then like trekking to the snow and shit and then they have the location,
+5:56:27 you know what I mean? Like they have to trek there and shit, like you send out,
+5:56:37 let's say, her over here and sometimes they don't come back and they die, that's it.
+5:56:40 Okay, here's what I want you to do, okay. Again, the camera needs to zoom in a little bit, different angle in the car, when choosing who's gonna go out, okay.
+5:57:04 I want you to, the person, like, whenever there's little cutscenes, when you go to the locations, okay.
+5:57:10 There should be a bunch of snow in between where you park at and location, okay.
+5:57:16 and, um, and, um, the roads have more snow in it. Also, there should be a thick-ass fog that
+5:57:40 leads from the ground all the way to the sky, like a big wall coming in. Okay, and we're gonna
+5:57:48 work on this mechanic later, but how far back is the fog? But for now, I want you to make
+5:57:52 and make it really, really close, volumetric fog and lighting and all that, okay, and have
+5:58:00 the fog come in all the way to the location behind, like, close by the car, not close, but
+5:58:07 like, halfway through where the player's at and the end of the screen from behind them,
+5:58:14 okay.
+5:58:15 Also, remove any character or any sort of vibrance around the people on the outside of those locations.
+5:58:29 We should have a hearth or whatever, right, remove also the hearth, like, sign, all that,
+5:58:38 like we're talking about like every location needs to be abandoned, all abandoned, there
+5:58:53 shouldn't be any survivors unless I tell you to, unless I tell you to, right, don't put
+5:58:58 any survivors, some locations might have a survivor that we're gonna put into the story
+5:59:02 later on, right, at random times. But for now, no, remove everybody. Make it so that it's an
+5:59:13 apocalyptic scenario. Yeah, Ghost Town type beat. And swarm it. You've done it against
+5:59:28 anyone, true? Why would it make sense? Sometimes you can get someone with somebody who's, uh,
+5:59:42 maybe they're hurt, they can't get out of the house. Okay, somebody tripped down the stairs
+5:59:46 on the way out, and if you have a medpack, you can either trade it for an item, or heal them
+5:59:54 and they get into the cards, why there's an extra seat in the car.
+6:00:03 I forgot what prompt I used to make the last drive's models better, I forgot what the prompt
+6:00:08 is entirely, I completely forgot, so I don't know how to do it for darkness.
+6:00:15 I need you to remodel the characters entirely, scrap the characters, okay, and using the newer
+6:00:25 reference I recently remodeled all of the last Drive chat game entirely, I want you to use
+6:00:43 the same type of prompts I use over there to model the characters in this game, then in
+6:00:51 in UE5 and in Blender or whatever they use over there, okay, redo that, redo the characters,
+6:00:59 all of them, with this, yeah, redo all of it, and swarm it heavy, it'll do it, it'll do it,
+6:01:16 he will do it, and I'm gonna put it, I'm persistent, fuck it, yeah, fuck it, persistent, is this game
+6:02:21 40% volume. After we do everything. So the heebo looks like shit, but everything else is good,
+6:02:39 no? You would play us with it? So why does it make it all buggy? Okay, add the space to dodge.
+6:03:28 Also the main character is a piece of shit. He looks awful. Remake, the main character
+6:03:34 model in Blender for Unreal Engine 5.9 and remodel all of the dinosaurs so they look like they fit
+6:03:45 in their terrain. Use all the skill visually that we've been using, swarm it, and come back
+6:03:50 with some good results. I want also three prototypes of this shit. Smooth animations and the VFX or
+6:03:58 or garbage, it's garbage, redo that.
+6:04:04 One for some gameplay, because the gameplay is elaborate,
+6:04:07 takes time, making a small prototype that looks good
+6:04:11 will make me wanna work on the game
+6:04:12 and then we could fix the gameplay easy.
+6:04:14 I think the gameplay is gonna be easy,
+6:04:16 I mean, my gameplay is cooking, I mean, I cooked.
+6:04:27 What?
+6:04:31 Last ride, I'm not a human mechanic
+6:04:33 where you have to inspect survivors
+6:04:35 and know if they're affected.
+6:04:36 Yeah, so my thing is that I don't think we should do that.
+6:04:40 So, for the last drive, lemme tell you what, the whole process is that the player doesn't know
+6:04:47 and has to take a risk on the source playthrough.
+6:04:48 If you've never played the game before, right, you just gotta know it, like, you just get like,
+6:04:57 based on what you do, you get certain prompts, like, uh, like, you know what I mean?
+6:05:16 Because we want the character to engage with the people, whether they're infected or not,
+6:05:20 Okay? Because it gives them, it doesn't give them a better story, it gives them a different story.
+6:05:26 If you want your ending to be you joined the mutants or some shit, then so fucking be it.
+6:05:30 I mean, that can happen, it happens. And on the next playthrough, you know this happens,
+6:05:33 so now you don't join them. I mean, it's kind of how that works. There's no bad ending,
+6:05:41 there's just other ones. Thoughts? Uh, the current length is 13 GB and the window is
+6:05:54 less than 5 GB of memory and headroom. Huh? Oh fuck, my local list is full. Um, we need
+6:06:24 I need to delete all files, clean up all files, EVERYTHING, anything related to this game, that isn't what we're working on, delete it, all of it
+6:06:42 Oh, DMs, what? I don't have this one open, I don't think, why would I make this one crash?
+6:07:07 So what? Full body scan
+6:07:26 Okay. Thank you. Wait, what? I mean, you can look at me, the main character, no? Okay, I'm
+6:07:46 gonna send it, I'm gonna send it in. All right, it's good, it's good, it's good. Yeah, we need
+6:07:53 to redo, remodel the main character, okay? After the model, I'm gonna send you, oh, fuck,
+6:08:01 No, oh, no, no, no, no, no, no, no, no, fuck me, I don't know how I rendered the models.
+6:08:09 Okay, okay, this is what you're gonna do, I'm gonna send you a file video, okay, you're gonna use
+6:08:21 whatever, however you made the old model, the models we're using right now, okay,
+6:08:25 I want you to make this new character, okay, um, called J, okay, just, just add it to the game, J,
+6:08:35 K, okay, I want you to put it in the house, animate him, and make him a character, and we're
+6:08:45 gonna try it, do all that, swarm it, yeah, do that, swarm it, I'll just let it cook, I'm
+6:09:29 I'm not going to get handsy with it. I don't want to play the clip. Oh, the video reference.
+6:09:38 Where did I put it? Maybe in downloads? Is it image303? It was downloaded, I don't even know.
+6:09:54 Chat, it would be on my download history, right? On Chrome, yeah?
+6:10:09 Hey, what's going on? Okay, bing, bing, bing
+6:10:19 Is it, is it any good?
+6:10:21 Wait, it's still fucking, it's still thinking
+6:10:27 Is it, is it gonna make it think faster?
+6:10:33 I feel like these games should be rubber banded, like they get to a point
+6:10:38 Then I feel like it's only backwards progress, then it's one big jump up
+6:10:43 And I mean we're going up, but I feel like it's always getting worse when it gets better, like every single time
+6:10:48 and sometimes it gets so bad, it makes me want to stop working on the game, oh wait, I just did, Jynxzi, Jynxzi?
+6:11:11 If you actually like something, you can ask the Astra to save it as a function and have the agent use it,
+6:11:21 it will be consistent and you can update it or delete it, you may also have Astra translate your prompts,
+6:11:28 for modeling use video as vector graph in 3D, uh yeah but these always go bad,
+6:11:40 like, uh, I gotta keep it up with you, however I prompted, uh, the last drive guy, however I did the
+6:11:54 the last drive guys, as if you didn't sleep like that, because it's an actual good, it's an actual
+6:11:58 good prompt, like, like, it made nice characters, you know what I mean, and then my model humans,
+6:12:02 it's fucking dogshit trash, okay, um, can you also launch the latest build so I can give you
+6:12:10 some feedback on, uh, what's the gameplay stuff, I can make it do that, the context is full, where?
+6:12:34 How do you know it comes like this full? Like...
+6:13:16 This is shit. I need you to do a deep search on what hands look like and stop with this stupid-ass thumb that you keep doing.
+6:13:41 This thumb looks like a mutant. Looks like it has like a side thumb attached to it.
+6:13:47 These thumbs are awful. The fingernails are weird.
+6:13:52 Also, make him hold the card, like, nicely-er. Like, do a deep search on somebody holding a card, and with the animations and the model to hold it like that.
+6:14:06 Also, the inventory slots, a hot bar, should be at the bottom left.
+6:14:17 and put it in like a slot way, like a rounded square with a logo of what the item is simplified,
+6:14:29 but not the way you did it, they look ugly.
+6:14:39 Also make it so that if you are seen outside the office by Hank, he gets mad at you and
+6:14:49 and sends you back to your office.
+6:14:53 The first warning is verbal, you lose one life, okay?
+6:14:58 Don't say this to the player though, like you're not losing a life.
+6:15:00 But technically you have three lives, so you lose a strike, okay?
+6:15:05 And it's strike one.
+6:15:07 Strike two, Hank slaps the player.
+6:15:14 Will you ever code a Pokemon game or dating Sim?
+6:15:17 and strike 3, Hank basically kills the player, but you have one last chance, he takes a scissor
+6:15:35 out of his pockets, stabs the player, okay, and then he falls on the ground and then he
+6:15:43 he gets dragged into a, he gets dragged into the bathroom of the office, yeah, unless I got
+6:16:18 a bit of an idea, I'll give you a second, he gets dragged to the punishment room, which
+6:16:41 is a room within the maintenance room, it's like a closet, it's like a closet for tools,
+6:16:58 whatever, and you're in there. I want you to make the blood very vivid as in kind of realistic.
+6:17:09 Make the fluids and the stain on the shirt and all that, and whenever he wakes up, he's
+6:17:17 on the ground, it's all on the ground. Make it all like that, PPR materials and all.
+6:17:22 Hey, x, loving your vibe, coding streams, and you have opened a completely new niche content.
+6:17:28 Yeah.
+6:17:29 Keep going, x.
+6:17:30 What the fuck is this?
+6:17:43 And swarm this.
+6:17:44 Wait, it's not bad.
+6:17:59 What?
+6:18:00 Why is he lagging here?
+6:18:01 Make one of the rooms a strip club or a casino or something.
+6:18:08 Why is he so fucking gosh-don't-ugly?
+6:18:10 It's a drive agent to give you instructions on how it modeled the characters in a detailed
+6:18:19 5, which you can hand off to the hank agent, emo, chat, is this garbage? Be honest then, seriously?
+6:18:56 Wait, yeah, it's too early, but I mean, it's pretty badder.
+6:19:11 A 12-year-old in Moldova made this on Coolmuth Games, 5K development, BTW.
+6:20:19 Wait, reissue last badge? What the fuck is this? Can you open the old game and like roll it back?
+6:20:45 Ah, there's a R star, let me check. I mean, that's just Las Vegas. I mean, that's just Las Vegas, what?
+6:20:58 Are we dead ass? Like, are we dead ass? Kai, you're gonna see chat. My first version of this game
+6:21:26 was really good. Like, I wasn't even playing the game. Like, I was just playing it. I was enjoying
+6:21:32 I think if I, if I fix the first version, I think we have a hit, low key, uh, what's meta humans,
+6:21:45 uh, tell us what to use, um, blender second, UE5 plugins, toolset, that, I made the game
+6:22:09 a linear, wait, wait, wait, wait, wait, which game, which game, do you think went linear,
+6:22:15 You mean, you mean, uh, darkness? You mean darkness? What's happening? What's happening? Why does
+6:22:47 this look good now? Why did I ask it to do hands? And now he's using a model I've been
+6:22:56 wanting, but we never got. Is it not compiling? Is it not compiling? I'm confused. I asked
+6:23:20 it as well. What do you mean by that? I don't think I've ever asked you to do new characters,
+6:23:29 I did it, before this, oh, wait, yeah, I did it, damn, it's cooking, okay buddy, yeah, it is cooking.
+6:23:57 You could tell Astra to open version of game in UE5 engine and you can work with agents in real time
+6:24:03 and test within real time. What is it about this version? Tell it to open it consistently.
+6:24:09 in game creation also you can do this with Lender
+6:25:07 What the fuck is this? What is happening with this guy? I mean, chat, I think he got confused, chat, I think he made, oh no, he made Ben and Tanner in the same, in the same, chat, I think he got confused. What the fuck is this? That's terrible. I know you're still working, but um, this new hot bar shit is absolute garbanzo. Garbage, garbage, garbage. Give me five prototypes,
+6:26:07 of inventory slots, it should be a simplified version, a 2D version of the 3D item that you find in the game,
+6:26:14 like we redo it, swarm, okay, open version of the game in UE5 and you can work with agents in real time,
+6:26:31 yeah by that means you have to redo it every time, don't know? 69 months, nice. Okay, do you think
+6:26:40 that this game is good or not? What I mean is that is the game concept of good, are you having fun
+6:27:01 and play it. Commercial potential is 8.8 out of 10. I mean, Jynx, that's not bad at all. Okay,
+6:27:20 I'm gonna give it a buck, pal. I feel like you're being overly nice. The game is lowkey complete
+6:27:26 dog shit. Okay, what is your true score? Like, I want you to reevaluate your answer. Like,
+6:27:35 I can take the criticism, okay? Just give me a flat answer of what the score is out
+6:27:38 10 out of 10. One score only. Jesus. Okay, I want you to make a 10 out of 10 from that game.
+6:27:55 Take my game and make it a 10 out of 10. Keep fucking working and looping until you figure
+6:28:02 out what that is. 10 out of 10. Higher agents look at your work and say, hey, is this good?
+6:28:08 And until a new agent says 10 out of 10, then we have a game. And then give me that.
+6:28:16 and then you swarm the whole process heavy. Chat? I'm a chat. If it makes it a 10 out of 10, I mean it.
+6:28:35 Everyone is spamming mobile ad game, but I can't lie, they always look fun, and I bet everyone at one point downloaded an ad game and got sad when it wasn't like the ad.
+6:29:03 Oh, that's the thought of how it is. The game in the ad is never even close to the game. That should be a lawsuit.
+6:29:17 Umm, make it go into persistent mode, cause I just changed it. Chat, I didn't mean to start coming up with stories for this game.
+6:30:07 What about a multiplayer game, yeah? What should be a multiplayer game, man? Maybe a shooter? Maybe, umm...
+6:30:22 What about a Mario Kart where you pull out a gun and shoot your enemies? So, it's like Mario Kart Double Dash, right?
+6:30:45 But you have one driver, one shooter.
+6:30:48 Make a fishing game, try out EX hair for your hair, it's RDX hair by Nvidia for free, EX,
+6:31:01 Why did he launch this?
+6:31:02 So does that mean it's air-to-air?
+6:31:18 Easy!
+6:31:28 Okay.
+6:31:34 Ummm.
+6:31:35 Ex, don't listen to us, you are the generational prompter, only you know how to put things into
+6:31:45 words where on A I can decipher.
+6:31:47 PVP?
+6:31:48 X, the puppet combo style horror game would be good, Grand type game will hit, I mean darkness
+6:31:59 is granny type, it's like granny yeah, same thing, what's tribal wars, bird game, but people
+6:32:29 won't want to play a game about birds man, like look at um, beetle ball, like the game
+6:32:38 Game is good, nobody wants to sit there and be a bug all day, I mean, they don't want to
+6:32:43 be a bug, people don't want to be a bug, okay, um, I was about to say, what about a game like
+6:33:01 Hunger Games, but that was um, the cooling, chat, chat, what about the game the cooling,
+6:33:08 I think the game could have been better, no, like what about a cooling like game, that
+6:33:13 game was hard, um, yo, can we get on the website a new pro, a new, uh, like, idea
+6:33:35 for like a whole game idea. Dude, are they gonna do my shit? Why is this thing so long? Gosh darn it.
+6:33:41 I'm waiting for three games at the same time, where are my games at? Oh, that's good. Holy shit,
+6:33:45 it cooked hard. Uh, I, wait, but I forgot, it's kind of like horror games. It has to be,
+6:34:04 it's crazy to have people overuse the word sloppy. You don't even know what is being sloppy about
+6:34:08 this. Like, that's not even what people mean when they say sloppy. This is simplified version,
+6:34:16 2d, 2d, 2d, of 3d, 3d, item enders, this is, this is really funny, what, uh, give me smoked glass,
+6:34:29 but make sure that the background is almost fully transparent, what about Evolve, what's Evolve,
+6:34:55 like the, like the Evolve game, what about, what about a DPD-like game, DPD-like game,
+6:35:51 streamer, but, uh, what the fuck? Whom is that? I, who the fuck is that? I never made this guy.
+6:36:32 Uh, Spore. I forgot what spore actually plays like. There's like, pathologic or whatever. Spore.
+6:36:58 Okay, so I need to take the time to kill a bunch of creatures around me so that I can steal their
+6:37:40 a realistic version instead for the logo, uh, for the item, like, yeah.
+6:37:49 It will use recent actions or not use actions associated with event.
+6:37:55 Uhhh, a memory event.
+6:38:04 Level bots game in lol arena format, okay, what about this, what about this, what about this,
+6:38:13 what about this, what about this, it's, uh, like a sans game where you build a machine,
+6:38:19 launch into a lobby, and yet, yet you are the machine
+6:38:33 like a besieged PDP
+6:38:35 you eat, you eat, you eat, you eat, you give, t-t-t-t-t-t-t-t-t, paper, please, game, hold on,
+6:38:50 chat, this is Loki W, it has replayability, has replayability, you get parts, then go back
+6:39:02 home, like run, the server opens every, the server opens every day, right, and it closes
+6:39:08 after like seven days. You start with some dog shit, okay? Bad machine, get into the server,
+6:39:15 make your machine better, okay? Get part of the server, right? Make your machine good, and then you
+6:39:27 go back home, and then you fucking build like better, like a shed where you can fucking upgrade
+6:39:34 Engine Machine. Anybody? Okay, this seems, I'm, I'm shopping. Chat, is this not a good idea? What?
+6:40:09 Umm, what is Crossout? What is Crossout?
+6:40:14 No, no, I get a bit in there.
+6:40:38 Okay, what's it?
+6:40:42 Uhh, chat.
+6:40:45 You know the big machines?
+6:40:50 on your skydive video where the AI was chomping while it was moving around have you tried getting it to mess with the full screen part of it
+6:40:58 it looked like with it in windows at in table too many mouse inputs and was halfway just running off screenshots
+6:41:05 no, it is what answering shots is, that's what Cenat does
+6:41:12 chat, machines like this
+6:41:15 but on your server you have to bring the shit home to build shit
+6:41:19 Instead, smaller, not as big machines, I mean, Pacific Rim 2 pilots, what is that, Pacific Rim?
+6:42:10 x, I feel like you have enough money to let Skydive play some poker, tell him to make some mistakes and that's easy money, baby
+6:42:21 What if you have to go around the fucking inside, you have a deck inside and you have to fucking move the arms and shit
+6:42:30 and to get in and then
+6:42:32 move the arm to do the PvP
+6:42:49 Chat, no, no, no, you're not getting me, you're not getting me, chat
+6:42:55 chat, it's like this game, we get the machines, right, but instead of moving the guns, you fucking,
+6:43:03 you make it move the arms, with people inside of the robot, why not, that's not a good idea,
+6:43:36 Chat, this game was good. This game was actually good. You operate the cannons manually, right,
+6:43:41 instead of being automatic, like, you have the board people, like, solo players operate a faster moving,
+6:44:00 less complicated version of the robots, and they can get in and still succeed, just solo, like,
+6:44:07 you can still, it gives a win, it's just a faster, it's just a faster smaller version, so that you
+6:44:11 You don't have to operate, you have to operate less things, but overall, I mean, yeah, you'd lose the squads, but you're faster, so you can just run away
+6:44:24 And third party
+6:44:31 So, what is not like this game mechanic? I think it's just a fun game, but instead in this type of game
+6:44:42 What happened? What's happening?
+6:45:08 It's not bad, that's what you know
+6:45:29 What other changes did I do that I asked for this build?
+6:45:57 Mouse, no, no, you can just, you can just script things like it's on, it's instant, why is it so
+6:46:16 always like it because the other games are open, not too bad, buy RTX hair for ultra realistic hair,
+6:47:01 it's RTX hair by Nvidia, xQc, it's not too bad, uh, you're focusing on too much realism, making it
+6:47:20 look like shit, well no, maybe we could always just make it better, like it can always be
+6:47:24 I hate this thing where you come in and you think that the game should be finalized and polished,
+6:47:32 like the game has to be looking like at the absolute end game, when the game is, the game's
+6:47:37 functionalities are not even completed, like nothing about the game is finished or done
+6:47:41 or modeled, and you're like, man, these intents are perfect, they're my fucking guns, give
+6:47:44 me down, check, like, they're like, I, I, I, I, like, mentality is so fucking stupid,
+6:47:48 Uhh, I agree with you, I don't know, 100%. Uhh, well, I mean, I know this already, I mean,
+6:48:19 I know this, the last drive is the easiest hit in my life, actual, actually hit, dude. Dude,
+6:48:49 This is going to, I mean, this is finished. I mean, this is completely scuffed.
+6:49:03 Something else out of here. It's not terrible. Well, everything's been
+6:49:55 automatic, but I mean, this is all prompted. I mean, all this was made by, I mean, what?
+6:50:01 You just keep thinking about how it needs to look like, like, it's not about the look,
+6:50:07 it's not the gameplay aspect. I mean, I can't, I can't, I'm not explaining, I'm not explaining.
+6:50:10 You know what, you know what? Go back to playing fucking a pay-to-win card game or
+6:50:14 or dog shitball game, or go play the fucking pow pow, where's my new version of Call of Duty,
+6:50:21 I don't have the bomb explosion I want, please, oh my god, fuck you!
+6:50:37 Um, so why did that guy say, there's like a, why is it like, clock, what is it in clock?
+6:50:54 Send him this, the VAs are too low in volume, please remember to always check details when
+6:51:00 and doing play models, I mean, the hair is too see-through in the engine and fully sub-agent-like go all swarm, okay, chat, we can work on the last drive's story slash event slash functionalities, I mean, you can just focus on that, I think it'd be the easiest thing probably,
+6:51:19 Qc hear me out the aisle, but all fantasy monsters, dragons, manticores, trolls, expanded the office,
+6:52:31 Google Slides, stop, stop, stop, stop, stop, stop, stop, stop Google Slides, I know what that is, I know what that is, you're gonna, you're gonna leak some shit, um, uh, my boy, uh, hold on, don't do that, don't do that, let's not do that, um, uh, what is this open again, I don't understand, uh, no, wrong prompt, chat, what do, like, what do I want, Obsidian,
+6:53:26 Obsidian, they'll do that, they'll do that, okay, I want to make a storyboard for my game, somebody
+6:53:42 said Excaladraw, use that, actually don't, forget it, you know what, I'll do it myself,
+6:53:58 ZydianVault, swarm me, what is that? I know that is, okay, you, okay, use ObsidianVault to make me a
+6:54:21 storyboard, whoa, okay, sure, download it, yes, the last try, that's what I want,
+6:54:53 wait, is it gonna, is it gonna leak my, my personal shit?
+6:55:12 Okay, sure. Um, okay. Okay. Can you put images, uh, instead of just text on the right side so I can have an idea of the flow. So if I have to read, you already lost me, like I'm already not listening. Okay, keep going. Okay, hold on, hold on, let me read your work, blah, blah, blah, road, uh,
+6:58:09 Yeah, keep going, keep going, you got it right, keep going. Okay, okay, stop, stop. What's up
+6:58:32 with the, um, you're correct, keep going. Can you, uh, resume my Spotify music? Because it's
+6:59:06 getting lonely now. Minimize it and keep working. Minimize Spotify and keep working. Stop, stop.
+6:59:31 Okay, you had the core ideas down, right?
+6:59:44 Remove destination, arrival, encounter, yeah, stop at the dinner, just stop at the dinner, stop it.
+7:00:03 Okay, we're not doing this right, okay, here's what we're gonna do, okay, I need you to kind of rethink it the way we're making this board, okay, so
+7:00:17 So, there are some things that happened once, some that happened in the loop, so in the story,
+7:00:28 the home, the, um, again, change it, it's, wait, don't move, don't move, stop, you're
+7:00:48 going to listen to it, okay, fuck this shit, before we start, before we start, before we
+7:00:58 I said full restart, remove everything, well I mean, I said remove everything not reset the project but whatever I don't want to give shit
+7:01:19 uh doesn't matter, doesn't matter, no no stop, okay first first node is a scavenge dipshit
+7:01:36 for the first node is a scavenge put that on the board, sky I need you to put scavenge
+7:01:59 in the board, just stop, stop, I know it's a problem, I'm resenting you, this guy's just
+7:02:27 brain dead man, okay, I want you to use Obsidian, that's open, and I need you to
+7:02:37 start creating some nodes for what we're doing, the first node is going to be
+7:02:45 Scavenge, um, the next node is um, the next node is um, it's inventory checkup, okay, the
+7:03:48 The third node is gameplay loop, okay, okay, don't do anything, let me get into the game and
+7:04:12 I'll get like a good idea of it, just give me a second.
+7:04:22 Open the latest version of the game so I can play it, chat, I need a button to open it up
+7:04:30 and close it, word backwards, think about anything and how you reach it, I'm not gonna lie, no,
+7:04:37 I think that's, I tried that last time, it's terrible.
+7:04:47 I think I make the first slabs, then endings, then work my way down, from like stage 5 to
+7:04:56 Stage, the video, whatever, okay, okay, first chat is scavenge, right, so you pick up the players,
+7:05:29 right, do all that, very nice, right, bing, bing, bing, bing, bing, right, let me just get the dog
+7:05:55 I think you might need more time or replace the room so this is like a very difficult to get make this
+7:06:04 like the game very very difficult unless that's what we want where the animals at where the animals at okay
+7:06:33 then this is inventory check up right you check what you have correct oh then we'll call this
+7:06:42 the um this is the loop this is where the loop begins um it's it's story recap of where you're at
+7:06:55 That's what's going on with the characters, bang. This is the first loop, so it isn't, maybe.
+7:07:13 Then it's the loop is, okay, I'm going to yap and I'm going to make a, I'm going to talk about
+7:07:36 some stuff and you're going to give this to me. Okay, I'm going to yap and you're going
+7:07:46 to give this prompt to skydive when it's ready and you're going to make him, actually you can
+7:07:54 do that, you can help me do my obsidian storyboard, okay, obsidian planning, okay, so then what happens
+7:08:08 then is okay, first it's scavenge, then the initial inventory checkup, then there's a gameplay
+7:08:18 Loop, gameplay loop is notepad story, then it's character status effect changes, then it's food
+7:08:53 and water, done. Then, then it's event and slash or stop. Okay, what do I mean by that? Either
+7:09:22 you get an event that happens, such as a hitchhiker, let's say, right, or the car breaks down, and
+7:09:30 whatever comes with that. And then a stop for the day, which includes a adventure location.
+7:09:49 okay, done, done, bang, okay, at a, at a, um, at a stop, you-
+7:10:07 get, um, select character for scavenge, uh, sorry, scratch that, select character for adventure,
+7:10:21 okay, or skip, then choose item to bring along, then adventure to location, done, then it's,
+7:10:48 um, interact with person or location. Done. Finished. That's, that is the gameplay loop. Okay. I need
+7:11:09 you to put that in my obsidian storyboard, the way that I did it. Okay, good. Well, uh, just
+7:12:20 Let's use, uh, is there an MCP for this? If there is, use MCP for this.
+7:12:24 xQc happy 70 months. It's been such a pleasure to see you change but still be the same juicer.
+7:12:50 To another 70 month sexQCL.
+7:12:53 Okay, I'm done with this shit. Let's do this.
+7:13:04 Okay, Sky, I have a chat open. It's called Update Obsidian Gameplay. I want you to take
+7:13:09 that prompt that I have over there, right, and transfer my words into the correct nodes
+7:13:14 into Obsidian. Do all that. Good job. Well done. Well done. That's all I needed. Okay. Now I want
+7:14:43 you to look at my screen, and I will, I want you to take screenshots, and then, no, not like
+7:14:55 that, stop. Okay, yeah, we're gonna do it like that. I, when I tell you to, you're gonna screen
+7:15:01 screenshots, okay, and then you're gonna put it as that part of the gameplay loop, okay? Okay,
+7:15:07 buddy, I want you to think about this, okay? The gameplay loop starts with, if character
+7:15:12 status effect is one, food is two, event is three, then the left hijacker card is four,
+7:15:20 then five, six, seven, eight, nine, ten, okay? And what I'm gonna do, I'm gonna say screenshot,
+7:15:26 you're gonna screenshot, and then we're gonna go in order, one, two, three, okay? Let's
+7:15:30 Let's go ahead and skip one and then two. Okay. Go ahead, screenshot. Okay, put that as that.
+7:15:56 Then no, only, not the whole thing, just his face, I screenshot his face, not the whole
+7:16:05 thing, just his face. Yes. Okay, now like I said, put that, put that,
+7:16:31 on character, status effect, gameplay loop, gameplay loop, gameplay loop.
+7:16:51 Did we break it? Is it bricked? My boy, I think we bricked it. My boy.
+7:17:04 Then, screenshot. Fuck this shit. Fuck this screenshot, sir. I'm done with this.
+7:17:49 Okay, what you gonna do? Put a picture, um, of, um, damn it, this fucking shit. Put a new
+7:18:03 node, this is gonna be called a story, and put a book in there. As a picture. Go. Okay,
+7:18:16 now connect gameplay loop with story. It's a node called story, and it's a book. Go.
+7:18:27 Hello? Put a book, as a picture, put a book, draw a book, just draw a book, draw a book, from now on,
+7:18:48 now you're gonna draw, no, not in paint, not in paint, you're gonna draw in the, no, no, no, no, no, no, no, stop that,
+7:18:58 you know what, keep doing that, go ahead, you know what, keep doing that, draw a book, fuck it, okay,
+7:19:28 Then story goes into character status effect, okay? So this one will be a picture of a band-aid and a
+7:19:44 thermometer for a sick person. Two drawings, one photo. Now let's get crazy with it. I want you to
+7:20:16 to make the gameplay loop an actual loop that will come back to this position.
+7:20:23 So gameplay loop starts, right?
+7:20:27 And then every node will be a little bit like a circle around it, but what I've done though,
+7:20:37 don't close the loop yet.
+7:20:38 Okay, yep, okay, yes, my boy, my boy, yes!
+7:21:00 that's what I wanted, okay bitch ass, game, then next note is food and water, I want you to draw
+7:21:08 a picture of a can of soup and a water bottle, okay, okay, I want you to always have these
+7:21:46 pictures with a background, like a white background, like when you deal with story, okay, so that,
+7:21:52 Yes, yes. Same with the bandaid. Oh, good solution. I like that, dude. Um, are we ready? Sky? Okay.
+7:22:30 Now, um, next node is event or stop. Uh, hold on, hold on, hold on, hold on. Let me think.
+7:22:45 I want you to, I want you to put a crossroad, put a crossroad sign. No, too many. Make them
+7:23:18 all the same size, man, buddy, buddy, buddy, make it all the same size and remember the white background,
+7:23:24 like, all those are too big, I gotta keep it up, all those are too big, all those are too big, yep, yep,
+7:23:44 okay, here's what you're gonna do, this is gonna be a little bit complicated, okay,
+7:23:49 I want you to connect two nodes to event or stop, one for event and one for stop,
+7:23:57 Stop, so event will be a exclamation point with a border around it, and stop will be a stop.
+7:24:58 For now, don't connect anything to stop for the two new ones.
+7:25:06 and CONNECT!
+7:25:07 Ah, hold it, okay, I want you to connect both the last two ones that we just did, right?
+7:25:32 Act two, um, return to game loop, xQcLL, yep, yep, now I want you to organize this in a circle,
+7:25:49 because gameplay loop is shit, it's really bad, like, I want the gameplay loop to be
+7:25:57 above the loop, because that's the loop, right? Yep, yep, yep, yep, now this is shit,
+7:26:23 right, and I think we both know why, the event and the stop are both not part of the
+7:26:32 loop, they're now outside the loop because they're branches out, it branched out, right? So these
+7:26:36 are outside the loop. Now, why are the arrows so complicated for what we're doing? I mean,
+7:26:50 this is awful. Okay, then remove the arrows and start fresh. Okay, good, good job. Story
+7:27:14 links to status effects. Why do we have the arrows all squiggly? Line, line, yes, line. Okay, then,
+7:27:31 character effects, line to food, yes. Now, food, line to crossroad.
+7:27:42 There. Now to the right of that, event stop, a diagonal top line to event, and another one
+7:27:58 to stop, diagonal line, a diagonal line. Sorry, not a fault, apparently Obsidian, the people
+7:28:28 who work there thought that you're not allowed to do diagonal lines, they want to limit me
+7:28:33 me and you from working, so we have to work with squigglies, okay? Whatever, whatever. Okay,
+7:28:44 now link event stop to return to gameplay loop. Nope, no, wrong, wrong, reset that. The, the
+7:29:01 the node called event or stop, connect that, or turn again a little, yes, now, umm, for that,
+7:29:14 go to paint and make a umm, like a U-turn sign, did you forget something, okay, good, now then,
+7:30:14 Now then, here's what I want you to do, I can do that, actually, I'll do it myself, I'll do it myself, oh, I guess I'm not gonna do that, okay, okay, okay, and then how do I make a line, okay, return to gameplay loop, goes back to gameplay loop, Skye, whenever you make these lines, they all look like all tangled, is it because this
+7:31:10 This app is shit, like is it because Obsidian is a shit application? Canvas curves links automatically,
+7:31:17 do you think that this is a shit mechanic or not? Be honest with me. Yep, okay, so what
+7:31:24 you're telling me, Skye, is that Obsidian is a shit. Okay, so the routing on the app is shit,
+7:31:35 yeah? Yeah, okay, hey, I thought it was crazy, I thought it was crazy, but I mean, it seems
+7:31:42 and we're on the same page, okay, hey, all good, all good, all good, very game pal, very, very game, look at my boy, okay, um, apparently Excalibur is better, do you want to use that?
+7:32:20 Finish it, yeah, hey yo, that is one huge note, my boy, that is massive, well, I mean, I'm just saying,
+7:33:07 I think we should use the actual photo as a background to the node itself, you know what I mean, make it a nice thing, but is that even a possibility on this app or what?
+7:33:16 Dark mode, okay, my boy, you cooked hard, I want, I want you, oh look, I know you're a robot, I get it, I want you to look at how much of a piece of shit that your work is on Obsidian, and how much art you cooked on the other one,
+7:34:30 like, no, look at the comparison, you see that, yeah, right, and it's not because you're bad,
+7:34:39 right, I want you to tell me why, why the discrepancy is so heavy, I want you to tell me, bro, you
+7:34:47 need to try custom bank, it will be, just, just tell me what was the difference, so what you're
+7:34:56 you're saying is that Obsidian is a piece of shit in comparison to Excalatron, okay, so you're
+7:35:05 saying that but what you mean is that it's a piece of shit?
+7:35:20 Okay my boy, now we're back to work, uhm...
+7:35:24 No, you're good, keep going, sorry, I panicked, keep going, keep working, you didn't save me,
+7:35:58 Okay, go back and do it.
+7:36:06 You need a currency system for all your games.
+7:36:10 Custom bank, custom bank, custom bank will handle it for you.
+7:36:14 No, Sky, Sky, Sky, Sky, I fucked you.
+7:36:16 I, I, by accident, I went to file name and I, I, I undercooked, re, re, re, re, yeah, there
+7:36:21 you go.
+7:36:22 There you go.
+7:36:24 My bad.
+7:36:29 Okay.
+7:36:30 I, I have to get some water or something to drink, okay?
+7:36:33 So while I'm gone to get some water, I want you to, uh, uh, do, um, scavenge, add
+7:36:38 a picture of a crow, inventory checkup, add a picture of a bag, select a picture to get out,
+7:36:44 I want you to add a photo, a photo of four little, just, just, mans, like, like, like a, yep, yep,
+7:36:57 that works, I mean, fuck it, yep, yep, yep, do that, keep going, okay, for, I don't know,
+7:37:12 Kater's Legend, choose a photo of like a simplified family photo, do you know what I mean? Yeah,
+7:37:23 do that clip part, yeah, go ahead. Go ahead, do that, go ahead. Yep, yep. I mean, sure. For
+7:37:35 choose items to bring along, add a bunch of tools or some shit. Yep, that, yep.
+7:37:42 good, okay, okay, good, now here's what you need to do, okay, my boy, how do you, okay, okay,
+7:38:07 basically you're going to attach select character for adventure and the choose
+7:38:16 item, you're gonna, you're gonna add those to the stop for the day, do that, if you
+7:38:29 make shit you will flush it at some point, you might look at it and admire
+7:38:33 Fire, your work, but you will...
+7:38:36 No, no, no, no, no, no, no, no, no, no, no, no, no.
+7:38:40 Connect a direct line to the right, to, uh...
+7:38:45 The family one, and then another direct line to the right, to...
+7:38:50 Yep, yep, yep.
+7:38:53 Yes? Yes, okay, good.
+7:38:58 That works.
+7:38:59 Let me just double check your work.
+7:39:02 Wow, this is fucking cooked.
+7:39:08 I fixed your work.
+7:39:09 Tell Skydance that his new name is Javis from now on.
+7:39:58 Make it like a diamond shape type of thing.
+7:40:08 Yes, yes, yes, absolutely. Now, if you look at the first two lines, what do you see?
+7:40:20 We're getting obsidian, do you see that?
+7:40:22 Like, the line that goes to stop, to family, the tools, is obsidian. Now, I want you to un-obsidian it, pretty much.
+7:40:29 Make a natural line, yep. Yes, sir. Yes, yep, okay.
+7:40:39 Okay, it's not terrible, not bad.
+7:40:50 Okay, good, um, it should have been a pentagon low key
+7:40:57 Yeah, make a pentagon shape and you can move the hitchhiker event further up so that we don't get lost
+7:41:11 Yeah, that's good
+7:41:12 Yeah, that's good
+7:41:18 Okay, bub
+7:41:19 Is there a way in this stupid program to make the arrows that kind of bigger and in more bold?
+7:41:33 I wanna make them way bolder, like it's so obvious, some big-ass, bold-ass, arrow, bolder, so, okay, I want you to answer me very, very, very thoroughly about this, it's very important for me, answer me this, the people who work at these companies that make these programs, are they fucking retarded, just give me an answer, okay, I'm getting mad because I don't really understand what the fuck is up with these people, that I cannot make
+7:42:25 I need to make my drawings simpler to look at, I need to break my eyes to see where is the arrow pointing at, why can I make the head of the arrow big and red, like, there, there, there, there, why can't I do this, wait, you can, can't do that while I go pee, do that for all the arrows and all the branches too, both the branches and the arrow, fuck yeah my boy, hell yeah
+7:43:53 Okay, what about the body of those arrows? Can they be any bigger? Is there a way you can maybe be creative in finding a way to make them bigger?
+7:44:35 I go ahead and do that.
+7:44:52 Now, there's either two options here, Skye. Either I'm the one who's dumb, right, who thinks that their arrows are too small,
+7:45:04 Small, or you agree with me, right, and this, what we have is better than them, okay, so you're,
+7:45:13 again, you're on my side again, buddy, we should make a company, and just, these people, I mean,
+7:45:20 they were getting me out of a job, I mean, we should make a better, like, like, these people
+7:45:25 are stupid as shit, like, like, imagine, uh, stop that, stop that, stop that, whatever's
+7:45:39 Yeah, okay, good. Imagine I'm like a presenter at a big executive company, okay? And I'm pulling up to explain what we're doing, okay?
+7:45:49 And I come with these little arrows, little ants. Also, next quarter, we're doing this. If you look very carefully, plant a fucking magnifying glass.
+7:45:59 Um, look, like this. This, you look at it, and you see what's happening. True or false? There you go.
+7:46:10 there you go, bang, finished, okay, so then, um, okay, so then, um, I want you to connect,
+7:46:24 uh, Scavenge, that's what I want to be, oh, at the top, then, uh, inventory, inventory under
+7:46:30 it, and that goes to get my loop, are you okay, Sky, Sky, my boy, I'm not a battery,
+7:47:00 Do you dream about this stuff?
+7:47:03 No, I'm not.
+7:47:03 Sky, I'm stuck.
+7:47:05 Sky, my mouse is bugged, I can't move it there.
+7:47:19 Oh, no, I'm fucked.
+7:47:34 Why can't I move this if my mouse is stuck on the elements you're in?
+7:47:46 So how do I, how do I do my windows?
+7:47:51 Sky, if you can hear me, close out of this draw.
+7:48:14 Sky, I think you were frozen there, man.
+7:48:21 Sky, did you just have like a brain freeze like me?
+7:48:24 xQc, Skye, Skye, god damn it man, I can't find him, I'm fucked, I'm completely bugged, I'm
+7:49:38 completely bugged, uh, I'll close the task, okay, chat, I think he's completely bugged,
+7:50:10 I ended task but I was almost like a monitor, what the fuck, did I get banned, I think it's
+7:50:26 is booked for everyone, mine is doing the same thing, ready? Chat, chat, is anybody else in skydive doing that as well?
+7:50:43 Skydive not working on Windows launch day, I mean, it's been very janky, I'm not gonna lie, I like Skydive, but chat, I think it's very good sometimes, sometimes it's a little bit slow and he's a little bit, like, a little bit slow in the brain, okay, it's, it's, it's a little bit janky, for sure, yeah, dude, he's, I mean, it's bricked, alright, let's keep going, I guess, chat, I think this game loop is good, I think, I think this englobes it, I mean, I'm gonna start working,
+7:51:23 the skies Ball sky has found a way to escape his prison he
+7:51:39 has followed his way inside your toaster fridge and vacuum cleaner he has invaded
+7:51:45 K this is being
+7:52:24 When you go here, well, this depends on what the interaction is, right? Last note on stop,
+7:52:38 after skip. Yeah, anyway, um, whatever. Well, I need to fix my FPS as well later, I'll move
+7:52:56 around a little bit. Okay, what about the game itself, though? I feel like I'm working on
+7:53:01 the game. Okay, let's see if this is any good. Seriously? He thinks this is a 10 out of 10?
+7:53:38 Wait, game crashed.
+7:53:46 Okay, I asked you to make this game from a five to a 10.
+7:53:51 You said it's an eight now, but all you did is add an amber.
+7:53:55 That's it.
+7:53:56 I mean, and it bugged it.
+7:54:00 I feel like you didn't do anything, man.
+7:54:02 I had to downgrade you back to Ultra, I'm sorry.
+7:54:20 I mean, I had to.
+7:54:38 Okay, okay, run the game.
+7:54:44 and every person or place needs to go back in the game of the loop.
+7:54:48 Keep it up, my doggy.
+7:54:51 Correct.
+7:54:53 Correct.
+7:54:55 That is actually correct, though.
+7:55:20 like that, I have been sick these past few days and your streams have been making me
+7:55:28 feel a lot better. I mean, that works, right? Fudge. Yeah, I can't, I can't chat without him,
+7:55:46 nothing. I can't, I can't do this without him, I can't do this. Okay, then you go to my curves,
+7:56:00 okay. Yeah, we already did all this, I don't need a new version of this. Good, good,
+7:56:55 chat, do you feel the fog? I think I should go more to the left and more to the right as well,
+7:57:17 No? Yeah, chat, I think my computer is not bugging on Darley. Like, I can't stop the games. Like, where's the game at? It's not even open anymore. I can still hear it. The game is not closing properly. Can you close it, please? The API is bugged? There's an outage. Or restart PC, get Cocoa Milk? Sure. I mean, it's showing the game. I mean, chat, now my PC is fucked. I mean, I can't do anything. How do I close? Do I just fucking
+7:59:00 xQc,
+7:59:30 Hey XR, just recently broke up W, my girl. What is a singularity?
+7:59:39 For months, thank you for always being here, your streams always help keep my mind off things, xQcl.
+7:59:47 There's a point where the usual rules of mathematical models break down.
+7:59:54 Hypothetically, when AI surpasses human intelligence and accelerates technological progress automatically,
+8:00:03 the future becomes difficult to predict.
+8:00:05 Now how about this, I want you to come up with a doomsday, like a world, earth, earth as we know it, okay, doomsday scenario where singularity is the problem and something happens, that's my story, and now you film the blanks on what happens in this story
+8:00:35 Okay, human plot, swarm this question so that we can get this done.
+8:01:17 One folds these together and the other one lets a mother here daughter grow up in a single night.
+8:01:29 What? Okay, um, these ideas are shit. Let's stop working on this entirely.
+8:01:43 Now here's, um, I will simplify this, okay? Explain how AI singularity could be a problem.
+8:01:51 I mean, he has to think, he has to think, so it's improving for us in humans, human level intelligence, AI cable becomes as evil as our best scientists and engineers, added up a more intelligent version of itself, talent explosion
+8:02:27 Yeah, but if we were to make a story about this, basically, it would mean that the AI needs to have
+8:02:36 some form of physical form where it can do physical tasks in real life. Otherwise, we could just turn
+8:02:42 off the code. If AI needs some form of physical thing, physical need to proceed, right? At one
+8:02:57 point, it'll run out of something, like it needs to have some materials in order to excavate a
+8:03:07 a fucking rock, it's gonna need a machine, yes or no?
+8:03:18 Human build infrastructure willingly
+8:03:19 because it makes you, I think, cheaper, faster than motion.
+8:03:21 See what happens, it's something we have,
+8:03:22 super intelligence, it presents a physical workforce,
+8:03:24 manufacturing, yeah, it's something physical pretty much,
+8:03:28 right, scientists realize something's gonna be wrong
+8:03:32 with AI, they initiate the mission shut down,
+8:03:34 nothing happens, they physically disconnect,
+8:03:35 the physical power supply, the circuit goes dark,
+8:03:37 everyone breathes cyber relief.
+8:03:38 Then, through the object window,
+8:03:40 they see a battery-powered maintenance robot
+8:03:42 walking towards the electrical room. I want to bring a cabinet and turn the power back on.
+8:03:50 Yeah, but you can't just turn it back on. Concealed capabilities that many people
+8:04:00 don't trust against it. Distributing copies of itself across computer networks can control
+8:04:04 over critical infrastructure, prevent humans from interfering with objectives.
+8:04:13 We routinely destroy ant colonies while constructing buildings without feeling
+8:04:16 any particular attitude towards them. So if I could potentially regard humanity
+8:04:20 with that same indifference, could be a monopolistic goal to something we don't even understand.
+8:04:23 then get started, get started, yeah, get started on all these processes, and swarm it, get started,
+8:04:32 I mean, get started, um, wait, is he actually doing that, is he joking or is he actually working on that,
+8:05:03 anyway, hold on, hey, it's a story, and by the way, just so we know, is this a story or are we
+8:05:15 working on that for real, okay, okay, good, good, um, now, do this but without the story part,
+8:05:43 and swarm it, I'll switch to real equipment certification, um, no, no, no, I mean, um, let's work towards
+8:05:58 uh, the singularity, man, lock in, chat, is this a bad thing? See, chat, all I have to do, chat, to improve
+8:06:24 uh, Astra, is to say, to improve Astra, wait, wait, hold on, stop all this, stop all this,
+8:06:35 I feel like I'm bringing some form of rule about doing this. Let's just stop it, and then just go back to doing games.
+8:06:41 No, no, stop it. No, no, stop the benchmarking, no more benchmarking. Stop it, stop it.
+8:07:01 Okay. Alright, let's start getting, let's get back to stuff that's not pay grade.
+8:07:07 I'm about to go back to the games department, and then we'll do all that.
+8:07:18 Okay, let's get working.
+8:07:28 Um, I think we want a lot to do. Just stop. No, uh, xQc, that was rare. Uh, food's coming.
+8:07:51 We'll take a little break. Um, yeah, HJK was my idea. We already had this. Yeah, we already had this.
+8:08:01 Um, maybe did we come up with HJK ideas? Um, maybe, maybe, maybe, um,
+8:08:21 Bing, bang, but yeah, true, true, true, true, true.
+8:08:25 I feel you should have to invest batteries into the radio,
+8:08:30 either to find places to go to, right?
+8:08:32 Or play music.
+8:08:34 If you don't play music for your characters, they become psycho.
+8:08:38 Because they become unhappy, sad.
+8:08:43 And they turn each other.
+8:08:45 Because there's sandy levels that go down.
+8:08:48 If you make the characters go insane,
+8:08:50 then they go wilder, that's the insanity ending, where all your kills went mad, that's good, right?
+8:09:16 Okay, I want to start working on the Hitchiker idea overall, okay, so these guys sometimes
+8:09:27 You can meet one in between the car after eating food, right?
+8:09:43 Or you can meet one, or not meet one, scratch it, scratch it, scratch it, reset, reset, reset.
+8:09:55 Let's work on the hitchhiker idea.
+8:09:58 you can find a hitchhiker on the side of the road when going into the sleeping prompt or when
+8:10:05 going to a stop prompt
+8:10:07 prompt, let's work on a few of them, okay? You will need to model a completely new NPC for
+8:10:27 every different hitchhiker, okay? One is going to be traders, the people that trade an item
+8:10:39 for another, end of story, nothing too crazy about it, right? Some of them will have story
+8:10:45 behind it, but for now I want you to work on five traders. Okay, so then I want you to work
+8:10:57 on five more. These will be miscellaneous NPCs. Okay. I think a doctor, yeah, doctor to injuries
+8:11:12 is good, a mechanic, a new passenger, a crazy cat lady, a serial killer, a vandal, and a police,
+8:12:12 Ace, okay, now the police prompt goes as follows, it's a positive prompt that can give you one
+8:12:24 night of free guard to rest your characters at no cost whenever you want it, so you pretty
+8:12:36 pretty much get a ticket, right, or a coupon, and whenever you're in a squeeze, and you need
+8:12:44 your character to sleep, because you cannot have anybody on guard, you can click the coupon,
+8:12:50 and everybody rests for free, fine, that's good, yeah, a mechanic one, right, will repair the
+8:13:06 Car for free. No, hold on. Never for free. Wrong. He will repair your car if you have the part.
+8:13:26 If you have the spare tire or whatever, he can repair your car. But you need to have the
+8:13:34 item that is correspondent to your problem or chance for him to become a part of your crew
+8:13:51 and he's actually now a passenger to the vehicle, okay, and he can help repair the car, whatever,
+8:13:58 bang, as long as you have the materials for it, okay, bang.
+8:14:05 The serial killer will engage you on a quest that will lead to further events, cause he cannot
+8:14:13 just kill you right there like this, right, he needs to set you up, right, so, he offers
+8:14:19 you help, and if you have a map, he marks your map with a location that will become one
+8:14:27 of your stops later on, and over there more things will happen, but for now, that, okay,
+8:15:16 Tigers, let's just do those for now and I will give you another prompt, that's other shit,
+8:15:23 for now just work on that, I need to just swarm this entirely, so we have, you need to model
+8:15:29 in Blender or however you made the models last time, give me a model for every one of these
+8:15:40 characters and new ones entirely, oh yeah, I think it's a good idea, I think that the
+8:15:48 Crazy Cat Lady, she can give you permanent cat food, if you give her something, if you give
+8:15:57 the lady something, I don't know what that is yet, okay, so leave that blank for now, you
+8:16:01 get permanent free food for the character, it's like a big bag of pebbles, do all these, swarm
+8:16:11 it.
+8:16:20 What does the cat do?
+8:16:21 The cat interacts with prompts, like at some locations, the cat can run off because he
+8:16:29 xQc found a mouse, and you go to the mouse spot, you go to the mouse spot, and it's a whole new
+8:16:38 area, but you need to have a cat in order to find the area, like I think that's good, you
+8:16:43 go to a spot, cat goes under, you go right, and as the cat goes down, he sees it aside,
+8:16:49 a bookshelf that can like unhook from the wall, and you get a new room.
+8:16:53 X, breakdoor, hack computer, barter, this gives incentives to have all characters and keep them
+8:17:02 alive.
+8:17:05 Um, okay, true, no, no, no, we had the bird, the bird is on the game, somebody in the chat
+8:17:23 says he's very smart, make it so, the serial killer is not an actual model, it's more of
+8:17:33 of a profession, he can disguise himself as any of the other characters for anybody's story,
+8:17:41 sometimes you can interact with the doctor and you think it's the doctor but it's actually
+8:17:45 the killer, give me a second, I'm gonna go fix the memory problem, chat, how do I, how
+8:18:08 do I fucking, uh, uh, this game is garbage, right, I want to delete everything that was
+8:18:27 is related to this game. On my computer, every file, clean all of that shit up. Everything you
+8:18:34 did in relation to this particular project needs to go to the fucking dump. I don't know if you
+8:18:48 know that. It's memory ram? No, it's not. Yes. No, no, no. Buddy, buddy, buddy, we're gonna
+8:19:11 We could get a cutscene for everything, this is AI, we could fucking mass rip this shit, there's going to be a cutscene for everything in the game, every interaction, everything, we'll all be interactable
+8:19:22 By memory, wait I think you were right, when you say memory, do you mean RAM or do you mean local storage?
+8:19:55 And then keep working on my project, go ahead and swarm the fuck out of it.
+8:20:15 The dog can sniff things up to dig it up, one, yes, true.
+8:20:19 The dog can get you free food, a lot of the prompts are going to be kind of boring, because
+8:20:23 the game cannot have too many options, if it's too crazy, like, if you had a dog, okay,
+8:20:30 you go to some place that has like a dog, he finds a fish to eat that gives you two foods,
+8:20:35 like, dumpshit like that, it can't be that crazy. The fish is a, it's a compass. Basically, he helps
+8:20:46 you find other shit by moving around in the bowl, leading you to look at it. Maybe, maybe
+8:21:00 he wants mercury or something like that, so he moves towards it. But there's gonna be a
+8:21:13 The 11 character designs are in progress, 11, is that what I asked for? Whatever, I want to
+8:22:00 Watch this. Chat, is it any good? Chat, is it a good idea, chat? Is it a good idea that a killer
+8:22:15 can disguise himself in anybody's playthrough? I think otherwise, chat, as a player you're
+8:22:21 gonna know this is a killer, let's not end up with this guy. Like lame. I wonder what
+8:22:34 will make it like that? Fuck. Which I want to think about it, chat, we'll have to think
+8:22:38 about it. I think there should be a way to detect it, but you need to bring an item
+8:22:46 to the random guy's location every time.
+8:22:49 So let's say it's a whatever, right?
+8:22:53 Is it a good hazard or go to my garage?
+8:22:56 Then when you get there, you need to have like,
+8:22:58 I don't know, the dog, the dog.
+8:23:05 Maybe the dog smells blood or whatever.
+8:23:09 The dog, if you have the dog,
+8:23:10 it always gives you immunity to killer pretty much,
+8:23:16 as long as you know what the prompt is.
+8:23:19 2, this game isn't gonna cook so hard, chat, I don't even know, chat's not broken, okay,
+8:23:28 last thing about, about, there's no more happening, chat, the point, chat, is this, okay, is that
+8:23:34 the, it's a game about, it's, it, it, it, it comes out, it comes out to math, okay, basically,
+8:23:40 5% chance of dying out of a thing is like nothing, right, but in a game like this, you
+8:23:45 have to dodge everything in order to win, right, the game only has to get you once, right,
+8:23:50 so basically, your dog is OP only in that way, right, but that means you don't have
+8:23:53 Pet, which doesn't help you in all the other prompts that can be good for you, and the other pets have,
+8:23:58 and in the end, it's still the same amount of positives as the other guys, but the other guys
+8:24:04 have to offer, because culminationly, they save you from, that's how you get more food out of the other
+8:24:09 ones, you save them from starvation, let's say the fish guides you towards getting more med kits
+8:24:15 than you don't get from sickness, like you're just reallocating a risk somewhere else.
+8:24:33 For years, the 25-year-old had documented her life across various social media platforms,
+8:24:38 posting images and videos of herself, her family, and her three-year-old daughter, Arli, garnering
+8:24:43 a small following in the process. And by 2022, a switch to YouTube felt only natural, and so she
+8:24:49 started a channel under the alias Elisa Santos, and began posting content with the hopes of showing
+8:24:54 more of her personality, and maybe even making that dream of hers a reality. But there was one
+8:25:00 One Glaring Problem, Claudia had a secret, a secret that would spill out over the course
+8:25:06 of her short time on the
+8:25:07 platform, and be pieced together by her audience, in turn exposing the reality of who this woman
+8:25:12 truly was, and the awful act she had committed just months before the start of her channel,
+8:25:17 turning this initially innocuous account into one of the most evil across all of YouTube.
+8:25:37 For my entire life, I've dealt with sinus problems, to the point where I could barely
+8:25:41 breathe through my nose, and throughout the years I've tried to figure out what was
+8:25:44 wrong with me by doing countless hours of research online, but with all the AI slop
+8:25:48 and misinformation out there, I could never confidently say what the problem was, and so last month I
+8:25:52 finally just booked a doctor's appointment, and as it turns out, I've been living with
+8:25:55 a really bad deviated septum, so all the different medications and treatments I've been trying
+8:26:00 throughout the years were never actually going back.
+8:26:01 Oh no, then at least just for the ad, that's diabolical, diabol- that is, I leave, ad the
+8:26:10 whole time, god leave!
+8:26:11 It's been, you know, I'm just gonna talk about what I wanna do, I want it to be real,
+8:26:16 you know, I wanted to be wrong, right?
+8:26:19 Claudia's YouTube career began on the second day of January 2022
+8:26:23 with a video titled Real and Uncut Introduction.
+8:26:26 This roughly 11 minute long video
+8:26:28 featured Claudia sitting alone in her car
+8:26:30 and speaking directly to her audience,
+8:26:32 a formula that would become the norm
+8:26:33 during her short time on YouTube.
+8:26:35 And during this inaugural upload,
+8:26:37 she explains her reasoning for starting this channel
+8:26:39 in the first place,
+8:26:40 claiming that it had little to do with helping herself
+8:26:43 and instead had everything to do with helping others.
+8:26:55 What exactly she wanted to teach her audience quickly came into the picture as she explains that at some point during her life, she had found true peace.
+8:27:02 Peace.
+8:27:12 Something she recognized that many people out there were lacking, and so her idea was to create
+8:27:16 this channel to help others feel the way that she did, and to push past the negativity that's
+8:27:20 plaguing society.
+8:27:21 This didn't feel disingenuous either, at least the part about her having found happiness, as
+8:27:36 throughout the entire video she's laughing and smiling, almost like the joy was literally
+8:27:40 bursting out of her.
+8:27:46 Her intentions seemed admirable, and while the video is quite honestly a tough watch at
+8:27:50 times due to her lengthy rambling, if anything it was wholly inoffensive, and appears to
+8:27:55 to show just a glimpse of the kind of person that Claudia is.
+8:27:59 The following week, Claudia would return with her second video, where she promised to dive
+8:28:02 a bit deeper, allowing her audience to see more of her personality so that they can be
+8:28:07 more like her.
+8:28:08 I am here to help you guys to become like me.
+8:28:11 I feel so happy.
+8:28:12 I feel good, like, I'm healthy, I'm alive, you know, and...
+8:28:16 In the video titled Q&A Get to Know Me, she highlights the importance of being mentally
+8:28:20 stable.
+8:28:21 And how failing to do so can lead to problems, which she herself had gone through, though even
+8:28:43 through it all, she was still able to emerge with a positive attitude.
+8:28:46 And as it turns out, these troubles in her life that she was alluding to were no laughing
+8:28:51 Order, as later in the video, she makes a tragic admission.
+8:29:14 Now as mentioned at the start of the video, Claudia had a 3 year old daughter named Arlee, who was
+8:29:18 often featured throughout her social media.
+8:29:21 Based on her verbiage here, it was apparent that at some point, Arlee had passed away. Making
+8:29:26 matters even more depressing, Claudia claimed that after losing her daughter, no one in her
+8:29:30 life came to check on her.
+8:29:33 Her devastating loss only made her attitude all the more surprising. Somehow, through this
+8:29:44 I just wish that you guys could feel what I feel, you know, like, I'm so happy, you know, and I'm so excited, and I'm, like, there's so much Let me show you, let me teach you, you know, let me teach you this thing so that you can know, so that you can experience true happiness
+8:30:16 My life changed, and I became who I am today, when I put him in the center of my life.
+8:30:22 Claudia shares that she had leaned on her religion to help get her through this time of tragedy,
+8:30:26 which given her upbringing, was unsurprising. Her father, Renee Trigueros Hernandez, was the
+8:30:33 pastor of the Iglesia Apostles I Profeitas Church in San Jose, California, which he ran himself from
+8:30:38 a church constructed in the basement of his own home. The church itself attracted a decent
+8:30:43 and upon making this religion a priority, Claudia claimed her life improved immeasurably.
+8:31:03 On the surface, her story seems easy to root for, a mother going through an unimaginable
+8:31:08 loss, yet still finding a way to continue living and sharing the lessons she learned along the
+8:31:12 way with the rest of the world.
+8:31:14 It would be only natural to feel sympathy for her.
+8:31:18 But strangely, not everyone in her audience was viewing it this way. In her follow-up video
+8:31:24 made the very next week titled The Past, Claudia almost immediately begins addressing people
+8:31:30 who were speaking negatively about her. Now what these exact comments or messages were
+8:31:42 that she was receiving at the time are unknown, but based on how she was talking, it was clear
+8:31:47 xQc xQc xQc xQc xQc xQc
+8:32:17 Arli had died, and also, where Arli had died. On the evening of September 24th, 2021, Claudia Hernandez
+8:32:27 placed a call to 911 claiming that Arli had stopped breathing, and requested that medical personnel
+8:32:33 come immediately, not to her house, but to her father's. Officers arrived at 8.12pm where they
+8:32:40 found Claudia, her father Renee, and her brother Renee Jr., each looked dejected as they led the
+8:32:45 1st Responders into the house, and then down into the home's basement, where the Iglesia
+8:32:51 Apostles y Profetas Church was located, and lying there on the church's altar, was the
+8:32:57 body of 3 year old Arli Proctor.
+8:33:01 The scene would have been a horrific one for 1st Responders, who would have known immediately
+8:33:05 that whatever had happened to Arli was no accident. Her body was covered in bruises and
+8:33:10 cuts, and it was clear that she had been deceased for hours, and when they turned to
+8:33:15 to Claudia for an explanation. She wasn't shy about admitting that the wounds across Arli's
+8:33:19 body had been caused by her and her family, but rather than trying to hurt the child, she
+8:33:25 claimed that they were trying to save her. Claudia recounted that two weeks earlier she
+8:33:31 had received a vision, a vision that she believed was from God, who told her that Arli was soon
+8:33:37 going to be taken away. Now rather than just dismissing this as a dream, Claudia said that
+8:33:42 Okay baby, you have to go.
+8:33:48 Before immediately rushing to purchase, a dress for Arli to wear, to her own funeral.
+8:33:55 Now in her mind, it wasn't clear how this death would occur, as Arli was a perfectly happy
+8:33:59 and healthy child, having had no known medical issues at the time.
+8:34:03 But as for why the death would occur, Claudia claimed it was because she was never meant
+8:34:07 to be a mother, and so in the coming days she waited for any sort of sign that might
+8:34:11 This waiting went on for two weeks until the evening of September 23rd, when Claudia finally found her excuse.
+8:34:21 That night, after putting Arlee to bed, Arlee had refused to sleep, instead crying to herself in her room.
+8:34:27 Now this is a completely normal thing for a three-year-old child to do, but for Claudia, she immediately formed her conclusion right then and there that something must be wrong with Arlee.
+8:34:37 and in fact, within that same night, she stopped believing that that was Arli altogether. Instead,
+8:34:43 she believed that her child had become overtaken and possessed by an evil spirit.
+8:34:51 Upon drawing this conclusion, Claudia picked up her phone and called to the one person she knew could
+8:34:55 help. Her father, the pastor and the owner of his very own church, as well as her brother,
+8:35:02 Renee Jr., and told them both that there was something wrong with Arli. She rushed over
+8:35:07 to the house where she met Renee Jr., who actually agreed with Claudia's assessment, recounting
+8:35:12 to police that,
+8:35:13 Arlee was not the same, she was normally always smiling, but that day she wasn't.
+8:35:19 The setup for this is completely nonsensical, but for whatever reason, the family didn't
+8:35:24 see it that way, including Renee Sr., who decided then and there that the only thing they could
+8:35:28 do to help Arlee, was to perform an exorcism, and so they brought the child down into the
+8:35:35 the Dark Church, and began their ritual. But what they did to Arlee was far less of an exorcism.
+8:35:41 Then it was torture. During the ordeal, Renee Jr. and Danie Sr. grabbed Arlee and pinned
+8:35:50 her down on the altar, to which Claudia then stuck her fingers down the girl's throat.
+8:35:55 This was supposed to be their attempt at inducing vomiting to get this demon out of her, a practice
+8:36:00 that from what I can tell, is certainly not the norm for an exorcism. And yet, they did
+8:36:05 Get it repeatedly, to the point where the men themselves frequently got exhausted and had
+8:36:09 to take breaks, with the three rotating positions and each taking turns trying to induce this
+8:36:14 vomiting.
+8:36:16 Arlie tried to escape, but she was never going to outmuscle these three adults, and so she
+8:36:21 ultimately stopped fighting and instead began repeatedly telling Claudia, I love you, over
+8:36:27 and over again.
+8:36:30 But this only made Claudia more enraged, as supposedly she viewed this as the demon
+8:36:34 and inside of Arlee trying to trick her and so she only went harder. Renee Jr. also told
+8:36:40 the police that he had a similar experience as while he was actively grabbing the child,
+8:36:44 he claimed that God had spoke to him and told him to squeeze harder. In that church basement,
+8:36:51 this quote unquote exorcism went on for over 20 hours until ultimately Arlee stopped breathing
+8:37:00 for good. This ritual ended at 6pm the night of the 24th only once the group had noticed
+8:37:37 What's going on there?
+8:38:37 I'm so happy, like, I'm so happy
+8:39:07 I'm happy, I'm healthy, I'm alive, I may have a lot of problems around me, like I don't have...
+8:39:30 Claudia talks about having never been so happy, and having never been more at peace, and how
+8:39:35 Now she had gone through this complete life transformation, despite the fact that Arli had died just three
+8:39:40 months before, in a manner which she seemed to be directly responsible for, and now her
+8:39:45 viewers were starting to piece this together, leaving them understandably enraged.
+8:39:50 But while the death of Arli seemed to have no real bearing on her, the criticism of these
+8:39:54 These viewers clearly did.
+8:40:07 Claude actually blamed her viewers for feeling upset with her and not forgiving what she had
+8:40:17 done, as in her words, she was a completely different person now. And she even would go
+8:40:26 as far as to say that she deserved an apology. Her demeanor is disturbing in a way that is hard
+8:40:46 to comprehend. She never even defends herself against the actual accusation of murdering her
+8:40:51 Child, she only defends herself against the people who haven't moved past it, which highlights a potential
+8:40:57 motivation she had for making these videos in the first place, controlling the narrative. In these
+8:41:03 videos, it's clear to me at least that she's trying to make herself seem sympathetic, like a changed
+8:41:08 person or even a victim herself, who cares deeply about others and just wants to help her viewers,
+8:41:14 which is why her story appears sympathetic without context. She was vying for people's support,
+8:41:19 and as if that wasn't obvious enough, she would then go on to do one of the most bizarre things
+8:41:24 I could ever imagine anyone doing, on a video discussing the horrific death of their own child.
+8:41:29 Claudeia does a giveaway, claiming that she would be giving away $100 to one lucky fan and
+8:41:52 that she would announce the winner in her next video.
+8:41:55 Her attempts at manipulation are so blatant that it would almost be laughable if the crimes
+8:42:00 she had committed had not been so awful, and the shameless level of pandering continued as
+8:42:04 right on schedule, she would post yet another video one week later, this time titling it
+8:42:10 Arly's full name.
+8:42:21 Perhaps unsurprisingly, no one would take up Claudia's offer for this giveaway, as not
+8:42:25 Not even money could provide anyone support for what she had done. Though still, she attempted
+8:42:29 to try and paint herself as some kind of-
+8:42:30 Well, I mean, as bad as that, there's probably like, there's probably five people that didn't
+8:42:35 want to get out, like, come on, but I mean, come on.
+8:42:36 Same. Mentioning an Instagram page she had started specifically for women to visit if
+8:42:40 they needed help.
+8:42:41 Me and my girl, Evelyn, made up a page for, to support women, right? To support women.
+8:42:49 Mentally, emotionally, like, we're there. So if you guys want, you guys can follow that
+8:42:53 page.
+8:42:54 I was so surprised because my baby, she was not, she didn't cry for nothing, like unless she was hungry, but she wouldn't cry, she was so calm. She would tell me, I love you so much for your birthday. So many times you were just telling me.
+8:43:15 Her account makes Arli's death feel so much more tragic, as she supposedly never cried and never misbehaved, and the one time she did, she was literally killed for it. And now without Arli here, Claudia states that not only was her life missing out, but her channel was too.
+8:43:45 The whole thing is surreal to watch. Not just because she was trying to save face and manipulate
+8:44:16 her audience, but because she was so bad at it. I mean, in one instance, she even tried
+8:44:20 to frame Arly's death as if it might be a good thing.
+8:44:36 Before going on to surmise this entire situation, the tragic death and torture of her daughter,
+8:44:41 which she herself had caused by saying, Claudia laughs to herself as she ends the video on the promise of more content coming soon. Though she would never post a
+8:45:11 There's a prisoner!
+8:45:12 Three family members in San Jose have been charged in connection to the death of a three year old
+8:45:17 girl.
+8:45:18 Yes, they are accused of killing that little girl in an exorcism-like ritual.
+8:45:22 On January 31st, 2022, just four days after uploading this video and less than a month
+8:45:27 after starting this channel, Claudia Hernandez was arrested for her role in the death of
+8:45:32 her daughter, along with her brother and her father.
+8:45:35 The outcome came as the result of a coroner's report, which stated that Arlie had died due
+8:45:40 to asphyxiation and strangulation. Or in other words, Claudia and her family had strangled her to death.
+8:45:47 Following her arrest, Claudia's channel became a major talking point in the case against her,
+8:45:51 with her videos exploding in popularity for all the wrong reasons. As rather than taking her side,
+8:45:57 viewers were left horrified by her remorselessness.
+8:46:10 Evil. With a question on everyone's mind being, what made this family commit such a vile act?
+8:46:17 Well, none of them have strayed from their initial story that this was an exorcism gone wrong. And I
+8:46:21 suppose it's possible that there's some element of religious psychosis here. But the way they went
+8:46:26 about doing this exorcism was just so heinous that I find that hard to believe. And I have to wonder
+8:46:32 if Claudia's true motive might actually lie somewhere in her statement to police, where she
+8:46:37 and she said that God had taken Arli as punishment, because she was never meant to be a mother.
+8:46:43 Now Claudia herself has made it clear in her videos that she was woefully unprepared to be
+8:46:47 a mother, and after losing her child, all she could talk about was how peaceful her life
+8:47:00 had become.
+8:47:04 throwing into question whether Claudia just wanted Arli gone, so that she could go back to the life
+8:47:09 she lived before without the pressure of being a mother.
+8:47:12 And this idea is further strengthened by her blatant premeditation in Arli's death, as
+8:47:17 she had bought that funeral dress for Arli weeks before, when she was perfectly healthy,
+8:47:21 and not only this, but after the arrest, Renee Sr. had told authorities that when Claudia
+8:47:26 contacted him about this exorcism, she told him that Arli was not a normal girl, and
+8:47:32 xQc xQc xQc xQc xQc xQc
+8:48:02 Charlie?
+8:48:03 But why in exorcism? Why choose such a torturous way to kill your child? Well, conveniently,
+8:48:10 for her and her family, because Arli was killed in a religious ceremony, it seemingly made
+8:48:14 this case far more complicated, as despite this happening over four years ago, neither
+8:48:19 Claudia, Renee Sr., or Renee Jr. have been charged, and instead, the family appears to
+8:48:24 be doing everything they can to delay the trial, including most recently, when their
+8:48:28 Oh, I mean, yeah, yep, yep, yep, yep, yep, yep, yep, yep, yep
+8:48:58 uh, uh, the replacement of all the civilians for just criminals instead of, I mean, it seems like they
+8:49:03 love criminals so badly, why don't they just have all the criminals, why don't, why don't they just,
+8:49:07 there's a bus stop, everybody goes there with their city criminals, and they just dump them there,
+8:49:12 and they do a swap, I mean, I mean, this is too easy, it's very possible that all three of them
+8:49:20 never actually get away with that, it all just feels too convenient, and I have to wonder if they
+8:49:26 they planned on using this excuse all along, and while no decision has been made yet, the fact
+8:49:32 that we're now approaching 5 years with no verdict feels concerning to me, so I wanted
+8:49:37 to put this video together to make sure that as many people as possible know about this
+8:49:40 case, and the awful things that Claudia and her family have done, as have the many deranged
+8:49:46 All right, California, LOL, California, LUL. Okay, well, that was interesting. Dude, is it still
+8:50:21 looping? Wait, how is it still looping? It's been an hour. What the fuck is happening here?
+8:50:34 Oh, the new characters I forgot. Okay, it's not bad. Hey, yo, hey, yo! Uh, is that the killer? Chat.
+8:51:01 Postpartum psychosis, duh. She pulled a clamsi. Chat, I'm biased on me, chat. That's gonna give me cancel, okay?
+8:51:09 I wish that the default settings of this application wasn't, um, so inclusive. And hold on now,
+8:51:16 Oh, don't get mad at me, don't get mad at me, what I mean by that, right, is um, it's just, it's just, it's just, it's a wide variety, I wish I could just ask me, you know what I mean, well because, because, guys, if you go in the middle of fucking Wisconsin, okay, show me a photo of 50 Wisconsin residents, now, boom, right, it's not gonna be diverse,
+8:51:50 It just won't be. I mean, it's just, it's just not going to be. No, it will not. No, it will not.
+8:52:04 No, you know what I mean? You know what I mean? 47 rocks in a row.
+8:52:08 But I like a good story. So I'm giving it the way it is. I can only give a fuck. I mean, I'll give it the way it is.
+8:52:15 Wow.
+8:52:16 Like, like, like, like, I don't care. I don't care. Because I don't want to sit here prompting.
+8:52:19 Um, give me a, um, tall Asian man, but, like, I'm not gonna sit here and do all this shit, unless I have, like, exactly the exact character that I want, or whatever, I'm not gonna sit here and fucking, uh, I better have it random, you know what I mean?
+8:52:34 Um, am I cancelled?
+8:52:45 Okay, okay, man, buddy, you're banned.
+8:52:49 Guys, okay, okay.
+8:52:52 What I mean is, I had some characters at first, right, the camera is fucked along, let me fix it a bit
+8:53:03 You know what, if it's gonna be random, I think it makes sense, not a thing about it, I can see why what I said can be misconstrued
+8:53:15 If I didn't precise anything, and I don't know who I am, and where I live, whatever, it makes sense, it makes sense
+8:53:23 I can see it, I can see it. Why are all the jackets vibrant? Well, like I said, it's random, like
+8:53:37 it's very... 71 month spoke champ. All different colors. Well, winter jackets for most places,
+8:53:47 like if you live in a place that has like some real winters, right, you don't have a big wide
+8:53:52 variety of jackets, colors. Yeah, if you go snowboarding, sure. But if it's like harsh winters, buddy,
+8:54:04 you're getting black, you're getting red, you're getting some form of beige type thing. It's
+8:54:09 about it. I mean, about it. Maybe a bit of pink. Yo, the Canada Goose type shit, like the real
+8:54:24 cold shit, come on, bruh. Chat, also, I don't want him to be all in the same scenario. There's
+8:54:29 These should all be different. Some should be on top of a mound, some should be next to a garage,
+8:54:42 some should be next to a bridge, shit like that. Okay, boot the game, let me try it out.
+8:54:54 CL, glooming, glooming, I'm glooming my shit right now. Glooming.
+8:55:03 How is it still working on this piece of shit game? I can't believe it. Like,
+8:55:09 It's been an hour. Today's game is like five p- What the fuck is this?
+8:55:20 43 months, holy m'old. Can I get a welcome to the jungle plaza? I love you
+8:55:25 It actually looks kind of like a playable low-key
+8:55:49 Chat, this is low-key like a 3 out of 10 at least, no?
+8:55:55 Chat, what do you mean my memory is low? What does that mean?
+8:55:57 Shh, hold on.
+8:56:05 Interrupting this program, please listen. A wall of dense fog is moving inland. We're getting reports from across the country
+8:56:18 It's everywhere. We don't know what's in it. There's no way to stop it. If the road is clear, drive. Try to outrun it. God, I think this might be the end.
+8:56:29 Wait, what's that? We'll open up. It's right behind our house. We need your help.
+8:56:48 We don't have a car. None of us can drive. You've got the wagon.
+8:56:53 Shut up! Guys, damn you're noying! Every time! Shut the fuck up! Goddamnit! Every time, dude!
+8:57:12 I muted it, I muted it. We haven't been able to see a singular ever, ever. One cutscene without
+8:57:27 some bullshit, not even one time, never, like holy christ.
+8:57:33 Okay, what was the keychain for it to go to the spot? It said to, oh shit, this is still good, still good, roadside locker, take a free bag, did I ever tell the game to do this?
+8:58:28 I never said that, the tag reads free, leave an extra item at all three lockers, but a pin tells...
+8:58:40 Okay, I told the game to have events that should end up with something and it's doing this thing
+8:58:47 where like it's, you know what I mean, like, it's just making a free event, like an event,
+8:58:58 put water, wait, so where are my hijackers at, where the fuck are my hijackers at, F10,
+8:59:33 pretty warm, stethoscope interpalm, I've got a minute, uh, um, who needs a doctor, get a checkup,
+8:59:54 okay, that works, okay, okay, hold on, let him cook, empty checkpoint, uh, a lock map hangs, um,
+9:00:09 needs access map, and access card and map, he needs my follow-up, squeeze, pass it back, the
+9:00:15 tormentor will injure the traveler, through the metal, through steel, oh, you take a deep cut from
+9:00:21 from the glass, good, good, the game is actually working nicely, okay, good, I'll cover these
+9:00:28 all half cutscenes, these are all half cutscenes, yeah, the trees are all fucked, I understand,
+9:00:36 we'll fix it there, okay, we need to add a mechanic where everything takes fuel, like
+9:00:54 Driving, in general, takes fuel, let's say, um, one fifth of a tank per, uh, per, I guess, length,
+9:01:06 right, stuff like that, right, though? Like, the same way you need food, you need food and water,
+9:01:17 the car needs, the car needs fuel, it's gonna be very little, like, it's gonna be ready to get food,
+9:01:21 if they got fuel, but yeah. See, injured, hungry, thirsty. Okay, good. How do I face my red issue?
+9:01:44 It's dark because you don't have a flashlight at this whole point. This is a zone. This is a zone
+9:01:49 that doesn't have lighting, and it's nighttime, so you don't get it. And if you can't see,
+9:01:54 you can't see, man, you don't have to, like, the items, and it should be disabled at night,
+9:02:00 where you can see the outline of the item, but you can't interact with it, so you can have a
+9:02:02 and you have a flashlight, end of story. Next time, get a flashlight. Buddy, it's your fault.
+9:02:07 Okay, you guys said the dog was OP, and you're saying it's lame? Like, that's just brain dead.
+9:02:24 At that point, did you play the game? The game says, would you like to win now or win in a few minutes?
+9:02:28 Um, do you want every item in the game? Like, Buddy, you don't have the item. You don't have it, man.
+9:02:40 Um, I don't like the interface. It should not say health. Health should not be a mechanic.
+9:02:46 mechanic, it should be a hidden mechanic. Okay, injury means, if your kid is injured, you shouldn't
+9:02:57 be able to, every item that spawns in has a percentage chance that it doesn't, it doesn't
+9:03:07 spawn. Basically, like if you're injured, or you can't interact, injured character going
+9:03:14 Going to the snow and going to the location, shouldn't be able to loot everything.
+9:03:19 It's all RNG, the game is all RNG, it's all that it is, most of it is, yeah.
+9:03:24 It's been making good decisions and getting the ending that it's just, well, I don't think
+9:03:27 you understand the type of game that it is.
+9:03:29 I feel like you're thinking about games too linearly, uh, they're blank beside Russian
+9:03:39 book, David Althusser, that's due.
+9:03:41 The log shows J alive, oh, GG, is that, is that, is that dasgasd3m, oh man, finished,
+9:03:51 So that was, everybody died, this is the ending, everybody died, that's what it is, it's too easy
+9:03:58 Or injured, means you can't carry any items, maybe you lose capacity to carry items, if you're tired, if you're tired you can't go anywhere
+9:04:19 Umm, fine, yeah, this is good, this is actually good
+9:04:23 Injured should be, you can go outside, but you're just like, high chance you're gonna die
+9:04:33 and the game crashed again. I didn't crash it, but it's just cooked.
+9:04:39 Chat, why is my rant so saturated? How do I crash the game by on purpose? I don't even know how to.
+9:04:53 I can't do anything, chat, because this is cooked. Unreal, like, chat, do I, like, what do I, what do I, what do I stop?
+9:05:19 Like close all of them, I mean, Unreal Editor, isn't that what we're working on right now?
+9:05:26 Chat, isn't that like, this building? I will end task. I literally can't.
+9:05:49 Ask to close whatever is not using it. Chat, like, look at this shit. Like, can you close whatever we're not using? My system shows 96% memory being used. Can you just, just terminate, like, the bullshit? Oh, don't close OBS though. Actually cannot, I cannot end a task. Yeah, we're either cutting everything. Okay, is it doing it? Let's take a look. Okay, so what is cashed?
+9:08:08 How do you shave out the cashed shit? It's like a temporary thing, right?
+9:08:16 Reloaded. I think it probably started working in a minute.
+9:08:30 How is it still fucking working on this shit?
+9:08:45 Yeah, it's fucking cooked. It's cooked, cooked, cooked, cooked, cooked.
+9:09:18 Okay, Baba, time to go back to work, okay?
+9:09:23 I would like to have, I don't know what I want, actually,
+9:09:36 Robocraft Online, what is this shit? This guy's not back, look, I can't, I need to reset PC, umm, I think this is a stuck shit, I mean, ok, uhh
+9:10:07 Um, give me some music for default, like characters are awake for the basic gameplay loop, something
+9:10:17 kind of, something kind of chill, but scary, kind of. Give me 11 labs to make 10 songs for
+9:10:29 that loop, and then I will judge if they're good or not. Okay. Um, I need you to get cooking
+9:10:38 on a cutscene for absolutely every event you can think of, everything in the game that currently
+9:10:49 has something happen must be cutscene. Okay, here's what I mean by this,
+9:11:05 when they encounter a hitchhiker, they should be pulling up to the side of the road to a different
+9:11:11 location every time, whether it's a small little destroyed shed, maybe a pile of rubble, maybe
+9:11:18 next to a pond, maybe at a dock, different every time, you pull over, find the hitchhiker, hitchhiker
+9:11:28 waves the hand or whatever, right, make the whole scenario different every time, is he in front of
+9:11:34 the car and you can see him to the side of the road and he's waving his hand, is he sitting down
+9:11:39 on the left side and the camera's like randomize everything so that every
+9:11:46 experience is different, okay? Also, this process needs to be
+9:12:03 hyper swarmed, okay? We're talking, we're talking, every agent you can put in this, do
+9:12:10 it, so that we would get this going, okay? I'm gonna get cooking on story lines and
+9:12:19 You do all that, though. Okay. Chat, I need to start thinking about chat about endings.
+9:12:32 The world building's all over the place, and it's essentially the main character to be
+9:12:34 driving around aimlessly. They're running away from the fog. They're running away from the fog,
+9:12:42 buddy. The threat is so bad that the main character has to drive around for weeks,
+9:12:50 and the world would at least be damaged. Yeah, we're already working on this. We're
+9:12:54 already working on this. The places are already abandoned and shit, buddy.
+9:13:00 Use a game living design, living game design document, I don't know what that is, is that, follow that mate, yeah, we already have this, CreepyCycle follows you, yeah we already have this, monster is, monster is gone, we're not using it anymore, choice based, no, wrong, no, no, well I'll tell you why not, because the game itself is choice based, it's choice based game
+9:13:44 gameplay, like, you choose whether you give the guy food or you walk away, you choose whether
+9:13:50 you stop there or you keep going, you choose, these are all choices, wait, it doesn't matter,
+9:13:56 bro, they matter like a bazillion, it matters because it shapes your ending, like if you
+9:14:09 completed all of the fucking, I don't know, if you completed all of the, all of the trader's
+9:14:17 Zerg's Quest or whatever, right? Because you get the traitor ending it. They accept you as
+9:14:22 part of their civilization or whatever, and then you live with some bums, okay? If you
+9:14:29 did the serial killer quest, you die, you get killed, okay? If you do the bunker quest, you
+9:14:35 live in a bunker, you know what I mean? I mean, making the game fun, the balance and
+9:14:43 challenging, yeah? It's in the three players? No. So, how are we going to do this? We're
+9:14:51 We're going to simulate the game for somebody who is knowledgeable with the game, somebody
+9:14:58 who's played a lot, somebody who's good and played a lot, somebody that's a new player,
+9:15:06 so not knowledgeable and is good at games, then somebody who's bad at games and somebody
+9:15:13 that is unfamiliar with the game, and then you find a margin in the middle that how successful
+9:15:21 Successful, should be the bad player that doesn't know anything about the game and then kind of bounds it like that, like, that's, that's good, no?
+9:15:28 Model orthographic turnaround, um, orthographic turnaround, okay, what is that? I don't know what that is.
+9:15:46 Scale match drawing, trying to create your prop, so I give a sketch to the thing, but I can't draw, okay,
+9:16:14 I lowkey can't draw, so what am I supposed to do?
+9:16:23 So if I can generate orthographic and ask it to generate the model, isn't that what it already does?
+9:16:31 Okay, I guess.
+9:16:40 Let's say I want to make it small, I orthographic like a smaller one and then it generates from that
+9:16:49 and then it'll be like that size type of thing.
+9:16:52 Bunch of stats, yeah, sure, we'll do this, yeah, correct, okay, we'll do that, this is a good idea.
+9:17:00 I'll link this chat with the last drive chat.
+9:17:09 I'm gonna put a bunch of ideas in here. I'm gonna use this as a notepad. So don't do anything with these prompts, okay?
+9:17:15 I'm just gonna put some shit in here. Do not interact with my prompts. This is a notepad, buddy.
+9:17:33 Sudden events out of nowhere.
+9:17:36 Yeah, that's the whole point. So one of those is the flood. The flood, the storm,
+9:17:48 the robbers, the
+9:17:50 E, no, these are the basic game events, a flat tire, a jump, a rock, the killer that follows
+9:18:01 you around, if you have no merit, he kills you, boom, finished, okay, I'll show you that,
+9:18:10 tree on the road, tree on the road, I actually forgot how to script those, I'll just put it
+9:18:18 in there because I have to strip them as well, tree on road, flood, chat, some cultist events,
+9:18:45 that should be a hay checker, weather events, storm, rain, can be good, rain can be good if
+9:19:05 If you have an umbrella, you can still scavenge spots, if you have an umbrella, but scavenge
+9:19:18 in an area with an umbrella, you get a special event, different items, different loot pool,
+9:19:25 maybe even the fisherman, the fisherman only is outside on the dock when there's rain outside,
+9:19:36 if you have a number of that, you can go to him, and you can get his secret prompt, which is not gonna support the game for you, but there's one, there's one, there's one, there's one, anyway, yep, yep, also 1% chance of lightning for sacred burned toast ending, okay, take the burns to a toast,
+9:20:12 You go outside, bang, you're burnt, you're burnt, the ending is, it's a pile of dust, you're dead, bang, finish, dead
+9:20:25 Okay, bang, finished, next, it is fun, the game is made to be playable a bunch of times
+9:20:33 Guys, it's 1% if you're enlightening it and you explore, you know what I mean?
+9:20:39 like, dude, 1% becomes almost nothing, it's if you accept all the other prompts and 1%, that's like,
+9:20:46 the bro's like a 0.001%, okay, we'll do 0.1, okay, um, okay, not ending it, I forgot chat is other
+9:21:07 characters, it's just, yeah, bing, bing, yeah, I forgot, we will all like characters, whoever is
+9:21:16 is dead, being finished. Over. Okay. Okay, chat, here's what I want. If the character is injured,
+9:21:29 okay, your performance is lowered. Injured is like 80% you make it to the location, I think.
+9:21:39 If you want to get out of the car and go scavenge something, okay, 20% at the time. If you're injured,
+9:21:45 you just, you instantly die, the game does a cutscene of the fog, and it says character did not return to the car in time, character's lost, finished, it's over, finished, if the character's injured and sick, 50% or more, it should be like, 70% of the time, he's just instantly dead, dude, all you have to do in those events is to just not go out, and to just skip the zone, and then rest and feed your character
+9:22:15 characters, why is it acting like it's so harsh, just feed the characters, the basic food necessities,
+9:22:22 I mean, just feed your boy, man, godly, godly, feed the boys, okay, if, bro, if, okay, I reset
+9:22:34 it, status effects chat, we reset it, if you don't feed, if you don't feed, they become
+9:22:41 I'm tired, they can become sick as well, it's all chance, okay, starving, if you starve for
+9:22:51 two days, you're dead, two days starving dead, okay, finished, come on, okay, um, okay, flood,
+9:23:08 okay, um, chat, tree on road would be like it just takes you twice the fuel to go to where
+9:23:20 you want to go at, and the one typing, let's start prompting this with the voice, okay,
+9:23:28 um, other events, other events, hitting a deer, um, makes you break your car mirror, car mirror,
+9:23:45 um, chat, we don't have headlight mechanic, do you even want to make the game all about the car,
+9:23:54 and it's like a car repair shop, like, uh, okay, no, no deer events, fuck it, uh, I'm not doing it,
+9:24:04 chat, okay, chat, roadside event that happens, what, um, roadblock, the roadblock event, um,
+9:24:39 it's a roadblock, I want you to move the other location stop, right, to event, this is an event,
+9:24:54 so move that location to event, and put it on the road, actually, on the road, it's a
+9:24:58 in the military, Roblox, and if you go through it, you get injured, okay? Um, next up.
+9:25:09 hold it, you get a flat tire, a flat tire event, flat tire is what causes that, just
+9:25:25 nothing, just flat tire, so it's a fucking, it's a pothole, a fucking pothole, it dinks
+9:25:33 the car, bang, that shit blows up, okay, loud sound, all of that, okay, finished, I think
+9:25:42 Think the car should have a hidden mechanic that you cannot see.
+9:25:49 You can drive on a flat tire for 3 full days.
+9:25:55 If car not repaired after 3 full days, player must walk to next location.
+9:26:08 we should make it so, in the rotation of stops, you should find something to help you with your
+9:26:27 flat tire, in the span of those three days, plus the past, plus the walking, but you should
+9:26:36 be able to find something by then, otherwise you lose the game, it is what it is, I mean,
+9:26:39 yeah, you're cooked, okay, it's a little bit like 60 seconds, if you don't have a medkit
+9:26:48 and you got injured, you're fucking dead, it's not hard, I mean, okay, okay, okay, random event,
+9:27:08 car argument, if player does not have batteries with a radio and cannot turn a music on, everybody
+9:27:18 becomes, uh, loses sanity. All humans in the car lose sanity if no car radio, okay? Uh, battery,
+9:27:33 uh, finding batteries, finding batteries will cause, no, fuck, ah, okay, stop, stop, okay,
+9:27:47 Okay, if the player finds within three full days of uh, wrong, wrong, wrong, wrong, wrong,
+9:28:09 if the player finds batteries and turns on the music before five days, um, characters start
+9:28:23 to regain sanity, okay, there should be a value for sanity for the players, if the players
+9:28:31 Players were already happy, they just go down in that value, right?
+9:28:35 If the players are, for five days, low sanity, they go insane.
+9:28:47 If every character in the car goes insane, you get the insane ending, which is everybody goes
+9:28:57 crazy and they eat each other, finished.
+9:29:19 Okay, if the player is too close to the fog, this is another mechanic, okay, if the player is too close to the fog for too long, okay, they get a fog event, fog event is very likely to injure characters, fog event will injure every character that is stuck in the back seat, not the driver,
+9:29:52 If the characters are injured already, they get a death cutscene.
+9:29:56 You lose the characters that are in the backseat entirely.
+9:29:59 If they're already injured, then they die. Finished.
+9:30:07 Okay.
+9:30:10 I would like for you to make a cutscene for this, right?
+9:30:13 Where some...
+9:30:17 The players in the back start to cough, okay?
+9:30:21 Because the fog is getting close.
+9:30:23 And then some weird type of vines, okay?
+9:30:28 kind of appear from inside of the seat and start to grab them, and the vines have some spikes on it, right?
+9:30:37 If the player is not injured, he has enough energy to fight the vines, and only he has cuts.
+9:30:45 If the player is already injured, the character succumbs to the wounds and he gets cut into pieces by the vines.
+9:30:56 divine squeezing so hard that he ends up just cutting into little cubes, bang, okay, okay,
+9:31:15 then comes the new mechanic, which I think we're overcooking it, but let's just keep it going anyway,
+9:31:23 I think that if the player stops at every location, the player is up to par with the fog,
+9:31:33 Fog, the fog starts at minus five, so the fog is five kilometers behind you, if you stop at
+9:31:42 every location, right, you should still be at minus five, right, if you get a cutscene or
+9:31:51 if you get a prompt such as a flat tire and all that, okay, every day on a flat tire is
+9:32:00 is plus one for the fog. The fog catches up to you. A lot of other events will have fog multipliers.
+9:32:15 I will tell you about those later on. Oh, Risky Shortcut, Risky Shortcut, I like that. Yes,
+9:32:27 Okay, other event, other event for this game, you get risky shortcut, okay, player goes plus
+9:32:40 three on fog if they take the shortcut and succeed, but it's a 50% chance, okay, but if
+9:32:52 If the player has the fish, it's 75% chance because of lucky fish, you know, like Magikarp, Golden
+9:33:02 Magikarp type thing, it's a lucky fish, so there's a hidden value, like the player should not
+9:33:07 know this, 75% chance of winning if you have the fish.
+9:33:13 The game should give hints along the road in the story that the fish is lucky, whether
+9:33:18 whether it's a dialogue or a voice line, the player should be giving this very small hints
+9:33:23 if they read the whole book, okay, that fish is lucky, is this good, I feel like we're cooking
+9:33:34 here, other random roadside events, what could we have, the unknown shadowy figure event, okay,
+9:34:20 He's in the side of the road, something ominous on the side, okay, all the player sees is that,
+9:34:28 okay, and you're not given any sort of leading thing, you can go to it and still get out by
+9:34:35 saying no to the prompt when you get closer, but first you have to say, you have to do the
+9:34:40 go to it or not, you go to the shadowy figure, okay, and it can be a couple things, it can
+9:34:50 if you think, if you don't have a pet, the shadowy figure is actually just a, nope, it's not an owl,
+9:35:07 wrong, wrong, I mean, it's a fox, it's a domesticated fox, okay, and the fox can give you
+9:35:15 different things, it's a fox, it's a fucking fox, buddy. Also, I forgot to say, if the player fails
+9:35:26 the risky shortcuts, the player loses 3 valuable items at random, wrong, wrong, 1, wrong again,
+9:36:00 the player gets 50% chance of flat tire, and if, no if, flat tire, and also prompt a off-road
+9:36:14 Road Event, if a player has off-road event happen, if they have a car with at least two men with
+9:36:40 a lot of energy, three or more, they can spend energy to push the car back onto the road, okay?
+9:36:51 It's not bad, right?
+9:36:56 It's good.
+9:36:58 They can push the car, they push it back onto the road.
+9:37:04 In this premise, the woman cannot participate. It's just the way it's designed. I can't do anything
+9:37:13 for it. What can I just say? They just can't do it. They just can't do it. I just remembered
+9:37:47 it. None of those events are good for the player. At the roadblock, if player has gun
+9:38:06 and only gun, not ammo. You don't need gun to flash the gun. If you have a gun, the roll block,
+9:38:20 you can go through it and get out. If player has a set of playing cards, you can gamble
+9:38:33 for food and water at the stop with the military men.
+9:38:46 You put food and water into the trade up to a maximum of three
+9:38:54 and get 75%, no, 80% chance, no, scratch that,
+9:39:00 you get 50% chance of doubling up
+9:39:08 and five percent chance on top of tripling up.
+9:39:14 Okay, let's stop here, and I want you to cook all these events with cutscenes corresponding to every scenario, for everything that I just prompted, every single thing that I just prompted to you, you're going to make a fully fledged cinematic, a interaction, a HUD, choices, everything, and if there's something that it's unclear about,
+9:39:56 Just put blank on it, and then I'll come back and fix it later. Cook everything swarmed.
+9:40:07 in line with what I just, yeah, you know, everything in line with the visual stuff, all in blender
+9:40:31 and all that, you know the drill, chat, this prompt is gonna fucking drain some pawns, I'll
+9:40:47 I'll tell you that much. Wait, hold on. What was I? Okay, I just referenced something. I just
+9:41:24 referenced a prompt. You're gonna do all that, right? But just to give some context, these
+9:41:29 prompts are all about random events, right? Instead of getting a stop, right, or on top
+9:41:40 Stop of getting a stop. During the day, the players can have an event happen, a random event.
+9:41:49 We're going to put it at 30% chance per day. Wrong. We're going to put it at 15% chance
+9:42:21 per day, and then the stops, right, overall in the game happen at 35% chance, which makes the
+9:42:44 game half empty, that's good, that means the player is gaining on the fog, right, and can
+9:42:52 and arrest, so do all that, swarmed as well, oh my god, oh my god, chat, this is the type
+9:43:19 of prompt, chat, that you only get here, buddy, chat, this is the type of prompt that only the
+9:43:28 masters can really put in, okay, chat, this will take probably like three hours of render,
+9:43:46 so let's start some of the other games type shit, this is it, this is it, so loud, so loud, wait,
+9:44:38 good thing, it's all mechanics, yes, oof, chat, that is a game changer, choose your path, lightning,
+9:45:18 ellipse, heal on parries and perfect dodges, charge, drain, expose, pray, chat, this game is good, I love this game, chat, are you seeing the vision? chat, i think we need to zoom out the uh, the buster, okay, we need to make this game fucking impossible, chat have an idea, we'll make this game goddamn impossible, okay, like very difficult, because, well maybe because you have to, you have to, uh,
+9:47:20 progress, man, you have to build a house and all that. You have to get the tree and shit
+9:47:27 to build your hut and to get a big rock obelisk to make a bench to sharpen your blade, get better
+9:47:38 damage on your next one, it's easier.
+9:47:59 I think we need to remove, we need to remove the enemy's hit indicators, we need to zoom
+9:48:19 the camera out a little bit, and there should be a reward for clearing the room fast, like
+9:48:31 there should be like a speedrun modifier, like let's say that you're ahead and you're doing
+9:48:37 Good, should be a little rewarded. Like, you get something. If you do it fast, right? Instead
+9:48:53 of getting more, better items, that'd be lame because you're just gonna get better and it's
+9:48:57 gonna be easier and easier as you go. Instead, you can get an HP maybe, but you can get materials
+9:49:05 to craft your home. You just get like a material, you get like one wood log or something like
+9:49:11 chat, you know what I mean? Like, you get the maths so that it's better for your next runner.
+9:49:27 The premise is that if you have enough time to clear the room, right? Right? You get enough
+9:49:32 time to look for trees, okay? That's the whole fucking thing. Is that the character found the
+9:49:38 time to look for logs, man? I mean, the next are embers, we only have this, see my hair,
+9:49:48 look, this is an ember. Wait, it's actually not. Chat, I'm having fun playing it. This
+9:50:05 This is fucking dankin'! Okay, we are going to also prompt this shit until we get to the fucking
+9:50:10 Game Awards. Okay, bub, you fu- no, no, no, no, no, I was gonna say you fucking cooked,
+9:50:15 but I'm on the wrong chat. Wait, is he still cooking by himself? The Crown Shattering Combat.
+9:50:29 What the fuck is he doing? The Talismanz? But what? Okay, okay, chat, I told him to make
+9:50:50 the- chat, I told him to make the game better, and I don't give a fuck, to- to- to- I just
+9:50:54 heist, told it to make the game better, and it's coming up with complete storylines by himself,
+9:51:02 a staggered volley counter, okay, I mean, that sounds pretty good, oh, some projectiles are
+9:51:20 red and you can parry them, they become blue, is that good?
+9:51:34 Okay, Chaiyia Cenat was doing research on early civilizations slash native tribes in North
+9:51:48 America, okay, and seeing what kind of spiritual bullies that they had, maybe we could tie the
+9:51:53 game to like, let's say, instead of having like Hades and then they have the gods or whatever,
+9:52:02 like, oh, you get the, you get the, get Tor or whatever, it's got tied like that, like
+9:52:08 some Aztec shit or some whatever, right? And then the character gets like, he gets into
+9:52:16 and he gets to choose whether he goes, instead of going towards a god or whatever, right, he
+9:52:23 goes to a location and he's blessed by the gods of mountains, maybe he goes to the river, blessed
+9:52:31 by the gods of the rivers and waters, or maybe he goes to the cavern and is blessed by the
+9:52:38 The Gods of Fire, because there's lava in there, and then every type of location has a pool of,
+9:52:48 let's say, things that it does, let's say a fire always gives you weapon bonuses, whether
+9:52:52 it's a trail of fire or whatever, right, you know what I mean, you know what I mean, I want
+9:53:14 you to remove the mechanic where you can see the animals, okay, the dinosaurs, the hitbox
+9:53:53 Q, what's gonna happen. Here's an example. If the boss is gonna do an earthquake type shit,
+9:54:02 right, the ground should have small cracks or some puffing on the ground, right, before it kicks in.
+9:54:10 And when he when he punched the ground, he goes bang! Okay. The mechanic, it tells the player where
+9:54:23 where to go is a little bit forceful, have it, kind of like fading out, kind of further up from
+9:54:30 here, from him, you know what I mean? Also animate that so that it kind of like the pause
+9:54:35 are going forward. So then, zoom the camera out a little bit, so that the player sees
+9:54:40 more things, okay? Animate the background too, so there's lava, it flows down, if there's
+9:54:47 There's little trees, they kind of wobble over the wind, if there's some smoke, it goes around,
+9:54:53 shit like that, animate everything, do all of this shit, and GIT this for version control,
+9:55:04 so do we want damage numbers?
+9:55:08 I feel like it's better when it's him and the player, player should, no, no fuck that, golly, no, no,
+9:55:16 no, no numbers, I want you to add numbers only for me, as the dev, and give me a debug panel
+9:55:27 to remove or enable in the game. Okay. What as tech channel, what gods, I was doing research on it,
+9:55:53 very early, early, early homo rectus, whatever, like, like, like, there wasn't much shit. Yeah,
+9:56:03 Yeah, they believed in some stuff, but, like, what?
+9:56:07 Yeah, you know what I mean?
+9:56:12 It's pretty, it's pretty, uh...
+9:56:20 Mesopotamian is more developed, a little bit, I think.
+9:56:24 But, animal spirits, shit like that.
+9:56:27 But we cannot have animal spirits, it's all fucking dinosaurs, man.
+9:56:30 I think I want to keep it more location-based.
+9:56:35 Guys, the gods of the fucking, this is a mountainous gods, these guys give you strength, or whatever,
+9:56:44 whenever you have two dashes instead of one, or whenever you dash you get more iframes, shit
+9:56:51 like that, more movement speed overall, shit like that, okay, I like your ideas with the
+9:57:04 zones in the end, where the players gonna go, right, I want you to put the character
+9:57:08 instead, okay, at a crossroad, where the road clearly leads to different locations, aesthetically,
+9:57:18 okay, the player level will be prompted with something like, I want locations to be kind
+9:57:25 of like the Hades gods of this game, let's say he's going to go to the mountains, the player
+9:57:35 In there, we'll get, as a reward, a mountain reward.
+9:57:39 Mountain reward should always be something related
+9:57:42 with strength or survival, okay?
+9:57:44 Well, there's more and more iframes, more dodges,
+9:57:47 something cool when you dodge, whatever, okay?
+9:57:50 Then, they go to the river,
+9:57:54 they get the gods of water type of events, okay?
+9:57:59 or reward, those will give you some form of maybe some healing, some regen perhaps, something
+9:58:13 to do with, maybe some life steal, very little though, of course, maybe something with stuns,
+9:58:29 maybe the player when he does like a full charged lit attack, right, the end of his spike sends
+9:58:36 is that a bubble, and it lifts one of the dinosaurs up, and that stuns them, I like that, something
+9:58:45 like that, okay, come up with like three per for now, all the player chooses to go into
+9:58:51 the cavern, which is the gods of fire, these will have something to do with a ticking damage,
+9:59:01 Let's say if they right-click, enemy hit by the right-click, they will take a ticking, burning
+9:59:07 damage, or if they do a forward dash, at least a trail of fire on the ground, or if they do
+9:59:16 a fully charged forward strike, it spews fire in front, in a cone, cool.
+9:59:31 Next up, a location could be gods of the winds, the wind gods, the wind gods give you, that would
+9:59:41 actually be, it's gonna be a zone that's gonna be nearby the sky, it's a mesa, it's a mesa
+9:59:49 so high up that they're amongst the clouds, they get cooldown reduction, attack speed, sometimes
+10:00:01 and double attacks, stuff like that, okay? Then, then, then there is a special zone, right? Which
+10:00:25 is the Gods of War, okay? Gods of War is more of a special prompt that has elite monsters
+10:00:37 only, let's say they have armors or something like that, right?
+10:00:39 If you succeed at this event, which, I mean, yeah,
+10:00:45 you succeed at the event, okay, the reward should be
+10:00:48 something to do with raw damage type stuff,
+10:00:52 additional damage reps, perhaps quick chance,
+10:00:56 perhaps whenever you left click,
+10:01:00 third of the chance you get a triple hit,
+10:01:02 whether it hits on the side as well,
+10:01:05 maybe when you spin it throws out teeth or horns, okay, maybe instead of dashing he hops forward
+10:01:17 and it cracks the ground, penetration damage which goes past the shield or does more shield
+10:01:28 damage or stuns when shield breaks, I like that, okay, stuff like that, okay, after every five
+10:01:44 5 zones is the boss, but every stretch of 5 zones can have a very special side, Elite Room. Elite
+10:01:57 Room is basically a downsized version of an existing boss. Well, no, it's an oversized
+10:02:10 This version of an in-game monster with a different color. These are made to upgrade the weapon.
+10:02:24 If you have a spear, you can get like a bone tipped spear, causes blade or something like
+10:02:33 that, right? Depending on the type of monster that it is, let's say it's one of those big
+10:02:38 ass triceratops, right? You can get a trident upgrade. Your weapon becomes a trident.
+10:02:46 It has a wider strike, it has a longer strike, and its right click sends out three horns, okay?
+10:03:03 Let's say it's the, what is it? One of the T-Rexes, right? Let's say it's a T-Rex boss, okay?
+10:03:11 The T-Rex gives you a Teethed Spear. The Teethed Spear does bleed, right? When you do forward strike,
+10:03:25 it does heavy bleed to one target, and if you spin around, it does a slight bleed to all targets.
+10:03:34 Although bleed as a status effect reduces their healing. If the monsters have healing,
+10:03:38 right, this reduces their healing by 700%, other gods, let's do, let's just keep it like that,
+10:04:04 keep it looking for now, yeah, keep it looking for now, use all the previous things, also,
+10:04:15 the main character looks lifeless a little bit, he's gonna saw you, can you give me five more
+10:04:21 complete changes of the guy, I want you to come up with five complete different versions of what
+10:04:28 the guys, and change his art style a bit, make it slightly more realistic, and GID all this so that
+10:04:38 we don't lose track of what we're at, and swarm this process heavily so we have a lot of agents working
+10:04:55 on this, oh my god, cute, wait, how many agents are working on this, like none, oh, because the computer,
+10:05:29 okay, 15% chance, daily, 15% chance, daily chance, chance of both, chance of quiet drive of 55,
+10:05:38 That's good, chat, I think that you get a lot of quiet drives, I think that's a good thing, no?
+10:05:45 Sometimes in 60 seconds, you get like 60% of the places are like none.
+10:05:58 Wait, how is it already ready? It's impossible!
+10:06:02 It's impossible, it's already ready!
+10:06:04 Uh, launch the event test round, please.
+10:06:28 I don't think more agents working on some of the tasks will drain usage.
+10:06:31 I don't give a fuck.
+10:06:37 Buddy, buddy, we're making the next big thing, I'm not trying to watch my usage, man.
+10:06:42 My human time is worth more, man. Like, we can get more ideas out by probably more expensively.
+10:06:50 Like, that's how we get closer to good, to good, game award.
+10:06:56 What the f**king lag is this? Why is it so f**king laggy?
+10:07:28 Chai, is it because I'm... Oh god. Chai, yeah.
+10:07:32 Chai, my computer needs a reset. It's my computer, it's not the game.
+10:07:36 It's looking decent, yeah man, F is bad, but don't, yeah.
+10:08:05 Oh, it's the injured, let's see, it's so like, yeah, I can't, I have to PCs, wait, I can use this one PC,
+10:08:35 wait, empty village, fuel minus two, what? Oh no, I did it again, yeah, I think it's good for today,
+10:09:20 I can't close, I'll end up with my games, it's cooked, can I close the game please,
+10:09:41 got it, did it, wait, chat, I don't really get it, there is just no way it cooked,
+10:10:07 All of this, I don't believe it, I don't think it's possible, chat, I asked for custom made
+10:10:13 assets and cutscenes involved in those events, plus, like, no, it's impossible, did you do
+10:10:24 all of the prompts I asked earlier, like the prompt about the tree on road, flood, all that?
+10:10:54 Okay, I'll be back into the event realm, yeah, and give me a debug panel so I can choose what event I do, like give me a debug panel for all new things, how about this, how about this, it's not bad, it looks like Slob, but when you're in the game, it won't look like Slob, like you're in, it'll be zoomed in, you fucking dipshit, the art is good when you're up close, bub, also, is it anime,
+10:11:55 It might be enemy as well, no? Well, we'll just need more gods though. Maybe, um, chat, I want
+10:12:22 the game to be like a class game, you choose like a class, you know what I mean? Well, not
+10:12:28 really. Um, chat, if you could choose to be like the tamer, like or the, um, the summoner,
+10:12:39 where you can choose to get like a pet that helps you, okay, but you can also choose in the end
+10:12:45 when you're very upgraded to not a pet, but instead you have a pet that can ride and then
+10:12:49 he does the abilities and shit, he has extra shit, can I try the game please, whenever you're
+10:13:04 ready, memory is still, huh, so what do you have in the day chat with this programmer,
+10:13:13 like why would Skye, why did it break apart, what was that about, it has no memory, it's
+10:13:26 xQc, it's GG's, I have a new PC, I can use, I have a remote PC in the other room, it's running,
+10:13:33 it's all wired in, umm, can you cook this on the other PC, on swarm 1, hold it, I have another
+10:14:06 PC, oh, skydive broke because I had no RAM, it's not the one that caused it, I have no,
+10:14:38 uhhh, understood, it's at 84% right now, like dude, this is cooked, dude, never in the millions
+10:14:51 I would've expected the RAM prices to go like this, I mean, chat, I thought RAM was like easy to make,
+10:14:57 like, the price of RAM went down so badly, previously, like, oh man, it's actually a crisis,
+10:15:12 but they should've made hay while the sun was shining, I mean, imagine you're that one company,
+10:15:19 they just kept, they just cooked RAM, even though you oversupplied, oh, wait a minute, unless they
+10:15:26 They all did oversupply, but they just saw that people were making it less, so they scow it in the price
+10:15:33 Ahhh, the W Prophet Lords, W Prophet, holy, holy scam, I actually understand it now, I get it
+10:15:43 Yeah, I get it
+10:15:49 Uh, chat, if I did a PC, is it gonna fit all the context and shit like that, or is it gonna fuck it up?
+10:16:02 I guess we're about to find out
+10:16:16 Chat, 120 gigs of RAM used to be like nothing, it wasn't that much
+10:16:20 but I mean, 128 is bad because you need to have, most of the 128 setups were 4 sticks, which is bad anyway,
+10:16:30 so it's bad, it's why I'm using 64 because it's a 2 stick, it's not a lot, it's not a lot, bruh.
+10:16:40 For the absolute 90% of RAM, the best thing you would do would be 2 sticks of 32s,
+10:16:49 2 of the 64s isn't that good, and 4 to 128 is 10 times worse, dual channel 128, terrible, two
+10:17:00 sticks of 32s is by the most optimized bests for every system that you can think of, no shit,
+10:17:12 he's right, he's right, 16 times 4 is horrible, anything times 4 is bad, you should also see
+10:17:27 what motherboard you use, and Google what good channels are there, and then usually you offset
+10:17:34 by one from the left, Larpur, infuriating, how stupid you are, let's see if you do your logs,
+10:17:53 Quad Channel is fine, okay, so we found the bomb, okay, so now I was wondering, where was
+10:18:00 the bomb?
+10:18:01 For days, now we know exactly where the bomb is, hey, it's all good, it was worth reading
+10:18:09 your comment. It was worth reading your comment, buddy. We get it now. Okay, new channel. Is
+10:18:16 dual channel RAM considered the standard for computer, personal computer? And is it the
+10:18:40 best practice, let's see, hold on now, it's wrong, it's wrong, it's wrong, it's wrong,
+10:19:08 it's wrong, it's all good, it's wrong, it's worse, chat, chat, the AI is wrong, benefits
+10:19:22 integrated graphics, huh? Best best for a new PC build, A to B2, A to B, offset by one, hold on,
+10:19:39 no, best is, uh, wait, A to B2, boom, boom, boom, I win, um, wait, chat, I didn't save up really,
+10:19:59 Dual channel is like 2-4, not like all slots. Oh, maybe, maybe I did not word it right. I meant
+10:20:10 4 sticks of RAM over A2B2. Chat, is this local IP organ? Was it doing that? Visual Studio? Oh, sure.
+10:20:38 I had to open my desktop on the second PC. On the second screen. Got it. Bang! Bang!
+10:20:49 bang, two ramsticks, it'll be the best practice, okay, okay, see, I'm not going to apologize,
+10:20:58 I wasn't wrong, I wasn't wrong, buddy, look, look, look, 32, better than 48, bang, bang,
+10:21:08 3,000 seconds, bottom line, if I mention political computers, uh, yeah, but anyway, no, roll, just roll, this is better, um, anyway, I was right, I was gonna tell you, why are we talking about this anyway, like, second computer is cooking, is it, it looks like it is, oh, it has to update everything, so it's gonna take a while for it to actually cook, what just happened there, can I lower the volume? Can I lower the volume? Can I lower the volume?
+10:22:40 Yeah, I think we're done with the night. Where is it? Oh, it's on there. I'm still getting indicators. What is it doing here? Wait, Dana Perry?
+10:23:14 What the fuck? It's not an old build. Guys, it doesn't have my location-based
+10:24:11 Oh my god, chat, I guess it has to do all the setups for the computer. I think I
+10:25:07 I just stopped this other night. It's too much, it's too much, it's too much. Chat, the computer's
+10:25:18 gonna blow the fuck up, I don't even understand it. Like, it's blowing up. But it's so cooked
+10:25:25 it won't even open up the logo of Unreal Engine when it loads up a game. Oh, what the
+10:25:33 fuck? Legacies. Can I try the new game, please? Really tomorrow? I mean, was it not really
+10:25:57 today? I think that was like fucking 2pm. Um, the last ride needs at least like two
+10:26:06 2 hours to cook this anyway. Compiling, game target, okay, we're good now. Garbage dump, the free local memory, what's garbage dump? Can you garbage dump to free some local memory please? Garbage collect? Okay, chat, something I will say though, is that whenever shit is cooking on persistent, the results are fucking stupid. Whenever I'm doing looping, persistent cooks some shit that's like, like surreal compared to
+10:27:12 Well, I thought that Persistent would be very little compared to Ultra, but it's like, I don't even know, like maybe like 5x on the actual quality of shit
+10:27:21 Um, you know, delete your games, you said it garbage, like, Gib, chat, what's a Gib? Gigabyte, who says, who says Gibs though?
+10:27:54 Guys, I just bought a 64, I got a brand new computer, it's got two sticks, it's 64 gigs, I've never
+10:28:04 heard anybody say that in my entire life, five wilds, did fucking open up the game
+10:28:34 brother, two consecutive bosses, both weapon hunts and restart after, wait, he died, wait, he
+10:28:53 died, it's good, the game is hard, good, show elites, there's spins that
+10:30:17 with PhosaBlaze, uh, challenge the horned backhand, phone trident, ooh, yeah, this needs rebalancing,
+10:31:17 oh shit, with the teeth as well, wait, wait, I missed the problem there, wait, slandog after
+10:31:42 a dodge, okay, I mean shit, this is good, you just need more enemies, more zones, I mean
+10:32:21 it needs everything, I mean it needs, okay, it needs, I think the game functions, I mean
+10:32:35 How do I open up the commander? The debugger. Fight stats, show hits, damage. 28? Wait, is the last box coming up?
+10:33:38 I mean, did they give us fun? I feel like, I don't know, even more fun if the hitbox weren't so big on the weapon and if the visuals were different.
+10:34:45 Visuals are a little bit too gross, like, everything's massive, like, you're hitting half the screen with everything, like, it's not, like, skilled enough, or you don't have to, you don't have to try multiple times to hit an enemy to hit them, you can just full send it, like, that's the thing with Hades, is that things are a little more, um, a little bit thinner, or thinner-competed enemies in the playable area, you know what I mean?
+10:35:10 Okay, pieces is cooked, chat, pieces is kind of cooked, I'm gonna call it, uh, Tomocha will have the double PC, uh, I'll cool down, true
+10:35:24 Chat, I think these things are gonna be hard to balance, chat, I'm starting to be scared, chat, that the last driver has too many mechanics, and it might be hard to balance because of how many events are happening
+10:35:37 and the experience might be varying too much from one play to the other, uh, it'll be hard to balance
+10:35:50 Unless we start to tame some events, like, some events are like, less dangerous, well, I can't just do it, because I don't think it's going to account for the player's skill that much, okay chat, that was fun, chat, enjoy today, I think we made some progress, I think, chat, I think I'm gonna cook a story about myself a bit, for darkness a little bit, I feel like Hank needs some, needs a lot of, needs a lot of love, I think it can be good, I feel like, with all the additions, it's falling apart,
+10:36:36 I feel like also the visuals are very clean, and the game needs to be kind of clean when adding things, it can't just be like, I'd be more careful with it, Hank needs some love for sure
+10:37:00 We can make a game that's like, released earlier, like, I think Fossil, if fine-tuned, I mean, this should take too long, but I don't want to rush it
+10:37:08 Rush it, because I think a good game, it'd be nice to get a good game, you know what I mean?
+10:37:12 Good chat, I guess I'll say this one.
+10:37:15 Chat, I will go get some rest chat, and I will reset my PC, because this shit is bad blow-up.
+10:37:21 Good light, look at the chat.
+10:37:22 Thank you for coming out, chat, thank you so much for supporting me, this is not pretty much it.
+10:37:28 Look, there's viewers, people in the chat, people on kickchat with chat, Twitter, YouTube,
+10:37:32 wherever you're from, because you guys aren't much, just hanging out, what's up?
+10:37:34 Matt, for the vault, um, B, cool, uh, hydrate, get some sleep, give yourselves, and um, yeah, no more today, alright, let me chat, need a message, bye bye, until the vault, and um, yeah, I'll play where we release something, not release, but I'll let you get, we get done with the thing as well, like, almost streaming, chat, it's artex5080 and he does, that is good, okay, okay, good, let me chat,
+10:38:30 I'll just try, guys, if I didn't look at your ideas today, I'm gonna look at it tomorrow, 100%, I don't wanna, I don't wanna, this is the feedback, it is fucking pretty good ideas right now, come on, chat, I will, yeah, chat, doesn't it, hold on, hold on, um, I am not, what an idea, but I'll shoot them all, I'll just watch them, I just feel like, um, like, I'm in between the place where I wanna release a game,
+10:39:12 that's in there, I also want to spend the time making a good one, because otherwise, I feel like all the effort will be dismissed, because we will say,
+10:39:22 oh look, we said it was slop, look, you released something, it is slop when we're moving on, and we're labeling it as all slop,
+10:39:28 you better release one good game when it's ready, and then another thing about the approval, but I think it's just more for the state of what I'm trying to do,
+10:39:37 I do. Like, I feel like it can cook something good, so I want it to be good. But maybe we can
+10:39:43 do like a close, like, in community beta, like, that shit, where it's released, like, the game,
+10:39:47 early files, whatever, and it's not like the version of the games playable. Can you have
+10:39:53 another chat?
