@@ -1,5 +1,39 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 15: written 20 Dec 2026 11:30, STATUS: NOT APPLIED YET
+Why: Jeroen (20 Dec 2026): the 18 Dec story cut on dailystreamdosehq Instagram was flagged unoriginal too, so
+"put all [Instagram] effort into YouTube; if no campaigns, continue the growth in the hopes that we can bid on higher
+tickets soon". Also: most Content Rewards campaigns have a minimum payout per clip (min payout / rate = views a clip
+needs before it earns anything, e.g. $10 min at $1/1K = 10K views), which our ~1-1.5K-view Shorts never reached.
+Done in the repo (no PC needed): config/pause.json "instagram_story_ok" emptied (no Instagram at all, also no story
+cuts); scripts/cr_campaigns.py shortlists only REACHABLE campaigns (views needed <= 2x our 14-day median YouTube views
+per lane, from state/stats.json; Instagram/TikTok rates ignored) and lists the next "Higher tickets" separately.
+Apply: in a chat on the clipper PC say "apply batch 15 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
+
+### P1. Live clip maker (+ Daily clip batch if it is on)
+Replace the batch 14 INSTAGRAM PAUSE text (and any batch 15 "1 story cut a day" idea from batch 14's notes) with:
+"YOUTUBE ONLY (20 Dec 2026): no Instagram for any account, no story cuts. Every channel gets 1 YouTube Short a day
+(leonidadashcam123 21:00, Vice City Clips DE HQ 18:00); dailystreamdosehq gets 2 (02:00 and 23:00, its best slots),
+using the token budget Instagram/story cuts used to take. Pick follow-ups of what wins on YouTube: read
+state/stats_summary.md 'by streamer' and 'top 3' first (xQc AI-agent rants, CaseOh, Jynxzi, Dom are the current
+winners) and prefer the same streamer/topic. Never re-upload the same clip to the same or another of our channels
+(YouTube's reused-content rule blocks monetization later). The dailystreamdosehq Facebook Page reel still goes out."
+Keep everything else word for word.
+
+### P2. Content Rewards campaign scout (trig_01KJ1hGYF1QVnqG4F13H27gj)
+Add: "Use ONLY the 'Shortlist' sections of state/cr/summary.md: since 20 Dec 2026 they contain only campaigns a clip of
+ours can actually earn from (each line says 'needs N views/clip'). Never join anything under 'Higher tickets'.
+Still apply the fit check (footage we can source and that suits the channel: streamers/gaming for dailystreamdosehq
+and the GTA channels; skip podcasts, brands and products unless the clips are streamer content). YouTube must be an
+allowed platform. If nothing fits: join nothing and don't push Jeroen (we keep growing without a campaign)."
+Keep everything else word for word.
+
+### P3. Clipping HQ check (Mon + Thu)
+Add one line to its notes: "Campaign reach: our 14-day median YouTube views per lane vs the easiest 'Higher tickets'
+campaign in state/cr/summary.md (e.g. 'streamer lane: median 1,368, easiest higher ticket needs 3,000')."
+
+When done, reply with one line per part: changed / unchanged / failed (why), then mark this batch APPLIED here.
+
 ## BATCH 14: written 17 Dec 2026 12:30, STATUS: APPLIED on 17 Dec 2026 (14:55-15:50 Brussels) from a chat on the clipper PC: P1 done (uploader.log "instagram paused for: dailystreamdosehq, leonidadashcam123" from 15:00; no --dry-run, chat had no shell); P2 Live clip maker changed (Daily clip batch is off since 11 Dec: unchanged); P3 Chrome poster changed (Clip link submitter off: unchanged); P0 done by Jeroen 17 Dec 15:55 (both accounts logged back in); P4 DROPPED (Jeroen: deleting reels won't change anything per Instagram, and Instagram says the accounts have no limits, so no flagged-reel list); P5 sample made with scripts/story_cut.py (Kokoro TTS voice af_heart, chosen by Jeroen; edge-tts can't connect from cloud sessions, Piper sounded robotic), 90 s, Jeroen OK'd it ("keep this one at 90s, see where people swipe away"). Instead of un-pausing dailystreamdosehq, config/pause.json got "instagram_story_ok": ["dailystreamdosehq"]: pc_uploader posts jobs with "format": "story" for that account, raw clips stay paused. The sample is queued for dailystreamdosehq Instagram 18 Dec 02:00. Still to do: clip tasks make 1 story cut a day (batch 15).
 
 Why: Jeroen (17 Dec 2026, "ok to all"): both Instagram accounts (leonidadashcam123, dailystreamdosehq) are flagged for

@@ -1,10 +1,8 @@
 {
- "_note": "Read by scripts/pc_uploader.py on the clipper PC every run (batch 14). Usernames in 'instagram' get no Instagram / Buffer-Instagram post; YouTube and Facebook still go out. Set 17 Dec 2026: both IG accounts flagged for non-original content; resume only with the new 'story compilation + heavy edit' format. 17 Dec 2026 (Jeroen OK'd the story-cut sample): accounts in 'instagram_story_ok' may post jobs with \"format\": \"story\" on Instagram; raw clips stay paused.",
+ "_note": "Read by scripts/pc_uploader.py on the clipper PC every run (batch 14). Usernames in 'instagram' get no Instagram / Buffer-Instagram post; YouTube and Facebook still go out. Set 17 Dec 2026: both IG accounts flagged for non-original content; resume only with the new 'story compilation + heavy edit' format. 17 Dec 2026 (Jeroen OK'd the story-cut sample): accounts in 'instagram_story_ok' may post jobs with \"format\": \"story\" on Instagram; raw clips stay paused. 20 Dec 2026: the story cut posted 18 Dec on dailystreamdosehq was ALSO flagged unoriginal; Jeroen: put all Instagram effort into YouTube. instagram_story_ok emptied: no Instagram posts at all on either account until further notice (Instagram needs ~30 days of mostly-original posts to lift the flag).",
  "instagram": [
   "leonidadashcam123",
   "dailystreamdosehq"
  ],
- "instagram_story_ok": [
-  "dailystreamdosehq"
- ]
+ "instagram_story_ok": []
 }

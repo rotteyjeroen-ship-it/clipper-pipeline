@@ -26,7 +26,14 @@ OUT = os.path.join(ROOT, "state", "cr")
 BXL = ZoneInfo("Europe/Brussels")
 API = "https://contentrewards.com/api/campaign/campaigns/"
 UA = "clipper-pipeline-cr (personal campaign scout, ~1 req/s)"
-OUR_PLATFORMS = ("instagram", "youtube", "facebook")      # TikTok is paused (24 Nov 2026)
+OUR_PLATFORMS = ("youtube", "facebook")      # TikTok paused 24 Nov 2026; Instagram paused 17 Dec 2026 (non-original flag)
+# 20 Dec 2026 (Jeroen: "change the scout, put all effort into YouTube"): most campaigns have a minimum payout per clip
+# (minPayoutCents). At $1/1K with a $10 minimum a clip earns nothing below 10K views. The scout now compares that
+# "views needed per clip" with our real YouTube views (state/stats.json) and only shortlists campaigns we can reach.
+REACH_X = 2.0          # reachable: views needed <= 2x our 14-day median YouTube views in that lane
+FALLBACK_MEDIAN = 1000  # if state/stats.json is missing or has no YouTube posts for a lane
+LANE_ACCOUNTS = {"gta": ("leonidadashcam123", "Vice City Clips DE HQ"), "streamer_irl": ("dailystreamdosehq",),
+                 "film_tv_music": ("dailystreamdosehq", "leonidadashcam123", "Vice City Clips DE HQ")}
 LIST_KEYS = ("id", "name", "budgetCents", "metrics", "payouts", "platforms", "status")
 
 # Lanes (see config/campaigns.json lane_tags). Matched on name + description + categories, lower case.
@@ -209,6 +216,29 @@ def money(x):
     return "?" if x is None else (f"${x:,.0f}" if x >= 100 else f"${x:,.2f}")
 
 
+def views_needed(c):
+    """Views one clip needs before it earns anything (min payout / rate), on the best of our platforms. 0 = no minimum."""
+    best = None
+    for plat in OUR_PLATFORMS:
+        p = c["payouts"].get(plat) or {}
+        if not p.get("per_1k"):
+            continue
+        need = round((p.get("min") or 0) / p["per_1k"] * 1000)
+        best = need if best is None else min(best, need)
+    return best
+
+
+def our_youtube_views():
+    """Per lane: (median, best) YouTube views of our posts in the last 14 days, from state/stats.json."""
+    posts = load(os.path.join(ROOT, "state", "stats.json"), {}).get("posts") or []
+    out = {}
+    for lane, accts in LANE_ACCOUNTS.items():
+        v = sorted(x.get("views") or 0 for x in posts if str(x.get("platform", "")).startswith("you")
+                   and x.get("account") in accts and (x.get("age_d") or 0) <= 14 and (x.get("age_d") or 0) >= 1)
+        out[lane] = (v[len(v) // 2], v[-1]) if v else (FALLBACK_MEDIAN, FALLBACK_MEDIAN)
+    return out
+
+
 def rate_line(c):
     bits = []
     for plat in ("instagram", "youtube", "facebook", "tiktok", "x"):
@@ -260,10 +290,18 @@ def main():
     def score(c):  # $ per 1K on our platforms, weighted by how much budget is left (capped)
         return c["best_our_per_1k"] * min(c["left_usd"] or 0, 3000)
 
-    short = {}
+    ours = our_youtube_views()
+    for c in usable:
+        c["views_needed"] = views_needed(c)
+    short, stretch = {}, {}
     for lane, n in (("gta", 15), ("streamer_irl", 15), ("film_tv_music", 8)):
+        med, best = ours[lane]
         pool = [c for c in usable if lane in c["lanes"] and (c["left_usd"] or 0) >= 200 and c["progress_pct"] < 95]
-        short[lane] = sorted(pool, key=score, reverse=True)[:n]
+        short[lane] = sorted([c for c in pool if (c["views_needed"] or 0) <= med * REACH_X],
+                             key=score, reverse=True)[:n]
+        # "higher tickets": what we could bid on once our views grow; easiest first
+        stretch[lane] = sorted([c for c in pool if (c["views_needed"] or 0) > med * REACH_X],
+                               key=lambda c: (c["views_needed"], -score(c)))[:5]
 
     # details: our campaigns + the shortlisted ones (rules flags)
     watched, details = [], {}
@@ -318,7 +356,7 @@ def main():
     loc = t.astimezone(BXL).strftime("%Y-%m-%d %H:%M")
     L = [f"# Content Rewards campaigns ({loc} Brussels)",
          f"Public campaign API, no login. {len(camps)} listed campaigns, {len(usable)} active with budget on "
-         f"Instagram/YouTube/Facebook, {len(new_ids)} new since the last run. Rates are $ per 1K views.",
+         f"YouTube/Facebook, {len(new_ids)} new since the last run. Rates are $ per 1K views.",
          "Not in here: our own campaigns, submissions and earnings (logged-in only: pc_housekeeping.py / Chrome), "
          "and 'submissions closed' (such a campaign can still say Active).", ""]
     L.append("## PROBLEMS")
@@ -340,14 +378,18 @@ def main():
               "streamer_irl": "Streamer & IRL lane (dailystreamdosehq)",
               "film_tv_music": "Film / TV / music (alert-only lane; also GTA 'use our song' campaigns)"}
     for lane, rows in short.items():
+        med, best = ours[lane]
         L += ["", f"## Shortlist: {labels[lane]}",
-              "rank by $/1K on our platforms × budget left (capped at $3K); ★ = new since last run"]
+              f"REACHABLE ONLY: views a clip needs before it earns (min payout / rate) <= {REACH_X:g}x our 14-day median "
+              f"YouTube views ({med:,}; best {best:,}). Rank by $/1K on YouTube/Facebook × budget left (capped at $3K); "
+              "★ = new since last run. Instagram and TikTok rates are ignored (paused)."]
         if not rows:
-            L.append("- nothing active with $200+ left")
+            L.append("- nothing reachable right now: keep growing (no campaign)")
         for c in rows:
             d = details.get(c["id"]) or {}
             b = burn(hist, c["id"], c["left_usd"])
-            bits = [rate_line(c), f"{money(c['left_usd'])} left of {money(c['budget_usd'])}"]
+            bits = [rate_line(c), f"needs {c['views_needed'] or 0:,} views/clip",
+                    f"{money(c['left_usd'])} left of {money(c['budget_usd'])}"]
             if b:
                 bits.append(f"~{b[0]} days of budget at ${b[1]}/day")
             if c["requires_application"]:
@@ -356,6 +398,13 @@ def main():
                 bits.append("; ".join(d["flags"]))
             star = "★ " if c["id"] in new_ids else ""
             L.append(f"- {star}{c['name']} ({c['org']}) [{c['type']}]: " + ", ".join(bits) + f" {c['url']}")
+    L += ["", "## Higher tickets (not reachable yet: min payout needs more views per clip than we get)",
+          "Easiest first per lane. Watch the gap between 'needs' and our median shrink; do NOT join these."]
+    for lane, rows in stretch.items():
+        med, best = ours[lane]
+        for c in rows:
+            L.append(f"- [{lane}] {c['name']} ({c['org']}): needs {c['views_needed']:,} views/clip "
+                     f"(our median {med:,}, best {best:,}), {rate_line(c)}, {money(c['left_usd'])} left {c['url']}")
     L.append("")
     with open(os.path.join(OUT, "summary.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(L))
