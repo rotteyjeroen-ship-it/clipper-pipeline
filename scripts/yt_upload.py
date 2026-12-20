@@ -135,8 +135,22 @@ def upload(name, path, title, description="", category="20", privacy="public", p
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"upload: HTTP {e.code} {e.read().decode('utf-8', 'replace')[:300]}") from None
     vid = video["id"]
-    return {"video_id": vid, "url": f"https://youtube.com/shorts/{vid}",
+    return {"video_id": vid, "url": f"https://youtube.com/shorts/{vid}", "watch_url": f"https://youtu.be/{vid}",
             "privacy": (video.get("status") or {}).get("privacyStatus")}
+
+
+def set_thumbnail(name, video_id, jpg_path):
+    """Custom thumbnail (long-form videos). Needs a phone-verified channel; raises on failure (caller decides)."""
+    token = access_token(name)
+    data = open(jpg_path, "rb").read()
+    req = urllib.request.Request(
+        "https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=" + video_id, data=data, method="POST",
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg", "Content-Length": str(len(data))})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"thumbnail: HTTP {e.code} {e.read().decode('utf-8', 'replace')[:300]}") from None
 
 
 def main():
@@ -150,6 +164,7 @@ def main():
     ap.add_argument("--category", default="20")
     ap.add_argument("--privacy", default="public", choices=["public", "unlisted", "private"])
     ap.add_argument("--publish-at")
+    ap.add_argument("--thumbnail", help="JPG for a custom thumbnail (long-form; channel must be phone-verified)")
     a = ap.parse_args()
     if a.auth:
         return authorize(a.auth)
@@ -164,6 +179,12 @@ def main():
             tmp.close()
             path = tmp.name
         res = dict(upload(a.channel, path, a.title, a.description, a.category, a.privacy, a.publish_at), ok=True)
+        if a.thumbnail:
+            try:
+                set_thumbnail(a.channel, res["video_id"], a.thumbnail)
+                res["thumbnail"] = "set"
+            except Exception as e:  # noqa: BLE001
+                res["thumbnail"] = f"FAILED: {str(e)[:200]}"
     except Exception as e:  # noqa: BLE001
         res = {"ok": False, "error": str(e)[:400]}
     finally:

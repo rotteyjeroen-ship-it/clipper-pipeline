@@ -17,7 +17,15 @@ spec = {
      "number": "#4", "title": "BANNER TEXT", "say": "number-card narration", "credit": "@xqc · kick.com/xqc",
      "eq": "brightness=0.05:contrast=1.1" (optional)}, ...]
 }
-Writes <name>.mp4, <name>_cover.jpg and <name>_summary.json."""
+Writes <name>.mp4, <name>_cover.jpg and <name>_summary.json.
+
+LONG FORMAT (20 Dec 2026, Jeroen: weekly long-form video on YouTube instead of a 2nd daily Short):
+spec "format": "long" renders 1920x1080 (horizontal YouTube video, 8-12 min). Differences:
+  - "panels" may be left out: the moment then fills the frame (full source picture, small border on the blurred bg)
+  - "thumb": {"seg": <segment index>, "t": <src s>, "text": "2-4 WORDS"} -> <name>_thumb.jpg (1280x720, for YouTube)
+  - optional "intro_say" per segment is not needed: the number card narration ("say") carries the story/commentary;
+    write real commentary there (context, why it matters, a joke), that is what makes the video our own work
+  - summary gets "chapters" (YouTube chapter lines, paste into the description; first one at 0:00)"""
 import sys, os, json, subprocess, tempfile, shutil, asyncio
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render_clip as rc
@@ -25,6 +33,43 @@ from PIL import Image, ImageDraw, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
 TOP, BOTTOM = 250, 1710          # panel area
+LONG = False
+
+
+def set_format(fmt):
+    """'long' = 1920x1080 horizontal video (weekly long-form); default = 1080x1920 story cut."""
+    global W, H, TOP, BOTTOM, LONG
+    if fmt == "long":
+        W, H, TOP, BOTTOM, LONG = 1920, 1080, 180, 960, True
+
+
+def default_panels(seg):
+    st = [x for x in rc.probe(seg["src"])["streams"] if x.get("codec_type") == "video"][0]
+    return [{"crop": f"{st['width']}:{st['height']}:0:0", "box": [W - 200, BOTTOM - TOP]}]
+
+
+def stamp(t):
+    t = int(t); return f"{t // 3600}:{t % 3600 // 60:02d}:{t % 60:02d}" if t >= 3600 else f"{t // 60}:{t % 60:02d}"
+
+
+def thumbnail(spec, work, out_path):
+    """1280x720 YouTube thumbnail: the moment's frame, darkened left side, big yellow text box."""
+    th = spec["thumb"]; seg = spec["segments"][th.get("seg", 0)]
+    img = frame(seg["src"], th.get("t", seg["cuts"][0][0] + 1), os.path.join(work, "thumb_src.jpg"))
+    s = max(1280 / img.width, 720 / img.height)
+    img = img.resize((int(img.width * s), int(img.height * s)))
+    img = img.crop(((img.width - 1280) // 2, (img.height - 720) // 2, (img.width - 1280) // 2 + 1280,
+                    (img.height - 720) // 2 + 720)).convert("RGBA")
+    shade = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(shade)
+    for x in range(700):
+        d.line([(x, 0), (x, 720)], fill=(0, 0, 0, int(170 * (1 - x / 700))))
+    img.alpha_composite(shade)
+    tp = os.path.join(work, "thumb_txt.png")
+    rc.box_png(th["text"], tp, box_w=640, size=104, max_lines=3)
+    t = Image.open(tp).convert("RGBA")
+    img.alpha_composite(t, (40, (720 - t.height) // 2))
+    img.convert("RGB").save(out_path, quality=92)
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
        "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2"]
 
@@ -135,6 +180,8 @@ def seg_words(seg, total_cuts):
 def seg_clip(seg, i, work, out):
     """Render one moment: blurred bg + stacked panels (+ punch-in), banner, credit, captions."""
     src = seg["src"]
+    if not seg.get("panels"):
+        seg["panels"] = default_panels(seg)
     pieces = []
     for k, (a, b) in enumerate(seg["cuts"]):
         # split each cut at punch boundaries
@@ -194,6 +241,10 @@ def seg_clip(seg, i, work, out):
     ass = os.path.join(work, f"s{i}.ass")
     rc.CAP_Y = BOTTOM - 120
     rc.write_ass(words, ass, total)
+    if LONG:
+        a_txt = open(ass).read().replace("PlayResX: 1080\nPlayResY: 1920", f"PlayResX: {W}\nPlayResY: {H}")
+        a_txt = a_txt.replace("\\pos(540,", f"\\pos({W // 2},").replace("Archivo Black,74,", "Archivo Black,58,")
+        open(ass, "w").write(a_txt)
     fontdir = os.path.dirname(rc.font_file(rc.FONT_PATHS, rc.FONT_URL, "ArchivoBlack.ttf"))
     rc.sh("ffmpeg", "-v", "error", "-y", "-i", raw, "-vf", f"ass={ass}:fontsdir={fontdir}",
           "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", *ENC, out)
@@ -202,12 +253,14 @@ def seg_clip(seg, i, work, out):
 
 def main():
     spec = json.load(open(sys.argv[1]))
+    set_format(spec.get("format"))
     name, out_dir = spec["name"], spec.get("out_dir", "/mnt/user-data/outputs")
     voice = spec.get("voice", "kokoro:af_heart:1.1")
     os.makedirs(out_dir, exist_ok=True)
     work = tempfile.mkdtemp(prefix=f"story_{name}_")
     try:
-        clips, summary = [], {"name": name, "parts": []}
+        clips, summary = [], {"name": name, "parts": [], "chapters": []}
+        t_at = 0.0
         segs = spec["segments"]
         # hook card
         hs = segs[spec["hook"].get("bg", -1)]
@@ -217,15 +270,20 @@ def main():
         a = os.path.join(work, "hook.mp3"); d = tts(spec["hook"]["say"], voice, a) + 0.25
         clips.append(os.path.join(work, "hook.mp4")); card_clip(os.path.join(work, "hook.png"), a, d, clips[-1])
         summary["parts"].append({"card": "hook", "s": round(d, 2), "say": spec["hook"]["say"]})
+        summary["chapters"].append(f"0:00 {spec['hook'].get('chapter', 'Intro')}")
+        t_at += d
         for i, seg in enumerate(segs):
             bg = blurred_bg(frame(seg["src"], seg["cuts"][0][0] + 0.5, os.path.join(work, f"n{i}.jpg")))
             card(work, f"n{i}", bg, [(seg["number"], 200, "box"), (seg["title"], 64, "box")],
                  os.path.join(work, f"n{i}.png"))
             a = os.path.join(work, f"n{i}.mp3"); d = tts(seg["say"], voice, a) + 0.2
             clips.append(os.path.join(work, f"n{i}.mp4")); card_clip(os.path.join(work, f"n{i}.png"), a, d, clips[-1])
+            summary["chapters"].append(f"{stamp(t_at)} {seg['number']} {seg['title']}")
+            t_at += d
             out = os.path.join(work, f"seg{i}.mp4")
             total, words = seg_clip(seg, i, work, out)
             clips.append(out)
+            t_at += total
             summary["parts"].append({"card": seg["number"], "s": round(d, 2), "say": seg["say"]})
             summary["parts"].append({"segment": seg["title"], "src": os.path.basename(seg["src"]),
                                      "cuts": seg["cuts"], "s": round(total, 2), "credit": seg["credit"]})
@@ -245,6 +303,8 @@ def main():
         shutil.copy(os.path.join(work, "hook.png"), os.path.join(out_dir, f"{name}_cover.png"))
         Image.open(os.path.join(out_dir, f"{name}_cover.png")).convert("RGB").save(os.path.join(out_dir, f"{name}_cover.jpg"), quality=92)
         os.remove(os.path.join(out_dir, f"{name}_cover.png"))
+        if spec.get("thumb"):
+            thumbnail(spec, work, os.path.join(out_dir, f"{name}_thumb.jpg"))
         summary["total_s"] = round(rc.dur(final), 2)
         summary["mib"] = round(os.path.getsize(final) / 2**20, 1)
         json.dump(summary, open(os.path.join(out_dir, f"{name}_summary.json"), "w"), indent=1)

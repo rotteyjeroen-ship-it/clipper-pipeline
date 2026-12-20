@@ -16,7 +16,10 @@ HOW IT WORKS
                     "media_url": "<optional, default the job's media_url>", "first_comment": "<optional>"} ],
        "youtube": [ {"channel": "leonidadashcam123" | "dailystreamdosehq" | "ViceCityClipsDE", "title": "<title>",
                      "description": "<optional, default caption>", "category_id": "20",
-                     "media_url": "<optional, default the job's media_url>"} ]}
+                     "media_url": "<optional, default the job's media_url>",
+                     "long": true (weekly long-form video, batch 15: result url is youtu.be, not /shorts/),
+                     "thumbnail_file": "C:\\...\\thumb.jpg" or "thumbnail_url": "https://..." (optional custom
+                     thumbnail; a failure is reported in the result but never fails the upload)} ]}
   From 2 minutes before its slot, the job is published. A job more than 3 hours past its slot is not posted
   (result ok false, "expired") so the Chrome poster's fallback can take it.
 
@@ -533,6 +536,22 @@ def publish_youtube(job):
             r = ytu.upload(item["channel"], path, entry["title"],
                            entry.get("description", job.get("caption", "")), entry.get("category_id", "20"), "public")
             item.update(r, ok=True)
+            if entry.get("long"):           # weekly long-form video (batch 15): not a Short
+                item["url"] = r.get("watch_url") or item.get("url")
+            if entry.get("thumbnail_file") or entry.get("thumbnail_url"):  # custom thumbnail; never fails the upload
+                try:
+                    tp = entry.get("thumbnail_file")
+                    if not tp:
+                        tp = os.path.join(TMP, f"{job['id']}-thumb.jpg")
+                        with urllib.request.urlopen(entry["thumbnail_url"], timeout=120) as resp, open(tp, "wb") as fh:
+                            fh.write(resp.read())
+                    ytu.set_thumbnail(item["channel"], r["video_id"], tp)
+                    item["thumbnail"] = "set"
+                    if not entry.get("thumbnail_file"):
+                        os.remove(tp)
+                except Exception as e:  # noqa: BLE001
+                    item["thumbnail"] = f"FAILED: {scrub(e)[:200]} (channel phone-verified? youtube.com/verify)"
+                    log(f"  youtube {item['channel']} thumbnail failed: {item['thumbnail']}")
             if r.get("privacy") != "public":
                 item["warning"] = f"uploaded but YouTube set it to {r.get('privacy')}; check the channel's upload defaults"
             log(f"  youtube {item['channel']} ok: {item['url']} ({r.get('privacy')})")

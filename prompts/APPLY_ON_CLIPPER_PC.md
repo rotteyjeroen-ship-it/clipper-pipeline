@@ -1,6 +1,6 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
-## BATCH 15: written 20 Dec 2026 11:30, STATUS: NOT APPLIED YET
+## BATCH 15: written 20 Dec 2026 11:30 (P4 weekly long video added 11:35), STATUS: NOT APPLIED YET
 Why: Jeroen (20 Dec 2026): the 18 Dec story cut on dailystreamdosehq Instagram was flagged unoriginal too, so
 "put all [Instagram] effort into YouTube; if no campaigns, continue the growth in the hopes that we can bid on higher
 tickets soon". Also: most Content Rewards campaigns have a minimum payout per clip (min payout / rate = views a clip
@@ -13,8 +13,8 @@ Apply: in a chat on the clipper PC say "apply batch 15 in clipper-pipeline/promp
 ### P1. Live clip maker (+ Daily clip batch if it is on)
 Replace the batch 14 INSTAGRAM PAUSE text (and any batch 15 "1 story cut a day" idea from batch 14's notes) with:
 "YOUTUBE ONLY (20 Dec 2026): no Instagram for any account, no story cuts. Every channel gets 1 YouTube Short a day
-(leonidadashcam123 21:00, Vice City Clips DE HQ 18:00); dailystreamdosehq gets 2 (02:00 and 23:00, its best slots),
-using the token budget Instagram/story cuts used to take. Pick follow-ups of what wins on YouTube: read
+(leonidadashcam123 21:00, Vice City Clips DE HQ 18:00, dailystreamdosehq 02:00, its best slot). No second daily
+Short: that token budget goes to the weekly long-form video (P4). Pick follow-ups of what wins on YouTube: read
 state/stats_summary.md 'by streamer' and 'top 3' first (xQc AI-agent rants, CaseOh, Jynxzi, Dom are the current
 winners) and prefer the same streamer/topic. Never re-upload the same clip to the same or another of our channels
 (YouTube's reused-content rule blocks monetization later). The dailystreamdosehq Facebook Page reel still goes out."
@@ -31,6 +31,34 @@ Keep everything else word for word.
 ### P3. Clipping HQ check (Mon + Thu)
 Add one line to its notes: "Campaign reach: our 14-day median YouTube views per lane vs the easiest 'Higher tickets'
 campaign in state/cr/summary.md (e.g. 'streamer lane: median 1,368, easiest higher ticket needs 3,000')."
+
+### P4. NEW scheduled task "Weekly long video" (Jeroen, 20 Dec 2026: "drop the 2nd daily clip and let's have the weekly video", token use stays flat)
+First update the uploader: download scripts/pc_uploader.py, scripts/yt_upload.py and scripts/story_cut.py from main
+over the copies in C:\Users\clipper\Clipper (uploader folder for the first two; wherever story_cut.py/render_clip.py
+live for the clip tasks). Then create a scheduled task on this PC (requires this computer, Sonnet, C:\Users\clipper
+attached), Saturdays 20:13 Brussels, with this prompt:
+"Weekly long-form video for the dailystreamdosehq YouTube channel (horizontal, 8-11 min, Kokoro af_heart narration).
+1. Pick 6-8 moments of the past 7 days: start from the week's dailystreamdosehq Shorts with the most YouTube views
+   (state/stats_summary.md on GitHub main), add strong unused candidates of the same streamers. Prefer one theme if
+   the week allows ('xQc vs his AI agents', 'CaseOh's week'), else 'The wildest stream moments this week'.
+2. Use the original stream sources (the files the Shorts were cut from; re-fetch with yt-dlp as a Python module if
+   gone). Give each moment 40-80 s of source, with the build-up the Short cut away.
+3. Write the narration: hook 15-25 s (why watch to the end), and per moment a number-card 'say' of 40-80 words of
+   REAL commentary (context: who, what led up to it, why it's funny or matters, a callback). This commentary is what
+   makes it our own video for YouTube; never just read the caption. Outro: ask to subscribe for next week's.
+4. Render with story_cut.py, spec \"format\": \"long\", voice kokoro:af_heart:1.1, panels left out (full frame),
+   countdown numbering #N..#1, best moment last, \"thumb\" on the best moment's most expressive frame with 2-4 words.
+   Check 3 stills (hook, a moment, outro) and the thumbnail before queuing.
+5. Title (max 70 chars, curiosity, streamer name first), description: 2 lines of summary, the summary's 'chapters'
+   lines, then one credit line per streamer (channel links), no hashtag spam.
+6. Queue a pc_uploader job: slot Sunday 19:00 Brussels, video_file = the render, youtube entry
+   {channel dailystreamdosehq, title, description, category_id 24, long: true, thumbnail_file}. No Instagram, no
+   Buffer, no Content Rewards submission unless a joined campaign covers every streamer in it.
+   FIRST VIDEO ONLY: queue it with status needs_ok and send Jeroen the render + thumbnail (Claude chat on this PC);
+   he checks it before it goes public. From the second week on: queue it directly.
+7. Log it in data/clips/used (id 'dsd_weekly_<YYYY-MM-DD>', every source cut listed) so its moments aren't reused as
+   new Shorts."
+If the thumbnail result says FAILED: the channel needs phone verification once (youtube.com/verify, Jeroen).
 
 When done, reply with one line per part: changed / unchanged / failed (why), then mark this batch APPLIED here.
 
