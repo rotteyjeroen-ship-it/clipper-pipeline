@@ -1,12 +1,12 @@
 {
  "Boeshi": {
   "live": true,
-  "title": "Streaming in india 2026-12-20 10:26",
+  "title": "Streaming in india 2026-12-20 10:30",
   "lane": "gta",
   "campaign": "boeshi-gta6",
   "live_since": "2026-12-20T10:26:07+00:00",
   "last_vod": "2963857475",
-  "checked_at": "2026-12-20T10:26:07+00:00"
+  "checked_at": "2026-12-20T10:30:33+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2962715366",
-  "checked_at": "2026-12-20T10:26:08+00:00"
+  "checked_at": "2026-12-20T10:30:35+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2963221088",
-  "checked_at": "2026-12-20T10:26:10+00:00"
+  "checked_at": "2026-12-20T10:30:36+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a28fcc-7170-75a6-b49e-bc0c8ca3707f",
-  "checked_at": "2026-12-20T10:26:10+00:00"
+  "checked_at": "2026-12-20T10:30:37+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,7 +42,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2963591977",
-  "checked_at": "2026-12-20T10:26:12+00:00"
+  "checked_at": "2026-12-20T10:30:38+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,7 +51,7 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a28769-f188-7f91-b0a5-5970dbad773e",
-  "checked_at": "2026-12-20T10:26:12+00:00"
+  "checked_at": "2026-12-20T10:30:38+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2963214793",
-  "checked_at": "2026-12-20T10:26:14+00:00"
+  "checked_at": "2026-12-20T10:30:40+00:00"
  }
 }
