@@ -557,6 +557,54 @@
    "clips_online": 43,
    "views": 23448,
    "posted_7d": 6
+  },
+  {
+   "date": "2026-12-20",
+   "acct": "fb_dsd",
+   "followers": 1,
+   "clips_online": 7,
+   "views": 9,
+   "posted_7d": 4
+  },
+  {
+   "date": "2026-12-20",
+   "acct": "ig_dsd",
+   "followers": 6,
+   "clips_online": 18,
+   "views": 2012,
+   "posted_7d": 5
+  },
+  {
+   "date": "2026-12-20",
+   "acct": "ig_leo",
+   "followers": 0,
+   "clips_online": 47,
+   "views": 2162,
+   "posted_7d": 4
+  },
+  {
+   "date": "2026-12-20",
+   "acct": "yt_de",
+   "followers": 0,
+   "clips_online": 9,
+   "views": 7780,
+   "posted_7d": 4
+  },
+  {
+   "date": "2026-12-20",
+   "acct": "yt_dsd",
+   "followers": 6,
+   "clips_online": 21,
+   "views": 33608,
+   "posted_7d": 7
+  },
+  {
+   "date": "2026-12-20",
+   "acct": "yt_leo",
+   "followers": 4,
+   "clips_online": 44,
+   "views": 24566,
+   "posted_7d": 7
   }
  ]
 }
