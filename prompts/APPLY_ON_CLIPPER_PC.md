@@ -1,6 +1,6 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
-## BATCH 16: written 20 Dec 2026 16:05, STATUS: NOT APPLIED YET. THE LAST BATCH THAT NEEDS THE CLIPPER PC.
+## BATCH 16: written 20 Dec 2026 16:05, STATUS: APPLIED on 20 Dec 2026 (16:05-16:20 Brussels) from a chat on the clipper PC. That chat had no shell, so pc_save_prompt.py was copied to the uploader folder (Q1) but the task files were pushed to prompts/tasks/ from the chat's cloud side (same result). Converted to the LOADER (re-signed by DESKTOP-B98PMAG): live-clip-maker, chrome-poster, live-check, clipping-hq-check, campaign-scout, clipping-opus-fallback (its file says to read prompts/tasks/<slug>.md behind a loader). Paused, not converted: Daily clip batch, Clip link submitter, Instagram API pusher (cloud), Vyro checks, Weekly YouTube compilation. "Weekly long video" created with the loader (trig_01X1vg1gMxvTYogTA4giQ8s3, Sat 20:13); it was created on Opus, and Claude can't change the model of a task bound to a computer, so Jeroen switches it to Sonnet in the desktop app (Edit → model).
 Why: Jeroen (20 Dec 2026): "Isn't there any way which we could setup so I don't need to manually ask this on the
 clipper pc?", then, after being told this means later instruction changes no longer get reviewed on the clipper PC:
 "I want the loader". A new prompt for a task that requires this computer only takes effect after approval in a chat
@@ -49,7 +49,7 @@ Vice City Clips DE HQ, the Daily Stream Dose Facebook Page); never act in the wo
 One line per task: converted / old prompt kept (why). Then mark batches 15 and 16 APPLIED here (or tell Claude in chat).
 From now on Claude edits prompts/tasks/*.md directly; this APPLY file is only needed again if a loader itself must change.
 
-## BATCH 15: written 20 Dec 2026 11:30 (P4 weekly long video added 11:35), STATUS: NOT APPLIED YET
+## BATCH 15: written 20 Dec 2026 11:30 (P4 weekly long video added 11:35), STATUS: APPLIED on 20 Dec 2026 (16:05-16:20 Brussels) together with batch 16: P1 in prompts/tasks/live-clip-maker.md (Daily clip batch is off: unchanged); P2 in prompts/tasks/campaign-scout.md; P3 in prompts/tasks/clipping-hq-check.md; P4 pc_uploader.py + yt_upload.py (uploader folder) and story_cut.py (C:\Users\clipper\Clipper\story) updated from main, task "Weekly long video" created
 Why: Jeroen (20 Dec 2026): the 18 Dec story cut on dailystreamdosehq Instagram was flagged unoriginal too, so
 "put all [Instagram] effort into YouTube; if no campaigns, continue the growth in the hopes that we can bid on higher
 tickets soon". Also: most Content Rewards campaigns have a minimum payout per clip (min payout / rate = views a clip
