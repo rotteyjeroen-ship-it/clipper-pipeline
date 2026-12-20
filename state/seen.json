@@ -350,7 +350,7 @@
   "status": "done"
  },
  "Boeshi/2963857475": {
-  "status": "live",
-  "since": "2026-12-20T10:26:07+00:00"
+  "status": "skipped",
+  "why": "title"
  }
 }
