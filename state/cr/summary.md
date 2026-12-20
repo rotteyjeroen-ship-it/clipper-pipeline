@@ -1,5 +1,5 @@
-# Content Rewards campaigns (2026-12-20 04:57 Brussels)
-Public campaign API, no login. 812 listed campaigns, 663 active with budget on Instagram/YouTube/Facebook, 0 new since the last run. Rates are $ per 1K views.
+# Content Rewards campaigns (2026-12-20 08:17 Brussels)
+Public campaign API, no login. 809 listed campaigns, 661 active with budget on Instagram/YouTube/Facebook, 3 new since the last run. Rates are $ per 1K views.
 Not in here: our own campaigns, submissions and earnings (logged-in only: pc_housekeeping.py / Chrome), and 'submissions closed' (such a campaign can still say Active).
 
 ## PROBLEMS
@@ -7,34 +7,34 @@ Not in here: our own campaigns, submissions and earnings (logged-in only: pc_hou
 
 ## Shortlist: GTA 6 lane (leonidadashcam123, German channel)
 rank by $/1K on our platforms × budget left (capped at $3K); ★ = new since last run
-- Turning GTA Characters Into Cash (Bounty) [cpm]: IN $1.50, TI $1.50, $11,773 left of $12,600, ~152.8 days of budget at $77/day https://contentrewards.com/c/campaigns/749b47da-47bb-4122-8bb3-1b4a60d8f0d5
+- Turning GTA Characters Into Cash (Bounty) [cpm]: IN $1.50, TI $1.50, $11,772 left of $12,600, ~155.1 days of budget at $76/day https://contentrewards.com/c/campaigns/749b47da-47bb-4122-8bb3-1b4a60d8f0d5
 - Ishowspeed spotted with Rayhaan (Rayhaan Perfumes) [cpm]: IN $1.50, TI $1.50, $2,000 left of $2,000, application needed, pre-approval https://contentrewards.com/c/campaigns/9dedcdfc-7e4d-4e56-8036-846bfdbdc676
 
 ## Shortlist: Streamer & IRL lane (dailystreamdosehq)
 rank by $/1K on our platforms × budget left (capped at $3K); ★ = new since last run
-- Gurudev Podcast Clipping (Clip Farm) [cpm]: IN $1.25, YO $1.25, X $1.25, $7,765 left of $9,600, ~34.1 days of budget at $228/day https://contentrewards.com/c/campaigns/cfdca3fe-26df-4679-bae7-7ed4542a2703
-- $5,000 Clixmas x Buffalo Wild Wings Campaign (Reach) [cpm]: IN $1.25, YO $1.25, TI $1.25, X $1.25, $4,450 left of $5,000, ~4050.0 days of budget at $1/day https://contentrewards.com/c/campaigns/78632a7e-a207-495a-aeae-aecaad4fa3c3
+- Gurudev Podcast Clipping (Clip Farm) [cpm]: IN $1.25, YO $1.25, X $1.25, $7,746 left of $9,600, ~35.6 days of budget at $218/day https://contentrewards.com/c/campaigns/cfdca3fe-26df-4679-bae7-7ed4542a2703
+- $5,000 Clixmas x Buffalo Wild Wings Campaign (Reach) [cpm]: IN $1.25, YO $1.25, TI $1.25, X $1.25, $2,840 left of $5,000, ~5.1 days of budget at $559/day https://contentrewards.com/c/campaigns/78632a7e-a207-495a-aeae-aecaad4fa3c3
 - Hoodrich Clipping | $1.00 CPM (Hype Media) [cpm]: IN $1.00, YO $1.00, FA $1.00, TI $1.00, $4,163 left of $5,000, ~14502.7 days of budget at $0/day https://contentrewards.com/c/campaigns/60e19a6d-066c-4090-8728-02eb6bd789ef
-- $15,000 CORE GAMING Campaign (Reach) [cpm]: IN $1.00, YO $1.00, TI $1.00, X $1.00, $3,080 left of $19,409, ~2.0 days of budget at $1520/day https://contentrewards.com/c/campaigns/b0614c84-a926-4237-bf28-6ba7f768d436
+- $15,000 CORE GAMING Campaign (Reach) [cpm]: IN $1.00, YO $1.00, TI $1.00, X $1.00, $3,016 left of $19,409, ~2.1 days of budget at $1466/day https://contentrewards.com/c/campaigns/b0614c84-a926-4237-bf28-6ba7f768d436
 - $4,000 Nalopia & Jacque Gaming Campaign (Reach) [cpm]: IN $1.00, YO $1.00, TI $1.00, X $1.00, $4,000 left of $4,000 https://contentrewards.com/c/campaigns/97924902-e644-4a71-9215-2b6ac8505e3d
-- $5,000 Read The Room x CLIX Campaign (Reach) [cpm]: IN $1.00, YO $1.00, TI $1.00, X $1.00, $4,597 left of $5,000, ~54.9 days of budget at $84/day https://contentrewards.com/c/campaigns/546a86df-1be3-4e5f-9fc0-15200b0336cf
-- $10,000 Girlies Cup Clipping Campaign (Reach) [cpm]: IN $1.00, YO $1.00, TI $1.00, X $0.75, $7,750 left of $10,000, ~54.8 days of budget at $141/day https://contentrewards.com/c/campaigns/c738ec68-3846-448c-8042-de5cae33cc4a
+- $5,000 Read The Room x CLIX Campaign (Reach) [cpm]: IN $1.00, YO $1.00, TI $1.00, X $1.00, $4,596 left of $5,000, ~61.9 days of budget at $74/day https://contentrewards.com/c/campaigns/546a86df-1be3-4e5f-9fc0-15200b0336cf
+- $10,000 Girlies Cup Clipping Campaign (Reach) [cpm]: IN $1.00, YO $1.00, TI $1.00, X $0.75, $7,746 left of $10,000, ~59.3 days of budget at $131/day https://contentrewards.com/c/campaigns/c738ec68-3846-448c-8042-de5cae33cc4a
 - $8,500 Absorber Fortnite Campaign (Reach) [cpm]: IN $1.00, YO $1.00, TI $1.00, $8,500 left of $8,500 https://contentrewards.com/c/campaigns/4f0a64cd-3751-45cd-bb68-5e6fa74b07d6
-- Nogla $5,000 Clipping Campaign (Reach) [cpm]: IN $2.00, YO $2.00, TI $2.00, X $2.00, $1,468 left of $5,000, ~15.9 days of budget at $92/day https://contentrewards.com/c/campaigns/ae573d30-b451-4d3b-ac9b-2cd3f72edd11
-- Mo Gawdat on AI & the Global South | $2/1K (Global Southing Podcast) [cpm]: IN $2.00, YO $2.00, TI $2.00, $1,328 left of $1,950, ~36.9 days of budget at $36/day https://contentrewards.com/c/campaigns/d19077f3-1249-4292-8cd8-efd0a01542bd
-- $7,500 Emiru Clipping Campaign (Reach) [cpm]: IN $2.00, YO $2.00, TI $2.00, X $2.00, $1,203 left of $7,500, ~2668.8 days of budget at $0/day https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620
+- Mo Gawdat on AI & the Global South | $2/1K (Global Southing Podcast) [cpm]: IN $2.00, YO $2.00, TI $2.00, $1,309 left of $1,950, ~29.9 days of budget at $44/day https://contentrewards.com/c/campaigns/d19077f3-1249-4292-8cd8-efd0a01542bd
+- $7,500 Emiru Clipping Campaign (Reach) [cpm]: IN $2.00, YO $2.00, TI $2.00, X $2.00, $1,203 left of $7,500, ~2822.2 days of budget at $0/day https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620
 - Streamer Reactions to YoDogg's New Song (Nero) [cpm]: IN $1.50, TI $1.50, $1,500 left of $1,500, pre-approval https://contentrewards.com/c/campaigns/30468fe3-dd77-4036-a113-cdbf176caca5
 - BLOND:ISH Stream Highlights Clipping 1 (BLOND:ISH) [cpm]: IN $2.50, YO $2.50, TI $2.50, $819 left of $1,000 https://contentrewards.com/c/campaigns/509d76a7-942d-4ad6-a60c-930e1112eb31
-- Winning Friends Podcast Clipping (Sweep Clipping International) [cpm]: IN $3.00, YO $3.00, TI $3.00, $667 left of $2,000, ~4.0 days of budget at $167/day https://contentrewards.com/c/campaigns/1845ff40-a3ea-4e43-b8be-bc97e648723f
 - Before Midnight: Interactive Creator Challenge (Zero Streaming) [cpm]: IN $2.00, YO $2.00, TI $2.00, $1,000 left of $1,000 https://contentrewards.com/c/campaigns/27dadd54-7a6c-4ca6-b21f-b651dcc1e5c1
+- Winning Friends Podcast Clipping (Sweep Clipping International) [cpm]: IN $3.00, YO $3.00, TI $3.00, $665 left of $2,000, ~4.0 days of budget at $165/day https://contentrewards.com/c/campaigns/1845ff40-a3ea-4e43-b8be-bc97e648723f
+- Higgsfield 20VC Clipping (Clip Farm) [cpm]: IN $1.00, YO $1.00, $1,937 left of $4,000, ~201.6 days of budget at $10/day https://contentrewards.com/c/campaigns/1ccf8238-ca36-4ff3-a6d1-76956d865ada
 
 ## Shortlist: Film / TV / music (alert-only lane; also GTA 'use our song' campaigns)
 rank by $/1K on our platforms × budget left (capped at $3K); ★ = new since last run
 - Buzzlytics | Campaign tracking on autopilot (Buzzlytics) [cpm]: IN $2.00, YO $20.00, TI $2.00, X $6.00, $1,000 left of $1,000 https://contentrewards.com/c/campaigns/119c41c6-3e2f-4791-8759-8d23d953fbf7
 - Juice vs. Any Model (Fable, Opus, Astra) (Juice) [cpm]: IN $4.00, YO $4.00, TI $4.00, X $4.00, $3,880 left of $3,880 https://contentrewards.com/c/campaigns/ba60c18b-5dfd-4171-8556-ed5e7cbba444
-- Cloud Girl Movie Clipping (Eclipse) [cpm]: IN $3.50, TI $3.50, $21,963 left of $27,333, ~11.0 days of budget at $1995/day https://contentrewards.com/c/campaigns/97fc912b-9c74-4b32-91cf-6e944f87f878
-- Mumford & Sons / Chris Stapleton Live Performance (The Clip Ship) [cpm]: IN $2.00, YO $2.00, TI $2.00, $5,812 left of $12,431, ~58.6 days of budget at $99/day https://contentrewards.com/c/campaigns/ab601e43-9404-4375-8e1e-2b49db1aef26
-- Atomic Heart: The CUBE - Trailer Reaction (Clip Farm) [cpm]: IN $2.00, YO $2.00, TI $2.00, $6,238 left of $20,000, ~2.5 days of budget at $2533/day https://contentrewards.com/c/campaigns/d3f04fab-f89e-4aa4-9f69-83f0a70453aa
-- Gameful [ROBLOX] (BloxClips) [cpm]: IN $2.00, YO $2.00, TI $2.00, $3,486 left of $5,000, ~9.0 days of budget at $389/day https://contentrewards.com/c/campaigns/bec622f6-681c-4243-a60d-d3463c7c746d
-- Bill Pay London Show Clipping (The Clip Ship) [cpm]: IN $2.00, YO $2.00, TI $2.00, $13,924 left of $14,040, ~760.0 days of budget at $18/day https://contentrewards.com/c/campaigns/94a07eb1-e165-4a23-98ba-41094589c3d9
+- Cloud Girl Movie Clipping (Eclipse) [cpm]: IN $3.50, TI $3.50, $21,904 left of $27,333, ~18.7 days of budget at $1171/day https://contentrewards.com/c/campaigns/97fc912b-9c74-4b32-91cf-6e944f87f878
+- Mumford & Sons / Chris Stapleton Live Performance (The Clip Ship) [cpm]: IN $2.00, YO $2.00, TI $2.00, $5,808 left of $12,431, ~58.8 days of budget at $99/day https://contentrewards.com/c/campaigns/ab601e43-9404-4375-8e1e-2b49db1aef26
+- Atomic Heart: The CUBE - Trailer Reaction (Clip Farm) [cpm]: IN $2.00, YO $2.00, TI $2.00, $6,065 left of $20,000, ~2.4 days of budget at $2545/day https://contentrewards.com/c/campaigns/d3f04fab-f89e-4aa4-9f69-83f0a70453aa
+- Gameful [ROBLOX] (BloxClips) [cpm]: IN $2.00, YO $2.00, TI $2.00, $3,449 left of $5,000, ~8.6 days of budget at $399/day https://contentrewards.com/c/campaigns/bec622f6-681c-4243-a60d-d3463c7c746d
+- Bill Pay London Show Clipping (The Clip Ship) [cpm]: IN $2.00, YO $2.00, TI $2.00, $13,923 left of $14,040, ~910.6 days of budget at $15/day https://contentrewards.com/c/campaigns/94a07eb1-e165-4a23-98ba-41094589c3d9
 - Tony Rx (Tony Rx) [cpm]: IN $2.00, YO $2.00, TI $2.00, X $2.00, $5,000 left of $5,000, pre-approval https://contentrewards.com/c/campaigns/ab0574be-4071-4e22-92d3-51e7a0bf1af9
