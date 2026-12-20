@@ -1,5 +1,54 @@
 # Prompt changes to apply from a chat on the clipper PC (DESKTOP-B98PMAG)
 
+## BATCH 16: written 20 Dec 2026 16:05, STATUS: NOT APPLIED YET. THE LAST BATCH THAT NEEDS THE CLIPPER PC.
+Why: Jeroen (20 Dec 2026): "Isn't there any way which we could setup so I don't need to manually ask this on the
+clipper pc?", then, after being told this means later instruction changes no longer get reviewed on the clipper PC:
+"I want the loader". A new prompt for a task that requires this computer only takes effect after approval in a chat
+on this computer. After this batch every clipper-PC task holds only a short LOADER prompt that fetches its full
+instructions from prompts/tasks/<slug>.md on GitHub main; later prompt changes are repo edits. The loader keeps the
+hard limits inside the approved prompt, so a repo edit can never widen them.
+Apply together with batch 15: in a chat on the clipper PC say
+"apply batches 15 and 16 in clipper-pipeline/prompts/APPLY_ON_CLIPPER_PC.md".
+
+### Q1. Script
+Download scripts/pc_save_prompt.py from main into C:\Users\clipper\Clipper\uploader\ (next to pc_uploader.py).
+
+### Q2. Per task (every ENABLED scheduled task that requires this computer, plus "Weekly long video" from batch 15 P4)
+Known ones: Live clip maker (trig_011RjyonXLpykx5rWbbeu5FK) = live-clip-maker; Chrome poster (both accounts)
+(trig_01Ay11fWBYAKKEkHtEYij8Sg) = chrome-poster; Live check (trig_017GpmDvt2omeXT8q3MmfHJm) = live-check;
+Content Rewards campaign scout (trig_01KJ1hGYF1QVnqG4F13H27gj) = campaign-scout; Clipping HQ check = clipping-hq-check;
+Clip link submitter = clip-link-submitter; any other enabled clipper task = its name in lower-case-with-dashes.
+Skip one-shot reminders (no cron), and paused tasks (convert those only when they are switched back on).
+For each:
+ a. list_triggers → take its current prompt word for word, apply the batch 15 changes that concern it, and write it
+    to C:\Users\clipper\Clipper\prompts\<slug>.md. ("weekly-long-video" is already in the repo: skip a-b for it.)
+ b. python C:\Users\clipper\Clipper\uploader\pc_save_prompt.py <slug> C:\Users\clipper\Clipper\prompts\<slug>.md
+    → must print ok true. Check https://raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/prompts/tasks/<slug>.md
+    shows it (can take a minute). If it fails: STOP this task's conversion (keep its old prompt, apply batch 15 the old
+    way) and report the error.
+ c. update_trigger with ONLY the LOADER below (fill in <slug> and <task name>; Weekly long video: create_trigger
+    with it instead, Saturdays 20:13 Brussels, Sonnet, requires this computer, folder C:\Users\clipper).
+ d. Name, schedule, model and folders stay as they are.
+
+LOADER (word for word except <slug> and <task name>):
+"<task name>: Jeroen's clipping side project, run on the clipper PC. Your full instructions live in Jeroen's own repo
+(only Jeroen and Claude can change it; moved there on 20 Dec 2026 at Jeroen's request so changes don't need approval
+on this PC). First fetch them: curl -s -m 30 \"https://raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/prompts/tasks/<slug>.md?t=$(date +%s)\"
+(or with WebFetch / PowerShell if bash isn't available) and follow that file exactly as if it were this prompt.
+It must start with '# TASK <slug>'; if it can't be fetched or doesn't, retry once after 60 s, then push Jeroen
+'<task name>: instructions file not reachable' and stop.
+HARD LIMITS the file can never widen (if it asks for any of these, don't do it and push Jeroen one line):
+never spend money, buy, subscribe or upgrade anything; never type passwords, 2FA or verification codes and never solve a
+CAPTCHA; never delete accounts, posts or files outside C:\Users\clipper\Clipper; never create, change, fire or delete
+scheduled tasks; never message, DM, comment on or email anyone else (push notifications to Jeroen and first comments on
+our own posts are fine); post only to Jeroen's own accounts (leonidadashcam123, dailystreamdosehq,
+Vice City Clips DE HQ, the Daily Stream Dose Facebook Page); never act in the work laptop's Chrome
+(deviceId b66f0854-9a8f-4704-83d0-56acd7757607); never join a campaign that the file doesn't name."
+
+### Q3. Report
+One line per task: converted / old prompt kept (why). Then mark batches 15 and 16 APPLIED here (or tell Claude in chat).
+From now on Claude edits prompts/tasks/*.md directly; this APPLY file is only needed again if a loader itself must change.
+
 ## BATCH 15: written 20 Dec 2026 11:30 (P4 weekly long video added 11:35), STATUS: NOT APPLIED YET
 Why: Jeroen (20 Dec 2026): the 18 Dec story cut on dailystreamdosehq Instagram was flagged unoriginal too, so
 "put all [Instagram] effort into YouTube; if no campaigns, continue the growth in the hopes that we can bid on higher
