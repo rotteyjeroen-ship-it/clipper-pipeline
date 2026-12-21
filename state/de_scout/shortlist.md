@@ -1,21 +1,21 @@
-# German GTA 6 streamer scout — 2026-12-14
+# German GTA 6 streamer scout — 2026-12-21
 
-Days of data: 12 (growth needs ~28 for a full before/after; under 14 = early signal only). Band: 30-1000 avg viewers, at least 6 h and 3 days of GTA 6 in the last 14 days.
+Days of data: 19 (growth needs ~28 for a full before/after; under 14 = early signal only). Band: 30-1000 avg viewers, at least 6 h and 3 days of GTA 6 in the last 14 days.
 
 | # | Streamer | Avg / peak | Hours (days) | Followers | Foll. growth 14d | Viewer growth | Other clip channels | Score |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [soviasoela](https://twitch.tv/soviasoela) | 75 / 290 | 18 (7) | 828 | +55.6% | – | 0 | 61.2 |
-| 2 | [urluvkami](https://twitch.tv/urluvkami) | 176 / 258 | 19 (6) | 1930 | +54.1% | – | 0 | 56.5 |
-| 3 | [marco_lovic_](https://twitch.tv/marco_lovic_) | 32 / 54 | 10 (6) | 1076 | +47.1% | – | 0 | 37.0 |
-| 4 | [gleggmire247](https://twitch.tv/gleggmire247) | 42 / 217 | 25 (3) | 1562 | +38.6% | – | 0 | 33.0 |
-| 5 | [malinskaa](https://twitch.tv/malinskaa) | 62 / 123 | 15 (11) | 1692 | +111.5% | – | 3 | 27.9 |
-| 6 | [brateeraa](https://twitch.tv/brateeraa) | 67 / 351 | 11 (3) | 464 | +39.8% | – | 0 | 26.2 |
-| 7 | [LunaaPalomaa](https://twitch.tv/lunaapalomaa) | 57 / 114 | 10 (5) | 694 | +24.5% | – | 0 | 18.1 |
-| 8 | [WhoizSaint](https://twitch.tv/whoizsaint) | 304 / 438 | 28 (10) | 2822 | +9.8% | – | 0 | 14.0 |
-| 9 | [Dili](https://twitch.tv/dili) | 268 / 414 | 25 (5) | 15575 | +12.0% | – | 0 | 13.1 |
-| 10 | [CuzImLenaa](https://twitch.tv/cuzimlenaa) | 43 / 56 | 106 (10) | 320 | +7.4% | – | 0 | 11.1 |
-| 11 | [diesalzigepommes](https://twitch.tv/diesalzigepommes) | 30 / 44 | 27 (8) | 1208 | +7.4% | – | 0 | 10.4 |
-| 12 | [domenic_afn](https://twitch.tv/domenic_afn) | 45 / 267 | 10 (4) | 722 | +26.7% | – | 1 | 9.2 |
-| 13 | [mrnipsn](https://twitch.tv/mrnipsn) | 63 / 72 | 12 (6) | 1560 | +20.8% | – | 1 | 8.8 |
-| 14 | [ginaumbelina](https://twitch.tv/ginaumbelina) | 124 / 210 | 18 (6) | 3794 | +19.9% | – | 2 | 6.7 |
-| 15 | [katebionic](https://twitch.tv/katebionic) | 81 / 172 | 15 (8) | 1392 | +11.8% | – | 1 | 5.9 |
+| 1 | [lati_twitch](https://twitch.tv/lati_twitch) | 51 / 337 | 7 (4) | 2405 | +10831.8% | +6002.9% | 1 | 3477.6 |
+| 2 | [TimmeyCrew](https://twitch.tv/timmeycrew) | 43 / 68 | 21 (7) | 1868 | +2987.2% | – | 1 | 1792.3 |
+| 3 | [fabiovamoz](https://twitch.tv/fabiovamoz) | 48 / 120 | 55 (14) | 698 | +267.4% | +685.5% | 0 | 626.1 |
+| 4 | [olyabay](https://twitch.tv/olyabay) | 41 / 94 | 39 (10) | 326 | +102.5% | +129.6% | 0 | 250.9 |
+| 5 | [MassiEats](https://twitch.tv/massieats) | 155 / 2600 | 19 (5) | 27 | +237.5% | +12262.1% | 1 | 184.5 |
+| 6 | [Hafentoast](https://twitch.tv/hafentoast) | 55 / 756 | 21 (11) | 3767 | +0.2% | +239.9% | 0 | 144.2 |
+| 7 | [AchAnnie](https://twitch.tv/achannie) | 44 / 139 | 57 (10) | 3158 | +4.8% | +131.4% | 0 | 105.8 |
+| 8 | [AustriansHope](https://twitch.tv/austrianshope) | 142 / 1090 | 48 (9) | 38285 | +0.1% | +135.4% | 0 | 101.7 |
+| 9 | [EiKaRRRamba](https://twitch.tv/eikarrramba) | 127 / 166 | 28 (10) | 56302 | -0.0% | +105.4% | 0 | 75.5 |
+| 10 | [kingmorteezy](https://twitch.tv/kingmorteezy) | 84 / 197 | 16 (6) | 716 | +141.8% | – | 1 | 67.8 |
+| 11 | [svoozz](https://twitch.tv/svoozz) | 191 / 307 | 11 (4) | 4680 | +93.1% | – | 0 | 66.0 |
+| 12 | [FloydSchov](https://twitch.tv/floydschov) | 250 / 379 | 51 (13) | 55357 | +0.5% | +85.4% | 0 | 64.8 |
+| 13 | [WhoizSaint](https://twitch.tv/whoizsaint) | 359 / 438 | 19 (5) | 2822 | +16.3% | +91.1% | 0 | 58.9 |
+| 14 | [malinskaa](https://twitch.tv/malinskaa) | 121 / 168 | 23 (11) | 2001 | +68.5% | +279.5% | 4 | 52.7 |
+| 15 | [DanielSchueler](https://twitch.tv/danielschueler) | 143 / 286 | 8 (4) | 588 | +4.7% | +974.4% | 1 | 50.5 |
