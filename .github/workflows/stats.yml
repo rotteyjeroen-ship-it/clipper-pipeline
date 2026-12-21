@@ -2,7 +2,11 @@ name: clip-stats
 
 on:
   schedule:
-    - cron: "10 9,14 * * *"    # 10:10 and 15:10 Brussels (winter), just before the Clipping HQ checks
+    # GitHub starts scheduled runs late (30-137 min measured 1-20 Dec 2026), so never plan a run "just before" its reader.
+    # The Clipping HQ check reads the digest at 10:40 Brussels (09:40 UTC winter, 08:40 UTC summer).
+    - cron: "47 5 * * *"       # 06:47 Brussels (winter): the morning stats
+    - cron: "17 7 * * *"       # 08:17 Brussels (winter): backup + fresher numbers; in by 10:40 even when 137 min late
+    - cron: "10 14 * * *"      # 15:10 Brussels (winter): afternoon stats
   workflow_dispatch:
 
 concurrency:
