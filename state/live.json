@@ -6,16 +6,16 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2963857475",
-  "checked_at": "2026-12-21T05:56:49+00:00"
+  "checked_at": "2026-12-21T07:18:23+00:00"
  },
  "CaseOh": {
-  "live": true,
+  "live": false,
   "title": "🟨LOSING MY MIND🟨",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-21T03:53:52+00:00",
+  "live_since": null,
   "last_vod": "2962715366",
-  "checked_at": "2026-12-21T05:56:51+00:00"
+  "checked_at": "2026-12-21T07:18:24+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2964372854",
-  "checked_at": "2026-12-21T05:56:52+00:00"
+  "checked_at": "2026-12-21T07:18:25+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a28fcc-7170-75a6-b49e-bc0c8ca3707f",
-  "checked_at": "2026-12-21T05:56:53+00:00"
+  "checked_at": "2026-12-21T07:18:25+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2964358650",
-  "checked_at": "2026-12-21T05:56:54+00:00"
+  "checked_at": "2026-12-21T07:18:27+00:00"
  },
  "dasgasd3m": {
   "live": true,
-  "title": "yo pink dog thing 2026-12-21 05:56",
+  "title": "yo pink dog thing 2026-12-21 07:18",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
   "live_since": "2026-12-21T04:57:48+00:00",
   "last_vod": "01a296d0-3060-7744-ad68-13414869c7c2",
-  "checked_at": "2026-12-21T05:56:55+00:00"
+  "checked_at": "2026-12-21T07:18:27+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2964238826",
-  "checked_at": "2026-12-21T05:56:57+00:00"
+  "checked_at": "2026-12-21T07:18:29+00:00"
  }
 }
