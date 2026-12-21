@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2963857475",
-  "checked_at": "2026-12-21T03:53:50+00:00"
+  "checked_at": "2026-12-21T04:57:41+00:00"
  },
  "CaseOh": {
   "live": true,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": "2026-12-21T03:53:52+00:00",
   "last_vod": "2962715366",
-  "checked_at": "2026-12-21T03:53:52+00:00"
+  "checked_at": "2026-12-21T04:57:42+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2964372854",
-  "checked_at": "2026-12-21T03:53:53+00:00"
+  "checked_at": "2026-12-21T04:57:44+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a28fcc-7170-75a6-b49e-bc0c8ca3707f",
-  "checked_at": "2026-12-21T03:53:54+00:00"
+  "checked_at": "2026-12-21T04:57:45+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2964358650",
-  "checked_at": "2026-12-21T03:53:55+00:00"
+  "checked_at": "2026-12-21T04:57:46+00:00"
  },
  "dasgasd3m": {
-  "live": false,
-  "title": "litterally only live because of bills",
+  "live": true,
+  "title": "yo pink dog thing 2026-12-21 04:57",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
-  "live_since": null,
-  "last_vod": "01a28769-f188-7f91-b0a5-5970dbad773e",
-  "checked_at": "2026-12-21T03:53:56+00:00"
+  "live_since": "2026-12-21T04:57:48+00:00",
+  "last_vod": "01a296d0-3060-7744-ad68-13414869c7c2",
+  "checked_at": "2026-12-21T04:57:48+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2964238826",
-  "checked_at": "2026-12-21T03:53:57+00:00"
+  "checked_at": "2026-12-21T04:57:49+00:00"
  }
 }
