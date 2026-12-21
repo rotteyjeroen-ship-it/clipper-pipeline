@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2963857475",
-  "checked_at": "2026-12-21T01:18:54+00:00"
+  "checked_at": "2026-12-21T02:52:27+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2962715366",
-  "checked_at": "2026-12-21T01:18:55+00:00"
+  "checked_at": "2026-12-21T02:52:28+00:00"
  },
  "Jynxzi": {
-  "live": true,
-  "title": "[719/730] 🔴 HITTING 700 ELO ON CHESS -> SOLO TO DIAMOND ON R6 🔴 JYNXZI ESPORTS BO3 TMR 🔴 2026-12-21 01:18",
+  "live": false,
+  "title": "[719/730] 🔴 HITTING 700 ELO ON CHESS -> SOLO TO DIAMOND ON R6 🔴 JYNXZI ESPORTS BO3 TMR 🔴",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-20T21:45:47+00:00",
+  "live_since": null,
   "last_vod": "2964372854",
-  "checked_at": "2026-12-21T01:18:57+00:00"
+  "checked_at": "2026-12-21T02:52:30+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a28fcc-7170-75a6-b49e-bc0c8ca3707f",
-  "checked_at": "2026-12-21T01:18:58+00:00"
+  "checked_at": "2026-12-21T02:52:30+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,7 +42,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2964358650",
-  "checked_at": "2026-12-21T01:19:00+00:00"
+  "checked_at": "2026-12-21T02:52:31+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,7 +51,7 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a28769-f188-7f91-b0a5-5970dbad773e",
-  "checked_at": "2026-12-21T01:19:01+00:00"
+  "checked_at": "2026-12-21T02:52:32+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2964238826",
-  "checked_at": "2026-12-21T01:19:02+00:00"
+  "checked_at": "2026-12-21T02:52:33+00:00"
  }
 }
