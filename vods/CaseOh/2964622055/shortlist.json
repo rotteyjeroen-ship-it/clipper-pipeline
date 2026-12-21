@@ -1,0 +1,82 @@
+{
+ "vod_id": "2964622055",
+ "streamer": "CaseOh",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2964622055",
+ "backend": "local/Qwen3.5-4B-Q4_K_M.gguf",
+ "notes": "Stream is chaotic with road rage, horror stories, and dad jokes. High energy but lacks clear narrative arcs.",
+ "made_at": "2026-12-21T10:20:58+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C6",
+   "start": "1:48:00",
+   "end": "1:48:31",
+   "start_s": 6480,
+   "end_s": 6511,
+   "dur_s": 31,
+   "score": 9,
+   "type": "reaction",
+   "why": "Relatable rant about unreactive drivers is viral gold.",
+   "hook_a": "Worse than stupid driving?",
+   "hook_b": "Why do they stay calm?",
+   "heuristic": 15.0,
+   "lines": [
+    "1:47:58 I mean, big dog, you're one, I'm just livin' in it, man.",
+    "1:48:01 What the f-",
+    "1:48:03 I wanted to scare him, honestly.",
+    "1:48:05 You wanna do that?",
+    "1:48:05 Yeah.",
+    "1:48:07 And he just pulled on out there.",
+    "1:48:09 And did you see the way he looked?",
+    "1:48:10 No care in the world.",
+    "1:48:12 I swear, bruh.",
+    "1:48:17 Bro, that's what I keep sayin' that it gives me the ick for.",
+    "1:48:22 The thing that's worse than somebody doing something stupid",
+    "1:48:25 while they're driving is after they do it,",
+    "1:48:28 they just sit there like an NPC with no reaction."
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C10",
+   "start": "2:42:33",
+   "end": "2:43:02",
+   "start_s": 9753,
+   "end_s": 9782,
+   "dur_s": 29,
+   "score": 8,
+   "type": "story",
+   "why": "Tense road rage story with chat panic is high retention.",
+   "hook_a": "Creepy guy in car?",
+   "hook_b": "Chat thinks he's behind me",
+   "heuristic": 17.1,
+   "lines": [
+    "2:42:05 Hey, y'all got some snacks out up here. What is that? That, that's, that's, that's, that's the person that was in that car. Missed with the file, thank you.",
+    "2:42:33 How are you doing? Oh, we're dead. Let's go, big dog. Let me get this real quick.",
+    "2:42:48 Keep the change. Have a good night. Are you just going to ignore the fact that some, like, creepy individual just ran in the back of your store?"
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C18",
+   "start": "3:50:00",
+   "end": "3:50:22",
+   "start_s": 13800,
+   "end_s": 13822,
+   "dur_s": 22,
+   "score": 7,
+   "type": "story",
+   "why": "Granny horror story setup is funny and shareable.",
+   "hook_a": "Scaring kids before bed?",
+   "hook_b": "Mom says old floors scratch",
+   "heuristic": 14.8,
+   "lines": [
+    "3:49:55 We're out to the kitchen at night, and don't go near the window in the dark, huh? Yo Granny, what'd this just get sinister for all of a sudden?",
+    "3:50:08 Mom, why are you scaring the kids right before bed? I'm not scaring them, the floors are just old, and something's scratching again at night.",
+    "3:50:20 What's scratching, Granny?"
+   ]
+  }
+ ]
+}
