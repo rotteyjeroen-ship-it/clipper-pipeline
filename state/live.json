@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2965687429",
-  "checked_at": "2026-12-22T19:47:33+00:00"
+  "checked_at": "2026-12-22T20:40:40+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2965527003",
-  "checked_at": "2026-12-22T19:47:34+00:00"
+  "checked_at": "2026-12-22T20:40:42+00:00"
  },
  "Jynxzi": {
-  "live": false,
-  "title": "[720/730] 🏆 JYNXZI ESPORTS GAME DAY @ 6PM ET 🏆 BEST OF 3 🏆 XGS QUARTER FINALS  🏆",
+  "live": true,
+  "title": "[721/730] 🟡 12 Streamers vs Hikaru -> JYNXZI ESPORTS XGS SEMI FINALS @ 7PM ET 🟡 2026-12-22 20:40",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "2965210245",
-  "checked_at": "2026-12-22T19:47:35+00:00"
+  "live_since": "2026-12-22T20:40:44+00:00",
+  "last_vod": "2966105307",
+  "checked_at": "2026-12-22T20:40:44+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,33 +33,33 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a29b11-1248-789c-82d7-fc755a8a2b35",
-  "checked_at": "2026-12-22T19:47:36+00:00"
+  "checked_at": "2026-12-22T20:40:45+00:00"
  },
  "Kai Cenat": {
-  "live": false,
-  "title": "🍔EXTREME DOUG DOUG CHALLENGE🍔CLICK HERE🍔DAY 4/7🍔",
+  "live": true,
+  "title": "🎁BUYING MY VIEWERS GIFTS🎁CLICK HERE🎁DAY 5/7🎁 2026-12-22 20:40",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "2965099067",
-  "checked_at": "2026-12-22T19:47:37+00:00"
+  "live_since": "2026-12-22T20:40:47+00:00",
+  "last_vod": "2966107028",
+  "checked_at": "2026-12-22T20:40:47+00:00"
  },
  "dasgasd3m": {
   "live": true,
-  "title": "early christmas stream 2026-12-22 19:47",
+  "title": "early christmas stream 2026-12-22 20:40",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
   "live_since": "2026-12-22T19:47:39+00:00",
   "last_vod": "01a29f3d-6290-7069-8d94-6aaee760eb96",
-  "checked_at": "2026-12-22T19:47:39+00:00"
+  "checked_at": "2026-12-22T20:40:49+00:00"
  },
  "Neskanell": {
   "live": true,
-  "title": "83% STORY - Kapitel 4🔴TAG 21 🔴 !dc !ig !tt !yt !socials 2026-12-22 19:47",
+  "title": "83% STORY - Kapitel 4🔴TAG 21 🔴 !dc !ig !tt !yt !socials 2026-12-22 20:40",
   "lane": "lang_de",
   "campaign": null,
   "live_since": "2026-12-22T18:46:39+00:00",
   "last_vod": "2966023712",
-  "checked_at": "2026-12-22T19:47:42+00:00"
+  "checked_at": "2026-12-22T20:40:51+00:00"
  }
 }
