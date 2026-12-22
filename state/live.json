@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2965687429",
-  "checked_at": "2026-12-22T18:46:33+00:00"
+  "checked_at": "2026-12-22T19:47:33+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2965527003",
-  "checked_at": "2026-12-22T18:46:34+00:00"
+  "checked_at": "2026-12-22T19:47:34+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2965210245",
-  "checked_at": "2026-12-22T18:46:35+00:00"
+  "checked_at": "2026-12-22T19:47:35+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a29b11-1248-789c-82d7-fc755a8a2b35",
-  "checked_at": "2026-12-22T18:46:35+00:00"
+  "checked_at": "2026-12-22T19:47:36+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,24 +42,24 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2965099067",
-  "checked_at": "2026-12-22T18:46:36+00:00"
+  "checked_at": "2026-12-22T19:47:37+00:00"
  },
  "dasgasd3m": {
-  "live": false,
-  "title": "live until christmas",
+  "live": true,
+  "title": "early christmas stream 2026-12-22 19:47",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
-  "live_since": null,
-  "last_vod": "01a29bc7-5a58-7c5d-8fc9-ce0de0f070f7",
-  "checked_at": "2026-12-22T18:46:37+00:00"
+  "live_since": "2026-12-22T19:47:39+00:00",
+  "last_vod": "01a29f3d-6290-7069-8d94-6aaee760eb96",
+  "checked_at": "2026-12-22T19:47:39+00:00"
  },
  "Neskanell": {
   "live": true,
-  "title": "83% STORY - Kapitel 4🔴TAG 21 🔴 !dc !ig !tt !yt !socials 2026-12-22 18:46",
+  "title": "83% STORY - Kapitel 4🔴TAG 21 🔴 !dc !ig !tt !yt !socials 2026-12-22 19:47",
   "lane": "lang_de",
   "campaign": null,
   "live_since": "2026-12-22T18:46:39+00:00",
   "last_vod": "2966023712",
-  "checked_at": "2026-12-22T18:46:39+00:00"
+  "checked_at": "2026-12-22T19:47:42+00:00"
  }
 }
