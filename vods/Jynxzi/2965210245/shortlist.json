@@ -1,0 +1,31 @@
+{
+ "vod_id": "2965210245",
+ "streamer": "Jynxzi",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2965210245",
+ "backend": "gemini/gemini-flash-lite-latest",
+ "notes": "Jynxzi handles an esports tournament while raging at chess and interacting with chat.",
+ "made_at": "2026-12-22T03:03:27+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C4",
+   "start": "1:21:30",
+   "end": "1:22:15",
+   "start_s": 4890,
+   "end_s": 4935,
+   "dur_s": 45,
+   "score": 9,
+   "type": "reaction",
+   "why": "Jynxzi completely loses his mind over a massive chess misclick and impending defeat.",
+   "hook_a": "I didn't mean to click that",
+   "hook_b": "Worst chess mistake ever",
+   "heuristic": 16.0,
+   "lines": [
+    "1:20:50 That I did not calculate. That I did not calculate. That's not good. I mean, look, bro, I think we're just gonna be down, like, it's just cuz I messed up my opening, though, that's the annoying part. Fuck! Bro, is there any way I can threaten anything? Okay, I think this is the best move, cuz this is an even trade. If he takes what the rook and checks we take, if he takes what the pawn he tempos the bishop, but then, yeah, this is going really bad. Bro, can I, like, find out?",
+    "1:21:48 I didn't find any way to come out of this position, bro, cause then he takes and it's checked, oh my god, oh, I didn't mean to, I just misclicked, bro, fuck this shit, that was supposed to be a fucking castle, bro, what are you doing bro, oh my god, I fucking misclicked, bro, bruh, bruh, is he gonna promote, is this really happening right now, is this guy gonna fucking promote, how is this happening to me, is this not a blunder, yo is that not a blunder,"
+   ]
+  }
+ ]
+}
