@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a29b11-1248-789c-82d7-fc755a8a2b35",
+  "streamer": "xQc",
+  "platform": "kick",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://kick.com/xqc/videos/01a29b11-1248-789c-82d7-fc755a8a2b35",
+  "title": "🐈LIVE🐈HERE🐈DRAMA🐈NEWS🐈VIDEOS🐈ALSO🐈MEGA VIBE CODE SESSION🐈BUILDING THE FUTURE🐈IN A FEW PROMPTS🐈GLASSES EMOJI🐈EZ🐈",
+  "duration_s": 17843,
+  "stream_start_utc": "2026-12-22T00:05:17+00:00",
+  "processed_at": "2026-12-22T06:36:41+00:00",
+  "processing_s": 2899,
+  "transcribed_last_hours": 6,
+  "path": "vods/xQc/01a29b11-1248-789c-82d7-fc755a8a2b35"
+ },
+ {
   "vod_id": "2965210245",
   "streamer": "Jynxzi",
   "platform": "twitch",
