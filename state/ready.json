@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a2a15d-8f28-74d8-a72f-b944e13b299c",
+  "streamer": "dasgasd3m",
+  "platform": "kick",
+  "lane": "gta",
+  "campaign": "dasgasd3m-ruckus",
+  "url": "https://kick.com/dasgasd3m/videos/01a2a15d-8f28-74d8-a72f-b944e13b299c",
+  "title": "early christmas stream",
+  "duration_s": 24611,
+  "stream_start_utc": "2026-12-23T05:26:33+00:00",
+  "processed_at": "2026-12-23T16:57:57+00:00",
+  "processing_s": 4513,
+  "transcribed_last_hours": null,
+  "path": "vods/dasgasd3m/01a2a15d-8f28-74d8-a72f-b944e13b299c"
+ },
+ {
   "vod_id": "01a29f93-db48-7a41-8128-3baedfebf436",
   "streamer": "xQc",
   "platform": "kick",

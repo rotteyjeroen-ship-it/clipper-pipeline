@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2965687429",
-  "checked_at": "2026-12-23T11:19:02+00:00"
+  "checked_at": "2026-12-23T15:42:38+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2966444449",
-  "checked_at": "2026-12-23T11:19:05+00:00"
+  "checked_at": "2026-12-23T15:42:39+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2966105307",
-  "checked_at": "2026-12-23T11:19:07+00:00"
+  "checked_at": "2026-12-23T15:42:40+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a29f93-db48-7a41-8128-3baedfebf436",
-  "checked_at": "2026-12-23T11:19:08+00:00"
+  "checked_at": "2026-12-23T15:42:41+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2966107028",
-  "checked_at": "2026-12-23T11:19:09+00:00"
+  "checked_at": "2026-12-23T15:42:42+00:00"
  },
  "dasgasd3m": {
-  "live": true,
-  "title": "early christmas stream 2026-12-23 11:19",
+  "live": false,
+  "title": "early christmas stream",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a2a15d-8f28-74d8-a72f-b944e13b299c",
-  "checked_at": "2026-12-23T11:19:11+00:00"
+  "checked_at": "2026-12-23T15:42:43+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2966023712",
-  "checked_at": "2026-12-23T11:19:13+00:00"
+  "checked_at": "2026-12-23T15:42:44+00:00"
  }
 }
