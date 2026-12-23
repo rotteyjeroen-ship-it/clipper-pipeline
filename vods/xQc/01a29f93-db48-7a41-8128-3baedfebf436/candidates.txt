@@ -1,0 +1,264 @@
+# 20 candidates from 10:41:27 of VOD, lane streamer_irl (window 45s, context +-15s). Pick from these; open transcript.txt only around a time if you need more.
+
+## C1 4:48:15-4:49:00 score 16.6 [game1 irl6 react6 opinion2 disc2 q1]
+ 4:47:40 What the... Okay, for new games, uh, without Igsfield, uh. Yeah, that's pretty insane. Why is it, like, lagging it? Everything here was just straight up generated using music models, sound effects, you can really, like, make or break a game. I'm thinking, like, arc raiders. The sound design in that game was crazy, and I think it really, like, added to it. Chat, this game looks good. Now, I can spot a Claude or a chat GPT UI from miles away. Well, I mean, same. See, the problem is, when a new model
+>4:48:17 comes out, the default like UI will make, it's the roundish, normal font over little squares
+>4:48:28 bullshit but buddy I mean you don't need to use this shit for fucking 20 years to understand
+>4:48:32 what it is man, come on buddy, might look good for a few days right, the moment you can spot
+>4:48:38 that it's the actual AI model creating it, it kills the illusion, at least for me, just
+>4:48:43 in general, if you don't just use references, AI, then I think it's slop.
+>4:48:48 So once again, references are king.
+>4:48:51 So I fed Nanobanana a screenshot of my game,
+>4:48:53 explain like kind of what it was and just kind of a general outline
+>4:48:56 for the kind of UI I wanted to make.
+>4:48:58 Codex cooked me up a load and most of them were shit, to be fair.
+ 4:49:03 But then it gave me the one with the little wax heart in the corner,
+ 4:49:05 which I thought was kind of cool.
+ 4:49:06 And I was just like, you know what? Yeah, make that.
+ 4:49:08 And then, and then later, it was working in the game
+ 4:49:11 and it just, it just straight up is the UI.
+ 4:49:14 I mean, look how close it is.
+
+## C2 4:50:15-4:51:00 score 11.6 [irl2 react4 opinion2 disc1 q2]
+ 4:49:58 dialogue, I'll do four.
+ 4:50:00 Daxen, got some lip syncing with humanoids.
+ 4:50:03 And yeah, it made me a little quest to do,
+ 4:50:05 it's kinda not amazing, but you can see the vision, right?
+ 4:50:08 you can see where this game could be, and there you go, that's about 20,000, and now I'm thinking
+>4:50:15 like what if I spent a month on this, where could this be?
+>4:50:19 So rather than, I added some IK, so when you go side to side, the arms swing around, and
+>4:50:25 I feel like that, oh come on man, CS now you like that, CS now you like that, I mean, really
+>4:50:30 got it looking natural, and you're gonna get a little email about it, and the wall running
+>4:50:33 and stuff like that, I just simply got Astrid, no it's like because of me, because I'm using
+>4:50:37 I'm using a bunch of bullshits and he's working on some stuff, okay, well, that's that, I need
+>4:50:49 to wait for this to cook, is he gonna stop working on this?
+>4:50:53 Stop working on this, it's garbage, dude, dude, use the sweatshop skill so I can check your
+ 4:51:09 work, buddy, all this reviewing, right, he should get out of the context though, I told
+
+## C3 5:19:15-5:20:00 score 15.5 [irl6 react6 opinion3 q6]
+ 5:18:58 Fire, let's say some monsters, let's say it's more like a cyber city type shit, because the
+ 5:19:05 problem is that people can rotate in this game too easily, they have nothing to do, people
+ 5:19:09 have nothing to do all game, they run around with their fucking cars, they ram you in the
+ 5:19:14 ass all game, fucking you over, every rotate all game, they're not playing the game, people
+>5:19:21 are not playing the video game, they're just waiting to be annoying you, that's trash,
+>5:19:27 That's trash, that's trash, lobby bigger, right, with some stuff in between, whatever action is happening in the game. Bye, finished.
+>5:19:34 Wait until xQc learns about open source, obliterated large language models, megalal.
+>5:19:43 Just ask AI what Lara's sample game is. AI can install and open in Unreal in seconds, it's Fortnite. I promise, make by a pick.
+>5:19:52 What is it? Where's the sweatshop? I want my sweatshop open now. Where is my sweatshop? I asked for my sweatshop hours ago. It's still open. Like look, look, where's the sweatshop? Oh my god, brother. What is that? What about IGN?
+
+## C4 5:26:00-5:26:45 score 11.0 [irl2 react8 disc1 q3]
+ 5:25:56 OpenSausage and dot com. You can generate image and videos as far as your imagination can go for cheap. OpenSausage and dot com.
+>5:26:05 What is he doing? Is the drum bad?
+>5:26:14 Same thing as him showing the end of the movie because I want to show people what's happened before they watch it. Classic.
+>5:26:22 What are you talking about, man? You're not even understanding what I'm saying.
+>5:26:31 Dude, dude, I'm not playing the game. We're making it. We're making the game! Golly!
+>5:26:44 Tell it to use real NASA imagery on Earth.
+ 5:26:56 Ten-tenths saw the entire gameplay, now I won't have to play it.
+
+## C5 6:05:45-6:06:30 score 10.9 [irl5 react6 disc1 q2]
+ 6:05:24 Hyper swarm, swarm, mighty, zerg, hyper zerg, and he's all up and-
+ 6:05:30 I think the destruction's one of the most impressive parts.
+ 6:05:33 It's like Katamari.
+ 6:05:38 Did he make that?
+ 6:05:39 I think it's not bad.
+ 6:05:41 You can establish the context of what you want done specifically for each situation, and it won't fuck it up for the entire project.
+>6:05:48 Katamari, you're like a dumbball that you keep collecting shit.
+>6:05:51 Open AI team data.
+>6:06:12 What does it mean, open AI team?
+>6:06:14 What's a demo?
+>6:06:15 yeah my game is better bro Sam you should yeah contact me Sam I'll make you a
+>6:06:21 clear AI game bro oh these are like real photo textures bro okay so that was
+ 6:06:37 just the app okay this is a this is eel um like I don't know what they're called
+
+## C6 7:40:15-7:41:00 score 11.0 [irl1 react4 opinion4 q3]
+ 7:40:04 I'm gonna start fucking punching, I'm gonna start punching chat, yeah this is the worst level done.
+>7:40:27 Yes, I am allowing you to do this shit! Sign in again on this device, how about fucking no?
+>7:40:36 How about no? Oh my god. Stop that, please stop. Okay, let's stop working on the other games
+>7:40:49 of the syndrome. Uh, where was I at? I'm done with it. Okay, I'm done, that's it. No more,
+ 7:41:14 no more. What are these like acts of the legends? Like, what is that? Okay, I'm done, that's
+
+## C7 7:50:00-7:50:45 score 12.7 [irl5 react10 opinion1 q6]
+ 7:49:24 Okay, like I said, I, what the, what are you doing? A lot of time. Okay, now he's cooking. Okay, now then, where is my, chat, where is my, my candy game? Oh, this looks kind of nice.
+>7:50:28 How come, chat, this machine? What, permission what, permission what? Dude, stop! Just fucking, yes!
+>7:50:43 Okay, chat, why does it cook so hard on the assets like this? Just to make it slot like that?
+
+## C8 8:01:30-8:02:15 score 11.3 [irl5 react7 opinion1 q2]
+ 8:01:14 you're so right, xQc, gwap, gwap, so right, er, so right, gwap, gwap, I will never doubt you, Mongolian and farmer
+ 8:01:25 chat, what is it, nebulizing it?
+>8:01:30 okay, let's just stop
+>8:01:32 all of us men who have thought of staple
+>8:01:34 guys, it says it's nebulizing it
+>8:01:37 new chat
+>8:01:42 yo make a browser type game
+>8:01:44 what the fuck is nebulizing it?
+>8:01:46 Kai smiled
+>8:01:47 what do you mean old people, you push in 40 little bro, you are old people
+>8:01:54 okay
+>8:01:55 okay
+>8:01:56 okay
+>8:01:57 I mean
+>8:01:58 okay
+>8:01:59 well
+>8:02:04 oh fuck you
+>8:02:05 fuck you, turning a liquid into a fine mist, what, dude, chat, I'm cooking this new level
+ 8:02:23 into this new thing, it has 11 agents that are critiquing, okay, if I did this, we would never
+
+## C9 8:04:00-8:04:45 score 12.6 [game1 irl3 react6 disc2 q2]
+>8:04:00 things change buddy, things change, okay, um, the technology changes, that's like saying it,
+>8:04:05 Yo, I remember in high school, you used to say that you never have a non-flip phone, and you
+>8:04:13 used to have a Motorola Razr up at the school, you changed, bro, you changed, yo, us with
+>8:04:19 the boys, us with the boys, we're all back at home, there aren't more Razr's, you don't
+>8:04:24 use flip phones, you fucking changed, you changed, like dude, people, yeah, I mean, shit changes
+>8:04:30 man.
+>8:04:31 If people love it, no one cares where it comes from, Dot, but the point is, what is art?
+>8:04:36 Is it the fact that you can draw pixels on your screen, or was it what it says you could draw?
+>8:04:43 Click open, switch off, uh, it's, click open on, switch off, HTML one.
+ 8:04:56 40 years, how many more GwapGwap years, so I have for this.
+
+## C10 8:20:00-8:20:45 score 11.2 [irl7 react4 opinion1 q3]
+ 8:19:30 um, this should be completed, uh, uh oh, ooh, computer is in, the computer is not liking
+ 8:19:46 The computer is not enjoying- Oh, that looks fucking great. Chat, this is why I PPR, it's
+ 8:19:58 accessible. This is why we PPR. Chat, is this PPR? Chat, this is the, um, you know, that's
+>8:20:08 aaam, aa, aa, ad, albedo. This is albedo. Finishing. Oh, no, this is normal maps, you know, whatever.
+>8:20:31 Wait, is he ready? I think he's ready. Bow, clear. I would like it to playtest the build when it's ready. I would like to play this. I want to play. I'm very anxious about this project. I want to play the game. Chat, what if I have a thing? It automatically puts any project I have on my computer ever into, oh my god, it's a genius. I make this rule global for all of Claude and Astra,
+
+## C11 8:21:00-8:21:45 score 12.2 [game1 irl7 react4 opinion1 q3]
+ 8:20:31 Wait, is he ready? I think he's ready. Bow, clear. I would like it to playtest the build when it's ready. I would like to play this. I want to play. I'm very anxious about this project. I want to play the game. Chat, what if I have a thing? It automatically puts any project I have on my computer ever into, oh my god, it's a genius. I make this rule global for all of Claude and Astra,
+>8:21:13 and any time any project is ever being worked on by anybody, I can loot the game and go visit the studios
+>8:21:22 and I have the main guy present me with voice acting, what the fuck they're working on
+>8:21:30 and then you pull out a gun, bang, sent to heaven, as soon as the project is not up to fucking par
+>8:21:42 finished, actually cooked in, chat, thoughts about this? boot it, boot it, whatever's here, boot that, boot that
+
+## C12 8:25:45-8:26:30 score 11.6 [game1 irl4 react2 opinion2 disc2]
+ 8:25:32 oh my god so cute, chat this is looking my best game man, chat what if at night the customers
+>8:25:55 that were scammed come back with guns and you have to do it like a TD with the amount
+>8:26:02 of money you made during the day, yeah you have to TD the main spot, this is unplayable,
+>8:26:28 He's having a little discussion.
+>8:26:29 One of the best games of all time, Overwatch, was meant to be an MMO successor to WoW, and it ended up being one of the biggest, most influential, if not the only, hero shooter of all time, overnight, I AM the next Blizzard Entertainment
+ 8:26:43 Wow, still ain't working, huh? Alex is still working
+
+## C13 8:46:45-8:47:30 score 11.1 [irl5 react2 opinion2 q4]
+ 8:45:51 Asset so I can make level, oh my, I'm guessing it did that for every biome then, it probably did that for every biome independently, okay, I'll let it cook, okay, I'll let it cook, all good, brother, I wasn't familiar with your game, but somebody's not cooking though, boy, this is really kind of nice, what's the same features as earlier, just fans a job man, we're tired of winning,
+>8:46:50 What about my game? About my office? Did they stop working on that? No, I told them to pause, did I not tell them to put it on the other one?
+>8:47:15 I told them to stop, but yeah, but I thought it would just pause. Okay, yeah, no, it's still working on it.
+
+## C14 9:19:00-9:19:45 score 12.4 [irl5 react5 opinion1 q4]
+ 9:17:44 Jynx, Jynx is good though. What is that? Oh, what the, minus one, twelve dollars? Everything's
+>9:19:08 babyish I know, but I mean, it's also not meant to be like a domain game either, like I didn't
+>9:19:13 need, I didn't do any of the mechanics at all, like none of the mechanics are crooked right
+>9:19:16 now, it's all like bare bones, you know what I mean? The Robron game is still not finished,
+>9:19:24 it's working very difficultly, very hard, very, uh, a permission, dude, I already did this,
+>9:19:37 We've been through this already, I already did this, otherwise, prompt it again, oh, should I see it, fuck, the sweatshop game is not being worked on, I think it disappeared, I don't really know, I mean, chat, this is a, I pinned it, yeah, I know, but it's not there anymore, these are the pins, you know what I mean, and it's just all gone, oh, is this on? Right here, okay, um, chat, I'm probably just gonna go chill and work on
+
+## C15 9:51:15-9:52:00 score 11.8 [irl4 react7 q5]
+ 9:50:53 of dying. Thoughts? Does it look like shit? I'm not doing it. The problem is that what if
+ 9:51:14 the player falls to the ground here? Like, it's gonna be really annoying to come back
+>9:51:18 to it. Like, is it gonna be really annoying to go back up to there? No, there's no response,
+>9:51:28 no response. The game is a free flow game. It has no response. I have an idea, I have
+>9:51:35 an idea, I have an idea, I have an idea. It's even a bit of a buffer. Like this, uh,
+>9:51:46 Checkpoints are gonna be half checkpoints, so they're gonna be real. Oh my god, this is how the game ends, like this. This is how the game is gonna end. You get to the top. Absolutely beautiful. Level 1, of course, level 1. What the fuck is this thing doing? What the fuck? Yeah, I need to add Snap on, this is terrible. So this is how he leaves, but we'll have to close the top alpha. Whatever. What if there was a staircase here?
+
+## C16 9:53:00-9:53:45 score 12.9 [irl2 react7 opinion1 disc1 q4]
+ 9:51:46 Checkpoints are gonna be half checkpoints, so they're gonna be real. Oh my god, this is how the game ends, like this. This is how the game is gonna end. You get to the top. Absolutely beautiful. Level 1, of course, level 1. What the fuck is this thing doing? What the fuck? Yeah, I need to add Snap on, this is terrible. So this is how he leaves, but we'll have to close the top alpha. Whatever. What if there was a staircase here?
+>9:53:11 I give you cinema. Scott, you like that? I kinda lowkey like it. The problem is that we don't
+>9:53:33 want the player to fall off the edge, though. That's terrible. Like, if the player falls
+>9:53:38 off, you can't get up there. It's shit. We should add some walls, yep. I mean, I think
+ 9:53:51 that this is the solution. We should add a wall. Oh, what? Oh, I like this. Yeah, and
+
+## C17 10:03:15-10:04:00 score 11.8 [irl3 react3 disc3 q5]
+ 10:02:53 the big ass pipes, so like that, right? Chat, why add some water so you can't see it? Why
+>10:03:30 add some water so that you can't see the cutoff? Maybe I make him remodel the whole game, fuck
+>10:03:35 it. Maybe I make him remodel it, fuck it, I don't care. Okay. Chat, true or false? Now,
+>10:03:53 what do you connect to this pipe? Drain with ramp. Do we have anything that you can connect
+
+## C18 10:19:45-10:20:30 score 12.7 [irl1 react3 opinion3 disc2 q2]
+ 10:19:17 is a jump on it, like this, you can spin, cause there's a dam, oh, and when you go to the top,
+>10:19:59 you spin it and the dam opens and it puts some water down, and it makes it look like a raft
+>10:20:04 bullshit, is this a dam, no?
+>10:20:18 Stop fucking turning you moron, dude, actually, this tool is shit, yo, Tim, where the fuck
+>10:20:24 fuck, watch all this shit, this too is trash, bub. AI do this for me. Anyway, wall, like Boeshi said, this will all be walled pretty much. Like, you know what I mean, right? Like, all this is going to be confined in this space. Looks fucking awful. I think I should increase the game's acceleration. Well, if you go down, you increase in speed,
+
+## C19 10:36:15-10:37:00 score 15.0 [irl7 opinion6 disc1]
+ 10:35:38 I mean, chat, this is lowkey decent, okay, I'm going to do it, chat, this was an enormous progress study though, chat, everyone is going to see the openings in the manic though before I believe, it's not going to be done anytime soon as it's fucking Claude
+ 10:36:05 chapter you remember when he wasn't the clanker torture game gifts for his lovely
+>10:36:15 supportive chat good times yeah I mean he's doing it it's just who the fuck knows
+>10:36:26 where it's at okay chat that was actually good I enjoyed a lot I've been
+>10:36:47 enjoying deadlock not really I think the game is probably in the worst
+>10:36:50 state it's ever been honestly the game is so poorly balanced low lowkey that
+>10:36:56 Just pull the plug on the project. Okay, buddy, most games, most games, there's a differential of like fucking 20k souls at like, like 15 minutes, I mean, just stop, it's fucking dog shit. Okay, chat, today was in the most progress, I'm not gonna lie. I think the mouse game chat is 185% chance this project gets finished. Whatever it takes, top to bottom, this project will get finished. I think it's
+
+## C20 10:38:15-10:39:00 score 15.6 [irl6 react3 opinion6]
+ 10:37:53 AI kinda fix it, patch the holes, shit like that, this Robrun game or this Take Trot or
+ 10:38:06 whatever the fuck, 12% chance of being finished, but it's not bad, I don't think it's bad, I
+>10:38:21 it looks good, arcade game is a solid, solid 50-50, chat, I think it depends how the new renders
+>10:38:30 are gonna come out and how the gameplay of the game kinda feels with the new UI updates
+>10:38:35 and shit like that, if that game is, boom, that's two projects, that's two projects, Hank is gonna
+>10:38:44 get re-prompted in Claude overnight, I think, I think I'm going to re-prompt the Hank's
+>10:38:50 X visuals, because I think they're janky, because it was like Astra put together. I think what I'm gonna do is I'm gonna cook some dog shit, and if I think some dog shit is good, I'm gonna just cook it on Opus 5.6, overnight, every time, on max, and see if it's worth playing some time into. If not, we'll just dunk it.
+
+# D-list: discovery moments ("you can / did you know") for the discovery series. Already above: C1, C17, C18. New ones:
+
+## D1 4:49:30-4:50:15 score 7.9 [irl3 disc3 q1]
+ 4:49:14 I mean, look how close it is.
+ 4:49:16 Even those like little lines behind the heart
+ 4:49:18 are exactly what the image looks like.
+ 4:49:20 And Astra just did this itself.
+ 4:49:21 It's not just taking the image that's been generated.
+ 4:49:24 It's looked at the image, use it as a reference
+ 4:49:27 and then just recreated it one-to-one.
+ 4:49:29 It's London static UI, it's actually like dynamic.
+>4:49:32 So you can open the inventory.
+>4:49:34 Of course I open a video about AI.
+>4:49:35 It's a British guy and the first frame
+>4:49:38 is a guy with a fucking knife.
+>4:49:39 I mean, it had to, it had to.
+>4:49:42 So I made a little quest.
+>4:49:44 My little brother, Basil, he caught Votran
+>4:49:48 selling our flower twice.
+>4:49:51 I used Higgsfield's text-to-speech, gave him a French.
+>4:49:54 I'm a simple guy.
+>4:49:55 If your game is Guy in the middle of the screen,
+>4:49:58 dialogue, I'll do four.
+>4:50:00 Daxen, got some lip syncing with humanoids.
+>4:50:03 And yeah, it made me a little quest to do,
+>4:50:05 it's kinda not amazing, but you can see the vision, right?
+>4:50:08 you can see where this game could be, and there you go, that's about 20,000, and now I'm thinking
+ 4:50:15 like what if I spent a month on this, where could this be?
+ 4:50:19 So rather than, I added some IK, so when you go side to side, the arms swing around, and
+ 4:50:25 I feel like that, oh come on man, CS now you like that, CS now you like that, I mean, really
+
+## D2 6:06:30-6:07:15 score 8.2 [irl3 react3 disc3 q1]
+ 6:06:15 yeah my game is better bro Sam you should yeah contact me Sam I'll make you a
+ 6:06:21 clear AI game bro oh these are like real photo textures bro okay so that was
+>6:06:37 just the app okay this is a this is eel um like I don't know what they're called
+>6:06:49 but the ones you, like, sit on- Kai, is that the new Claude thing?
+>6:06:57 You can rent Cazan demand directly through Higgsfield and Codex GloW to do much more in parallel.
+>6:07:06 Also, you need to use three coats so you can use both agents in one oi.
+>6:07:10 You can use Codex to Orch a straight and Claude to blender it.
+>6:07:13 Uh, I'm doing a little bit of that, but it's, uh, yeah.
+ 6:07:19 Kai said not to use tier 3, so I haven't been using tier 3.
+
+## D3 9:23:00-9:23:45 score 7.7 [react3 disc3 q1]
+ 9:22:43 Hey, Skye, can you help me work on this level? I'll tell you what to do
+>9:23:05 What should we work with first?
+>9:23:09 I was thinking maybe, um...
+>9:23:16 I was thinking maybe we send them down into the gutter, so you can't really get lost
+>9:23:27 like this
+>9:23:28 Skye, do you know if there's a way to transition the big pipe into this one, like what is, how
+>9:23:41 do you connect those together, oh you do it man, you do it, is it not a connector in these
+ 9:23:53 mother suckers, oh I forgot, put the background on the big sword, yep, yeah, yeah, yeah, yeah,
+
+## D4 10:16:45-10:17:30 score 12.2 [irl1 disc5]
+ 10:16:17 that was the whole plan mechanic, that is like a special move, I think I should have the game
+ 10:16:31 revert back over main, so that if you fall, you don't have to go back too long to restart,
+ 10:16:36 and on top of that, whenever I build a game higher, they always fall all the way back
+ 10:16:42 back down to the bottom, there's gonna be mini checkpoints as in when you fall from further
+>10:16:53 up you go down to that point you can still fall down a little bit back to the bottom it's not
+>10:16:57 checkpoints it's you know you can still fall all the way back down to zero at any given
+>10:17:01 point but like but if the game is made to be annoying there's no there's no real checkpoints
+>10:17:11 and here there should be a wall here okay then it's gonna get a little bit spicy I'm
+>10:17:17 I'm thinking, some bullshit combo jump, make him drown in shit if he falls, you can't come back up, you can't, you can't, it's just garbage, but well, I mean air will fix it all, it's all good
+
+## D5 10:18:00-10:18:45 score 7.7 [react2 opinion1 disc3]
+ 10:17:17 I'm thinking, some bullshit combo jump, make him drown in shit if he falls, you can't come back up, you can't, you can't, it's just garbage, but well, I mean air will fix it all, it's all good
+>10:18:28 and then you take the lip and you take a little jump, uh, nah, maybe not wood yet, I don't think it would, oh, I like this one, oh, and then as you go above the level, you're gonna go above it, dude stop it, it's bullshit

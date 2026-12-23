@@ -1,0 +1,34 @@
+{
+ "vod_id": "2966444449",
+ "streamer": "CaseOh",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2966444449",
+ "backend": "gemini/gemini-flash-lite-latest",
+ "notes": "Selected the funniest unhinged chat interaction which has high retention potential for short-form platforms.",
+ "made_at": "2026-12-23T11:17:43+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C19",
+   "start": "3:46:00",
+   "end": "3:46:45",
+   "start_s": 13560,
+   "end_s": 13605,
+   "dur_s": 45,
+   "score": 9,
+   "type": "funny",
+   "why": "CaseOh reacting to an absolutely unhinged viewer username in chat and telling them they can make money off it.",
+   "hook_a": "Bro has the most illegal username ever",
+   "hook_b": "How did you even come up with this",
+   "heuristic": 20.1,
+   "lines": [
+    "3:45:25 I used to eat here, it's been a long time, you must know the owner then, I knew the woman who used to cook here better, go on, I'm hungry, cook here better, you don't even know how I cook, you work at the factory, I'm about to go to HR on, your HR on your factory, cause you over here talking crazy to me, that's fine, plate, did y'all just hear somebody knocking, I just heard somebody knocking, oh they said they knew her better, oh maybe I took offense to that for no reason, my fault, your name is crazy by the way, just wanna point your name out real quick, that's crazy,",
+    "3:46:06 Where'd it go? Where did it go? I can't even repeat it. How did you get this name? Yo, you",
+    "3:46:29 could low-key get some money off of that name. I'm not gonna lie. You could actually, you",
+    "3:46:34 could actually get some money off this name. That's one of them exclusive ones. Hey, somebody",
+    "3:46:41 might offer you some money for that. What's this? What's, what's my name? Yeah, no, hey,"
+   ]
+  }
+ ]
+}
