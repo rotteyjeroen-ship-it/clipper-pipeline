@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a29f3d-6290-7069-8d94-6aaee760eb96",
+  "streamer": "dasgasd3m",
+  "platform": "kick",
+  "lane": "gta",
+  "campaign": "dasgasd3m-ruckus",
+  "url": "https://kick.com/dasgasd3m/videos/01a29f3d-6290-7069-8d94-6aaee760eb96",
+  "title": "early christmas stream",
+  "duration_s": 15814,
+  "stream_start_utc": "2026-12-22T19:32:10+00:00",
+  "processed_at": "2026-12-23T02:47:09+00:00",
+  "processing_s": 6589,
+  "transcribed_last_hours": null,
+  "path": "vods/dasgasd3m/01a29f3d-6290-7069-8d94-6aaee760eb96"
+ },
+ {
   "vod_id": "01a29bc7-5a58-7c5d-8fc9-ce0de0f070f7",
   "streamer": "dasgasd3m",
   "platform": "kick",
@@ -883,20 +898,5 @@
   "processing_s": 4707,
   "transcribed_last_hours": 4,
   "path": "vods/Jynxzi/2953110888"
- },
- {
-  "vod_id": "01a253df-35f8-7741-a24a-64df9b78a7b1",
-  "streamer": "dasgasd3m",
-  "platform": "kick",
-  "lane": "gta",
-  "campaign": "dasgasd3m-ruckus",
-  "url": "https://kick.com/dasgasd3m/videos/01a253df-35f8-7741-a24a-64df9b78a7b1",
-  "title": "bald excllence",
-  "duration_s": 34782,
-  "stream_start_utc": "2026-12-08T04:17:47+00:00",
-  "processed_at": "2026-12-08T16:05:57+00:00",
-  "processing_s": 3822,
-  "transcribed_last_hours": null,
-  "path": "vods/dasgasd3m/01a253df-35f8-7741-a24a-64df9b78a7b1"
  }
 ]
