@@ -1,4 +1,4 @@
-# Clip stats 2026-12-23 07:31 Brussels (last 21 days; YouTube Data API, Instagram API, Facebook Graph API)
+# Clip stats 2026-12-23 09:22 Brussels (last 21 days; YouTube Data API, Instagram API, Facebook Graph API)
 
 Accounts: facebook/dailystreamdosehq page Daily Stream Dose, followers 1, likes 1, reels 7; instagram/dailystreamdosehq followers 6, media_count 18; instagram/leonidadashcam123 followers 0, media_count 47; youtube/Vice City Clips DE HQ subscribers 0, total_views 9361, videos 10; youtube/dailystreamdosehq subscribers 6, total_views 39730, videos 23; youtube/leonidadashcam123 subscribers 4, total_views 25125, videos 45
 
@@ -29,22 +29,22 @@ Accounts: facebook/dailystreamdosehq page Daily Stream Dose, followers 1, likes 
 - by streamer (median views of live posts, n): Dom 157 (n=2); Boeshi 22 (n=3)
 - top 3: 171 views: Dom says this GTA 6 car turns like a bike, the best handling car in GT | 158 views: #ad Boeshi rides past a cop car and finds out GTA 6 cops just give up  | 157 views: #ad Dom tries to hurt a manatee in GTA 6 and finds out they're immorta
 
-## youtube Vice City Clips DE HQ: 10 posts, 14-day median views 1162, total views 9956
+## youtube Vice City Clips DE HQ: 10 posts, 14-day median views 1162, total views 10084
 - engagement (likes+comments+shares / views) 0.41% (campaigns want 0.8%+)
 - repost candidates (3-10 d old, >=2x median and >=500): none
 - by slot (median views of live posts, n): 18:00 1170 (n=4); 14:00 1162 (n=1)
 - by streamer (median views of live posts, n): Kai Cenat 1215 (n=1); other 1162 (n=1); Jynxzi 1137 (n=1); xQc 947 (n=2)
-- top 3: 1982 views: Dom: Bestes Fahrverhalten in GTA 6, klar! 😭 #shorts #Dom | 1289 views: Dom lehnt den GTA 6 Geld-Glitch ab und grindet lieber 💀 #shorts #Dom | 1260 views: Boeshi merkt: In GTA 6 kann man NPCs bedrohen 😭 gta 6 npc bedrohen #sh
+- top 3: 2110 views: Dom: Bestes Fahrverhalten in GTA 6, klar! 😭 #shorts #Dom | 1289 views: Dom lehnt den GTA 6 Geld-Glitch ab und grindet lieber 💀 #shorts #Dom | 1260 views: Boeshi merkt: In GTA 6 kann man NPCs bedrohen 😭 gta 6 npc bedrohen #sh
 
-## youtube dailystreamdosehq: 21 posts, 14-day median views 1603, total views 37824
+## youtube dailystreamdosehq: 21 posts, 14-day median views 1603, total views 37933
 - engagement (likes+comments+shares / views) 0.68% (campaigns want 0.8%+)
-- repost candidates (3-10 d old, >=2x median and >=500): https://youtube.com/shorts/A3ewLnUbq0Q (4482), https://youtube.com/shorts/7OITprQQntM (4264), https://youtube.com/shorts/iqpY342KqKM (4188)
+- repost candidates (3-10 d old, >=2x median and >=500): https://youtube.com/shorts/A3ewLnUbq0Q (4486), https://youtube.com/shorts/7OITprQQntM (4264), https://youtube.com/shorts/iqpY342KqKM (4188)
 - by slot (median views of live posts, n): 02:00 1902 (n=11); 23:00 617 (n=2)
-- by streamer (median views of live posts, n): xQc 2225 (n=5); Kai Cenat 1902 (n=1); Jynxzi 1603 (n=1); CaseOh 1418 (n=6)
-- top 3: 4482 views: CaseOh can't believe chat picked smelly feet over bad breath 😭 #CaseOh | 4264 views: xQc's AI just made Brad Pitt and he says we're cooked 😭 #xQc #kickclip | 4188 views: xQc tells his AI to hallucinate, then says it's fired 💀 #xQc #kickclip
+- by streamer (median views of live posts, n): xQc 2223 (n=5); Kai Cenat 1902 (n=1); Jynxzi 1603 (n=1); CaseOh 1418 (n=6)
+- top 3: 4486 views: CaseOh can't believe chat picked smelly feet over bad breath 😭 #CaseOh | 4264 views: xQc's AI just made Brad Pitt and he says we're cooked 😭 #xQc #kickclip | 4188 views: xQc tells his AI to hallucinate, then says it's fired 💀 #xQc #kickclip
 
-## youtube leonidadashcam123: 18 posts, 14-day median views 1210, total views 18268
-- engagement (likes+comments+shares / views) 0.60% (campaigns want 0.8%+)
+## youtube leonidadashcam123: 18 posts, 14-day median views 1210, total views 18343
+- engagement (likes+comments+shares / views) 0.59% (campaigns want 0.8%+)
 - DEAD (0 views after 12 h+): 1: 2026-12-07 slot 02:00
 - repost candidates (3-10 d old, >=2x median and >=500): https://youtube.com/shorts/ETUXlfY4xsc (4710)
 - by slot (median views of live posts, n): 21:00 1210 (n=8)
@@ -53,10 +53,10 @@ Accounts: facebook/dailystreamdosehq page Daily Stream Dose, followers 1, likes 
 
 Posts (newest first): date Brussels | platform | account | views | skip | watch s | likes/comm | line 1
 12-23 02:00 | yo | dailystreamd | 1189 | - | - | 11/0 | CaseOh finds job applications in the backrooms and tells chat they're cooked #ca
-12-22 21:00 | yo | leonidadashc | 689 | - | - | 4/0 | Dom finds out GTA 6 shows where the vaults are 🏦 #gta6 #Dom
-12-22 18:00 | yo | Vice City Cl | 1982 | - | - | 7/1 | Dom: Bestes Fahrverhalten in GTA 6, klar! 😭 #shorts #Dom
-12-22 02:00 | yo | dailystreamd | 2934 | - | - | 22/0 | CaseOh on drivers who just sit there like NPCs 🚗 #CaseOh #shorts
-12-20 02:00 | yo | dailystreamd | 4482 | - | - | 14/0 | CaseOh can't believe chat picked smelly feet over bad breath 😭 #CaseOh #shorts
+12-22 21:00 | yo | leonidadashc | 764 | - | - | 4/0 | Dom finds out GTA 6 shows where the vaults are 🏦 #gta6 #Dom
+12-22 18:00 | yo | Vice City Cl | 2110 | - | - | 7/1 | Dom: Bestes Fahrverhalten in GTA 6, klar! 😭 #shorts #Dom
+12-22 02:00 | yo | dailystreamd | 3040 | - | - | 22/0 | CaseOh on drivers who just sit there like NPCs 🚗 #CaseOh #shorts
+12-20 02:00 | yo | dailystreamd | 4486 | - | - | 14/0 | CaseOh can't believe chat picked smelly feet over bad breath 😭 #CaseOh #shorts
 12-19 21:00 | yo | leonidadashc | 1689 | - | - | 9/0 | Dom calls the killer in this GTA 6 mission before the twist 😭 #gta6 #Dom
 12-19 18:00 | yo | Vice City Cl | 1204 | - | - | 4/0 | xQc: „Gamer wissen nicht, was sie wollen“ 💀 #xQc #shorts
 12-19 02:00 | yo | dailystreamd | 4264 | - | - | 10/1 | xQc's AI just made Brad Pitt and he says we're cooked 😭 #xQc #kickclips #shorts
