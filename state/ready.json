@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a2a933-d0b8-7aed-8c18-81829e3f3b88",
+  "streamer": "dasgasd3m",
+  "platform": "kick",
+  "lane": "gta",
+  "campaign": "dasgasd3m-ruckus",
+  "url": "https://kick.com/dasgasd3m/videos/01a2a933-d0b8-7aed-8c18-81829e3f3b88",
+  "title": "Christmas eve giveaway!",
+  "duration_s": 13232,
+  "stream_start_utc": "2026-12-24T17:57:55+00:00",
+  "processed_at": "2026-12-24T23:36:21+00:00",
+  "processing_s": 3233,
+  "transcribed_last_hours": null,
+  "path": "vods/dasgasd3m/01a2a933-d0b8-7aed-8c18-81829e3f3b88"
+ },
+ {
   "vod_id": "01a2a5da-5518-7506-9dd4-6da571fb1dac",
   "streamer": "dasgasd3m",
   "platform": "kick",
@@ -868,35 +883,5 @@
   "processing_s": 3213,
   "transcribed_last_hours": 4,
   "path": "vods/Jynxzi/2954916091"
- },
- {
-  "vod_id": "2954217358",
-  "streamer": "Kai Cenat",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2954217358",
-  "title": "🍿WATCHING EVERY MARVEL MOVIE ON STREAM🍿",
-  "duration_s": 57085,
-  "stream_start_utc": "2026-12-09T23:05:25+00:00",
-  "processed_at": "2026-12-10T21:23:48+00:00",
-  "processing_s": 568,
-  "transcribed_last_hours": 4,
-  "path": "vods/Kai_Cenat/2954217358"
- },
- {
-  "vod_id": "01a25d3b-8ed0-7caf-8dd1-42e5aed02af5",
-  "streamer": "xQc",
-  "platform": "kick",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://kick.com/xqc/videos/01a25d3b-8ed0-7caf-8dd1-42e5aed02af5",
-  "title": "🍥LIVE🍥ALERT🍥DRAMA🍥NEWS🍥VIDEOS🍥REACTS🍥LOCK IN🍥GAMES🍥MAYBE VIBECODE🍥NEW IDEAS🍥PULL UP🍥QUICKLY🍥BEFORE TOO LATE🍥",
-  "duration_s": 33331,
-  "stream_start_utc": "2026-12-09T23:55:14+00:00",
-  "processed_at": "2026-12-10T10:45:41+00:00",
-  "processing_s": 2507,
-  "transcribed_last_hours": 4,
-  "path": "vods/xQc/01a25d3b-8ed0-7caf-8dd1-42e5aed02af5"
  }
 ]
