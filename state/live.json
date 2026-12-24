@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2965687429",
-  "checked_at": "2026-12-24T17:39:41+00:00"
+  "checked_at": "2026-12-24T18:43:03+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2966444449",
-  "checked_at": "2026-12-24T17:39:43+00:00"
+  "checked_at": "2026-12-24T18:43:05+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2967033049",
-  "checked_at": "2026-12-24T17:39:44+00:00"
+  "checked_at": "2026-12-24T18:43:06+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a29f93-db48-7a41-8128-3baedfebf436",
-  "checked_at": "2026-12-24T17:39:45+00:00"
+  "checked_at": "2026-12-24T18:43:07+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2967135881",
-  "checked_at": "2026-12-24T17:39:46+00:00"
+  "checked_at": "2026-12-24T18:43:08+00:00"
  },
  "dasgasd3m": {
-  "live": false,
-  "title": "Christmas eve giveaway!",
+  "live": true,
+  "title": "Christmas eve giveaway! 2026-12-24 18:43",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
-  "live_since": null,
-  "last_vod": "01a2a5da-5518-7506-9dd4-6da571fb1dac",
-  "checked_at": "2026-12-24T17:39:47+00:00"
+  "live_since": "2026-12-24T18:43:10+00:00",
+  "last_vod": "01a2a933-d0b8-7aed-8c18-81829e3f3b88",
+  "checked_at": "2026-12-24T18:43:10+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2967606535",
-  "checked_at": "2026-12-24T17:39:49+00:00"
+  "checked_at": "2026-12-24T18:43:12+00:00"
  }
 }
