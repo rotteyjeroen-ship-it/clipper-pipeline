@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2967033049",
+  "streamer": "Jynxzi",
+  "platform": "twitch",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://www.twitch.tv/videos/2967033049",
+  "title": "[723/730] 🟡 CHESS -> YOU vs RANK You Deserve -> XGS GRAND FINALS @ 6PM ET 🟡",
+  "duration_s": 29453,
+  "stream_start_utc": "2026-12-23T20:03:42+00:00",
+  "processed_at": "2026-12-24T08:34:55+00:00",
+  "processing_s": 3218,
+  "transcribed_last_hours": 4,
+  "path": "vods/Jynxzi/2967033049"
+ },
+ {
   "vod_id": "2967135881",
   "streamer": "Kai Cenat",
   "platform": "twitch",
