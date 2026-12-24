@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a2a5da-5518-7506-9dd4-6da571fb1dac",
+  "streamer": "dasgasd3m",
+  "platform": "kick",
+  "lane": "gta",
+  "campaign": "dasgasd3m-ruckus",
+  "url": "https://kick.com/dasgasd3m/videos/01a2a5da-5518-7506-9dd4-6da571fb1dac",
+  "title": "Christmas eve giveaway!",
+  "duration_s": 20058,
+  "stream_start_utc": "2026-12-24T02:21:19+00:00",
+  "processed_at": "2026-12-24T11:55:28+00:00",
+  "processing_s": 6566,
+  "transcribed_last_hours": null,
+  "path": "vods/dasgasd3m/01a2a5da-5518-7506-9dd4-6da571fb1dac"
+ },
+ {
   "vod_id": "2967033049",
   "streamer": "Jynxzi",
   "platform": "twitch",
