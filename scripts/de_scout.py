@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""de_scout.py --collect | --score [--min-avg 30] [--max-avg 1000]
+"""de_scout.py --collect | --score [--min-avg 30] [--max-avg 1000] [--lang de|en]
+--lang en (24 Dec 2026): same scout for English GTA 6 streams, in state/en_scout, only streams with 20+ viewers.
 Finds fast-growing German GTA 6 streamers on Twitch before other clippers do.
 
 --collect (hourly): every German-language live stream in the GTA 6 category is sampled once.
@@ -20,6 +21,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "state", "de_scout")
 DAILY = os.path.join(DIR, "daily")
 FOLLOWERS = os.path.join(DIR, "followers.json")
+LANG, MIN_VIEWERS = "de", 0
+LANG_NAME = {"de": "German", "en": "English"}
 GAME_NAMES = ["Grand Theft Auto VI", "Grand Theft Auto 6"]
 
 
@@ -69,14 +72,15 @@ class Twitch:
     def german_streams(self, game_ids):
         out, cursor = [], None
         while True:
-            p = {"game_id": game_ids, "language": "de", "first": "100", "type": "live"}
+            p = {"game_id": game_ids, "language": LANG, "first": "100", "type": "live"}
             if cursor:
                 p["after"] = cursor
             r = self.get("streams", **p)
             out += r.get("data", [])
             cursor = r.get("pagination", {}).get("cursor")
-            if not cursor or not r.get("data"):
-                return out
+            # sorted by viewers (high to low): stop once a page falls under the floor
+            if not cursor or not r.get("data") or r["data"][-1]["viewer_count"] < MIN_VIEWERS:
+                return [x for x in out if x["viewer_count"] >= MIN_VIEWERS]
 
     def followers(self, user_id):
         return self.get("channels/followers", broadcaster_id=user_id, first="1").get("total")
@@ -108,7 +112,7 @@ def collect():
             except RuntimeError as ex:
                 print("followers:", ex)
     save(FOLLOWERS, fol)
-    print(f"{now:%Y-%m-%d %H:%M}Z: {len(streams)} German GTA 6 streams live, {n} follower readings")
+    print(f"{now:%Y-%m-%d %H:%M}Z: {len(streams)} {LANG_NAME[LANG]} GTA 6 streams live, {n} follower readings")
 
 
 def window(days_back_start, days_back_end, today):
@@ -195,7 +199,7 @@ def score(min_avg, max_avg, top_n=15):
     rows.sort(key=lambda x: x["score"], reverse=True)
 
     save(os.path.join(DIR, "shortlist.json"), {"generated": today.isoformat(), "days_of_data": days_have, "rows": rows})
-    L = [f"# German GTA 6 streamer scout — {today:%Y-%m-%d}", "",
+    L = [f"# {LANG_NAME[LANG]} GTA 6 streamer scout — {today:%Y-%m-%d}", "",
          f"Days of data: {days_have} (growth needs ~28 for a full before/after; under 14 = early signal only). "
          f"Band: {min_avg}-{max_avg} avg viewers, at least 6 h and 3 days of GTA 6 in the last 14 days.", "",
          "| # | Streamer | Avg / peak | Hours (days) | Followers | Foll. growth 14d | Viewer growth | Other clip channels | Score |",
@@ -216,6 +220,10 @@ def score(min_avg, max_avg, top_n=15):
 if __name__ == "__main__":
     a = sys.argv[1:]
     arg = lambda k, d: int(a[a.index(k) + 1]) if k in a else d
+    if "--lang" in a and a[a.index("--lang") + 1] == "en":
+        LANG, MIN_VIEWERS = "en", 20
+        DIR = os.path.join(ROOT, "state", "en_scout")
+        DAILY, FOLLOWERS = os.path.join(DIR, "daily"), os.path.join(DIR, "followers.json")
     if "--collect" in a:
         collect()
     elif "--score" in a:

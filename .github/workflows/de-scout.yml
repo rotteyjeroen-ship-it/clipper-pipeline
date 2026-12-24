@@ -1,6 +1,6 @@
 name: de-scout
 
-# German GTA 6 streamer scout: hourly sample of German GTA 6 streams on Twitch, weekly shortlist.
+# German (and since 24 Dec 2026 English) GTA 6 streamer scout: hourly sample of German GTA 6 streams on Twitch, weekly shortlist.
 on:
   schedule:
     - cron: "35 * * * *"      # hourly at :35 UTC (away from watch-streams at :05)
@@ -37,8 +37,11 @@ jobs:
           if [ "${{ github.event.schedule }}" = "50 5 * * 1" ] || [ "${{ github.event.inputs.mode }}" = "score" ]; then
             python scripts/de_scout.py --collect || true
             python scripts/de_scout.py --score
+            python scripts/de_scout.py --collect --lang en || true
+            python scripts/de_scout.py --score --lang en || true
           else
             python scripts/de_scout.py --collect
+            python scripts/de_scout.py --collect --lang en || true
           fi
       - name: Commit
         if: always()
@@ -47,6 +50,7 @@ jobs:
           git config user.email "clipper-bot@users.noreply.github.com"
           [ -d state/de_scout ] || exit 0
           git add state/de_scout
+          [ -d state/en_scout ] && git add state/en_scout
           if git diff --cached --quiet; then exit 0; fi
           git commit -q -m "de-scout: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull -q --rebase -X ours && git push -q && break; sleep 5; done
