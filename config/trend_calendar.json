@@ -1,0 +1,12 @@
+{
+ "_note": "Big releases to be ready for (trend_radar.py lists those 7 days back to 21 ahead). Dates from public release calendars, checked 24 Dec 2026; re-check before relying on one.",
+ "releases": [
+  {"game": "Stranger Than Heaven", "date": "2027-01-15"},
+  {"game": "Ananta", "date": "2027-01-15"},
+  {"game": "Until Dawn 2", "date": "2027-01-28"},
+  {"game": "Metro 2039", "date": "2027-02-04"},
+  {"game": "Tomb Raider: Legacy of Atlantis", "date": "2027-02-12"},
+  {"game": "Fable", "date": "2027-02-18"},
+  {"game": "State of Decay 3", "date": "2027-03-02"}
+ ]
+}
