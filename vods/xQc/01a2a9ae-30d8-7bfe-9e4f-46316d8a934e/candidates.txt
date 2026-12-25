@@ -1,0 +1,232 @@
+# 20 candidates from 10:26:47 of VOD, lane streamer_irl (window 45s, context +-15s). Pick from these; open transcript.txt only around a time if you need more.
+
+## C1 4:28:45-4:29:30 score 13.5 [irl6 react6 opinion1 q9]
+ 4:28:05 But chat, is it going to have the skill of an Edo? Paste it as text, bang. Where even is it?
+>4:28:46 Use all that. Okay, let's check the progress on other games, shall we? I think the other
+>4:28:55 computer cooked up the new game, just gotta go and find it. Where is the new game? Okay,
+>4:29:03 Okay, pro- wow, this is dogshit. Is, uh, you know what, you should actually just try it at least, though, see if the gameplay is actually fun, uh, what's the initial problem with this game, man? That was the rest of rainbows, right? Alright, is the game ready to go? Same doggie UI yet, buddy, buddy, like, I'm gonna go mad at actually molding it, at like, people that- what do you want it to be perfect off the rip? Like, like, like, I don't know what you- what do you- what do you want?
+
+## C2 4:29:30-4:30:15 score 14.5 [irl5 react8 disc1 q5]
+ 4:29:03 Okay, pro- wow, this is dogshit. Is, uh, you know what, you should actually just try it at least, though, see if the gameplay is actually fun, uh, what's the initial problem with this game, man? That was the rest of rainbows, right? Alright, is the game ready to go? Same doggie UI yet, buddy, buddy, like, I'm gonna go mad at actually molding it, at like, people that- what do you want it to be perfect off the rip? Like, like, like, I don't know what you- what do you- what do you want?
+>4:30:03 These are like prototype games that just test the fucking game functionality. Like, why do you want, like, some late game super mega, like, persistent made, like, top of the line, top of the market, off the- I don't understand it. I don't understand it, though. Oh, I don't get it, though. Like, like, like, like, you have to be brilliant at it. And bro, it's customer support for you, it's not even out yet. Okay, this is good. Um, it's hard to keep track of all the products at the same time, though.
+
+## C3 4:35:00-4:35:45 score 12.2 [irl7 react3 opinion3]
+ 4:34:34 it can't do it what else what I want a game to look good it looks good but if
+ 4:34:52 the game looks good and the game is shit I mean we're making games that are
+ 4:34:55 are useless, the games are fucking useless, they're useless games, it's like, you boot up into the game,
+>4:35:04 it's dog shit, it looks good, oh my god, I wore max win, bro, I mean, we can work on something
+>4:35:19 Claude locally though, because I don't think I have anything working locally, that's too demanding,
+>4:35:29 and then the games are fun, buddy, nothing's been cooked yet, the only game that I'm trying
+>4:35:34 I'm trying to work on one out, at most, is the fucking, is the rolling game, the rolling game has all my focus, the rest is all like, sloppy, I mean, it is sloppy, is the audio on this game at all, or what, it has no audio built into it, this is not bad, I mean, it's, it's, it's not bad, I think this on Opus will cook, yeah, I mean, I think this on Opus will be actually good, I don't mind that actually, I think it's a good idea, it's gonna re-prompt this motherfucker over there,
+
+## C4 5:02:15-5:03:00 score 15.7 [irl2 react3 opinion5 disc1 q5]
+ 5:00:47 fuck, fast, uh, fast, it doesn't matter anyway, it won't do it, new model, too new, when we set up the things, we moved your config as is, so i think it actually brought in the 128 settings too, yeah, it should have, can you open this, open this up, open this up, okay,
+>5:02:56 It is fun, huh? I'm on HP, is anybody get HP? I mean, this is not too bad at all! I think the visuals are shit, huh? I think the visuals did a lot of help, huh? What the harpoon guy? Okay, okay, hold on. This is not bad. I think with the visuals, the other game and shit like that, they'd be kind of decent, actually. Nah, I think the style, I mean, you wouldn't play this shit for more than fucking 10 minutes. Like, the style is cool to look at for like a minute and then you're done with it.
+
+## C5 5:04:00-5:04:45 score 15.3 [irl2 react7 opinion4 q8]
+ 5:02:56 It is fun, huh? I'm on HP, is anybody get HP? I mean, this is not too bad at all! I think the visuals are shit, huh? I think the visuals did a lot of help, huh? What the harpoon guy? Okay, okay, hold on. This is not bad. I think with the visuals, the other game and shit like that, they'd be kind of decent, actually. Nah, I think the style, I mean, you wouldn't play this shit for more than fucking 10 minutes. Like, the style is cool to look at for like a minute and then you're done with it.
+>5:04:40 I have to be a little bit better for contrast with the eyes, fucks. Wait, what was that? I don't have any red flicks. What was that? What was that? This is not bad. I mean, it's kind of a vibe, yeah, I mean, this is a vibe.
+
+## C6 5:49:45-5:50:30 score 13.4 [irl3 react1 opinion2 disc4]
+ 5:49:20 the difficulty still needs a human playtest. Okay, I believe it.
+ 5:49:36 68 months and still no welcome to the jungle. Max, El Trico, it is long wait time. Yeah,
+ 5:49:41 Yeah, I get it, but there was a heckler in chat, kept saying it, dude, listen, you have to put it, you have to put it at extra, at max, you have to go harder, you have to put it at ultra code, okay, fuck it, we're doing that shit, and look, he can't model, I'm fucking, he's, he's stuck on modeling in the X and an O in blender, he can't do it, he can't do it, it's too much, it's too much, not the X and the O,
+>5:50:11 we can't do this for now okay chat magic seven this game though I think busy looks
+>5:50:29 really sharp I think this is a low key and insta winner I mean look it's nice look
+
+## C7 6:05:45-6:06:30 score 12.3 [game1 irl3 react4 opinion3 disc1 q2]
+ 6:05:16 I don't even know what to say. Did it not even test out its own game? Stop blocking, bitch. Okay.
+>6:05:55 Dude, you can't even loot the house. Dear xQc, please stop creating virtual sphincter games
+>6:06:10 and get to work on the 1080p Christmas special. What do you think this is? I mean, look at this
+>6:06:23 It's terrible! Okay, chat, guys, I think I need to delete all my files, all of them. I need
+ 6:06:32 to delete every, every, every, uh, document, uh, just give a few games because I feel like
+ 6:06:38 it's corrupted. This is off, I can't, I can't, I can't believe that it did that. Um, whenever
+
+## C8 6:08:00-6:08:45 score 14.3 [irl4 react6 opinion1 disc2 q5]
+ 6:07:22 Slop is this. Okay, we are playing it. Slade shot. Yo, brother, how did you get so much out of
+>6:08:00 my push up? Is that promo? What is that? Thanks, Mr. Game. Thanks for that. Thanks for that. I
+>6:08:10 don't know if you can say that very much. Hold on. Chat, I think the audio of the game,
+>6:08:16 it's not even a real app. How did I load the audio? Chat, how do you? Okay, so this is
+>6:08:31 Absolute garbage. Yo, Merry Christmas, man. Casino janitor. It's 3am. A slot machine hits 666 and the
+ 6:08:50 whole casino wants you dead. Smack flying coins back with your mop all over them in your gun.
+ 6:08:57 The Joker runs it all. Chat bets on your death. PS1 horror bullet hell. Build Joker's Gambit.
+
+## C9 6:13:30-6:14:15 score 17.4 [game1 irl3 react2 opinion6 disc2 q3]
+ 6:13:06 You know what's up with your mugs, mugs? Yes, citizen chat? I mean, guys, uh, clear references, yeah, you're not wrong, um, this looks playable, this is too much of a copy though, this is, this is, actually looks good, no?
+>6:13:40 I think, I think it, uh, there's a lot of visual clutter, makes it a little bit, a little bit simpler, it'll be good, I think, I think there's a lot of elements, everything, I think it's too much, too patchy and shit like that, but I think this will, this will cook.
+>6:14:01 wait, this is good, yeah, nope, that looks like it could cook heavy, this guy is still working on making a map,
+ 6:14:20 it's still on medium, hours in, he's swarming too, he's swarming this shit, can't do it,
+
+## C10 6:17:30-6:18:15 score 12.3 [irl1 react5 opinion4 q4]
+ 6:16:26 And the camera's in the water, so why is it doing that?
+ 6:17:18 Why does this look bad when it looks good?
+>6:17:43 I mean, I think the main problem is going to be to rescale the game.
+>6:17:47 I think that the scale is a big problem.
+>6:17:49 This is, I think the thing's too big, I think we'll make, maybe, more by 3%, maybe?
+>6:17:53 40%?
+>6:17:54 Oh, he's still having the problem with the feet. You also see some of the items only make sense in the environment.
+>6:18:11 Wait, no, no, no, no, no, no, wait, wait, what build is this?
+ 6:18:27 No, no, no, oh no, it polished everything.
+
+## C11 6:20:45-6:21:30 score 12.3 [game1 irl4 react7 opinion1 disc1]
+ 6:19:52 like, look, it's like a mini jump to get in, look, it's like, it's just dumb, dude, why is he doing that, like, it's just dumb, that's not, dude, seriously, camera's bugged, I think camera default needs to be 450, 450, you have to be trolling, dog, bro, it is, it is 10 times more easy, it's why, it's why it's a problem, like, it's supposed to, dude,
+>6:20:50 It's solidified like the actual game that I wanted.
+>6:20:58 I'm gonna use some numbers,
+>6:20:59 I want you to put that into the game.
+>6:21:01 I want the distance of the camera to be at 460, default.
+>6:21:09 I want the mouse to be permanently on lively
+>6:21:17 and body moves, body moves at 0.38
+>6:21:28 and it's step speed at 0.48, try those, okay, chat.
+ 6:21:40 What is the interest of this look with looks bad?
+
+## C12 6:55:15-6:56:00 score 17.2 [irl4 react1 disc8]
+ 6:54:22 Yeah, I think the difference is a different direction. Okay, I think that some spots should
+ 6:55:04 you could have, umm, you can only slide, alright, the food will be here like in this much time,
+>6:55:16 two minutes, yeah, umm, chat, chat about AD's already in, the AD's already in, this is already
+>6:55:33 in the game, but now I'm guessing, maybe you could only turn A or D, like, you can't turn,
+>6:55:43 I removed the turning entirely, and you can only steer instead
+>6:55:46 but now, look, you can only, right now I had it so there's like this
+>6:55:51 you can turn, turn, turn, turn, right
+>6:55:56 and also, do this
+>6:55:59 but, what if you can only do this
+ 6:56:03 that was my, that was the earliest idea
+ 6:56:08 is that the movement is actually hard, like the OG way
+ 6:56:12 I also like this
+
+## C13 7:08:00-7:08:45 score 13.9 [game1 irl9 react7 opinion1 q3]
+ 7:07:40 like this, and not like this, okay, so that if you're going fast, right, let's say you go
+ 7:07:52 faster in speed, right, I want the turning to be like this, what's up, my food's here,
+>7:08:08 Merry Christmas! To be like this, you know what I mean? Hi, good evening chat, it is the dad segment on this 24th of December. Yes, it's Christmas and Felix is not home, so he's in his house. So, somebody bought him some great food. Oh, I did that. Yes, you did. Anything I should know? No. And you think, my god, looks really good.
+>7:08:37 good, good food, so what else is going on, it's 10.20, not much, yeah, very well, I think you'd really like this AI stuff, eh? I'll try to make a game, no I saw it, you see the little tzibanam that falls over, that's my guy, yeah, what's his name, Rollie, Rollie, you want a drink or something, no thank you, what else is going on, not much, hey chat, a lot of people, chat, why aren't you doing your crisp
+
+## C14 7:09:00-7:09:45 score 13.0 [irl5 react10 opinion1 q2]
+ 7:08:37 good, good food, so what else is going on, it's 10.20, not much, yeah, very well, I think you'd really like this AI stuff, eh? I'll try to make a game, no I saw it, you see the little tzibanam that falls over, that's my guy, yeah, what's his name, Rollie, Rollie, you want a drink or something, no thank you, what else is going on, not much, hey chat, a lot of people, chat, why aren't you doing your crisp
+>7:09:13 thisthingwithyourfamilies.com, this is my family, try to bring your brother, he sees it, what's
+>7:09:21 all this text?
+>7:09:22 It's just me yapping to the AI, okay, good, Thanik is here as well, so, I don't know what
+>7:09:32 that is, but, now you know what it is, what's with this, what's with the dots, oh my god,
+>7:09:39 motion capture, look at this, we're gonna capture Felix's motions, does Felix have any
+ 7:09:50 emotions? but what? show me an emotion of love, show your chat an emotion of love,
+ 7:09:57 oh my god, all emotion of love, see you later, bye bye, love you, no it's good, I'm hungry,
+
+## C15 7:13:30-7:14:15 score 12.4 [game1 irl2 react2 opinion4 disc1 q2]
+ 7:13:18 You break down big problems by taking a bite out of the smaller ones, and then you get the ball rolling.
+ 7:13:27 Well, I have some narration that is kind of like that for the game.
+>7:13:34 Okay, so what was I working on?
+>7:13:42 This game is scrapped. We should toss this away pretty much.
+>7:13:47 Tic-tac-toe.
+>7:13:56 Okay, done.
+>7:14:02 Do you have an ETA on the one that this will be finished?
+>7:14:04 I just wanted to take this for this, should I show that you can, what, I think we should stop the work on the, on the, on the three ways up, just do one, just do one, it overestimates, okay, chat, I think I would take a small break, and watch a video or something like that while I do this, it's gonna do it for a little bit, I'll jump right back into it, enter, I don't
+
+## C16 7:15:15-7:16:00 score 13.6 [game1 irl3 react3 opinion3 disc2]
+ 7:14:04 I just wanted to take this for this, should I show that you can, what, I think we should stop the work on the, on the, on the three ways up, just do one, just do one, it overestimates, okay, chat, I think I would take a small break, and watch a video or something like that while I do this, it's gonna do it for a little bit, I'll jump right back into it, enter, I don't
+>7:15:15 Extra, 6.3, is raining, need to, ups for the art style. Yeah, can you give me like 15 to 20
+>7:15:27 different mock-ups of an art style that I can choose from, one, chat, what about some cool,
+>7:15:36 like dungeon game, you have to do dungeons and shit and get gear. Yeah, I want to watch
+>7:15:48 that's one of the videos that I actually got earlier, that, or this, what is that, gee whiz, gee whiz,
+
+## C17 7:41:45-7:42:30 score 12.8 [game4 irl5 react7 opinion1]
+ 7:41:24 Scene, the critical response was sensational, the sales, monumental, GTA 3 went on to sell 17.5 million copies, catapulting the franchise from niche to inescapable, after publishing the clear cut game of the year, Rockstar sat atop the industry as kings, but the reign would come with a whole host of complications,
+>7:41:49 If Grand Theft Auto was Pandora's box, then the lid had just been blown wide open.
+>7:41:55 The video game business now had to adapt to a reality where its most popular product was also one of its most violent.
+>7:42:02 For advocates like Jack Thompson, it only added more fuel to the fire.
+>7:42:06 Games like Doom and Mortal Kombat were old news at this point, and the pro censorship crowd needed a new, juicy target.
+>7:42:13 Of course, GTA 3 provided them with plenty of ammunition.
+>7:42:17 The title introduced one of the most transgressive interactions ever seen in a video game, where the player can solicit sex from a prostitute then-
+>7:42:25 And then kill her and then get the money back again!
+>7:42:27 And then kill her and then get the money back again!
+>7:42:28 Yo!
+>7:42:28 Yo, I didn't actually know what I was saying man!
+ 7:42:30 ...women's rights groups in addition to the usual child safety stooges.
+ 7:42:34 The industry came under even more fire in 2002 following the DC Sniper attacks.
+ 7:42:40 One of the perpetrators was later identified as a 17 year old boy who allegedly practiced the shooting spree in the video game Halo.
+
+## C18 8:18:30-8:19:15 score 13.0 [game1 irl6 react1 opinion2 disc2]
+ 8:18:16 for controversy, even among the people it has spent its whole existence serving, call it bitterness,
+ 8:18:22 contrarianism, or performative rage, but it seems like certain gamers these days are just
+ 8:18:27 impossible to please, all due respect to the haters out there, but let's not overthink
+>8:18:33 things.
+>8:18:34 When you can't stop the damn-
+>8:18:35 That score would be 85 plus if they had just locked the fucking reviews up until a normal
+>8:18:39 Playthrough, length, then you can rate the game. The game got most of its rating even before people even
+>8:18:47 had the time to finish the game, I'm just saying. People didn't have the time to play the game enough
+>8:18:53 to give it a review, but it was still being reviewed to most, most reviews that are still there were
+>8:18:57 made on day one. Train, you might as well learn to follow it. Don't look now, but GTA 6 currently has
+>8:19:08 illness, the highest metascore in the whole franchise, Rockstar for all intents and purposes,
+>8:19:14 has done it again. They have delivered to the world exactly what was needed, the game is sensational,
+ 8:19:20 there is really no other way around it, and at a time when the AAA industry has never felt
+ 8:19:25 more wayward and rudderless, it's nice to still have faith in something. Perhaps we
+
+## C19 10:01:30-10:02:15 score 12.6 [game1 irl3 react3 opinion4 q3]
+ 10:01:08 are working, easy, okay chat, do we finish Hank or not? xQc are we friends? help you with
+>10:01:31 something, I think the game is boring as well, I've read it a lot, what's up?
+>10:01:48 um i think i think it has to go kind of dank maybe i let it go wild lucky
+>10:01:55 try maybe i get rid of the strengths of what i want the game to be and just let it
+>10:02:00 let it slide maybe hank um jumps on a ceiling like a
+>10:02:05 like a turtle or like a like a spider and he just starts to fucking
+>10:02:08 crawl it up okay i think it's time to make the map a
+
+## C20 10:23:30-10:24:15 score 13.7 [irl5 react4 opinion3 q3]
+ 10:22:59 and maybe the other game too, it wasn't that many, it wasn't that many, no, I'm not going
+ 10:23:20 Roly, I think Roly's got a good, with the narration, the story, the cutscenes, the overall visuals,
+ 10:23:28 I think it has a good chance, it's just that I'm really not cooking with the gameplay, like
+>10:23:40 I would be really fine to develop it on it, if the gameplay didn't really annoy the fuck
+>10:23:43 out of me, you know what I mean?
+>10:23:46 Like I just got really mad at the, I think I'm the part of it, because I thought it was
+>10:23:50 is good, and then I have to rescale it, and I'm not mad about it. Okay, um, chat, today was the
+>10:23:57 disaster chat, but shit happens, you know what I mean? Like, sometimes they just, the menu's
+>10:24:01 just kind of stumped, uh, I think it's, it's part of the ups and downs, uh, that's not a
+>10:24:05 bad idea of what I want to do, you know what I mean? Okay, I'm off, chat, I'm gonna go spend
+>10:24:08 time with, spend time with my dad, baby. Okay, take a chat, look at this, watch out for the
+ 10:24:15 Americans' chat, and um, scene it all. Sorry about that. Shit, next time, uh, we're gonna
+ 10:24:23 to go heavy. I just gotta kinda make it a little bit of a better plan. Yeah, but probably better
+
+# D-list: discovery moments ("you can / did you know") for the discovery series. Already above: C6, C9, C12. New ones:
+
+## D1 5:32:45-5:33:30 score 9.8 [irl1 disc4]
+ 5:31:50 Manel, the gameplay is too interrupted by the levels, re-scale it, okay, I wanna have the game have a lot more 3D landscapes, it's too, not too flat, I wanna have it, reefs, and coverns, rebalancing, character gets too strong too fast, come up with the
+>5:32:58 3 new zones entirely, and in the main zone I wanna have more stuff to do, like jump on stuff,
+>5:33:06 whatever, like little shrines you have to capture for, I don't know, I'll give you, let's say,
+>5:33:10 a pet or something like that, but this isn't too bad, man, maybe a grapple shot, item you
+>5:33:25 can get, well you can active, active item, grapple shot, you can grapple to a wall and
+ 5:33:31 Longers up order. Yeah, this is low-key fun, man.
+ 5:33:39 The RO, this fixes everything. Give Opus a time, then it's worth it.
+
+## D2 5:49:00-5:49:45 score 10.2 [irl1 react2 disc4]
+ 5:48:40 it's um, might be overcooking a little bit, but we'll see, okay,
+ 5:48:48 Okay, just waiting for this guy to be finished. One working, yeah. All three heroes survive by
+>5:49:05 circling widely, chaining sides and jumps and buying drones. Rivets, Tezagal, Run took its
+>5:49:12 first lethal hit at 50. Well, he died. That's a useful sign that movement matters, though
+>5:49:20 the difficulty still needs a human playtest. Okay, I believe it.
+>5:49:36 68 months and still no welcome to the jungle. Max, El Trico, it is long wait time. Yeah,
+>5:49:41 Yeah, I get it, but there was a heckler in chat, kept saying it, dude, listen, you have to put it, you have to put it at extra, at max, you have to go harder, you have to put it at ultra code, okay, fuck it, we're doing that shit, and look, he can't model, I'm fucking, he's, he's stuck on modeling in the X and an O in blender, he can't do it, he can't do it, it's too much, it's too much, not the X and the O,
+
+## D3 6:56:00-6:56:45 score 9.6 [react1 disc4]
+ 6:55:43 I removed the turning entirely, and you can only steer instead
+ 6:55:46 but now, look, you can only, right now I had it so there's like this
+ 6:55:51 you can turn, turn, turn, turn, right
+ 6:55:56 and also, do this
+ 6:55:59 but, what if you can only do this
+>6:56:03 that was my, that was the earliest idea
+>6:56:08 is that the movement is actually hard, like the OG way
+>6:56:12 I also like this
+>6:56:26 X, you can only, you can, if you go onto a stinky surface or watery and you're not sliding, maybe
+>6:56:37 you just slide off, like you have to slide it.
+
+## D4 7:00:45-7:01:30 score 7.6 [irl2 react1 disc3]
+ 7:00:21 I think that the actual wheel itself is round on the hitbox. Yeah, I'm gonna rescale the whole thing.
+ 7:00:35 Okay, I'm having doubts about the game scale and movement. I'm gonna need you to
+>7:00:52 2, GIT, what we currently have, and then, as you scale the game down to like 40%, the surfaces
+>7:01:02 at which the character is walking on, turning on, everything's too large, it's too large,
+>7:01:13 Revert back to before when you can tip over, and have it more where you can, like you have
+>7:01:29 to balance it properly, remove the AD mechanic entirely, remove the W mechanic, Q the S, when
+ 7:01:41 the character jumps, and flips, and when the character starts sliding, I want the mouse to
+
+## D5 7:04:30-7:05:15 score 7.7 [irl1 disc3 q2]
+ 7:04:02 is this, this is the one, okay, if I'm going like this, right, let's say I'm coming with
+>7:04:35 Twitch speed in here, right, and I go to the side, right now it's always, um, you're like
+>7:04:44 like this, right? So you tip. I want so that you can click the correct angle, right? Instead,
+>7:04:56 you go like this. And since, since you're lined up almost perfectly, not only with a margin,
+>7:05:08 you can ride the wall because at the correct angle. And maybe by the end of the game, there's
+>7:05:14 There's some really tough passes where you have to fucking go, go by keeping it angled, unless
