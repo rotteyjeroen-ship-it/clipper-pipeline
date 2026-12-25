@@ -1,5 +1,5 @@
 {
- "_n": 9,
+ "_n": 10,
  "games": {
   "$cam With Your Friends": {
    "c": 1,
@@ -8,10 +8,10 @@
    "v": 769
   },
   "007 First Light": {
-   "c": 7,
+   "c": 9,
    "peak": 464,
-   "top": 824,
-   "v": 1068
+   "top": 974,
+   "v": 1354
   },
   "10 Million Pixels": {
    "c": 2,
@@ -26,34 +26,34 @@
    "v": 786
   },
   "ACE COMBAT 8: WINGS OF THEVE": {
-   "c": 15,
+   "c": 18,
    "peak": 404,
-   "top": 1244,
-   "v": 1661
+   "top": 1363,
+   "v": 1882
   },
   "AION 2": {
-   "c": 69,
+   "c": 75,
    "peak": 3922,
-   "top": 8787,
-   "v": 19453
+   "top": 9486,
+   "v": 21084
   },
   "ARC Raiders": {
-   "c": 73,
+   "c": 82,
    "peak": 3311,
-   "top": 11430,
-   "v": 22319
+   "top": 12804,
+   "v": 24667
   },
   "ARMORED CORE VI FIRES OF RUBICON": {
-   "c": 8,
+   "c": 10,
    "peak": 497,
-   "top": 2503,
-   "v": 2631
+   "top": 2935,
+   "v": 3127
   },
   "ASMR": {
-   "c": 239,
+   "c": 267,
    "peak": 7121,
-   "top": 11488,
-   "v": 55187
+   "top": 13474,
+   "v": 61296
   },
   "Abyssal Lapidary": {
    "c": 21,
@@ -62,10 +62,10 @@
    "v": 17829
   },
   "Age of Empires II": {
-   "c": 28,
+   "c": 33,
    "peak": 2686,
-   "top": 6471,
-   "v": 8720
+   "top": 6963,
+   "v": 9421
   },
   "Agefield High: Rock the School": {
    "c": 3,
@@ -74,10 +74,10 @@
    "v": 7403
   },
   "Albion Online": {
-   "c": 19,
-   "peak": 989,
-   "top": 3150,
-   "v": 4936
+   "c": 21,
+   "peak": 1119,
+   "top": 3713,
+   "v": 6055
   },
   "All She Wants For Christmas Is YOU": {
    "c": 2,
@@ -86,46 +86,46 @@
    "v": 5894
   },
   "Always On": {
-   "c": 372,
+   "c": 448,
    "peak": 26804,
-   "top": 36563,
-   "v": 122210
+   "top": 43138,
+   "v": 142758
   },
   "Aniimo": {
-   "c": 18,
+   "c": 20,
    "peak": 1505,
-   "top": 4111,
-   "v": 5994
+   "top": 4215,
+   "v": 6146
   },
   "Animals, Aquariums, and Zoos": {
-   "c": 128,
+   "c": 146,
    "peak": 4058,
-   "top": 10378,
-   "v": 31047
+   "top": 11484,
+   "v": 34676
   },
   "Apex Legends": {
-   "c": 86,
-   "peak": 3624,
-   "top": 4767,
-   "v": 20300
+   "c": 99,
+   "peak": 4262,
+   "top": 6415,
+   "v": 24562
   },
   "Arena Breakout: Infinite": {
-   "c": 22,
-   "peak": 564,
-   "top": 1873,
-   "v": 3627
+   "c": 26,
+   "peak": 627,
+   "top": 2125,
+   "v": 4254
   },
   "Art": {
-   "c": 129,
+   "c": 140,
    "peak": 4658,
-   "top": 12127,
-   "v": 30727
+   "top": 13457,
+   "v": 33146
   },
   "Balatro": {
-   "c": 4,
-   "peak": 402,
-   "top": 964,
-   "v": 964
+   "c": 5,
+   "peak": 2529,
+   "top": 3493,
+   "v": 3493
   },
   "Banjo-Kazooie": {
    "c": 2,
@@ -140,10 +140,16 @@
    "v": 2955
   },
   "Battlefield 6": {
-   "c": 40,
+   "c": 42,
    "peak": 998,
-   "top": 2361,
-   "v": 5605
+   "top": 2445,
+   "v": 5763
+  },
+  "Berry Bury Berry": {
+   "c": 1,
+   "peak": 566,
+   "top": 566,
+   "v": 566
   },
   "Bills Must Be Paid": {
    "c": 1,
@@ -152,22 +158,22 @@
    "v": 557
   },
   "Black Desert": {
-   "c": 62,
+   "c": 71,
    "peak": 3617,
-   "top": 7098,
-   "v": 19207
+   "top": 8002,
+   "v": 21503
   },
   "Brawlhalla": {
-   "c": 15,
+   "c": 18,
    "peak": 436,
-   "top": 808,
-   "v": 1537
+   "top": 940,
+   "v": 1812
   },
   "Call of Duty": {
-   "c": 1,
+   "c": 2,
    "peak": 1126,
-   "top": 1126,
-   "v": 1126
+   "top": 1229,
+   "v": 1229
   },
   "Call of Duty: Black Ops 7": {
    "c": 9,
@@ -182,16 +188,16 @@
    "v": 2653
   },
   "Call of Duty: Modern Warfare 4": {
-   "c": 81,
+   "c": 91,
    "peak": 2896,
-   "top": 4434,
-   "v": 15113
+   "top": 4623,
+   "v": 16126
   },
   "Call of Duty: Warzone": {
-   "c": 92,
+   "c": 103,
    "peak": 5145,
-   "top": 5789,
-   "v": 21361
+   "top": 6351,
+   "v": 23334
   },
   "Can 'Em All": {
    "c": 3,
@@ -218,10 +224,10 @@
    "v": 2150
   },
   "Castlevania: Symphony of the Night": {
-   "c": 3,
-   "peak": 682,
-   "top": 1719,
-   "v": 1719
+   "c": 4,
+   "peak": 731,
+   "top": 2450,
+   "v": 2450
   },
   "Chained Together": {
    "c": 8,
@@ -230,10 +236,10 @@
    "v": 2066
   },
   "Chess": {
-   "c": 33,
+   "c": 37,
    "peak": 26268,
-   "top": 28996,
-   "v": 33829
+   "top": 30103,
+   "v": 36075
   },
   "Christmas Stories: Hans Christian Andersen's Tin Soldier": {
    "c": 3,
@@ -242,28 +248,34 @@
    "v": 1064
   },
   "Clash of Clans": {
-   "c": 14,
+   "c": 15,
    "peak": 2204,
-   "top": 3528,
-   "v": 5440
+   "top": 3618,
+   "v": 5530
   },
   "Counter-Strike": {
-   "c": 138,
+   "c": 151,
    "peak": 12253,
-   "top": 17067,
-   "v": 55216
+   "top": 17570,
+   "v": 57778
+  },
+  "Crash Bandicoot": {
+   "c": 1,
+   "peak": 1384,
+   "top": 1384,
+   "v": 1384
   },
   "Crimson Snow": {
-   "c": 6,
-   "peak": 562,
-   "top": 540,
-   "v": 869
+   "c": 7,
+   "peak": 999,
+   "top": 1539,
+   "v": 1868
   },
   "Crypto": {
-   "c": 59,
+   "c": 64,
    "peak": 3760,
-   "top": 12626,
-   "v": 23817
+   "top": 14348,
+   "v": 26447
   },
   "Cyberpunk 2077": {
    "c": 3,
@@ -272,34 +284,34 @@
    "v": 530
   },
   "DJs": {
-   "c": 146,
+   "c": 158,
    "peak": 5099,
-   "top": 9317,
-   "v": 29334
+   "top": 9682,
+   "v": 30824
   },
   "Dark and Darker": {
-   "c": 30,
+   "c": 32,
    "peak": 1057,
-   "top": 3021,
-   "v": 7058
+   "top": 3391,
+   "v": 7712
   },
   "DayZ": {
-   "c": 37,
+   "c": 41,
    "peak": 1061,
-   "top": 1735,
-   "v": 4410
+   "top": 1823,
+   "v": 4701
   },
   "Dead by Daylight": {
-   "c": 184,
+   "c": 209,
    "peak": 7301,
-   "top": 21051,
-   "v": 52326
+   "top": 22919,
+   "v": 58383
   },
   "Deadlock": {
-   "c": 172,
+   "c": 184,
    "peak": 23106,
-   "top": 36079,
-   "v": 116989
+   "top": 36875,
+   "v": 119942
   },
   "Death On Holly Ridge": {
    "c": 2,
@@ -308,10 +320,10 @@
    "v": 1079
   },
   "Delta Force": {
-   "c": 20,
+   "c": 22,
    "peak": 585,
-   "top": 2755,
-   "v": 4030
+   "top": 2818,
+   "v": 4152
   },
   "Dendron 64": {
    "c": 7,
@@ -320,22 +332,22 @@
    "v": 2836
   },
   "Destiny 2": {
-   "c": 14,
+   "c": 17,
    "peak": 626,
-   "top": 1100,
-   "v": 1894
+   "top": 1163,
+   "v": 2064
   },
   "Diablo II: Resurrected": {
-   "c": 6,
+   "c": 7,
    "peak": 417,
-   "top": 921,
-   "v": 997
+   "top": 981,
+   "v": 1057
   },
   "Dirt Town": {
-   "c": 10,
+   "c": 11,
    "peak": 1384,
-   "top": 4709,
-   "v": 4931
+   "top": 5869,
+   "v": 6091
   },
   "Donkey Kong 64": {
    "c": 1,
@@ -344,10 +356,10 @@
    "v": 345
   },
   "Dota 2": {
-   "c": 53,
-   "peak": 4077,
-   "top": 11778,
-   "v": 21289
+   "c": 62,
+   "peak": 4112,
+   "top": 14292,
+   "v": 25401
   },
   "Dragon Ball Z: Dokkan Battle": {
    "c": 5,
@@ -356,10 +368,10 @@
    "v": 1518
   },
   "Drunken Goddess Reflux": {
-   "c": 14,
+   "c": 15,
    "peak": 4634,
-   "top": 9594,
-   "v": 10210
+   "top": 9687,
+   "v": 10303
   },
   "Drunken Hog": {
    "c": 3,
@@ -373,59 +385,65 @@
    "top": 10922,
    "v": 11655
   },
+  "Duet Night Abyss": {
+   "c": 1,
+   "peak": 616,
+   "top": 616,
+   "v": 616
+  },
   "Dungeons & Dragons": {
-   "c": 15,
+   "c": 17,
    "peak": 1134,
-   "top": 1715,
-   "v": 2198
+   "top": 1788,
+   "v": 2325
   },
   "EA Sports College Football 27": {
-   "c": 16,
+   "c": 18,
    "peak": 1644,
-   "top": 5579,
-   "v": 6420
+   "top": 5795,
+   "v": 6699
   },
   "EA Sports FC 26": {
-   "c": 20,
-   "peak": 447,
-   "top": 821,
-   "v": 2250
+   "c": 25,
+   "peak": 474,
+   "top": 958,
+   "v": 2724
   },
   "EA Sports FC 27": {
-   "c": 18,
+   "c": 20,
    "peak": 2469,
-   "top": 3033,
-   "v": 4356
+   "top": 3261,
+   "v": 4670
   },
   "ELDEN RING": {
-   "c": 47,
+   "c": 55,
    "peak": 1570,
-   "top": 4597,
-   "v": 9471
+   "top": 5243,
+   "v": 10841
   },
   "ELDEN RING NIGHTREIGN": {
-   "c": 21,
+   "c": 24,
    "peak": 586,
-   "top": 1582,
-   "v": 2678
+   "top": 1819,
+   "v": 3173
   },
   "EVE Online": {
-   "c": 29,
+   "c": 32,
    "peak": 2760,
-   "top": 4462,
-   "v": 7672
+   "top": 4941,
+   "v": 8672
   },
   "Enshrouded": {
-   "c": 63,
+   "c": 68,
    "peak": 3989,
-   "top": 6461,
-   "v": 16835
+   "top": 7089,
+   "v": 18194
   },
   "Escape from Tarkov": {
-   "c": 64,
+   "c": 70,
    "peak": 9948,
-   "top": 16575,
-   "v": 28605
+   "top": 17255,
+   "v": 29693
   },
   "F-Zero 99": {
    "c": 1,
@@ -446,10 +464,10 @@
    "v": 1302
   },
   "FINAL FANTASY XIV ONLINE": {
-   "c": 42,
+   "c": 47,
    "peak": 1073,
-   "top": 1466,
-   "v": 4421
+   "top": 1583,
+   "v": 4742
   },
   "FOCOM: Forward Operations Commander": {
    "c": 7,
@@ -464,28 +482,34 @@
    "v": 9225
   },
   "Fallout 4": {
-   "c": 8,
+   "c": 9,
    "peak": 876,
-   "top": 3977,
-   "v": 4092
+   "top": 4267,
+   "v": 4382
+  },
+  "Fallout 76": {
+   "c": 6,
+   "peak": 875,
+   "top": 304,
+   "v": 875
   },
   "Fear Not: Christmas Night": {
-   "c": 8,
+   "c": 9,
    "peak": 678,
-   "top": 1370,
-   "v": 1660
+   "top": 1538,
+   "v": 1828
   },
   "Final Fantasy Resonance": {
-   "c": 7,
+   "c": 9,
    "peak": 388,
-   "top": 581,
-   "v": 818
+   "top": 638,
+   "v": 914
   },
   "Food & Drink": {
-   "c": 18,
+   "c": 26,
    "peak": 1295,
-   "top": 2532,
-   "v": 3590
+   "top": 3347,
+   "v": 4856
   },
   "Football": {
    "c": 2,
@@ -494,10 +518,10 @@
    "v": 807
   },
   "Fortnite": {
-   "c": 260,
+   "c": 289,
    "peak": 30809,
-   "top": 38324,
-   "v": 94388
+   "top": 39375,
+   "v": 99835
   },
   "Forza Horizon 6": {
    "c": 1,
@@ -518,22 +542,22 @@
    "v": 644
   },
   "Games + Demos": {
-   "c": 48,
-   "peak": 1880,
-   "top": 7152,
-   "v": 12508
+   "c": 53,
+   "peak": 1918,
+   "top": 8611,
+   "v": 14426
   },
   "Games Done Quick": {
-   "c": 16,
+   "c": 18,
    "peak": 653,
-   "top": 3190,
-   "v": 4583
+   "top": 3572,
+   "v": 5146
   },
   "Genshin Impact": {
-   "c": 13,
+   "c": 15,
    "peak": 589,
-   "top": 2459,
-   "v": 2815
+   "top": 2547,
+   "v": 2953
   },
   "Geometry Dash": {
    "c": 4,
@@ -554,22 +578,22 @@
    "v": 210259
   },
   "Grand Theft Auto V": {
-   "c": 182,
-   "peak": 6829,
-   "top": 13225,
-   "v": 49309
+   "c": 201,
+   "peak": 8484,
+   "top": 17784,
+   "v": 57793
   },
   "Grand Theft Auto VI": {
-   "c": 419,
+   "c": 457,
    "peak": 17587,
-   "top": 22914,
-   "v": 127825
+   "top": 23975,
+   "v": 136335
   },
   "Gray Zone Warfare": {
-   "c": 53,
+   "c": 60,
    "peak": 2582,
-   "top": 6825,
-   "v": 17302
+   "top": 7662,
+   "v": 19089
   },
   "HELLDIVERS 2": {
    "c": 18,
@@ -578,10 +602,10 @@
    "v": 3600
   },
   "HITMAN World of Assassination": {
-   "c": 2,
-   "peak": 377,
-   "top": 696,
-   "v": 696
+   "c": 3,
+   "peak": 417,
+   "top": 1113,
+   "v": 1113
   },
   "HUNGER": {
    "c": 16,
@@ -596,10 +620,10 @@
    "v": 2847
   },
   "Hearthstone": {
-   "c": 47,
+   "c": 50,
    "peak": 5457,
-   "top": 18468,
-   "v": 33182
+   "top": 19571,
+   "v": 35131
   },
   "Hell Maiden": {
    "c": 4,
@@ -614,10 +638,10 @@
    "v": 4733
   },
   "Heroes of the Storm": {
-   "c": 9,
+   "c": 10,
    "peak": 375,
-   "top": 880,
-   "v": 1150
+   "top": 968,
+   "v": 1238
   },
   "Hexbane: The Last Delivery": {
    "c": 1,
@@ -632,10 +656,10 @@
    "v": 841
   },
   "Hollow Knight: Silksong": {
-   "c": 14,
+   "c": 16,
    "peak": 495,
-   "top": 539,
-   "v": 1305
+   "top": 696,
+   "v": 1531
   },
   "Home Safety Hotline": {
    "c": 4,
@@ -644,16 +668,16 @@
    "v": 1789
   },
   "Honkai: Star Rail": {
-   "c": 23,
+   "c": 26,
    "peak": 1336,
-   "top": 2322,
-   "v": 3831
+   "top": 2426,
+   "v": 4089
   },
   "House Flipper 2": {
-   "c": 2,
-   "peak": 330,
-   "top": 640,
-   "v": 640
+   "c": 3,
+   "peak": 383,
+   "top": 1023,
+   "v": 1023
   },
   "How They Built the Pyramids": {
    "c": 2,
@@ -668,10 +692,16 @@
    "v": 1090
   },
   "Hunt: Showdown 1896": {
-   "c": 4,
+   "c": 8,
    "peak": 447,
-   "top": 167,
-   "v": 447
+   "top": 270,
+   "v": 771
+  },
+  "I Wanna Be the Boshy": {
+   "c": 1,
+   "peak": 307,
+   "top": 307,
+   "v": 307
   },
   "I Wanna Be the Guy": {
    "c": 13,
@@ -680,16 +710,16 @@
    "v": 3974
   },
   "I'm Only Sleeping": {
-   "c": 37,
-   "peak": 2665,
-   "top": 4782,
-   "v": 8683
+   "c": 47,
+   "peak": 3893,
+   "top": 7062,
+   "v": 12576
   },
   "IRL": {
-   "c": 163,
+   "c": 177,
    "peak": 15281,
-   "top": 11373,
-   "v": 52748
+   "top": 12016,
+   "v": 55264
   },
   "Injustice 2": {
    "c": 4,
@@ -704,10 +734,10 @@
    "v": 1466
   },
   "Just Chatting": {
-   "c": 1731,
+   "c": 1881,
    "peak": 218114,
-   "top": 333858,
-   "v": 1231395
+   "top": 338892,
+   "v": 1275844
   },
   "Just Dance 2026 Edition": {
    "c": 2,
@@ -752,10 +782,10 @@
    "v": 7483
   },
   "League of Legends": {
-   "c": 306,
+   "c": 347,
    "peak": 23244,
-   "top": 30900,
-   "v": 141340
+   "top": 33488,
+   "v": 156855
   },
   "Lethal Company": {
    "c": 11,
@@ -770,16 +800,16 @@
    "v": 2166
   },
   "Lost Ark": {
-   "c": 27,
+   "c": 31,
    "peak": 1401,
-   "top": 5247,
-   "v": 8859
+   "top": 5799,
+   "v": 10128
   },
   "MARVEL Contest of Champions": {
-   "c": 30,
+   "c": 35,
    "peak": 686,
-   "top": 2423,
-   "v": 4732
+   "top": 2612,
+   "v": 5334
   },
   "MONOMOON": {
    "c": 4,
@@ -788,10 +818,10 @@
    "v": 1069
   },
   "Madden NFL 27": {
-   "c": 48,
+   "c": 51,
    "peak": 4285,
-   "top": 10158,
-   "v": 18257
+   "top": 10820,
+   "v": 19499
   },
   "Magic: The Gathering": {
    "c": 19,
@@ -806,22 +836,22 @@
    "v": 904
   },
   "MapleStory": {
-   "c": 55,
-   "peak": 2105,
-   "top": 6117,
-   "v": 13790
+   "c": 62,
+   "peak": 2115,
+   "top": 7273,
+   "v": 15905
   },
   "Marathon": {
-   "c": 53,
+   "c": 59,
    "peak": 3835,
-   "top": 6546,
-   "v": 12839
+   "top": 6765,
+   "v": 13587
   },
   "Marbles on Stream": {
-   "c": 67,
+   "c": 75,
    "peak": 1981,
-   "top": 2955,
-   "v": 9303
+   "top": 3249,
+   "v": 10142
   },
   "Mario's Balls": {
    "c": 2,
@@ -830,16 +860,16 @@
    "v": 17011
   },
   "Marvel Rivals": {
-   "c": 326,
+   "c": 358,
    "peak": 16800,
-   "top": 32977,
-   "v": 129069
+   "top": 34449,
+   "v": 137393
   },
   "Megabonk": {
-   "c": 5,
+   "c": 7,
    "peak": 367,
-   "top": 1304,
-   "v": 1351
+   "top": 1567,
+   "v": 1658
   },
   "Metaphor: ReFantazio": {
    "c": 3,
@@ -860,28 +890,34 @@
    "v": 3036
   },
   "Minecraft": {
-   "c": 116,
+   "c": 137,
    "peak": 4263,
-   "top": 4926,
-   "v": 21729
+   "top": 5148,
+   "v": 23842
   },
   "Miniatures & Models": {
-   "c": 2,
+   "c": 3,
    "peak": 441,
-   "top": 793,
-   "v": 793
+   "top": 1189,
+   "v": 1189
   },
   "Monster Hunter Wilds": {
-   "c": 12,
+   "c": 13,
    "peak": 2135,
-   "top": 1463,
-   "v": 2746
+   "top": 1523,
+   "v": 2806
+  },
+  "Mount & Blade II: Bannerlord": {
+   "c": 1,
+   "peak": 315,
+   "top": 315,
+   "v": 315
   },
   "Music": {
-   "c": 134,
+   "c": 147,
    "peak": 13455,
-   "top": 27958,
-   "v": 45782
+   "top": 28303,
+   "v": 47545
   },
   "NARAKA: BLADEPOINT": {
    "c": 8,
@@ -890,10 +926,16 @@
    "v": 5466
   },
   "NBA 2K27": {
-   "c": 54,
+   "c": 58,
    "peak": 1541,
-   "top": 1980,
-   "v": 6631
+   "top": 2133,
+   "v": 7107
+  },
+  "NTE: Neverness to Everness": {
+   "c": 3,
+   "peak": 333,
+   "top": 144,
+   "v": 333
   },
   "Nancy Drew: The White Wolf of Icicle Creek": {
    "c": 16,
@@ -902,22 +944,22 @@
    "v": 15981
   },
   "Night Wash: GE-418-NK": {
-   "c": 1,
-   "peak": 937,
-   "top": 937,
-   "v": 937
+   "c": 2,
+   "peak": 976,
+   "top": 1913,
+   "v": 1913
   },
   "Nioh 3": {
-   "c": 44,
+   "c": 48,
    "peak": 1281,
-   "top": 4591,
-   "v": 8807
+   "top": 5075,
+   "v": 9671
   },
   "Noita": {
-   "c": 2,
-   "peak": 1116,
-   "top": 1939,
-   "v": 1939
+   "c": 3,
+   "peak": 1191,
+   "top": 3130,
+   "v": 3130
   },
   "Ogre Battle: The March of the Black Queen": {
    "c": 1,
@@ -926,22 +968,22 @@
    "v": 1125
   },
   "Old School RuneScape": {
-   "c": 100,
+   "c": 111,
    "peak": 3031,
-   "top": 5804,
-   "v": 20914
+   "top": 6291,
+   "v": 23312
   },
   "Once Human": {
-   "c": 33,
+   "c": 37,
    "peak": 938,
-   "top": 1650,
-   "v": 3517
+   "top": 1801,
+   "v": 3873
   },
   "One More Lawn": {
-   "c": 5,
+   "c": 6,
    "peak": 2468,
-   "top": 3204,
-   "v": 3303
+   "top": 3254,
+   "v": 3353
   },
   "Outer Wilds": {
    "c": 4,
@@ -950,16 +992,16 @@
    "v": 760
   },
   "Overwatch": {
-   "c": 138,
+   "c": 151,
    "peak": 5178,
-   "top": 9237,
-   "v": 34175
+   "top": 9669,
+   "v": 36157
   },
   "PUBG: BATTLEGROUNDS": {
-   "c": 18,
+   "c": 21,
    "peak": 550,
-   "top": 1794,
-   "v": 2612
+   "top": 1938,
+   "v": 2861
   },
   "Papa's Pizzeria": {
    "c": 1,
@@ -974,16 +1016,16 @@
    "v": 657
   },
   "Parasite Eve": {
-   "c": 18,
+   "c": 20,
    "peak": 2632,
-   "top": 8153,
-   "v": 11029
+   "top": 8497,
+   "v": 11480
   },
   "Path of Exile 2": {
-   "c": 304,
+   "c": 344,
    "peak": 38393,
-   "top": 61915,
-   "v": 265732
+   "top": 67382,
+   "v": 297581
   },
   "Persona 5 Royal": {
    "c": 3,
@@ -992,22 +1034,22 @@
    "v": 8088
   },
   "Petit Planet": {
-   "c": 35,
+   "c": 41,
    "peak": 747,
-   "top": 1443,
-   "v": 3878
+   "top": 1598,
+   "v": 4403
   },
   "Phantom Blade Zero": {
-   "c": 14,
+   "c": 15,
    "peak": 802,
-   "top": 2922,
-   "v": 3871
+   "top": 3001,
+   "v": 3950
   },
   "Phasmophobia": {
-   "c": 21,
+   "c": 22,
    "peak": 518,
-   "top": 1549,
-   "v": 3086
+   "top": 1697,
+   "v": 3234
   },
   "Phoenix Wright: Ace Attorney Trilogy": {
    "c": 9,
@@ -1016,40 +1058,40 @@
    "v": 1283
   },
   "Playrooms": {
-   "c": 43,
+   "c": 49,
    "peak": 11197,
-   "top": 28257,
-   "v": 36540
+   "top": 35832,
+   "v": 45610
   },
   "Pokémon Champions": {
-   "c": 45,
+   "c": 50,
    "peak": 1509,
-   "top": 4298,
-   "v": 11860
+   "top": 4773,
+   "v": 13016
   },
   "Pokémon Community Game": {
-   "c": 16,
+   "c": 18,
    "peak": 498,
-   "top": 2724,
-   "v": 3452
+   "top": 3042,
+   "v": 3841
   },
   "Pokémon FireRed/LeafGreen": {
-   "c": 42,
+   "c": 45,
    "peak": 1367,
-   "top": 4803,
-   "v": 8932
+   "top": 5110,
+   "v": 9376
   },
   "Pokémon GO": {
-   "c": 43,
+   "c": 48,
    "peak": 677,
-   "top": 1570,
-   "v": 5202
+   "top": 1794,
+   "v": 5827
   },
   "Pokémon Pokopia": {
-   "c": 31,
+   "c": 35,
    "peak": 693,
-   "top": 1689,
-   "v": 3725
+   "top": 1806,
+   "v": 4012
   },
   "Pokémon Trading Card Game": {
    "c": 8,
@@ -1058,34 +1100,34 @@
    "v": 870
   },
   "Pools, Hot Tubs, and Beaches": {
-   "c": 48,
+   "c": 54,
    "peak": 1996,
-   "top": 6591,
-   "v": 12418
+   "top": 6973,
+   "v": 13377
   },
   "Probably Stolen": {
-   "c": 9,
-   "peak": 1655,
-   "top": 4756,
-   "v": 5102
+   "c": 11,
+   "peak": 1788,
+   "top": 6493,
+   "v": 6890
   },
   "Project Zomboid": {
-   "c": 11,
+   "c": 12,
    "peak": 480,
-   "top": 857,
-   "v": 1402
+   "top": 909,
+   "v": 1454
   },
   "QSMP": {
-   "c": 8,
+   "c": 9,
    "peak": 304,
-   "top": 1835,
-   "v": 1835
+   "top": 1994,
+   "v": 1994
   },
   "Quasimorph": {
-   "c": 3,
+   "c": 4,
    "peak": 411,
-   "top": 900,
-   "v": 900
+   "top": 1247,
+   "v": 1247
   },
   "Queen's Domain": {
    "c": 3,
@@ -1100,22 +1142,22 @@
    "v": 5556
   },
   "ROB RUN": {
-   "c": 105,
+   "c": 117,
    "peak": 7070,
-   "top": 24423,
-   "v": 53228
+   "top": 26129,
+   "v": 59116
   },
   "ROBLOX": {
-   "c": 30,
+   "c": 35,
    "peak": 1922,
-   "top": 3461,
-   "v": 5808
+   "top": 4009,
+   "v": 6576
   },
   "Rainbow Six Siege": {
-   "c": 33,
+   "c": 35,
    "peak": 4844,
-   "top": 12380,
-   "v": 17255
+   "top": 12505,
+   "v": 17496
   },
   "Red Dead Redemption II": {
    "c": 9,
@@ -1130,10 +1172,10 @@
    "v": 6569
   },
   "Resident Evil 4": {
-   "c": 8,
+   "c": 9,
    "peak": 2665,
-   "top": 5986,
-   "v": 6172
+   "top": 6289,
+   "v": 6475
   },
   "Resident Evil Village": {
    "c": 4,
@@ -1148,28 +1190,28 @@
    "v": 593
   },
   "Retro": {
-   "c": 134,
+   "c": 145,
    "peak": 3862,
-   "top": 6176,
-   "v": 24687
+   "top": 6492,
+   "v": 25932
   },
   "Riftbound": {
-   "c": 1,
+   "c": 2,
    "peak": 631,
-   "top": 631,
-   "v": 631
+   "top": 1048,
+   "v": 1048
   },
   "RimWorld": {
-   "c": 7,
+   "c": 8,
    "peak": 1104,
-   "top": 5399,
-   "v": 5399
+   "top": 5490,
+   "v": 5490
   },
   "Rocket League": {
-   "c": 44,
+   "c": 47,
    "peak": 3413,
-   "top": 5549,
-   "v": 13282
+   "top": 5760,
+   "v": 13714
   },
   "RuneScape: Dragonwilds": {
    "c": 6,
@@ -1178,10 +1220,10 @@
    "v": 4237
   },
   "Rust": {
-   "c": 66,
+   "c": 74,
    "peak": 3348,
-   "top": 4843,
-   "v": 21770
+   "top": 5247,
+   "v": 23676
   },
   "SCRAPSCRAP": {
    "c": 10,
@@ -1196,10 +1238,10 @@
    "v": 2125
   },
   "SMITE 2": {
-   "c": 27,
+   "c": 31,
    "peak": 861,
-   "top": 3064,
-   "v": 5539
+   "top": 3259,
+   "v": 6026
   },
   "Santa Simulator: Christmas Factory": {
    "c": 2,
@@ -1208,28 +1250,28 @@
    "v": 1594
   },
   "Scawy Game": {
-   "c": 7,
+   "c": 9,
    "peak": 340,
-   "top": 856,
-   "v": 940
+   "top": 1078,
+   "v": 1202
   },
   "Sea of Thieves": {
-   "c": 49,
-   "peak": 993,
-   "top": 2138,
-   "v": 7126
+   "c": 57,
+   "peak": 1095,
+   "top": 2361,
+   "v": 8221
   },
   "Silver Palace": {
-   "c": 32,
+   "c": 36,
    "peak": 2648,
-   "top": 6138,
-   "v": 10010
+   "top": 6517,
+   "v": 10597
   },
   "Slay the Spire II": {
-   "c": 25,
+   "c": 29,
    "peak": 3337,
-   "top": 5259,
-   "v": 7467
+   "top": 5518,
+   "v": 8012
   },
   "Slither.io": {
    "c": 1,
@@ -1238,10 +1280,10 @@
    "v": 799
   },
   "Slots": {
-   "c": 41,
+   "c": 50,
    "peak": 5013,
-   "top": 7235,
-   "v": 14273
+   "top": 7722,
+   "v": 16576
   },
   "Snowballz": {
    "c": 3,
@@ -1256,10 +1298,10 @@
    "v": 2961
   },
   "Special Events": {
-   "c": 106,
+   "c": 115,
    "peak": 3456,
-   "top": 4902,
-   "v": 17820
+   "top": 5297,
+   "v": 18816
   },
   "Splatoon 3": {
    "c": 6,
@@ -1268,16 +1310,16 @@
    "v": 2516
   },
   "Split Fiction": {
-   "c": 1,
+   "c": 2,
    "peak": 509,
-   "top": 509,
-   "v": 509
+   "top": 575,
+   "v": 575
   },
   "Sports": {
-   "c": 14,
+   "c": 15,
    "peak": 52236,
-   "top": 120224,
-   "v": 125355
+   "top": 120463,
+   "v": 125594
   },
   "Standard Procedures": {
    "c": 2,
@@ -1286,10 +1328,10 @@
    "v": 877
   },
   "Star Citizen": {
-   "c": 56,
-   "peak": 1083,
-   "top": 2699,
-   "v": 8418
+   "c": 65,
+   "peak": 1243,
+   "top": 2992,
+   "v": 9661
   },
   "StarCraft": {
    "c": 5,
@@ -1298,10 +1340,10 @@
    "v": 710
   },
   "StarCraft II": {
-   "c": 13,
+   "c": 17,
    "peak": 491,
-   "top": 663,
-   "v": 1296
+   "top": 749,
+   "v": 1574
   },
   "Stardew Valley": {
    "c": 1,
@@ -1340,16 +1382,16 @@
    "v": 404
   },
   "Super Mario Galaxy 2": {
-   "c": 6,
+   "c": 7,
    "peak": 469,
-   "top": 2562,
-   "v": 2562
+   "top": 2997,
+   "v": 2997
   },
   "Super Mario Maker 2": {
-   "c": 12,
+   "c": 13,
    "peak": 1545,
-   "top": 5455,
-   "v": 5802
+   "top": 5566,
+   "v": 5913
   },
   "Super Smash Bros. Melee": {
    "c": 6,
@@ -1364,34 +1406,34 @@
    "v": 11750
   },
   "TEKKEN 8": {
-   "c": 32,
+   "c": 34,
    "peak": 797,
-   "top": 1456,
-   "v": 3534
+   "top": 1727,
+   "v": 3852
   },
   "THE FINALS": {
-   "c": 14,
+   "c": 15,
    "peak": 385,
-   "top": 1261,
-   "v": 1704
+   "top": 1348,
+   "v": 1791
   },
   "Talk Shows & Podcasts": {
-   "c": 6,
+   "c": 8,
    "peak": 9752,
-   "top": 18732,
-   "v": 19202
+   "top": 18811,
+   "v": 19356
   },
   "Tattletail": {
-   "c": 5,
+   "c": 6,
    "peak": 895,
-   "top": 1398,
-   "v": 1757
+   "top": 1759,
+   "v": 2118
   },
   "Teamfight Tactics": {
-   "c": 58,
-   "peak": 5891,
-   "top": 28927,
-   "v": 42220
+   "c": 66,
+   "peak": 5952,
+   "top": 33361,
+   "v": 48172
   },
   "Teardown": {
    "c": 1,
@@ -1412,22 +1454,22 @@
    "v": 2344
   },
   "The Christmas Shift": {
-   "c": 1,
+   "c": 2,
    "peak": 1865,
-   "top": 1865,
-   "v": 1865
+   "top": 1963,
+   "v": 1963
   },
   "The First Descendant": {
-   "c": 13,
+   "c": 14,
    "peak": 762,
-   "top": 1459,
-   "v": 2450
+   "top": 1766,
+   "v": 2757
   },
   "The Isle": {
-   "c": 24,
+   "c": 27,
    "peak": 12996,
-   "top": 13809,
-   "v": 15634
+   "top": 13878,
+   "v": 15811
   },
   "The Last of Us Remastered": {
    "c": 2,
@@ -1442,10 +1484,10 @@
    "v": 6855
   },
   "The Legend of Zelda: Ocarina of Time": {
-   "c": 86,
+   "c": 89,
    "peak": 2535,
-   "top": 5676,
-   "v": 19191
+   "top": 6565,
+   "v": 20595
   },
   "The Legend of Zelda: Tears of the Kingdom": {
    "c": 1,
@@ -1460,16 +1502,16 @@
    "v": 566
   },
   "The Merlies": {
-   "c": 9,
+   "c": 10,
    "peak": 553,
-   "top": 2015,
-   "v": 2239
+   "top": 2255,
+   "v": 2479
   },
   "The Outlast Trials": {
-   "c": 22,
+   "c": 25,
    "peak": 1580,
-   "top": 1904,
-   "v": 4724
+   "top": 1991,
+   "v": 4924
   },
   "The Witcher 3: Wild Hunt": {
    "c": 9,
@@ -1478,16 +1520,16 @@
    "v": 5134
   },
   "The Witcher 3: Wild Hunt Remastered": {
-   "c": 11,
+   "c": 12,
    "peak": 913,
-   "top": 4803,
-   "v": 5758
+   "top": 4868,
+   "v": 5823
   },
   "They Are Billions": {
-   "c": 5,
+   "c": 6,
    "peak": 307,
-   "top": 510,
-   "v": 673
+   "top": 653,
+   "v": 816
   },
   "Tidy Up the Christmas Shop": {
    "c": 1,
@@ -1508,10 +1550,10 @@
    "v": 416
   },
   "Towers of Babble": {
-   "c": 9,
+   "c": 10,
    "peak": 753,
-   "top": 1427,
-   "v": 1847
+   "top": 1673,
+   "v": 2093
   },
   "Trees Hate You": {
    "c": 9,
@@ -1526,16 +1568,16 @@
    "v": 1187
   },
   "Two Point Museum": {
-   "c": 17,
-   "peak": 332,
-   "top": 773,
-   "v": 1817
+   "c": 22,
+   "peak": 460,
+   "top": 962,
+   "v": 2277
   },
   "Ultimate Marvel vs. Capcom 3": {
-   "c": 8,
+   "c": 9,
    "peak": 702,
-   "top": 3314,
-   "v": 3314
+   "top": 3370,
+   "v": 3370
   },
   "Ultimate Sheep Raccoon": {
    "c": 1,
@@ -1556,22 +1598,22 @@
    "v": 2832
   },
   "VALORANT": {
-   "c": 169,
+   "c": 195,
    "peak": 12873,
-   "top": 20769,
-   "v": 60215
+   "top": 23157,
+   "v": 67814
   },
   "VRChat": {
-   "c": 110,
+   "c": 118,
    "peak": 5018,
-   "top": 9093,
-   "v": 29388
+   "top": 9470,
+   "v": 31130
   },
   "WARDOGS": {
-   "c": 36,
-   "peak": 1040,
-   "top": 2412,
-   "v": 6252
+   "c": 45,
+   "peak": 1916,
+   "top": 3027,
+   "v": 8168
   },
   "WE'RE ALL IN!": {
    "c": 3,
@@ -1585,29 +1627,35 @@
    "top": 1425,
    "v": 1554
   },
+  "Warcraft III": {
+   "c": 2,
+   "peak": 649,
+   "top": 470,
+   "v": 649
+  },
   "Warframe": {
-   "c": 80,
+   "c": 90,
    "peak": 3400,
-   "top": 9268,
-   "v": 18548
+   "top": 9430,
+   "v": 19443
   },
   "Warhammer 40,000: Dawn of War IV": {
-   "c": 17,
+   "c": 18,
    "peak": 628,
-   "top": 2025,
-   "v": 3147
+   "top": 2429,
+   "v": 3551
   },
   "Warhammer 40,000: Space Marine II": {
-   "c": 27,
+   "c": 28,
    "peak": 717,
-   "top": 2431,
-   "v": 4220
+   "top": 2642,
+   "v": 4431
   },
   "Where Winds Meet": {
-   "c": 31,
+   "c": 33,
    "peak": 1524,
-   "top": 4733,
-   "v": 8134
+   "top": 5103,
+   "v": 8675
   },
   "White Knuckle": {
    "c": 1,
@@ -1616,46 +1664,46 @@
    "v": 616
   },
   "World of Tanks": {
-   "c": 39,
-   "peak": 6451,
-   "top": 24602,
-   "v": 40526
+   "c": 43,
+   "peak": 6694,
+   "top": 29239,
+   "v": 47220
   },
   "World of Warcraft": {
-   "c": 281,
+   "c": 317,
    "peak": 24655,
-   "top": 61623,
-   "v": 140726
+   "top": 64028,
+   "v": 150069
   },
   "World of Warships": {
-   "c": 28,
+   "c": 33,
    "peak": 2109,
-   "top": 6025,
-   "v": 12018
+   "top": 7029,
+   "v": 13846
   },
   "Wuthering Waves": {
-   "c": 15,
+   "c": 17,
    "peak": 3197,
-   "top": 8417,
-   "v": 9313
+   "top": 8514,
+   "v": 9487
   },
   "Yu-Gi-Oh! Master Duel": {
-   "c": 20,
-   "peak": 465,
-   "top": 1654,
-   "v": 2708
+   "c": 24,
+   "peak": 490,
+   "top": 1866,
+   "v": 3198
   },
   "iRacing": {
-   "c": 4,
-   "peak": 2220,
-   "top": 3473,
-   "v": 3854
+   "c": 7,
+   "peak": 2284,
+   "top": 5469,
+   "v": 6138
   },
   "osu!": {
-   "c": 5,
+   "c": 7,
    "peak": 744,
-   "top": 768,
-   "v": 968
+   "top": 842,
+   "v": 1083
   }
  }
 }
