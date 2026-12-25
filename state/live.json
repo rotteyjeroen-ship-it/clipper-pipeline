@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2965687429",
-  "checked_at": "2026-12-24T22:42:20+00:00"
+  "checked_at": "2026-12-25T00:55:33+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,34 +15,34 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2966444449",
-  "checked_at": "2026-12-24T22:42:21+00:00"
+  "checked_at": "2026-12-25T00:55:34+00:00"
  },
  "Jynxzi": {
   "live": true,
-  "title": "[724/730] 🎄 MERRY CHRISTMAS EVE 🎄 2026-12-24 22:42",
+  "title": "[724/730] 🎄 MERRY CHRISTMAS EVE 🎄 2026-12-25 00:55",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": "2026-12-24T22:41:30+00:00",
   "last_vod": "2968015945",
-  "checked_at": "2026-12-24T22:42:23+00:00"
+  "checked_at": "2026-12-25T00:55:36+00:00"
  },
  "xQc": {
   "live": true,
-  "title": "🎅LIVE🎅DRAMA🎅NEWS🎅CLICK🎅VIBEDEV HERE🎅LOCK IN🎅MAKING THE GAMES🎅COME TO LIFE🎅ROAD TO FINISHED PRODUCT🎅COOL🎅GET MAD AT ME🎅 2026-12-24 22:42",
+  "title": "🎅LIVE🎅DRAMA🎅NEWS🎅CLICK🎅VIBEDEV HERE🎅LOCK IN🎅MAKING THE GAMES🎅COME TO LIFE🎅ROAD TO FINISHED PRODUCT🎅COOL🎅GET MAD AT ME🎅 2026-12-25 00:55",
   "lane": "streamer_irl",
   "campaign": null,
   "live_since": "2026-12-24T20:38:02+00:00",
   "last_vod": "01a2a9ae-30d8-7bfe-9e4f-46316d8a934e",
-  "checked_at": "2026-12-24T22:42:23+00:00"
+  "checked_at": "2026-12-25T00:55:37+00:00"
  },
  "Kai Cenat": {
-  "live": true,
-  "title": "🎁AMP SECRET SANTA🎁BUYING GIFTS FOR FRIENDS🎁DAY 7/7🎁 2026-12-24 22:42",
+  "live": false,
+  "title": "🎁AMP SECRET SANTA🎁BUYING GIFTS FOR FRIENDS🎁DAY 7/7🎁",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-24T19:42:00+00:00",
+  "live_since": null,
   "last_vod": "2967878539",
-  "checked_at": "2026-12-24T22:42:25+00:00"
+  "checked_at": "2026-12-25T00:55:39+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,7 +51,7 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a2a933-d0b8-7aed-8c18-81829e3f3b88",
-  "checked_at": "2026-12-24T22:42:26+00:00"
+  "checked_at": "2026-12-25T00:55:40+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2967606535",
-  "checked_at": "2026-12-24T22:42:27+00:00"
+  "checked_at": "2026-12-25T00:55:41+00:00"
  }
 }
