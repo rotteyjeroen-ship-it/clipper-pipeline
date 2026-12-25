@@ -1,10 +1,19 @@
 {
- "generated": "2026-12-24T23:15:43.057449+00:00",
+ "generated": "2026-12-25T00:07:35.192783+00:00",
  "go": [],
  "gta": null,
  "ready": false,
- "releases": [],
+ "releases": [
+  {
+   "date": "2027-01-15",
+   "game": "Stranger Than Heaven"
+  },
+  {
+   "date": "2027-01-15",
+   "game": "Ananta"
+  }
+ ],
  "rows": [],
  "youtube": {},
- "youtube_day": "2026-12-24"
+ "youtube_day": "2026-12-25"
 }
