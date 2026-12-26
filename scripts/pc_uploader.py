@@ -9,6 +9,10 @@ HOW IT WORKS
       {"id": "<queue id>", "account": "dailystreamdosehq", "caption": "...",
        "slot": "2026-12-10T23:00:00+01:00" (or "now"), "media_url": "https://...mp4",
        "video_file": "C:\\\\...\\\\clip.mp4" (optional, a local file wins over media_url),
+       "video_parts": ["C:\\\\...\\\\x.mp4.part00", ...], "video_sha256": "<sha256 of the whole mp4>" (optional, long
+       videos: a Claude cloud session can only write files up to 25 MB to this PC, so it sends the mp4 in parts;
+       they are joined here in list order and checked against video_sha256; wrong or missing part = no post; parts in
+       Clipper\\story\\weekly are deleted after a successful post),
        "facebook": true/false, "share_to_feed": true,
        "instagram": true (default; false = no Instagram part, e.g. a Buffer-only job),
        "buffer": [ {"channel_id": "<Buffer channel id>", "service": "youtube" | "instagram",
@@ -60,6 +64,7 @@ USAGE
 Never prints or logs a token.
 """
 import base64
+import hashlib
 import json
 import os
 import re
@@ -561,6 +566,15 @@ def publish_youtube(job):
             item.update(ok=False, error=scrub(e)[:400])
             log(f"  youtube {item.get('channel')} FAILED: {item['error']}")
         out.append(item)
+    if job.get("video_parts") and out and all(i.get("ok") for i in out):  # posted: the parts are no longer needed
+        root = os.path.normcase(os.path.join(os.path.dirname(os.path.abspath(HOME)), "story", "weekly")) + os.sep
+        for part in job["video_parts"]:
+            ap = os.path.normcase(os.path.abspath(part))
+            if ap.startswith(root) and re.search(r"\.part\d+$", ap):
+                try:
+                    os.remove(part)
+                except OSError:
+                    pass
     if local and local.startswith(TMP):
         try:
             os.remove(local)
@@ -624,8 +638,38 @@ def gh_commit(branch, files, message, token):
 
 # ---------------------------------------------------------------- jobs
 
+def join_parts(job):
+    """Join job["video_parts"] (list order) into one mp4 in tmp. None if a part is missing or the checksum is wrong."""
+    os.makedirs(TMP, exist_ok=True)
+    dest = os.path.join(TMP, safe_name(job["id"]) + ".mp4")
+    try:
+        want = str(job.get("video_sha256") or "").lower()
+        if not want:
+            raise RuntimeError("video_sha256 is missing in the job")
+        h = hashlib.sha256()
+        with open(dest, "wb") as out:
+            for part in job["video_parts"]:
+                with open(part, "rb") as f:
+                    while chunk := f.read(1 << 20):
+                        h.update(chunk)
+                        out.write(chunk)
+        if h.hexdigest() != want:
+            raise RuntimeError("checksum of the joined video is wrong")
+        log(f"  joined {len(job['video_parts'])} parts ({os.path.getsize(dest)} bytes, checksum ok)")
+        return dest
+    except Exception as e:  # noqa: BLE001
+        log(f"  video_parts FAILED: {scrub(e)}")
+        try:
+            os.remove(dest)
+        except OSError:
+            pass
+        return None
+
+
 def get_video(job):
     """Local mp4 for a direct upload: the job's video_file, else media_url downloaded to tmp. None if neither works."""
+    if job.get("video_parts"):
+        return join_parts(job)
     vf = job.get("video_file")
     if vf and os.path.isfile(vf):
         return vf
