@@ -25,14 +25,19 @@ Weekly long-form video for the dailystreamdosehq YouTube channel (horizontal, 8-
    still "queued" with a past slot: read state/published/<id>.youtube.json; ok true → status "posted" + post_urls + posted_at; ok false or
    no file → status "failed: <error>" and push Jeroen one line. Still "needs_ok" from an earlier week → push him one line and
    make this week's video as normal (also needs_ok).
-1. Pick 6-8 moments of the past 7 days: start from the week's dailystreamdosehq Shorts with the most YouTube views
+1. Pick 7-8 moments of the past 7 days: start from the week's dailystreamdosehq Shorts with the most YouTube views
    (state/stats_summary.md on GitHub main), add strong unused candidates of the same streamers. Prefer one theme if
    the week allows ('xQc vs his AI agents', 'CaseOh's week'), else 'The wildest stream moments this week'.
 2. Use the original stream sources (the files the Shorts were cut from; re-fetch with yt-dlp as a Python module if
-   gone). Give each moment 40-80 s of source, with the build-up the Short cut away.
-3. Write the narration: hook 15-25 s (why watch to the end), and per moment a number-card 'say' of 40-80 words of
-   REAL commentary (context: who, what led up to it, why it's funny or matters, a callback). This commentary is what
-   makes it our own video for YouTube; never just read the caption. Outro: ask to subscribe for next week's.
+   gone). Give each moment 60-75 s of source (the length Jeroen
+   approved on 26 Dec 2026), with the build-up the Short cut away: the clip itself must explain what is going on.
+3. Write the narration: MINIMAL (Jeroen, 26 Dec 2026, replaces the earlier 40-80 words of commentary per moment). The clips do the work.
+   - hook 'say': ONE short welcome sentence, about 5-8 s, naming the real number of moments and teasing the last one, e.g. "Welcome to the
+     seven craziest streamer moments of the past week, keep watching for the most insane one!" Vary the wording a little each week.
+   - per moment, number-card 'say': ONE punchy line (max about 15 words, 3-5 s) that names the streamer and sets up the clip without giving
+     away the ending, e.g. "xQc is not impressed with the AI art of this hand!" Then straight into the clip. It must be true to the clip.
+   - outro 'say': ONE short line asking to subscribe for next week's.
+   No background story, explanation, callbacks or other commentary anywhere.
 4. Render with story_cut.py, spec "format": "long", voice kokoro:af_heart:1.1, panels left out (full frame),
    countdown numbering #N..#1, best moment last, "thumb" on the best moment's most expressive frame with 2-4 words.
    A 10-min video renders in about 20-25 min and one command may run at most 10 min: start it with
