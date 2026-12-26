@@ -1,0 +1,33 @@
+name: model-mirror
+# Own copy of the Whisper speech models in the release "whisper-models", so the clip tasks don't depend on
+# Hugging Face's anonymous download limit (26 Dec 2026). Runs once when this file changes, or by hand.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/model-mirror.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q faster-whisper
+      - name: Download and pack
+        run: |
+          for m in small.en small base.en base; do
+            python -c "import sys; from faster_whisper.utils import download_model as d; d(sys.argv[1], output_dir=sys.argv[1])" "$m"
+            tar -cf "whisper-$m.tar" --exclude=.cache -C "$m" .
+            sha256sum "whisper-$m.tar" > "whisper-$m.tar.sha256"
+          done
+          ls -la whisper-*
+      - name: Publish
+        env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+        run: |
+          gh release view whisper-models > /dev/null 2>&1 || gh release create whisper-models --latest=false --title "Whisper models (own copy)" --notes "Unmodified faster-whisper conversions by Systran (MIT) of OpenAI's Whisper (MIT). Used by scripts/whisper_model.py."
+          gh release upload whisper-models whisper-*.tar whisper-*.tar.sha256 --clobber
