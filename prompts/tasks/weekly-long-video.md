@@ -15,7 +15,7 @@ render, split) with the Bash tool in your own cloud workspace. This PC's chats h
 wait for it or stop because of it. The PC only receives finished files, through mcp__remote-devices__device_commit_files (folder
 C:\Users\clipper is attached to this task). Tested 26 Dec: Twitch and Kick downloads, Kokoro and the long render all work in the cloud.
 Setup: git clone --depth 1 https://github.com/rotteyjeroen-ship-it/clipper-pipeline (public, read-only here); pip install -q
---break-system-packages yt-dlp faster-whisper kokoro-onnx soundfile; scripts are in clipper-pipeline/scripts.
+--break-system-packages yt-dlp faster-whisper kokoro-onnx soundfile; scripts are in clipper-pipeline/scripts. Speech model (26 Dec 2026): Hugging Face warned it may throttle this cloud's shared IP address, so in your own transcription code load Whisper with clipper-pipeline/scripts/whisper_model.py (curl it from raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/scripts/whisper_model.py if you have no clone): `from whisper_model import load; model = load("small.en", device="cpu", compute_type="int8")` (German: "small"). It uses our own GitHub copy first and Hugging Face as fallback. A "HF_TOKEN" or "unauthenticated requests" warning is harmless: go on.
 If the Bash tool itself fails, retry once after 60 s, then push Jeroen "Weekly long video: cloud workspace not available" and stop.
 If the remote-devices tools fail at step 6, retry once after 60 s; still failing: send the mp4 with SendUserFile, push Jeroen
 "Weekly long video: rendered, but the clipper PC is not reachable" and stop.

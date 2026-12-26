@@ -25,6 +25,27 @@ def ts(x):
     return f"{x // 3600}:{x % 3600 // 60:02d}:{x % 60:02d}" if x >= 3600 else f"{x // 60}:{x % 60:02d}"
 
 
+def load_whisper(name, **kw):
+    """Own GitHub copy of the model first, Hugging Face as fallback (see whisper_model.py, 26 Dec 2026)."""
+    try:
+        try:
+            import whisper_model
+        except ImportError:  # this script was downloaded on its own
+            import urllib.request
+            url = "https://raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/scripts/whisper_model.py"
+            src = urllib.request.urlopen(url, timeout=30).read()
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "whisper_model.py"), "wb") as f:
+                f.write(src)
+            import importlib
+            importlib.invalidate_caches()
+            import whisper_model
+        return whisper_model.load(name, **kw)
+    except Exception as e:
+        print(f"  whisper_model.py not usable ({e}); using Hugging Face", flush=True)
+        from faster_whisper import WhisperModel
+        return WhisperModel(name, **kw)
+
+
 def main():
     url, out = sys.argv[1], sys.argv[2]
     model_name = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] != "-" else "small.en"
@@ -65,7 +86,6 @@ def main():
             break
     open(os.path.join(out, "loud.txt"), "w").write("\n".join(ts(t) for t in sorted(top)) + "\n")
 
-    from faster_whisper import WhisperModel
     lang = os.environ.get("WHISPER_LANG", "en")
     if lang != "en" and model_name.endswith(".en"):
         model_name = model_name[:-3]  # English-only models can't do German: use the multilingual one
@@ -73,7 +93,7 @@ def main():
     beam = int(os.environ.get("WHISPER_BEAM", "5"))
     budget = float(os.environ.get("FM_BUDGET_S", "0"))
     hot = VOCAB + (", " + os.environ["FM_HOTWORDS"] if os.environ.get("FM_HOTWORDS") else "")
-    model = WhisperModel(model_name, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 2)
+    model = load_whisper(model_name, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 2)
     print(f"  whisper {model_name}, beam {beam}", flush=True)
     t_start = time.time()
     n_seg = 0
@@ -108,7 +128,7 @@ def main():
                 if spent + left_audio * rate > budget * 0.85:
                     print(f"  too slow for the budget ({rate:.2f} s per audio s): rest with base.en", flush=True)
                     model_name, beam = ("base.en" if lang == "en" else "base"), 1
-                    model = WhisperModel(model_name, device="cpu", compute_type="int8",
+                    model = load_whisper(model_name, device="cpu", compute_type="int8",
                                          cpu_threads=os.cpu_count() or 2)
     os.remove(wav)
     print(f"find_moments: {n_seg} segments, {ts(total / SR)} of audio, model {model_name}, "

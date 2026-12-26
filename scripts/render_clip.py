@@ -220,12 +220,32 @@ def check_timings(spec, total):
         sys.exit("render_clip: spec error: " + "; ".join(err))
 
 
+def load_whisper(name, **kw):
+    """Own GitHub copy of the model first, Hugging Face as fallback (see whisper_model.py, 26 Dec 2026)."""
+    try:
+        try:
+            import whisper_model
+        except ImportError:  # this script was downloaded on its own
+            import urllib.request
+            url = "https://raw.githubusercontent.com/rotteyjeroen-ship-it/clipper-pipeline/main/scripts/whisper_model.py"
+            src = urllib.request.urlopen(url, timeout=30).read()
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "whisper_model.py"), "wb") as f:
+                f.write(src)
+            import importlib
+            importlib.invalidate_caches()
+            import whisper_model
+        return whisper_model.load(name, **kw)
+    except Exception as e:
+        print(f"  whisper_model.py not usable ({e}); using Hugging Face", flush=True)
+        from faster_whisper import WhisperModel
+        return WhisperModel(name, **kw)
+
+
 def transcribe_words(path):
-    from faster_whisper import WhisperModel
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
                          check=True, capture_output=True).stdout
     audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
-    m = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 2)
+    m = load_whisper("small.en", device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 2)
     segs, _ = m.transcribe(audio, language="en", vad_filter=True, beam_size=1, word_timestamps=True)
     words = []
     for s in segs:
