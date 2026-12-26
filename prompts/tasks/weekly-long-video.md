@@ -21,6 +21,10 @@ If the remote-devices tools fail at step 6, retry once after 60 s; still failing
 "Weekly long video: rendered, but the clipper PC is not reachable" and stop.
 
 Weekly long-form video for the dailystreamdosehq YouTube channel (horizontal, 8-11 min, Kokoro af_heart narration).
+0. LAST WEEK'S VIDEO: the Chrome poster does not run at 19:00, so close it here. For each dsd_weekly_* doc in data/queue/chrome that is
+   still "queued" with a past slot: read state/published/<id>.youtube.json; ok true → status "posted" + post_urls + posted_at; ok false or
+   no file → status "failed: <error>" and push Jeroen one line. Still "needs_ok" from an earlier week → push him one line and
+   make this week's video as normal (also needs_ok).
 1. Pick 6-8 moments of the past 7 days: start from the week's dailystreamdosehq Shorts with the most YouTube views
    (state/stats_summary.md on GitHub main), add strong unused candidates of the same streamers. Prefer one theme if
    the week allows ('xQc vs his AI agents', 'CaseOh's week'), else 'The wildest stream moments this week'.
@@ -39,18 +43,23 @@ Weekly long-form video for the dailystreamdosehq YouTube channel (horizontal, 8-
 5. Title (max 70 chars, curiosity, streamer name first), description: 2 lines of summary, the summary's 'chapters'
    lines, then one credit line per streamer (channel links), no hashtag spam.
 6. Send it to the PC and queue it (a file written to the PC may be at most 25 MB, so the mp4 goes in parts):
-   a. sha256sum <name>.mp4; split -b 24000000 -d -a 2 <name>.mp4 /mnt/user-data/outputs/<name>.mp4.part ; copy
+   a. split -b 24000000 -d -a 2 <name>.mp4 /mnt/user-data/outputs/<name>.mp4.part ; copy
       <name>_thumb.jpg to /mnt/user-data/outputs/ too.
    b. device_commit_files: every part and the thumbnail to C:\Users\clipper\Clipper\story\weekly\ (same file names). Check with
-      device_list_dir that all parts are there with the right sizes. The uploader deletes the parts after a successful post.
+      device_list_dir that all parts are there. part00 comes out about 6 KB BIGGER on the PC (the transfer adds a Content Credentials
+      label at the start of the mp4; normal, leave it in); every other part must have exactly its original size.
+      So take the checksum from what is on the PC: device_stage_files part00 back, then
+      cat <staged part00> <your local part01> <part02> ... > joined.mp4 (in order); ffprobe must show the full duration and
+      ffmpeg -v error -i joined.mp4 -f null - must print nothing; then sha256sum joined.mp4.
+      The uploader deletes the parts after a successful post.
    c. The pc_uploader job: {id "dsd_weekly_<YYYY-MM-DD>", account "dailystreamdosehq", caption = the description, slot = next Sunday
       19:00 Brussels (ISO with offset), instagram false, facebook false, video_parts [all part paths on the PC, in order],
-      video_sha256 = the sha256 of the whole mp4, youtube [{channel "dailystreamdosehq", title, description, category_id "24",
+      video_sha256 = the sha256 of joined.mp4 from b, youtube [{channel "dailystreamdosehq", title, description, category_id "24",
       long true, thumbnail_file = its path on the PC}]}. Write it LAST, to C:\Users\clipper\Clipper\uploader\outbox\<id>.json.
    d. Dashboard doc data/queue/chrome/<id> like any YouTube-only item (platforms ["youtube"], yt_job = id, status "queued").
    No Instagram, no
    Buffer, no Content Rewards submission unless a joined campaign covers every streamer in it.
-   FIRST VIDEO ONLY (until a dsd_weekly_* item has status "posted"): do a and b, but write the job file to
+   FIRST VIDEO ONLY (until a state/published/dsd_weekly_*.youtube.json with ok true exists in the clipper-pipeline clone): do a and b, but write the job file to
    C:\Users\clipper\Clipper\story\weekly\<id>.json instead of the outbox (anything in the outbox gets posted), set the dashboard doc
    to status "needs_ok", and send Jeroen the mp4 + thumbnail with SendUserFile; he checks it before it goes public. After his OK in chat,
    that chat writes the job file to the outbox (slot = the next free Sunday 19:00, or the time he names) and sets the doc to "queued".

@@ -9,7 +9,7 @@ HOW IT WORKS
       {"id": "<queue id>", "account": "dailystreamdosehq", "caption": "...",
        "slot": "2026-12-10T23:00:00+01:00" (or "now"), "media_url": "https://...mp4",
        "video_file": "C:\\\\...\\\\clip.mp4" (optional, a local file wins over media_url),
-       "video_parts": ["C:\\\\...\\\\x.mp4.part00", ...], "video_sha256": "<sha256 of the whole mp4>" (optional, long
+       "video_parts": ["C:\\\\...\\\\x.mp4.part00", ...], "video_sha256": "<sha256 of the joined mp4 as stored on this PC>" (optional, long
        videos: a Claude cloud session can only write files up to 25 MB to this PC, so it sends the mp4 in parts;
        they are joined here in list order and checked against video_sha256; wrong or missing part = no post; parts in
        Clipper\\story\\weekly are deleted after a successful post),
