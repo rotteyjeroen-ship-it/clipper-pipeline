@@ -1,11 +1,19 @@
 {
+ "1nthechamber": {
+  "id": "205485480",
+  "name": "1nthechamber",
+  "peak": 43,
+  "samples": 1,
+  "title": "LUCIA LUCIA LUCIA! | I didn't know I liked olives until I found one!",
+  "viewer_sum": 43
+ },
  "4ksolo8": {
   "id": "496652185",
   "name": "4ksolo8",
   "peak": 136,
-  "samples": 2,
+  "samples": 3,
   "title": "Be The Raider …Did i Reset my skill Tree?…Breaking the 4th wall like Deadpool /sub only chat because im black 🙃🙃🙃enjoy the show",
-  "viewer_sum": 270
+  "viewer_sum": 406
  },
  "666_heretic": {
   "id": "124088516",
@@ -19,25 +27,25 @@
   "id": "450297419",
   "name": "abletonsports",
   "peak": 73,
-  "samples": 2,
+  "samples": 3,
   "title": "⭐️GTA 6⭐️JUST STARTED CHAPTER 4⭐️HAPPY HOLIDAYS⭐️",
-  "viewer_sum": 141
+  "viewer_sum": 193
  },
  "aegis_and_pred": {
   "id": "17367235",
   "name": "aegis_and_pred",
   "peak": 42,
-  "samples": 1,
+  "samples": 2,
   "title": "GTA VI | Spending All Our Gift Cards In Vice City (Then Stealing Them Back) | Second Playthrough!",
-  "viewer_sum": 42
+  "viewer_sum": 84
  },
  "agirlmegan": {
   "id": "455975140",
   "name": "agirlmegan",
-  "peak": 67,
-  "samples": 2,
+  "peak": 70,
+  "samples": 3,
   "title": "🚔Chapter 2 & Stealing Everything !throne !tree !dq",
-  "viewer_sum": 120
+  "viewer_sum": 190
  },
  "animatedsarah": {
   "id": "520642187",
@@ -50,18 +58,18 @@
  "araqueenbae": {
   "id": "437492267",
   "name": "araqueenbae",
-  "peak": 132,
-  "samples": 2,
+  "peak": 134,
+  "samples": 3,
   "title": "GTA and Cill with me :)",
-  "viewer_sum": 263
+  "viewer_sum": 397
  },
  "arine_irl": {
   "id": "1241018291",
   "name": "arine_irl",
-  "peak": 36,
-  "samples": 3,
+  "peak": 41,
+  "samples": 4,
   "title": "i spent my christmas money on my tuition",
-  "viewer_sum": 102
+  "viewer_sum": 143
  },
  "ashleygoyette": {
   "id": "1294048186",
@@ -78,6 +86,14 @@
   "samples": 1,
   "title": "GTA 6 Chapter 3, Get in here!!",
   "viewer_sum": 30
+ },
+ "avery": {
+  "id": "69450980",
+  "name": "Avery",
+  "peak": 125,
+  "samples": 1,
+  "title": "💙YAPPING WITH YALL 💙➡️😃CHAT GAMES 😃➡️🌴⭐🚔 GTA DAY 23 ✅🌆💰 HOPE YOU ALL HAD A HAPPY CHRISTMAS!!!",
+  "viewer_sum": 125
  },
  "badassmaximus": {
   "id": "49468534",
@@ -98,10 +114,10 @@
  "bambib00": {
   "id": "441925662",
   "name": "BambiB00",
-  "peak": 135,
-  "samples": 2,
+  "peak": 146,
+  "samples": 3,
   "title": "more GTA6",
-  "viewer_sum": 265
+  "viewer_sum": 411
  },
  "banthony": {
   "id": "117760220",
@@ -114,10 +130,10 @@
  "bathyn": {
   "id": "237979491",
   "name": "bathyn",
-  "peak": 26,
-  "samples": 1,
+  "peak": 50,
+  "samples": 2,
   "title": "AAAA punches you | BATHATHON DAY 43",
-  "viewer_sum": 26
+  "viewer_sum": 76
  },
  "bearpig": {
   "id": "457562328",
@@ -138,26 +154,26 @@
  "bettynixx": {
   "id": "191509288",
   "name": "bettynixx",
-  "peak": 68,
-  "samples": 1,
+  "peak": 88,
+  "samples": 2,
   "title": "We could go outside and play the snowwwwwww! 🎄 Let’s game ❤️💚",
-  "viewer_sum": 68
+  "viewer_sum": 156
  },
  "bink81": {
   "id": "761232037",
   "name": "Bink81",
-  "peak": 66,
-  "samples": 2,
+  "peak": 69,
+  "samples": 3,
   "title": "GTA working on being stealthy!!!!!",
-  "viewer_sum": 123
+  "viewer_sum": 192
  },
  "bobbypoffgaming": {
   "id": "212682921",
   "name": "BobbyPoffGaming",
-  "peak": 278,
-  "samples": 1,
+  "peak": 365,
+  "samples": 2,
   "title": "🔴LIVE - MERRY CHRISTMAS - GTA VI TOTAL COMPLETION GRIND",
-  "viewer_sum": 278
+  "viewer_sum": 643
  },
  "bocabola": {
   "id": "834741282",
@@ -170,10 +186,10 @@
  "bootlegd": {
   "id": "185086337",
   "name": "bootlegd",
-  "peak": 56,
-  "samples": 1,
+  "peak": 86,
+  "samples": 2,
   "title": "Robbing banks",
-  "viewer_sum": 56
+  "viewer_sum": 142
  },
  "braxishim": {
   "id": "454964527",
@@ -211,9 +227,9 @@
   "id": "1088154828",
   "name": "CasasPlays247",
   "peak": 41,
-  "samples": 2,
+  "samples": 3,
   "title": "24/7 @CasasPlays | VODS/YT | !DROPS | RPG & Singleplayer Playthroughs | Let's Plays | Good Vibes",
-  "viewer_sum": 79
+  "viewer_sum": 118
  },
  "chell": {
   "id": "70662484",
@@ -227,9 +243,17 @@
   "id": "154354829",
   "name": "ChellOAG",
   "peak": 92,
-  "samples": 2,
+  "samples": 3,
   "title": "DAY 23⭐GTA6⭐CHAPTER 4 STORY !youtube !socials",
-  "viewer_sum": 172
+  "viewer_sum": 260
+ },
+ "cinemarxism": {
+  "id": "489298439",
+  "name": "Cinemarxism",
+  "peak": 200,
+  "samples": 1,
+  "title": "⛓️‍💥 ACTUALLY FINISHING GTA (MAYBE) ⛓️‍💥",
+  "viewer_sum": 200
  },
  "circuit": {
   "id": "953850033",
@@ -243,49 +267,49 @@
   "id": "529770327",
   "name": "Copacaxi",
   "peak": 61,
-  "samples": 2,
+  "samples": 3,
   "title": "GTA VI Day 23 💰 Still pushing for YouTube Partner!!  - !corsair !elgato !Lili !YT !treat",
-  "viewer_sum": 112
+  "viewer_sum": 158
  },
  "covent": {
   "id": "37644866",
   "name": "Covent",
-  "peak": 247,
-  "samples": 1,
+  "peak": 290,
+  "samples": 2,
   "title": "👍🏻 Zero Spoilers | Achievement Hunting 📺 | Sale on Gifted Subs!",
-  "viewer_sum": 247
+  "viewer_sum": 537
  },
  "cozytoastyghosty": {
   "id": "1277549637",
   "name": "cozytoastyghosty",
   "peak": 40,
-  "samples": 3,
+  "samples": 4,
   "title": "♡ carnivore confidence booster juice ♡ chapter 3 - xbox series s ♡",
-  "viewer_sum": 113
+  "viewer_sum": 142
  },
  "craseycookie": {
   "id": "697564217",
   "name": "CraseyCookie",
   "peak": 81,
-  "samples": 2,
+  "samples": 3,
   "title": "CHAPTER 3: WE BACK AGAIN YERRRR",
-  "viewer_sum": 158
+  "viewer_sum": 237
  },
  "crazymadman": {
   "id": "80426906",
   "name": "Crazymadman",
   "peak": 123,
-  "samples": 2,
+  "samples": 3,
   "title": "CRAVING GTA LIKE A MUG 🔴 !JOSCARS TOMORROW 🔴 35% OFF GIFTED SUBS 🔴",
-  "viewer_sum": 215
+  "viewer_sum": 337
  },
  "daksahoy": {
   "id": "233482103",
   "name": "DaksAhoy",
   "peak": 62,
-  "samples": 2,
+  "samples": 3,
   "title": "Finally Starting GTA 6 | !Naughty | !Nice // ABOL1$H 1CE | #FreePalestine🍉",
-  "viewer_sum": 110
+  "viewer_sum": 165
  },
  "dangeloxox": {
   "id": "121181928",
@@ -355,9 +379,9 @@
   "id": "91078974",
   "name": "DIWD",
   "peak": 40,
-  "samples": 1,
+  "samples": 2,
   "title": "Finishing Chapter 4...",
-  "viewer_sum": 40
+  "viewer_sum": 80
  },
  "dysfunction": {
   "id": "22836412",
@@ -370,10 +394,26 @@
  "earlybird_10": {
   "id": "1111478932",
   "name": "Earlybird_10",
-  "peak": 34,
-  "samples": 2,
+  "peak": 35,
+  "samples": 3,
   "title": "GTA 6!!! CHAPTER 4 IS CRAZY WORK",
-  "viewer_sum": 65
+  "viewer_sum": 100
+ },
+ "emilymarie": {
+  "id": "409062408",
+  "name": "EmilyMarie",
+  "peak": 70,
+  "samples": 1,
+  "title": "LATE NIGHT GTA GRIND",
+  "viewer_sum": 70
+ },
+ "energenik": {
+  "id": "116266586",
+  "name": "energeNIK",
+  "peak": 67,
+  "samples": 1,
+  "title": "Chapter 4 - becoming a bodyguard today? 🌴 GTA 6",
+  "viewer_sum": 67
  },
  "enlightenedgamerx": {
   "id": "239641425",
@@ -410,10 +450,10 @@
  "foebangtv": {
   "id": "774679669",
   "name": "FOEBangTV",
-  "peak": 53,
-  "samples": 2,
+  "peak": 72,
+  "samples": 3,
   "title": "#FREEDAGUYZ FOE Bang GOES TO GTA6 RP | MERRY CHRISTMAS 🎄 🏚️🩸",
-  "viewer_sum": 104
+  "viewer_sum": 176
  },
  "freebanddity": {
   "id": "1160815778",
@@ -451,25 +491,25 @@
   "id": "38368079",
   "name": "Garek",
   "peak": 228,
-  "samples": 2,
+  "samples": 3,
   "title": "THE BOY RETURNS FROM CHRISTMAS BREAK 🐊 !pp",
-  "viewer_sum": 447
+  "viewer_sum": 667
  },
  "gassymexican": {
   "id": "23057278",
   "name": "GassyMexican",
-  "peak": 652,
-  "samples": 2,
+  "peak": 696,
+  "samples": 3,
   "title": "35% OFF Gift Subs! | ON DA BOXING DAY👀...DA GTA 6 WE PLAY😤 (GTA 6 Ch. 3 PS5 Pro)",
-  "viewer_sum": 1186
+  "viewer_sum": 1882
  },
  "ghaddy": {
   "id": "68882798",
   "name": "Ghaddy",
-  "peak": 102,
-  "samples": 2,
+  "peak": 138,
+  "samples": 3,
   "title": "BALD THEFT AUTO CHAP.3 - POST CHRISTMAS HYPE - !pickle !wheel !media",
-  "viewer_sum": 141
+  "viewer_sum": 279
  },
  "glock26kee": {
   "id": "896715148",
@@ -482,10 +522,10 @@
  "gosugeneraltv": {
   "id": "174918161",
   "name": "GosuGeneralTV",
-  "peak": 34,
-  "samples": 1,
+  "peak": 44,
+  "samples": 2,
   "title": "Day3 Gosu General's GTA6 Live / Dec 26th",
-  "viewer_sum": 34
+  "viewer_sum": 78
  },
  "grandaddy3": {
   "id": "507649726",
@@ -515,9 +555,17 @@
   "id": "1599358917",
   "name": "haultempt",
   "peak": 42,
-  "samples": 1,
+  "samples": 2,
   "title": "Trying on your favorite looks 😘",
-  "viewer_sum": 42
+  "viewer_sum": 72
+ },
+ "heatherorii": {
+  "id": "191299866",
+  "name": "heatherorii",
+  "peak": 91,
+  "samples": 1,
+  "title": "GTA 6 THEN MAYBE 2K ???",
+  "viewer_sum": 91
  },
  "hehefunnys": {
   "id": "141531319",
@@ -538,18 +586,18 @@
  "hes2crazy730": {
   "id": "598154162",
   "name": "HES2CRAZY730",
-  "peak": 1172,
-  "samples": 1,
+  "peak": 1178,
+  "samples": 2,
   "title": "#GTA6 #ViewsVibe #Action/Adventure/DatingsimulationGames Good or evil But still crazy 😈😇🤑🫣😴Pt5",
-  "viewer_sum": 1172
+  "viewer_sum": 2350
  },
  "hotcupofjoe420": {
   "id": "825778229",
   "name": "hotcupofjoe420",
   "peak": 41,
-  "samples": 1,
+  "samples": 2,
   "title": "SUBATHON SATURDAY",
-  "viewer_sum": 41
+  "viewer_sum": 73
  },
  "howieeeeeeeee": {
   "id": "61019853",
@@ -591,6 +639,14 @@
   "title": "i treat my relathionships like gta 6... if im confused I CHEAT!",
   "viewer_sum": 25
  },
+ "imsofincool": {
+  "id": "855703890",
+  "name": "imsofincool",
+  "peak": 56,
+  "samples": 1,
+  "title": "Super duper Saturday stream session with the short bus crew later",
+  "viewer_sum": 56
+ },
  "itsbarbieettv": {
   "id": "1148218918",
   "name": "ItsBarbieeTTV",
@@ -619,25 +675,25 @@
   "id": "515513353",
   "name": "itsstephlee",
   "peak": 395,
-  "samples": 1,
+  "samples": 2,
   "title": "christmas decompression| GTA6 | !links !tree",
-  "viewer_sum": 395
+  "viewer_sum": 775
  },
  "jayden": {
   "id": "59189213",
   "name": "Jayden",
   "peak": 229,
-  "samples": 2,
+  "samples": 3,
   "title": "happy satuday! i hope ur week is going good :D",
-  "viewer_sum": 441
+  "viewer_sum": 639
  },
  "jayyswizzzle": {
   "id": "75191911",
   "name": "JayySwizZzle",
   "peak": 48,
-  "samples": 2,
+  "samples": 3,
   "title": "We got JAY-TA 6 PART 8 of Jay making no progress on GTA 6 after Happy Honda Days before Spiderverse 3! DONT TELL SUNNY IM LATE",
-  "viewer_sum": 92
+  "viewer_sum": 134
  },
  "jayyy": {
   "id": "66403360",
@@ -675,25 +731,25 @@
   "id": "489636068",
   "name": "JKucci",
   "peak": 214,
-  "samples": 1,
+  "samples": 2,
   "title": "ROBBING EVERYTHING IN GTA 6 THE DON IS HERE👑",
-  "viewer_sum": 214
+  "viewer_sum": 426
  },
  "joaoabreuutv": {
   "id": "1393966448",
   "name": "JoaoAbreuuTV",
   "peak": 220,
-  "samples": 2,
+  "samples": 3,
   "title": "🚀 CPXGG  🚀 - O ANO ESTÁ CHEGANDO AO FIM......❗SPIN❗PC❗PIX❗TIKTOK❗ROTEIRO❗LINKS ❗NOPING",
-  "viewer_sum": 360
+  "viewer_sum": 522
  },
  "jolipollie": {
   "id": "953363130",
   "name": "JoliPollie",
-  "peak": 36,
-  "samples": 1,
+  "peak": 39,
+  "samples": 2,
   "title": "✨i need to slap npcs✨ | 18+ | !hotness | !tip | !socials | !isalflagagh",
-  "viewer_sum": 36
+  "viewer_sum": 75
  },
  "juniordriver": {
   "id": "59355580",
@@ -715,17 +771,17 @@
   "id": "30281925",
   "name": "kacey",
   "peak": 466,
-  "samples": 1,
+  "samples": 2,
   "title": "🏳️‍⚧️Woman & LGBTQ+ Space🌈-🎁Christmas Subathon Day 22/27🎅- 🌴GTGAY🌴",
-  "viewer_sum": 466
+  "viewer_sum": 897
  },
  "kaitiac": {
   "id": "116897130",
   "name": "Kaitiac",
   "peak": 87,
-  "samples": 2,
+  "samples": 3,
   "title": "LUCIA",
-  "viewer_sum": 147
+  "viewer_sum": 221
  },
  "kisarinmoon": {
   "id": "597368863",
@@ -747,9 +803,9 @@
   "id": "237508047",
   "name": "KoiJay",
   "peak": 2550,
-  "samples": 2,
+  "samples": 3,
   "title": "🚨GTA GIVEAWAY ✧˚⋆Saturslay [Chp. 4] A safe space for girls & gays✨",
-  "viewer_sum": 4814
+  "viewer_sum": 6875
  },
  "kyootbot": {
   "id": "161737008",
@@ -775,6 +831,14 @@
   "title": "NFL ON A SATURDAY WTFK😶‍🌫️CRIME REACTS😶‍🌫️CHILL STREAM😶‍🌫️ROBLOX UF😶‍🌫️MADDEN FRANCHISE😶‍🌫️| !socials !sub !prime !Discord !kalshi",
   "viewer_sum": 25
  },
+ "lewnaticlive": {
+  "id": "61831491",
+  "name": "LewnaticLive",
+  "peak": 46,
+  "samples": 1,
+  "title": "Chapter 3| Kitty Litter time",
+  "viewer_sum": 46
+ },
  "lilpeeeweee": {
   "id": "470836391",
   "name": "lilpeeeweee",
@@ -794,10 +858,18 @@
  "livingdeaddudez": {
   "id": "752315994",
   "name": "LivingDeadDudez",
-  "peak": 60,
-  "samples": 1,
+  "peak": 78,
+  "samples": 2,
   "title": "🚨GTA 6🚨Chapter 5?? Maybe…▪️!discord",
-  "viewer_sum": 60
+  "viewer_sum": 138
+ },
+ "loganolio": {
+  "id": "51549758",
+  "name": "Loganolio",
+  "peak": 292,
+  "samples": 1,
+  "title": "I forgot to give you your present... 🔴 IT'S MORE GTA!!! ☃️",
+  "viewer_sum": 292
  },
  "lorenne_": {
   "id": "516352275",
@@ -815,13 +887,21 @@
   "title": "PLAYING SOMETHING",
   "viewer_sum": 25
  },
+ "lowtiergod": {
+  "id": "52891155",
+  "name": "LowTierGod",
+  "peak": 910,
+  "samples": 1,
+  "title": "BACK TO THE GRIND - GAMES - REACTS",
+  "viewer_sum": 910
+ },
  "luckychamu": {
   "id": "143646010",
   "name": "LuckyChamu",
-  "peak": 795,
-  "samples": 2,
+  "peak": 944,
+  "samples": 3,
   "title": "🍀 100% STEALTH | Robbing the ARMS DEALER + CAR CUSTOMIZING TODAY🍀",
-  "viewer_sum": 1407
+  "viewer_sum": 2351
  },
  "madamegandalf": {
   "id": "75099650",
@@ -830,6 +910,14 @@
   "samples": 4,
   "title": "❄️ HAPPY HOLIDAYS 🎄|  GTA VI exploration & crime🎁 ! | Welcome to my Green Dragon Tavern! 🍻 !MultiTavern2",
   "viewer_sum": 128
+ },
+ "mailunidy": {
+  "id": "225894870",
+  "name": "MaiLunidy",
+  "peak": 53,
+  "samples": 1,
+  "title": "(2nd Playthrough) I'm back after a long break. Replaying GTA VI before 2026 ends.",
+  "viewer_sum": 53
  },
  "mayhem4747": {
   "id": "159247386",
@@ -843,33 +931,33 @@
   "id": "163421431",
   "name": "MeelaVanderbuilt",
   "peak": 72,
-  "samples": 2,
+  "samples": 3,
   "title": "✨We Made it to CHAPTER 2 ✨Leggo! Merry Christmas You Filthy Animal!  !discord !youtube",
-  "viewer_sum": 130
+  "viewer_sum": 200
  },
  "megmage": {
   "id": "473395366",
   "name": "MegMage",
-  "peak": 67,
-  "samples": 1,
+  "peak": 75,
+  "samples": 2,
   "title": "[41%] Beginning of Chapter 3, taking our sweeet time 🌴 !gta",
-  "viewer_sum": 67
+  "viewer_sum": 142
  },
  "metaphor": {
   "id": "88957496",
   "name": "Metaphor",
   "peak": 217,
-  "samples": 1,
+  "samples": 2,
   "title": "1st TIME GTA #ad",
-  "viewer_sum": 217
+  "viewer_sum": 415
  },
  "miss_cherries": {
   "id": "58189051",
   "name": "Miss_Cherries",
-  "peak": 37,
-  "samples": 1,
+  "peak": 53,
+  "samples": 2,
   "title": "Time to see what all the Fuzz is about | No spoilers, backseating or foreshadowing plz",
-  "viewer_sum": 37
+  "viewer_sum": 90
  },
  "missmintyttv": {
   "id": "575520017",
@@ -890,18 +978,18 @@
  "moreamor": {
   "id": "97890351",
   "name": "MoreAmor",
-  "peak": 45,
-  "samples": 1,
+  "peak": 67,
+  "samples": 2,
   "title": "Non-Lethal & Chill. We're Back! | Chapter 4",
-  "viewer_sum": 45
+  "viewer_sum": 112
  },
  "morebluto": {
   "id": "552561902",
   "name": "morebluto",
   "peak": 35,
-  "samples": 2,
+  "samples": 3,
   "title": "40 GIFTED SUB GOAL ! #REALLOVE",
-  "viewer_sum": 70
+  "viewer_sum": 104
  },
  "mrturtle_ttv": {
   "id": "1143891794",
@@ -978,10 +1066,10 @@
  "northbayjoe": {
   "id": "88602983",
   "name": "northbayjoe",
-  "peak": 36,
-  "samples": 2,
+  "peak": 38,
+  "samples": 3,
   "title": "Woke up to the garage flooded, bah humbug, GTA6, blaaaahhh x2 | back 2 Prodigy RP 4.0 WL in a few days",
-  "viewer_sum": 72
+  "viewer_sum": 110
  },
  "noteasybeinwheezy": {
   "id": "527280486",
@@ -1002,18 +1090,26 @@
  "nymphimaniac": {
   "id": "742458182",
   "name": "Nymphimaniac",
-  "peak": 54,
-  "samples": 2,
+  "peak": 55,
+  "samples": 3,
   "title": "OH NO, SHE'S BACK 💀",
-  "viewer_sum": 92
+  "viewer_sum": 147
+ },
+ "officialmiayim": {
+  "id": "184402575",
+  "name": "OfficialMiaYim",
+  "peak": 147,
+  "samples": 1,
+  "title": "Welcome To VICE CITY!!!",
+  "viewer_sum": 147
  },
  "okaydan_": {
   "id": "471847789",
   "name": "OkayDan_",
-  "peak": 42,
-  "samples": 2,
+  "peak": 45,
+  "samples": 3,
   "title": "hope everyone had a good holiday!!! grand theft day 15 - ch3 | !movienight !youtube !wishlist !socials @OkayDan_",
-  "viewer_sum": 72
+  "viewer_sum": 117
  },
  "onlyjome": {
   "id": "544529025",
@@ -1058,18 +1154,18 @@
  "patchwerrk": {
   "id": "238897513",
   "name": "PatchWerrk",
-  "peak": 57,
-  "samples": 2,
+  "peak": 63,
+  "samples": 3,
   "title": "🌈 Saturgay Shenanigans | Chapter 4  | !socials !kofi !pod",
-  "viewer_sum": 111
+  "viewer_sum": 174
  },
  "patstaresat": {
   "id": "67450965",
   "name": "PatStaresAt",
   "peak": 687,
-  "samples": 2,
+  "samples": 3,
   "title": "GTA6! I'd Rather Use Dumpster Lawyer Than Abe Honestly",
-  "viewer_sum": 1152
+  "viewer_sum": 1813
  },
  "pdub": {
   "id": "39195291",
@@ -1079,21 +1175,29 @@
   "title": "Spending the Holidays with my peeps and GTA6 Chapter 3 | Stream #23 | 10 Years Streaming! | !funny",
   "viewer_sum": 25
  },
+ "peeweegawd": {
+  "id": "68840144",
+  "name": "peeweegawd",
+  "peak": 42,
+  "samples": 1,
+  "title": "Day 22 In VICE CITY 🌴 | Explore Find Hidden Items * Collectable.",
+  "viewer_sum": 42
+ },
  "primatepaige": {
   "id": "852883323",
   "name": "PrimatePaige",
-  "peak": 765,
-  "samples": 2,
+  "peak": 774,
+  "samples": 3,
   "title": "GTA VI STARTING CHAPTER 2 !!! + opening pokemon cards and reacting to your Christmas presents 🎁",
-  "viewer_sum": 1421
+  "viewer_sum": 2195
  },
  "primroze": {
   "id": "61697069",
   "name": "Primroze",
-  "peak": 46,
-  "samples": 2,
+  "peak": 56,
+  "samples": 3,
   "title": "CHATGPT WHAT IS GTA | !corsair !socials",
-  "viewer_sum": 92
+  "viewer_sum": 148
  },
  "pumpkillaaa": {
   "id": "1133944572",
@@ -1107,9 +1211,9 @@
   "id": "173758090",
   "name": "QuarterJade",
   "peak": 2620,
-  "samples": 1,
-  "title": "CH 3 CONTINUES!!! | Live on !Youtube | @quarterjade247",
-  "viewer_sum": 2620
+  "samples": 2,
+  "title": "NEW TO DEADLOCK OH BROTHER | Live on !Youtube | @quarterjade247",
+  "viewer_sum": 5168
  },
  "queensirensong": {
   "id": "423712434",
@@ -1122,26 +1226,50 @@
  "r0ice_1": {
   "id": "197308529",
   "name": "R0ice_1",
-  "peak": 56,
-  "samples": 2,
+  "peak": 60,
+  "samples": 3,
   "title": "🌴| 1289th Daily Stream! |🌴",
-  "viewer_sum": 111
+  "viewer_sum": 171
+ },
+ "ramez05": {
+  "id": "42320398",
+  "name": "Ramez05",
+  "peak": 370,
+  "samples": 1,
+  "title": "Ch. 1✅2nd Playthrough🟥NEW !giveaway🟥Grand Theft Auto VI Gameplay",
+  "viewer_sum": 370
+ },
+ "razlol": {
+  "id": "26820961",
+  "name": "razlol",
+  "peak": 80,
+  "samples": 1,
+  "title": "🔴MERRY RAZMAS🔴Trying to make Jason black🔴!gamecoms !discord",
+  "viewer_sum": 80
+ },
+ "readsirchaos": {
+  "id": "1299686421",
+  "name": "ReadSirChaos",
+  "peak": 36,
+  "samples": 1,
+  "title": "VA/Narrator - Crashing Around The City",
+  "viewer_sum": 36
  },
  "rihsuri": {
   "id": "471586777",
   "name": "RIHSURI",
   "peak": 73,
-  "samples": 2,
+  "samples": 3,
   "title": "HOLY MACKEREL RIRI IS STREAMING ON A SATURDAY!!!",
-  "viewer_sum": 132
+  "viewer_sum": 191
  },
  "rin_vixen": {
   "id": "36097571",
   "name": "Rin_Vixen",
   "peak": 192,
-  "samples": 1,
+  "samples": 2,
   "title": "BEATING GTA 6 TODAY >:3",
-  "viewer_sum": 192
+  "viewer_sum": 376
  },
  "romirain": {
   "id": "176759317",
@@ -1151,13 +1279,21 @@
   "title": "Games, chatting and snacks with Romi Rain!",
   "viewer_sum": 286
  },
+ "roscoexpeco": {
+  "id": "84310698",
+  "name": "Roscoexpeco",
+  "peak": 56,
+  "samples": 1,
+  "title": "🔴 LIVE Heists, Raids & Extraction | Who's Riding With Me  | YAMS TV",
+  "viewer_sum": 56
+ },
  "ryebreadyummy": {
   "id": "1435464403",
   "name": "ryebreadyummy",
   "peak": 181,
-  "samples": 1,
+  "samples": 2,
   "title": "LEON KENNEDY PLAYS GTA | !discord !commands",
-  "viewer_sum": 181
+  "viewer_sum": 337
  },
  "ryuma": {
   "id": "162276348",
@@ -1170,10 +1306,10 @@
  "samuraitortoise": {
   "id": "27973868",
   "name": "SamuraiTortoise",
-  "peak": 36,
-  "samples": 2,
+  "peak": 39,
+  "samples": 3,
   "title": "[18+ SUBATHON ~ 24HR CAP] Merry Day After Christmas!!! Sponsored by @brownnatfipples ~ !clip !subathon !otter",
-  "viewer_sum": 63
+  "viewer_sum": 102
  },
  "savenhyt": {
   "id": "248277236",
@@ -1186,10 +1322,10 @@
  "sensationalbari": {
   "id": "485497950",
   "name": "SensationalBari",
-  "peak": 87,
-  "samples": 1,
+  "peak": 92,
+  "samples": 2,
   "title": "#1 BIKE ONLY BANK ROBBER IN GTA 6| CONSISTENT BARI DAY 4/365 | LINEAGE ACTIVATED",
-  "viewer_sum": 87
+  "viewer_sum": 179
  },
  "sheffybun": {
   "id": "80036675",
@@ -1234,18 +1370,18 @@
  "skavstheworld": {
   "id": "100300509",
   "name": "SkaVsTheWorld",
-  "peak": 139,
-  "samples": 2,
+  "peak": 142,
+  "samples": 3,
   "title": "I’m Not Ready to Say Goodbye 🥺 | GTA 6 Chapter 5 Finale",
-  "viewer_sum": 255
+  "viewer_sum": 397
  },
  "skittishorbus": {
   "id": "890852748",
   "name": "SkittishOrBus",
   "peak": 46,
-  "samples": 3,
+  "samples": 4,
   "title": "Hott Bus on Bus Action",
-  "viewer_sum": 110
+  "viewer_sum": 152
  },
  "slapmypenguinn": {
   "id": "255771275",
@@ -1266,18 +1402,18 @@
  "sleepyxah": {
   "id": "111555518",
   "name": "sleepyxah",
-  "peak": 58,
-  "samples": 2,
+  "peak": 66,
+  "samples": 3,
   "title": "FOXBOY MAKES BIG GTA 6 PROGRESS | Fun filled night!!",
-  "viewer_sum": 114
+  "viewer_sum": 180
  },
  "snapscube": {
   "id": "123610596",
   "name": "SnapsCube",
   "peak": 1046,
-  "samples": 2,
+  "samples": 3,
   "title": "GTA CHAPTER 5 I'M SCAAAAAAAAARED",
-  "viewer_sum": 2066
+  "viewer_sum": 2992
  },
  "staycationtg": {
   "id": "443487267",
@@ -1323,17 +1459,17 @@
   "id": "167124768",
   "name": "T10Nat",
   "peak": 1700,
-  "samples": 1,
+  "samples": 2,
   "title": "🚨 Now [Lu] ci me, Now The Cops Don't | GTAVI Day 19 🚨 Chapter 3 Heist Prep !Superloop",
-  "viewer_sum": 1700
+  "viewer_sum": 2712
  },
  "tallglassofbees": {
   "id": "127186544",
   "name": "TallGlassOfBees",
-  "peak": 53,
-  "samples": 1,
+  "peak": 77,
+  "samples": 2,
   "title": "✨{PARTNER PUSH}✨ 9/12 just a little stream tonight | GTA 6 Chapter 2 | ~25 Days of BeesMas~ Day 22",
-  "viewer_sum": 53
+  "viewer_sum": 130
  },
  "tayyrom": {
   "id": "94479574",
@@ -1347,9 +1483,17 @@
   "id": "442792252",
   "name": "Teejay",
   "peak": 126,
-  "samples": 2,
+  "samples": 3,
   "title": "Trombone Time Then More GTA VI :D | Subathon Day 3 | @teejay !subathon",
-  "viewer_sum": 238
+  "viewer_sum": 355
+ },
+ "terroriser": {
+  "id": "28243295",
+  "name": "Terroriser",
+  "peak": 578,
+  "samples": 1,
+  "title": "🌴🌴GTA6 CAMPAIGN WHERE I WILL LISTEN TO JASON'S AMAZING CHARACTER DEVELOPMENT.... okay.🌴🌴",
+  "viewer_sum": 578
  },
  "thedamontaekxng": {
   "id": "423597670",
@@ -1371,9 +1515,9 @@
   "id": "686766808",
   "name": "thehorrorbandwagon",
   "peak": 55,
-  "samples": 2,
+  "samples": 3,
   "title": "A Very GTA 6 Christmas",
-  "viewer_sum": 107
+  "viewer_sum": 155
  },
  "thekqz": {
   "id": "477712990",
@@ -1386,10 +1530,10 @@
  "themaindevent": {
   "id": "445861017",
   "name": "TheMainDeVent",
-  "peak": 104,
-  "samples": 2,
+  "peak": 117,
+  "samples": 3,
   "title": "What day is it?? | !merch",
-  "viewer_sum": 191
+  "viewer_sum": 308
  },
  "tokageneko": {
   "id": "72644816",
@@ -1402,10 +1546,10 @@
  "tommiimichelle": {
   "id": "520316708",
   "name": "TommiiMichelle",
-  "peak": 81,
-  "samples": 2,
+  "peak": 86,
+  "samples": 3,
   "title": "G T AYEEEEEE  | !THATCommunity !BWOC !discord !socials",
-  "viewer_sum": 149
+  "viewer_sum": 235
  },
  "toxic_unicorn13": {
   "id": "598893693",
@@ -1427,17 +1571,17 @@
   "id": "569962440",
   "name": "treasuredcurlss",
   "peak": 161,
-  "samples": 1,
+  "samples": 2,
   "title": "{Drops} CHRISTMAS WEEKEND!! :) Chapter 4 FRIENDSSS (73%)",
-  "viewer_sum": 161
+  "viewer_sum": 319
  },
  "trihouse": {
   "id": "171245477",
   "name": "TriHouse",
-  "peak": 44,
-  "samples": 1,
+  "peak": 50,
+  "samples": 2,
   "title": "🔥BEER & DRIVIN FAST🔥End of Chapter 4 | !notnudes !drops !TTS !alerts !pc !songrequest",
-  "viewer_sum": 44
+  "viewer_sum": 94
  },
  "tzwang97": {
   "id": "208262085",
@@ -1451,9 +1595,9 @@
   "id": "1290767200",
   "name": "venom8776",
   "peak": 323,
-  "samples": 2,
+  "samples": 3,
   "title": "GTA 6 PLAYTHROUGH",
-  "viewer_sum": 643
+  "viewer_sum": 963
  },
  "vindakattack": {
   "id": "440199120",
@@ -1466,42 +1610,50 @@
  "viviana": {
   "id": "193936316",
   "name": "Viviana",
-  "peak": 36,
-  "samples": 2,
+  "peak": 37,
+  "samples": 3,
   "title": "running the entire gta 6 map on foot!! send help !disc",
-  "viewer_sum": 72
+  "viewer_sum": 109
  },
  "vswed": {
   "id": "101114125",
   "name": "Vswed",
   "peak": 821,
-  "samples": 2,
+  "samples": 3,
   "title": "GTA4 LEGEND TRIES NEW ZOOMER VIDEO GAME ~Happy Holidays~ !pobox !latest",
-  "viewer_sum": 1244
+  "viewer_sum": 1985
  },
  "whiptrax": {
   "id": "503693286",
   "name": "whiptrax",
-  "peak": 318,
-  "samples": 1,
+  "peak": 329,
+  "samples": 2,
   "title": "i missed you !s",
-  "viewer_sum": 318
+  "viewer_sum": 647
  },
  "whiskeyding0": {
   "id": "60558572",
   "name": "WhiskeyDing0",
-  "peak": 836,
-  "samples": 2,
+  "peak": 852,
+  "samples": 3,
   "title": "⭐THIS FURRY IS BANNED IN LEONIDA SHHH OwO - GTA MARATHON CONTINUES - WILL WE EVER SEE CHASE AGAIN⭐[18+ Stream] !deskmat",
-  "viewer_sum": 1644
+  "viewer_sum": 2496
  },
  "whyheeeeyimjoe": {
   "id": "52534749",
   "name": "WhyHeeeeyImJoe",
-  "peak": 36,
-  "samples": 2,
+  "peak": 38,
+  "samples": 3,
   "title": "Bitta Lego --> GTA #DBDCreator !throne !ADV",
-  "viewer_sum": 71
+  "viewer_sum": 109
+ },
+ "windpress": {
+  "id": "758849444",
+  "name": "windpress",
+  "peak": 46,
+  "samples": 1,
+  "title": "🔥DOINKING AROUND🔥",
+  "viewer_sum": 46
  },
  "winstonlegend28": {
   "id": "721769297",
