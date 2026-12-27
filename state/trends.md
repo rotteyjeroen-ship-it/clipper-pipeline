@@ -1,5 +1,5 @@
-# Trend radar, English Twitch, 2026-12-26 23:59Z
+# Trend radar, English Twitch, 2026-12-27 01:37Z
 
-NOT READY: 2 full days collected, needs 5. No verdicts yet.
+NOT READY: 3 full days collected, needs 5. No verdicts yet.
 
 Releases (7 days back, 21 ahead): 2027-01-15 Stranger Than Heaven; 2027-01-15 Ananta
