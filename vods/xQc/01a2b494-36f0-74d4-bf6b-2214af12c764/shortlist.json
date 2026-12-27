@@ -1,0 +1,81 @@
+{
+ "vod_id": "01a2b494-36f0-74d4-bf6b-2214af12c764",
+ "streamer": "xQc",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://kick.com/xqc/videos/01a2b494-36f0-74d4-bf6b-2214af12c764",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "xQc spends the stream prompting AI game engines and wildly brainstorming game concepts with chat and collaborators.",
+ "made_at": "2026-12-27T09:43:12+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C13",
+   "start": "6:35:28",
+   "end": "6:36:04",
+   "start_s": 23728,
+   "end_s": 23764,
+   "dur_s": 36,
+   "score": 8,
+   "type": "funny",
+   "why": "xQc defends his rough AI game and passionately pitches an absurd game of the year mole storyline.",
+   "hook_a": "he thinks his game is game of the year",
+   "hook_b": "the wildest game pitch you will ever hear",
+   "heuristic": 16.5,
+   "lines": [
+    "6:35:28 What do you mean, generic?",
+    "6:35:29 I mean, this game? Oh, no, I meant the hot. I mean, this game is not finished. This game is a work in progress. The next update is going to be crazy.",
+    "6:35:37 I just don't know why this bucket is not being filled up by itself. Oh, yeah, because I don't have the upgrade yet, that's fine.",
+    "6:35:44 Wait, wait, wait, wait, this game? You like this game? Oh, no, no, no, this game's update is going to be insane. I don't think you understand. This game is a game of the year.",
+    "6:35:54 It's going to be a... The main character is a mole and he needs to extract oil from all planets to go back to planet Earth."
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C10",
+   "start": "5:58:39",
+   "end": "5:59:15",
+   "start_s": 21519,
+   "end_s": 21555,
+   "dur_s": 36,
+   "score": 7,
+   "type": "opinion",
+   "why": "xQc gets genuinely confused trying to understand how prison sentencing and life terms work.",
+   "hook_a": "xQc tries to understand prison sentences",
+   "hook_b": "his logic about life sentences makes zero sense",
+   "heuristic": 13.6,
+   "lines": [
+    "5:58:34 may have been in danger, detectives did not uncover any additional victims.",
+    "5:58:39 Okay, chat, chat, what is that? 15 to life, I didn't know, I've forgotten that there was even a term,",
+    "5:58:46 15 to life, what does that mean? That's like slap on the wrist to death by a hammer, I mean, uh,",
+    "5:58:52 okay, I mean, the range is wild.",
+    "5:58:56 If you want to listen to Dr. Insanity on the go, you can now enjoy our investigations",
+    "5:59:02 115, max25, man. Wait, why is life 25, man? Buddy, buddy, people lived 100 years old, that's",
+    "5:59:10 four lives. Confusing. Confusing. What? Dude, why are you making me this shit? I don't know"
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "D2",
+   "start": "4:29:45",
+   "end": "4:30:33",
+   "start_s": 16185,
+   "end_s": 16233,
+   "dur_s": 48,
+   "score": 6,
+   "type": "discovery",
+   "why": "xQc enthusiastically cooks up an overcomplicated orbital space delivery mechanic for his game.",
+   "hook_a": "he thinks he just invented peak gaming",
+   "hook_b": "letting a streamer design game mechanics",
+   "heuristic": 10.2,
+   "lines": [
+    "4:29:38 it sells to the other planet, oh my god, I'm cooking so hard, oh my god, oh my god, hold",
+    "4:29:45 on, okay, I'm recording, this is gonna be very complicated, I need you to stay with me, here",
+    "4:29:53 comes, big planets have orbits, okay, this is what I mean planet, okay, this is let's",
+    "4:30:06 say it's orbit, okay, the orbit should be visual, like you can see where it's at, it has like",
+    "4:30:14 small rocks, small whatever, right, and what you can do, you can buy a orbital delivery satellite,",
+    "4:30:25 it's a machine with an axle, like this, and it goes around the planet, you can see going"
+   ]
+  }
+ ]
+}

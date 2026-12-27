@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a2b494-36f0-74d4-bf6b-2214af12c764",
+  "streamer": "xQc",
+  "platform": "kick",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://kick.com/xqc/videos/01a2b494-36f0-74d4-bf6b-2214af12c764",
+  "title": "👁️ LIVE 👁️ IMPORTANT LIVE 👁️ CLICK 👁️ VIDEO 👁️ REACT 👁️ THEN SLOP MAKING 👁️ WE MUST DELIVER A PRODUCT 👁️ HELP ME PLEASE 👁️ LOCK IN",
+  "duration_s": 32659,
+  "stream_start_utc": "2026-12-26T22:59:02+00:00",
+  "processed_at": "2026-12-27T09:40:07+00:00",
+  "processing_s": 3472,
+  "transcribed_last_hours": 6,
+  "path": "vods/xQc/01a2b494-36f0-74d4-bf6b-2214af12c764"
+ },
+ {
   "vod_id": "2969510108",
   "streamer": "Jynxzi",
   "platform": "twitch",
@@ -793,20 +808,5 @@
   "processing_s": 5809,
   "transcribed_last_hours": null,
   "path": "vods/dasgasd3m/01a26d88-f570-7b5a-84c0-bf675eaf9691"
- },
- {
-  "vod_id": "2956889035",
-  "streamer": "Jynxzi",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2956889035",
-  "title": "[711/730] 🔴 REACTS -> CHESS 700 ELO PUSH -> SOLO Q TO DIAMOND 🔴 LEVY vs WITTY ALIEN TOMORROW 3PM ET 🔴",
-  "duration_s": 22592,
-  "stream_start_utc": "2026-12-12T19:18:18+00:00",
-  "processed_at": "2026-12-13T02:32:49+00:00",
-  "processing_s": 3196,
-  "transcribed_last_hours": 4,
-  "path": "vods/Jynxzi/2956889035"
  }
 ]
