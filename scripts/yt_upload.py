@@ -26,6 +26,7 @@ import argparse
 import http.server
 import json
 import os
+import re
 import secrets as pysecrets
 import sys
 import tempfile
@@ -40,6 +41,7 @@ SECRETS = os.environ.get("CLIPPER_SECRETS") or r"C:\Users\clipper\clipper-secret
 SCOPE = "https://www.googleapis.com/auth/youtube.upload"
 AUTH_URL = os.environ.get("YTU_AUTH_URL", "https://accounts.google.com/o/oauth2/v2/auth")
 TOKEN_URL = os.environ.get("YTU_TOKEN_URL", "https://oauth2.googleapis.com/token")
+TOKEN_RETRY_WAITS = (5, 15, 40)  # seconds between login tries when Google has a temporary error (27 Dec 2026)
 UPLOAD_URL = os.environ.get("YTU_UPLOAD_URL", "https://www.googleapis.com/upload/youtube/v3/videos")
 
 
@@ -107,9 +109,16 @@ def authorize(name):
 def access_token(name):
     cid, csecret = client()
     rt = json.load(open(os.path.join(SECRETS, f"yt_oauth_{name}.json")))["refresh_token"]
-    tok = post_form(TOKEN_URL, {"client_id": cid, "client_secret": csecret, "refresh_token": rt,
-                                "grant_type": "refresh_token"})
-    return tok["access_token"]
+    fields = {"client_id": cid, "client_secret": csecret, "refresh_token": rt, "grant_type": "refresh_token"}
+    for wait in (*TOKEN_RETRY_WAITS, None):  # login only: nothing is uploaded yet, so a retry can't double-post
+        try:
+            return post_form(TOKEN_URL, fields)["access_token"]
+        except (RuntimeError, OSError) as e:  # OSError: network trouble / timeout (URLError included)
+            m = re.match(r"token endpoint: HTTP (\d+)", str(e))
+            temporary = m is None or m.group(1) == "429" or m.group(1).startswith("5")
+            if wait is None or not temporary:
+                raise
+            time.sleep(wait)
 
 
 def upload(name, path, title, description="", category="20", privacy="public", publish_at=None):
