@@ -1,0 +1,32 @@
+{
+ "vod_id": "01a2bc41-7868-736a-920a-f8324d5edb48",
+ "streamer": "dasgasd3m",
+ "lane": "gta",
+ "campaign": "dasgasd3m-ruckus",
+ "url": "https://kick.com/dasgasd3m/videos/01a2bc41-7868-736a-920a-f8324d5edb48",
+ "backend": "gemini/gemini-flash-lite-latest",
+ "notes": "Streamer discovers how the game mechanics work and makes money.",
+ "made_at": "2026-12-28T15:12:08+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C3",
+   "start": "12:09",
+   "end": "12:45",
+   "start_s": 729,
+   "end_s": 765,
+   "dur_s": 36,
+   "score": 8,
+   "type": "discovery",
+   "why": "Streamer figures out the main money-making mechanic of the game.",
+   "hook_a": "I just figured this game out",
+   "hook_b": "How to make all the money",
+   "heuristic": 8.0,
+   "lines": [
+    "11:54 I just had it, no, we gotta take over this middle, here it is, we gotta get over here, we gotta take over green land, bro, we gotta be me and Dom or green land, 35%.",
+    "12:09 I don't know where this happened, hey green land, Dom, green land, bro, okay, okay green land, Dom, hold on, bruh, we're trying to get you, oh, here it is, babe, wait no, that's a sock, Dom, you can take him over, come on, huh, green land, yeah, I don't know where the fuck I put it,",
+    "12:42 that's how you make all the money, I get it now, I get it now, I just figured this game out,"
+   ]
+  }
+ ]
+}
