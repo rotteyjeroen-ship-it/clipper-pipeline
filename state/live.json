@@ -6,16 +6,16 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2969166360",
-  "checked_at": "2026-12-28T07:20:10+00:00"
+  "checked_at": "2026-12-28T08:58:51+00:00"
  },
  "CaseOh": {
-  "live": true,
+  "live": false,
   "title": "🟨LOSING MY MIND🟨",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-28T03:55:25+00:00",
-  "last_vod": "2966444449",
-  "checked_at": "2026-12-28T07:20:12+00:00"
+  "live_since": null,
+  "last_vod": "2970871707",
+  "checked_at": "2026-12-28T08:58:54+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2970590878",
-  "checked_at": "2026-12-28T07:20:13+00:00"
+  "checked_at": "2026-12-28T08:58:55+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2b92f-fe60-71f0-b530-fa732e241249",
-  "checked_at": "2026-12-28T07:20:15+00:00"
+  "checked_at": "2026-12-28T08:58:55+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2967878539",
-  "checked_at": "2026-12-28T07:20:16+00:00"
+  "checked_at": "2026-12-28T08:58:56+00:00"
  },
  "dasgasd3m": {
   "live": true,
-  "title": "we eating some 2026-12-28 07:20",
+  "title": "we eating some 2026-12-28 08:58",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
   "live_since": "2026-12-28T03:55:30+00:00",
   "last_vod": "01a2baa1-d228-7c9c-9464-00f6958fc7bc",
-  "checked_at": "2026-12-28T07:20:17+00:00"
+  "checked_at": "2026-12-28T08:58:58+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2970305493",
-  "checked_at": "2026-12-28T07:20:19+00:00"
+  "checked_at": "2026-12-28T08:58:59+00:00"
  }
 }

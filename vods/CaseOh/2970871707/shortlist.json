@@ -1,0 +1,80 @@
+{
+ "vod_id": "2970871707",
+ "streamer": "CaseOh",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2970871707",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "CaseOh playing an indie Christmas horror game DLC; best moments are unhinged lore recaps and sudden panic reactions.",
+ "made_at": "2026-12-28T09:38:55+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C4",
+   "start": "1:46:00",
+   "end": "1:46:45",
+   "start_s": 6360,
+   "end_s": 6405,
+   "dur_s": 45,
+   "score": 9,
+   "type": "story",
+   "why": "CaseOh recalls a hilarious lore moment about radiating a bathroom from the first game.",
+   "hook_a": "Why is the bathroom glowing green",
+   "hook_b": "He caused a nuclear bathroom disaster",
+   "heuristic": 20.0,
+   "lines": [
+    "1:45:39 Say hello to your old friends. Oh lord, it's the cats. If y'all don't remember, you may be wondering why there's a green- You may be wondering- You may be wondering why there's a green light emanating- You may be wondering why there's a green light emanating out of the window because in the first game, we took a dump so unbelievably diabolical that the bathroom became irradiated like the elephant's foot.",
+    "1:46:07 and I guess it still is so yeah that that's why that was from the first one so yeah how y'all doing the",
+    "1:46:17 last time I was here y'all wanted to kill me cuz y'all was some cultists but it's",
+    "1:46:21 all good how y'all doing what's up hey how you doing you're here yep I'm here",
+    "1:46:31 it's Christmas time can they stop with all the laughing behind me yo chill come",
+    "1:46:37 Hey, y'all don't stay out here too long. Y'all gonna get frostbite or something. Granny, you are grandma. You are too old."
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C5",
+   "start": "1:47:47",
+   "end": "1:48:23",
+   "start_s": 6467,
+   "end_s": 6503,
+   "dur_s": 36,
+   "score": 8,
+   "type": "funny",
+   "why": "CaseOh casually drops crazy lore about sending a dishwashing dog to jail.",
+   "hook_a": "He sent this dog to jail",
+   "hook_b": "The dog was doing dishes",
+   "heuristic": 20.7,
+   "lines": [
+    "1:47:38 Alright, how y'all doing? Oh, y'all remember the dog ski from the first one too? This dog",
+    "1:47:47 from the first game was the goat, it would do the dishes and everything, we did get him",
+    "1:47:52 arrested though. We got this dog thrown in jail in the first game. He's still cool though,",
+    "1:47:56 I'm not gonna lie, yep, that's the goat, oh, I just hurt my knee getting up, alright, how y'all doing?",
+    "1:48:06 Ken, we're so happy to see you, well, I'm sure y'all are, because I'm here to feed y'all,",
+    "1:48:11 so happy, but you know what would make us even happier? Let me guess, getting y'all some food, huh?",
+    "1:48:22 Yep, if I fed y'all,"
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "D2",
+   "start": "2:43:26",
+   "end": "2:44:00",
+   "start_s": 9806,
+   "end_s": 9840,
+   "dur_s": 34,
+   "score": 7,
+   "type": "reaction",
+   "why": "CaseOh frantically panics trying to prevent Santa from burning inside a chimney.",
+   "hook_a": "Santa stop going down the chimney",
+   "hook_b": "He almost burned Santa alive",
+   "heuristic": 7.6,
+   "lines": [
+    "2:43:26 Santa, you can't go through the chimney, right now there's a fire going, just a second, wait,",
+    "2:43:32 Santa, hold up, do not try to go into the chimney, Santa, Santa, there's a fire in the chip, uh-oh,",
+    "2:43:44 I should put out the fireplace, okay, yeah, let's hurry up, there is a, it's still gonna be too hot,",
+    "2:43:49 put it out, oh my lord, oh wait, there we go, is it gonna go out, why is that fire not going out,"
+   ]
+  }
+ ]
+}
