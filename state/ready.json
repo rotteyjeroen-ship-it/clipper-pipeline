@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2970590878",
+  "streamer": "Jynxzi",
+  "platform": "twitch",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://www.twitch.tv/videos/2970590878",
+  "title": "[727/730] 🟨 WILL I REACH 700 ELO IN CHESS 🟨",
+  "duration_s": 16124,
+  "stream_start_utc": "2026-12-27T21:07:58+00:00",
+  "processed_at": "2026-12-28T02:38:41+00:00",
+  "processing_s": 2122,
+  "transcribed_last_hours": 4,
+  "path": "vods/Jynxzi/2970590878"
+ },
+ {
   "vod_id": "01a2b585-1318-7cc9-a3c4-42e94b4d65f7",
   "streamer": "dasgasd3m",
   "platform": "kick",
@@ -793,35 +808,5 @@
   "processing_s": 1454,
   "transcribed_last_hours": 4,
   "path": "vods/CaseOh/2958269581"
- },
- {
-  "vod_id": "2957922346",
-  "streamer": "Jynxzi",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2957922346",
-  "title": "[712/730] ♟️ WITTY ALIEN vs GOTHAM CHESS @ 3PM ET ♟️",
-  "duration_s": 20047,
-  "stream_start_utc": "2026-12-13T19:42:10+00:00",
-  "processed_at": "2026-12-14T02:08:31+00:00",
-  "processing_s": 1799,
-  "transcribed_last_hours": 4,
-  "path": "vods/Jynxzi/2957922346"
- },
- {
-  "vod_id": "01a26d88-f570-7b5a-84c0-bf675eaf9691",
-  "streamer": "dasgasd3m",
-  "platform": "kick",
-  "lane": "gta",
-  "campaign": "dasgasd3m-ruckus",
-  "url": "https://kick.com/dasgasd3m/videos/01a26d88-f570-7b5a-84c0-bf675eaf9691",
-  "title": "UFC ROBLOX ETC",
-  "duration_s": 32501,
-  "stream_start_utc": "2026-12-13T03:53:42+00:00",
-  "processed_at": "2026-12-13T14:52:55+00:00",
-  "processing_s": 5809,
-  "transcribed_last_hours": null,
-  "path": "vods/dasgasd3m/01a26d88-f570-7b5a-84c0-bf675eaf9691"
  }
 ]
