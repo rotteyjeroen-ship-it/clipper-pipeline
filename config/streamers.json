@@ -90,7 +90,7 @@
    "channel": "neskanell",
    "lane": "lang_de",
    "campaign": null,
-   "title_filter": "gta",
+   "title_filter": "gta|\\d+ ?% ?story",
    "enabled": true,
    "min_minutes": 30,
    "last_hours": 4,
