@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2971388893",
+  "streamer": "Jynxzi",
+  "platform": "twitch",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://www.twitch.tv/videos/2971388893",
+  "title": "[728/730] ♟️ R6 OPERATOR TIER LIST -> WILL I REACH 200 ELO IN CHESS ♟️",
+  "duration_s": 23769,
+  "stream_start_utc": "2026-12-28T18:34:24+00:00",
+  "processed_at": "2026-12-29T02:33:53+00:00",
+  "processing_s": 3142,
+  "transcribed_last_hours": 4,
+  "path": "vods/Jynxzi/2971388893"
+ },
+ {
   "vod_id": "01a2baa1-d228-7c9c-9464-00f6958fc7bc",
   "streamer": "dasgasd3m",
   "platform": "kick",
@@ -853,20 +868,5 @@
   "processing_s": 4141,
   "transcribed_last_hours": 4,
   "path": "vods/Jynxzi/2958752265"
- },
- {
-  "vod_id": "01a272be-0328-7444-be68-1e6696bcec72",
-  "streamer": "dasgasd3m",
-  "platform": "kick",
-  "lane": "gta",
-  "campaign": "dasgasd3m-ruckus",
-  "url": "https://kick.com/dasgasd3m/videos/01a272be-0328-7444-be68-1e6696bcec72",
-  "title": "UFC ROBLOX ETC",
-  "duration_s": 42250,
-  "stream_start_utc": "2026-12-14T04:09:45+00:00",
-  "processed_at": "2026-12-14T18:00:59+00:00",
-  "processing_s": 4956,
-  "transcribed_last_hours": null,
-  "path": "vods/dasgasd3m/01a272be-0328-7444-be68-1e6696bcec72"
  }
 ]

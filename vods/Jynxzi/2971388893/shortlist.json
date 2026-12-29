@@ -1,0 +1,111 @@
+{
+ "vod_id": "2971388893",
+ "streamer": "Jynxzi",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2971388893",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "Jynxzi grinds chess trying to hit 700 Elo, reacting dramatically to Hikaru Nakamura analysis and flaming opponents.",
+ "made_at": "2026-12-29T02:39:35+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C20",
+   "start": "6:34:57",
+   "end": "6:35:34",
+   "start_s": 23697,
+   "end_s": 23734,
+   "dur_s": 37,
+   "score": 9,
+   "type": "funny",
+   "why": "Jynxzi has a full tilt meltdown screaming about miscalculating and knowing he'll be put in babyface edits tomorrow.",
+   "hook_a": "he knew what was coming next",
+   "hook_b": "the worst miscalculation ever",
+   "heuristic": 13.5,
+   "lines": [
+    "6:34:54 mitten, shut the fuck, mitten, shut the fuck up, shut the fuck up, mitten, shut the",
+    "6:34:57 Oh my god, oh my god, oh my god, I just miscalculated and I rushed, I rushed, I rushed, I rushed,",
+    "6:35:11 I RUUUUUUGGGGGGHHHHHHHHHHH",
+    "6:35:16 Alright chat, I'm gonna hop off, bro, that was the most embarrassing one yet, that was",
+    "6:35:19 horrible, and I'm gonna see that on TikTok with a babyface tomorrow morning, probably,",
+    "6:35:25 right when I wake up.",
+    "6:35:27 I just miscalculated, bro!",
+    "6:35:28 Goddammit!",
+    "6:35:31 Alright chat, well..."
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C19",
+   "start": "6:07:01",
+   "end": "6:07:44",
+   "start_s": 22021,
+   "end_s": 22064,
+   "dur_s": 43,
+   "score": 8,
+   "type": "funny",
+   "why": "Jynxzi loudly proclaims he has become Hikaru Nakamura right before instantly realizing his move didn't work.",
+   "hook_a": "he thought he was a grandmaster",
+   "hook_b": "bro thought he was hikaru",
+   "heuristic": 15.0,
+   "lines": [
+    "6:06:47 have this, I think I'm a Karu, I literally think I'm a Karu Nakamura, oh my god, he can't",
+    "6:07:01 I think I'm a karo, bruh! I think I'm a karo! Holy shit! If he goes here it's just game-",
+    "6:07:14 Wait, wait, hold up. Check? How does he get out of this? How does he get out of this check?",
+    "6:07:33 I think I'm a karo Nakamura, bro. Deadass! If Takes takes, he can't take the bishop because",
+    "6:07:40 is the bitch if not checking him.",
+    "6:07:41 I'm, no, damn it, that was so nice, just take the night, bro, just take the night, just take"
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C12",
+   "start": "5:26:30",
+   "end": "5:26:58",
+   "start_s": 19590,
+   "end_s": 19618,
+   "dur_s": 28,
+   "score": 7,
+   "type": "opinion",
+   "why": "Jynxzi roasts a chatter mocking him for watching Hikaru tutorials while still being hardstuck.",
+   "hook_a": "chat tried to humble him",
+   "hook_b": "he destroyed this chatter instantly",
+   "heuristic": 14.7,
+   "lines": [
+    "5:26:30 Jynxzi, imagine having Hikaru and Gotham chest coach you personally, and you're still",
+    "5:26:34 Yo, Hardstock600. Yo, buddy, you realize everything they're saying, you can also apply to your game.",
+    "5:26:43 Bro, are you a jerk-off or what? Bro, you can apply it to your game. I'm not in a private",
+    "5:26:54 Discord call with Makaru for 19 hours. Bro, you can watch the video. So you get E6, he plays"
+   ]
+  },
+  {
+   "rank": 4,
+   "candidate": "C2",
+   "start": "3:12:26",
+   "end": "3:13:08",
+   "start_s": 11546,
+   "end_s": 11588,
+   "dur_s": 42,
+   "score": 7,
+   "type": "wild",
+   "why": "Classic aggressive Jynxzi trash talk against an opponent before declaring himself a tactical genius.",
+   "hook_a": "the most aggressive chess player ever",
+   "hook_b": "bro takes chess way too seriously",
+   "heuristic": 15.4,
+   "lines": [
+    "3:12:17 way, your knight's still trapped, yes, I'll just eat this pawn and then threaten this,",
+    "3:12:26 what do you think about that buddy, how do you like them apples, I'll just eat this",
+    "3:12:32 Just pond and threaten your bishop, you fucking idiot.",
+    "3:12:35 How do you like them apples, boy?",
+    "3:12:38 How do you like?",
+    "3:12:43 Okay, but then I could just threaten this bishop, right?",
+    "3:12:49 Yeah, we're just threatening this bishop, and we're threatening this.",
+    "3:12:53 Either way he's cooked.",
+    "3:12:54 Bro, there's no way this guy can win this game.",
+    "3:12:58 This guy's such a bad player.",
+    "3:13:01 Struggled a lot tactically, as they always do.",
+    "3:13:04 So yeah, I mean, he's just dead, because he's like, strapped, his bishop's under direct attack, his pawn's under direct attack, his knight can't move off the back rank, and yeah, we're ready to capture the knight now, he goes bishop there, okay, but then can't we just go, okay, I think a brilliant, brilliant would be, this is brilliant,"
+   ]
+  }
+ ]
+}

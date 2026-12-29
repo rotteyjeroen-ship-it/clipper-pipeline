@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2969166360",
-  "checked_at": "2026-12-28T23:38:16+00:00"
+  "checked_at": "2026-12-29T01:41:22+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2970871707",
-  "checked_at": "2026-12-28T23:38:17+00:00"
+  "checked_at": "2026-12-29T01:41:23+00:00"
  },
  "Jynxzi": {
-  "live": true,
-  "title": "[728/730] ♟️ R6 OPERATOR TIER LIST -> WILL I REACH 200 ELO IN CHESS ♟️ 2026-12-28 23:38",
+  "live": false,
+  "title": "[728/730] ♟️ R6 OPERATOR TIER LIST -> WILL I REACH 200 ELO IN CHESS ♟️",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2026-12-28T18:46:24+00:00",
+  "live_since": null,
   "last_vod": "2971388893",
-  "checked_at": "2026-12-28T23:38:20+00:00"
+  "checked_at": "2026-12-29T01:41:26+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2b92f-fe60-71f0-b530-fa732e241249",
-  "checked_at": "2026-12-28T23:38:20+00:00"
+  "checked_at": "2026-12-29T01:41:27+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,7 +42,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2967878539",
-  "checked_at": "2026-12-28T23:38:21+00:00"
+  "checked_at": "2026-12-29T01:41:28+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,7 +51,7 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a2bc41-7868-736a-920a-f8324d5edb48",
-  "checked_at": "2026-12-28T23:38:22+00:00"
+  "checked_at": "2026-12-29T01:41:29+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2970305493",
-  "checked_at": "2026-12-28T23:38:23+00:00"
+  "checked_at": "2026-12-29T01:41:30+00:00"
  }
 }
