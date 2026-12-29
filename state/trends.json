@@ -1,8 +1,23 @@
 {
- "generated": "2026-12-28T23:17:14.332239+00:00",
- "go": [],
- "gta": null,
- "ready": false,
+ "generated": "2026-12-29T00:13:15.823500+00:00",
+ "go": [
+  "Escape from Tarkov",
+  "Fortnite",
+  "Deadlock",
+  "Grand Theft Auto V",
+  "Minecraft"
+ ],
+ "gta": {
+  "avg": 12789,
+  "before": 10118,
+  "channels": 38,
+  "game": "Grand Theft Auto VI",
+  "go": false,
+  "stage": "STEADY",
+  "top_share": 14,
+  "x": 1.3
+ },
+ "ready": true,
  "releases": [
   {
    "date": "2027-01-15",
@@ -13,7 +28,449 @@
    "game": "Ananta"
   }
  ],
- "rows": [],
- "youtube": {},
- "youtube_day": "2026-12-28"
+ "rows": [
+  {
+   "avg": 80063,
+   "before": 18943,
+   "channels": 39,
+   "game": "Escape from Tarkov",
+   "go": true,
+   "stage": "RISING",
+   "top_share": 29,
+   "x": 4.2,
+   "youtube": {
+    "median_views": 1620,
+    "shorts": 50
+   }
+  },
+  {
+   "avg": 14554,
+   "before": 9220,
+   "channels": 31,
+   "game": "Fortnite",
+   "go": true,
+   "stage": "RISING",
+   "top_share": 30,
+   "x": 1.6,
+   "youtube": {
+    "median_views": 1199,
+    "shorts": 50
+   }
+  },
+  {
+   "avg": 12298,
+   "before": 7984,
+   "channels": 18,
+   "game": "Deadlock",
+   "go": true,
+   "stage": "RISING",
+   "top_share": 40,
+   "x": 1.5,
+   "youtube": {
+    "median_views": 1231,
+    "shorts": 50
+   }
+  },
+  {
+   "avg": 8012,
+   "before": 4948,
+   "channels": 23,
+   "game": "Grand Theft Auto V",
+   "go": true,
+   "stage": "RISING",
+   "top_share": 23,
+   "x": 1.6,
+   "youtube": {
+    "median_views": 5436,
+    "shorts": 50
+   }
+  },
+  {
+   "avg": 8312,
+   "before": 5385,
+   "channels": 23,
+   "game": "Minecraft",
+   "go": true,
+   "stage": "RISING",
+   "top_share": 25,
+   "x": 1.5,
+   "youtube": {
+    "median_views": 2473,
+    "shorts": 50
+   }
+  },
+  {
+   "avg": 28672,
+   "before": 19931,
+   "channels": 47,
+   "game": "World of Warcraft",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 29,
+   "x": 1.4
+  },
+  {
+   "avg": 13064,
+   "before": 7284,
+   "channels": 11,
+   "game": "ROB RUN",
+   "go": false,
+   "stage": "RISING",
+   "top_share": 58,
+   "x": 1.8
+  },
+  {
+   "avg": 11128,
+   "before": 5559,
+   "channels": 4,
+   "game": "Chess",
+   "go": false,
+   "stage": "ONE STREAMER",
+   "top_share": 89,
+   "x": 2.0
+  },
+  {
+   "avg": 6554,
+   "before": 1623,
+   "channels": 5,
+   "game": "Games + Demos",
+   "go": false,
+   "stage": "ONE STREAMER",
+   "top_share": 89,
+   "x": 4.0
+  },
+  {
+   "avg": 24968,
+   "before": 21098,
+   "channels": 34,
+   "game": "League of Legends",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 31,
+   "x": 1.2
+  },
+  {
+   "avg": 5022,
+   "before": 1880,
+   "channels": 7,
+   "game": "Rainbow Six Siege",
+   "go": false,
+   "stage": "ONE STREAMER",
+   "top_share": 64,
+   "x": 2.7
+  },
+  {
+   "avg": 12789,
+   "before": 10118,
+   "channels": 38,
+   "game": "Grand Theft Auto VI",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 14,
+   "x": 1.3
+  },
+  {
+   "avg": 2134,
+   "before": 301,
+   "channels": 5,
+   "game": "Clash Royale",
+   "go": false,
+   "stage": "NEW",
+   "top_share": 36,
+   "x": 7.1
+  },
+  {
+   "avg": 2348,
+   "before": 764,
+   "channels": 2,
+   "game": "DARK SOULS III",
+   "go": false,
+   "stage": "ONE STREAMER",
+   "top_share": 96,
+   "x": 3.1
+  },
+  {
+   "avg": 7752,
+   "before": 6387,
+   "channels": 17,
+   "game": "Counter-Strike",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 30,
+   "x": 1.2
+  },
+  {
+   "avg": 2826,
+   "before": 1505,
+   "channels": 9,
+   "game": "Call of Duty: Modern Warfare 4",
+   "go": false,
+   "stage": "RISING",
+   "top_share": 48,
+   "x": 1.9
+  },
+  {
+   "avg": 10318,
+   "before": 9037,
+   "channels": 20,
+   "game": "VALORANT",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 31,
+   "x": 1.1
+  },
+  {
+   "avg": 2462,
+   "before": 1296,
+   "channels": 6,
+   "game": "Rocket League",
+   "go": false,
+   "stage": "RISING",
+   "top_share": 46,
+   "x": 1.9
+  },
+  {
+   "avg": 3389,
+   "before": 2413,
+   "channels": 7,
+   "game": "The Legend of Zelda: Ocarina of Time",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 45,
+   "x": 1.4
+  },
+  {
+   "avg": 2065,
+   "before": 1119,
+   "channels": 0,
+   "game": "The Lord of the Rings: The Third Age",
+   "go": false,
+   "stage": "ONE STREAMER",
+   "top_share": 100,
+   "x": 1.8
+  },
+  {
+   "avg": 4308,
+   "before": 3497,
+   "channels": 14,
+   "game": "Call of Duty: Warzone",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 27,
+   "x": 1.2
+  },
+  {
+   "avg": 2001,
+   "before": 1218,
+   "channels": 2,
+   "game": "Abyssal Lapidary",
+   "go": false,
+   "stage": "ONE STREAMER",
+   "top_share": 72,
+   "x": 1.6
+  },
+  {
+   "avg": 5330,
+   "before": 4557,
+   "channels": 16,
+   "game": "Overwatch",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 33,
+   "x": 1.2
+  },
+  {
+   "avg": 3990,
+   "before": 3299,
+   "channels": 6,
+   "game": "EA Sports FC 27",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 55,
+   "x": 1.2
+  },
+  {
+   "avg": 3662,
+   "before": 3154,
+   "channels": 12,
+   "game": "Apex Legends",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 40,
+   "x": 1.2
+  },
+  {
+   "avg": 2906,
+   "before": 2460,
+   "channels": 9,
+   "game": "ARC Raiders",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 42,
+   "x": 1.2
+  },
+  {
+   "avg": 3111,
+   "before": 2744,
+   "channels": 15,
+   "game": "Retro",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 28,
+   "x": 1.1
+  },
+  {
+   "avg": 3432,
+   "before": 3123,
+   "channels": 11,
+   "game": "Old School RuneScape",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 30,
+   "x": 1.1
+  },
+  {
+   "avg": 3416,
+   "before": 3198,
+   "channels": 5,
+   "game": "Hearthstone",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 55,
+   "x": 1.1
+  },
+  {
+   "avg": 2406,
+   "before": 2206,
+   "channels": 4,
+   "game": "Where Winds Meet",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 60,
+   "x": 1.1
+  },
+  {
+   "avg": 2210,
+   "before": 2040,
+   "channels": 2,
+   "game": "Super Mario Maker 2",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 94,
+   "x": 1.1
+  },
+  {
+   "avg": 3194,
+   "before": 3138,
+   "channels": 7,
+   "game": "Black Desert",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 46,
+   "x": 1.0
+  },
+  {
+   "avg": 3330,
+   "before": 3319,
+   "channels": 6,
+   "game": "Dota 2",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 57,
+   "x": 1.0
+  },
+  {
+   "avg": 2222,
+   "before": 2300,
+   "channels": 6,
+   "game": "Crypto",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 42,
+   "x": 1.0
+  },
+  {
+   "avg": 2403,
+   "before": 2510,
+   "channels": 6,
+   "game": "AION 2",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 49,
+   "x": 1.0
+  },
+  {
+   "avg": 2109,
+   "before": 2219,
+   "channels": 8,
+   "game": "Enshrouded",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 28,
+   "x": 1.0
+  },
+  {
+   "avg": 2780,
+   "before": 2930,
+   "channels": 14,
+   "game": "DJs",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 34,
+   "x": 0.9
+  },
+  {
+   "avg": 5604,
+   "before": 5795,
+   "channels": 18,
+   "game": "Dead by Daylight",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 30,
+   "x": 1.0
+  },
+  {
+   "avg": 3484,
+   "before": 3882,
+   "channels": 14,
+   "game": "Animals, Aquariums, and Zoos",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 34,
+   "x": 0.9
+  },
+  {
+   "avg": 3073,
+   "before": 3553,
+   "channels": 13,
+   "game": "Art",
+   "go": false,
+   "stage": "STEADY",
+   "top_share": 40,
+   "x": 0.9
+  }
+ ],
+ "youtube": {
+  "Deadlock": {
+   "median_views": 1231,
+   "shorts": 50
+  },
+  "Escape from Tarkov": {
+   "median_views": 1620,
+   "shorts": 50
+  },
+  "Fortnite": {
+   "median_views": 1199,
+   "shorts": 50
+  },
+  "Grand Theft Auto V": {
+   "median_views": 5436,
+   "shorts": 50
+  },
+  "Minecraft": {
+   "median_views": 2473,
+   "shorts": 50
+  }
+ },
+ "youtube_day": "2026-12-29"
 }
