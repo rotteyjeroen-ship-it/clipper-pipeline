@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2971825540",
+  "streamer": "CaseOh",
+  "platform": "twitch",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://www.twitch.tv/videos/2971825540",
+  "title": "🟨LOSING MY MIND🟨",
+  "duration_s": 14595,
+  "stream_start_utc": "2026-12-29T03:02:53+00:00",
+  "processed_at": "2026-12-29T09:18:38+00:00",
+  "processing_s": 1438,
+  "transcribed_last_hours": 4,
+  "path": "vods/CaseOh/2971825540"
+ },
+ {
   "vod_id": "2971388893",
   "streamer": "Jynxzi",
   "platform": "twitch",
@@ -838,35 +853,5 @@
   "processing_s": 5709,
   "transcribed_last_hours": null,
   "path": "vods/dasgasd3m/01a27817-7160-78d2-856d-f15e4350c0b0"
- },
- {
-  "vod_id": "2959157269",
-  "streamer": "CaseOh",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2959157269",
-  "title": "🟨LOSING MY MIND🟨",
-  "duration_s": 14980,
-  "stream_start_utc": "2026-12-15T03:03:35+00:00",
-  "processed_at": "2026-12-15T08:10:43+00:00",
-  "processing_s": 1084,
-  "transcribed_last_hours": 4,
-  "path": "vods/CaseOh/2959157269"
- },
- {
-  "vod_id": "2958752265",
-  "streamer": "Jynxzi",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2958752265",
-  "title": "[713/730] 🔴 CHESS -> FANMAIL @ 4PM ET -> RAINBOW SIX SIEGE 🔴",
-  "duration_s": 30051,
-  "stream_start_utc": "2026-12-14T18:46:33+00:00",
-  "processed_at": "2026-12-15T04:47:26+00:00",
-  "processing_s": 4141,
-  "transcribed_last_hours": 4,
-  "path": "vods/Jynxzi/2958752265"
  }
 ]
