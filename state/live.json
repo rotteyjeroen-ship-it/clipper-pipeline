@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2969166360",
-  "checked_at": "2026-12-29T10:49:56+00:00"
+  "checked_at": "2026-12-29T11:44:37+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2971825540",
-  "checked_at": "2026-12-29T10:49:57+00:00"
+  "checked_at": "2026-12-29T11:44:39+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2971388893",
-  "checked_at": "2026-12-29T10:49:59+00:00"
+  "checked_at": "2026-12-29T11:44:40+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2b92f-fe60-71f0-b530-fa732e241249",
-  "checked_at": "2026-12-29T10:49:59+00:00"
+  "checked_at": "2026-12-29T11:44:40+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2967878539",
-  "checked_at": "2026-12-29T10:50:01+00:00"
+  "checked_at": "2026-12-29T11:44:41+00:00"
  },
  "dasgasd3m": {
-  "live": true,
-  "title": "first person to comment like dih 2026-12-29 10:50",
+  "live": false,
+  "title": "first person to comment like dih",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
-  "live_since": "2026-12-29T04:01:07+00:00",
+  "live_since": null,
   "last_vod": "01a2bfd2-8e68-79da-9149-569489baf548",
-  "checked_at": "2026-12-29T10:50:02+00:00"
+  "checked_at": "2026-12-29T11:44:43+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,6 +60,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2970305493",
-  "checked_at": "2026-12-29T10:50:03+00:00"
+  "checked_at": "2026-12-29T11:44:44+00:00"
  }
 }
