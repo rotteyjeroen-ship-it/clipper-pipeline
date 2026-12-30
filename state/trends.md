@@ -1,4 +1,4 @@
-# Trend radar, English Twitch, 2026-12-30 16:22Z
+# Trend radar, English Twitch, 2026-12-30 17:18Z
 
 GO: Escape from Tarkov, Fortnite, Grand Theft Auto V, Call of Duty: Warzone
 GTA 6: STEADY, 12,732 avg viewers, x1.1 vs the week before
