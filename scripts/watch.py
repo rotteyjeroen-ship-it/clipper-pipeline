@@ -98,7 +98,20 @@ def vod_info(s, vid):
         d = json.loads(out[0])
     except json.JSONDecodeError:
         return {}
-    return {k: d.get(k) for k in ("duration", "timestamp", "is_live", "title")}
+    return {k: d.get(k) for k in ("duration", "timestamp", "is_live", "title", "chapters")}
+
+
+def game_ok(s, info, min_s=1800):
+    """True if the streamer's game_filter was played for min_s within the part we transcribe (last_hours).
+    Twitch lists the games as chapters; without chapters the VOD is let through rather than lost."""
+    ch = info.get("chapters") or []
+    if not s.get("game_filter") or not ch:
+        return True
+    end = info.get("duration") or max(c.get("end_time") or 0 for c in ch)
+    start = max(0, end - s["last_hours"] * 3600) if s.get("last_hours") else 0
+    played = sum(max(0, min(c.get("end_time") or end, end) - max(c.get("start_time") or 0, start))
+                 for c in ch if re.search(s["game_filter"], c.get("title") or "", re.I))
+    return played >= min_s
 
 
 def process(s, v, budget_s):
@@ -211,6 +224,9 @@ def main():
                 continue
             if s.get("title_filter") and not re.search(s["title_filter"], v.get("title") or "", re.I):
                 seen[key] = {"status": "skipped", "why": "title"}
+                continue
+            if not game_ok(s, info):
+                seen[key] = {"status": "skipped", "why": "game"}
                 continue
             if (v.get("duration") or 0) < s.get("min_minutes", 20) * 60:
                 seen[key] = {"status": "skipped", "why": "short"}

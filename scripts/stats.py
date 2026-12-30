@@ -25,7 +25,7 @@ IG_FIELDS = ["timestamp", "media_permalink", "media_caption", "media_views", "me
 # lifetime counts from the YouTube Data API (the Analytics "views" field lags 2-3 days and missed most Shorts)
 YT_FIELDS = ["video", "video_title", "published_at", "video_view_count", "video_like_count",
              "video_comment_count", "channel_title"]
-STREAMERS = ["Boeshi", "Kai Cenat", "KreekCraft", "Dom", "Dylan Page", "CaseOh", "Jynxzi", "xQc"]
+STREAMERS = ["Boeshi", "Kai Cenat", "KreekCraft", "Dom", "Dylan Page", "CaseOh", "Jynxzi", "xQc", "TheBurntPeanut"]
 
 
 
