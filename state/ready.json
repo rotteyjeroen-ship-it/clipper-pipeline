@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2972459424",
+  "streamer": "Jynxzi",
+  "platform": "twitch",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://www.twitch.tv/videos/2972459424",
+  "title": "[729/730] ♟️ IF I LAUGH I LOSE -> WILL I REACH 800 ELO IN CHESS ♟️",
+  "duration_s": 16568,
+  "stream_start_utc": "2026-12-29T20:35:19+00:00",
+  "processed_at": "2026-12-30T02:25:21+00:00",
+  "processing_s": 1634,
+  "transcribed_last_hours": 4,
+  "path": "vods/Jynxzi/2972459424"
+ },
+ {
   "vod_id": "01a2bfd2-8e68-79da-9149-569489baf548",
   "streamer": "dasgasd3m",
   "platform": "kick",
@@ -838,35 +853,5 @@
   "processing_s": 5798,
   "transcribed_last_hours": 4,
   "path": "vods/Kai_Cenat/2959980078"
- },
- {
-  "vod_id": "2959698980",
-  "streamer": "Jynxzi",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2959698980",
-  "title": "[714/730] 🔴 CHESS -> JYNXZI ESPORTS @ 6PM ET 🔴",
-  "duration_s": 18651,
-  "stream_start_utc": "2026-12-15T19:44:52+00:00",
-  "processed_at": "2026-12-16T02:14:02+00:00",
-  "processing_s": 3959,
-  "transcribed_last_hours": 4,
-  "path": "vods/Jynxzi/2959698980"
- },
- {
-  "vod_id": "01a27817-7160-78d2-856d-f15e4350c0b0",
-  "streamer": "dasgasd3m",
-  "platform": "kick",
-  "lane": "gta",
-  "campaign": "dasgasd3m-ruckus",
-  "url": "https://kick.com/dasgasd3m/videos/01a27817-7160-78d2-856d-f15e4350c0b0",
-  "title": "UFC ROBLOX ETC",
-  "duration_s": 29458,
-  "stream_start_utc": "2026-12-15T05:05:32+00:00",
-  "processed_at": "2026-12-15T15:10:48+00:00",
-  "processing_s": 5709,
-  "transcribed_last_hours": null,
-  "path": "vods/dasgasd3m/01a27817-7160-78d2-856d-f15e4350c0b0"
  }
 ]
