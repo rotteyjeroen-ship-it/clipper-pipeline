@@ -1,4 +1,4 @@
-# Trend radar, English Twitch, 2026-12-31 09:21Z
+# Trend radar, English Twitch, 2026-12-31 17:28Z
 
 GO: Escape from Tarkov
 GTA 6: STEADY, 14,739 avg viewers, x1.3 vs the week before
