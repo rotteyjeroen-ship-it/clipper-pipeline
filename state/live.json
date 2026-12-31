@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2972074006",
-  "checked_at": "2026-12-31T08:11:48+00:00"
+  "checked_at": "2026-12-31T17:48:25+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,7 +15,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2973745947",
-  "checked_at": "2026-12-31T08:11:51+00:00"
+  "checked_at": "2026-12-31T17:48:26+00:00"
  },
  "Jynxzi": {
   "live": false,
@@ -24,7 +24,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2973405040",
-  "checked_at": "2026-12-31T08:11:52+00:00"
+  "checked_at": "2026-12-31T17:48:27+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2c408-c5d8-7399-a5ae-94aa744f8f2f",
-  "checked_at": "2026-12-31T08:11:53+00:00"
+  "checked_at": "2026-12-31T17:48:28+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,16 +42,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2967878539",
-  "checked_at": "2026-12-31T08:11:54+00:00"
+  "checked_at": "2026-12-31T17:48:29+00:00"
  },
  "dasgasd3m": {
-  "live": true,
-  "title": "LAST STREAM OF 2026 2026-12-31 08:11",
+  "live": false,
+  "title": "LAST STREAM OF 2026",
   "lane": "gta",
   "campaign": "dasgasd3m-ruckus",
-  "live_since": "2026-12-31T04:54:03+00:00",
+  "live_since": null,
   "last_vod": "01a2ca40-43b8-71d1-b198-91da4c560f1d",
-  "checked_at": "2026-12-31T08:11:58+00:00"
+  "checked_at": "2026-12-31T17:48:32+00:00"
  },
  "Neskanell": {
   "live": false,
@@ -60,7 +60,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2970305493",
-  "checked_at": "2026-12-31T08:12:00+00:00"
+  "checked_at": "2026-12-31T17:48:33+00:00"
  },
  "TheBurntPeanut": {
   "live": false,
@@ -69,6 +69,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2973550247",
-  "checked_at": "2026-12-31T08:11:57+00:00"
+  "checked_at": "2026-12-31T17:48:30+00:00"
  }
 }

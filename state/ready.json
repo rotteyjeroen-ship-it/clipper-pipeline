@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "01a2ca40-43b8-71d1-b198-91da4c560f1d",
+  "streamer": "dasgasd3m",
+  "platform": "kick",
+  "lane": "gta",
+  "campaign": "dasgasd3m-ruckus",
+  "url": "https://kick.com/dasgasd3m/videos/01a2ca40-43b8-71d1-b198-91da4c560f1d",
+  "title": "LAST STREAM OF 2026",
+  "duration_s": 24944,
+  "stream_start_utc": "2026-12-31T03:58:59+00:00",
+  "processed_at": "2026-12-31T19:24:36+00:00",
+  "processing_s": 5763,
+  "transcribed_last_hours": null,
+  "path": "vods/dasgasd3m/01a2ca40-43b8-71d1-b198-91da4c560f1d"
+ },
+ {
   "vod_id": "2973550247",
   "streamer": "TheBurntPeanut",
   "platform": "twitch",
@@ -838,35 +853,5 @@
   "processing_s": 2902,
   "transcribed_last_hours": null,
   "path": "vods/dasgasd3m/01a284ad-8cc0-72d6-8655-13455a7bbedc"
- },
- {
-  "vod_id": "01a2820a-0728-7468-9f35-34cb0c198e33",
-  "streamer": "dasgasd3m",
-  "platform": "kick",
-  "lane": "gta",
-  "campaign": "dasgasd3m-ruckus",
-  "url": "https://kick.com/dasgasd3m/videos/01a2820a-0728-7468-9f35-34cb0c198e33",
-  "title": "streamer brawl with the boys",
-  "duration_s": 28422,
-  "stream_start_utc": "2026-12-17T03:27:05+00:00",
-  "processed_at": "2026-12-17T12:47:19+00:00",
-  "processing_s": 4223,
-  "transcribed_last_hours": null,
-  "path": "vods/dasgasd3m/01a2820a-0728-7468-9f35-34cb0c198e33"
- },
- {
-  "vod_id": "01a2819f-75e8-7a5f-aa76-bbb6d787dd5f",
-  "streamer": "xQc",
-  "platform": "kick",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://kick.com/xqc/videos/01a2819f-75e8-7a5f-aa76-bbb6d787dd5f",
-  "title": "🌉LIVE🌉DRAMA🌉NEWS🌉ALERT🌉VIBECODE SESSION🌉LATE NIGHT GAME DEV🌉TLB PRODUCTIONS🌉SWARMLABS🌉WHATEVER YOU CALL IT🌉LIVE SESSION🌉",
-  "duration_s": 29594,
-  "stream_start_utc": "2026-12-17T01:30:41+00:00",
-  "processed_at": "2026-12-17T10:26:44+00:00",
-  "processing_s": 2371,
-  "transcribed_last_hours": 4,
-  "path": "vods/xQc/01a2819f-75e8-7a5f-aa76-bbb6d787dd5f"
  }
 ]

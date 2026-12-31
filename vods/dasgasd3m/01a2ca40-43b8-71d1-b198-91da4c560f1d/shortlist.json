@@ -1,0 +1,42 @@
+{
+ "vod_id": "01a2ca40-43b8-71d1-b198-91da4c560f1d",
+ "streamer": "dasgasd3m",
+ "lane": "gta",
+ "campaign": "dasgasd3m-ruckus",
+ "url": "https://kick.com/dasgasd3m/videos/01a2ca40-43b8-71d1-b198-91da4c560f1d",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "Almost the entire stream is playing an indie AI brawler game and chatting, with only one brief concept discussion about GTA 6.",
+ "made_at": "2026-12-31T19:25:07+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C20",
+   "start": "6:47:32",
+   "end": "6:48:02",
+   "start_s": 24452,
+   "end_s": 24482,
+   "dur_s": 30,
+   "score": 6,
+   "type": "opinion",
+   "why": "Streamer discusses potential GTA 6 Online live events and stadium concerts using in-game cash.",
+   "hook_a": "what if gta 6 online does this",
+   "hook_b": "gta 6 needs this feature",
+   "heuristic": 23.3,
+   "lines": [
+    "6:47:32 Yeah, I know, there's no way in there.",
+    "6:47:33 What if online, right?",
+    "6:47:34 What if online, right?",
+    "6:47:35 How important are they, live events?",
+    "6:47:37 What if we can go to concerts for rappers and all the people can, that'd be tough?",
+    "6:47:41 What do you mean?",
+    "6:47:45 Like what if, GC, would've Rockstar throw a concert for artists that we know and we can go inside",
+    "6:47:49 a stadium and pay for tickets and watch them perform?",
+    "6:47:52 Like, but I feel like you're paying?",
+    "6:47:54 Why is my shit not going through?",
+    "6:47:55 Yeah, no, no, no, no, no like, like, like, our money in the game.",
+    "6:47:59 Like, by tickets, that should be fine.",
+    "6:48:00 Bambi, asking him to pass 10 sections. Yeah, what's up, man? Nobody knows. Yeah, juju. How does fingers stop? Yeah, I'm saying, bro, for me, your like, position, the bank. Yeah, just so you have no right to talk. Hey, bro, fuck you. I love that. Now I'm took the dove, let's go. Yeah, it was definitely dumb, bro. You did, Groan. Yeah, you did? Ok, you got it."
+   ]
+  }
+ ]
+}
