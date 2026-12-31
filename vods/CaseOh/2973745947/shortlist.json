@@ -1,0 +1,85 @@
+{
+ "vod_id": "2973745947",
+ "streamer": "CaseOh",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2973745947",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "Solid stream with classic CaseOh humor, ranging from childhood banter to horror game comedic moments.",
+ "made_at": "2026-12-31T10:23:27+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C14",
+   "start": "2:54:17",
+   "end": "2:54:55",
+   "start_s": 10457,
+   "end_s": 10495,
+   "dur_s": 38,
+   "score": 8,
+   "type": "funny",
+   "why": "CaseOh plays a spooky game where counting people instantly goes wrong, creating a great sudden comedic punchline.",
+   "hook_a": "When the Ouija board does math",
+   "hook_b": "There are only six of us here",
+   "heuristic": 14.0,
+   "lines": [
+    "2:54:11 Yeah, Amy. I 100% agree with that. Let's put it up. Chris with the five.",
+    "2:54:17 Amy, it's a $3 toy.",
+    "2:54:19 Yo, Kyle, Kyle, the thing is moving on its own, bud.",
+    "2:54:26 I don't care how much it costed.",
+    "2:54:28 Then why'd you move your feet?",
+    "2:54:31 Easy one. How many of us are in the house?",
+    "2:54:35 One, two, three, four, five, six.",
+    "2:54:37 There are six of us here, so if it says anything above that, we're cooked.",
+    "2:54:51 GG. Yeah, GG.",
+    "2:54:54 7, there's 6 of us, rolling with the 5, Dana stop it, doing anything, oh so you're the one that brought it out and now you're panicking because it's working, hey here's what we're gonna do y'all look, I'm obviously group leader here, that's just the vibes we're giving right now, wouldn't y'all agree chat, I'm group leader right here, yeah, okay, look here y'all, here's what we're gonna do, we're gonna say goodbye to this thing,"
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C4",
+   "start": "1:01:13",
+   "end": "1:01:45",
+   "start_s": 3673,
+   "end_s": 3705,
+   "dur_s": 32,
+   "score": 7,
+   "type": "story",
+   "why": "CaseOh reads an absurd chat nickname and reflects on his own hilarious childhood baseball nickname.",
+   "hook_a": "Why his grandpa named him this",
+   "hook_b": "Chat reveals the worst childhood nicknames",
+   "heuristic": 14.2,
+   "lines": [
+    "1:00:54 What you talkin' bout? 3Runner. What you talkin' bout up in here? Oh, Biscuit. That was me though.",
+    "1:01:13 My grandpa called me Fart, cause the first time he held me, I farted. I mean, you did name your Twitch profile Albert Wesker as my boyfriend, so.",
+    "1:01:27 I remember when I was a kid, my dad called me Squirt. I think that's a pretty common one for a dad to call their like, son. Like, what's up Squirt?",
+    "1:01:33 I called y'all Squirt, 100% that is not a dedicated, uh, that ain't a, that ain't a single, that ain't a singular experience. I know some be like, hey, what's up Squirt? How are we losing to a guy named Biscuit? Oh, I know that's what they was saying. What you talking about? I know they was mad. Like, hey, don't let the name fool you. Don't let the name fool you, Bubba. Yo, happy birthday, Carissa. Chaxell, Carissa, happy birthday, happy birthday, Carissa, thank you."
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C16",
+   "start": "3:09:40",
+   "end": "3:10:24",
+   "start_s": 11380,
+   "end_s": 11424,
+   "dur_s": 44,
+   "score": 6,
+   "type": "reaction",
+   "why": "CaseOh rants about his fictional friend group before praising the home intruder for doing the dishes.",
+   "hook_a": "When the intruder washes the dishes",
+   "hook_b": "He respects the intruder for this",
+   "heuristic": 13.8,
+   "lines": [
+    "3:09:35 talking to you again. Mr. Doyle, I appreciate you for trying to get in the house after you",
+    "3:09:40 heard what was going on. The rest of y'all, I wouldn't come to your funeral just to pee",
+    "3:09:45 on your grave. I hate all of y'all. All of y'all. I hope I never see y'all again. Y'all",
+    "3:09:52 left me to die. What's good, officer?",
+    "3:09:56 Take your time. Look around. Tell me anything that isn't how you left it.",
+    "3:10:00 What are you looking at, Bubba? Find what's different. O of 4. Oh, they got markers. Thank",
+    "3:10:08 you. The lasagna pan was on the drying rack. He washed it, even the bottom. I hate W home",
+    "3:10:18 intruder for that. He washed it in a dish. It's where we hold all you might can stay."
+   ]
+  }
+ ]
+}
