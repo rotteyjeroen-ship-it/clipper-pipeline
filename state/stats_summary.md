@@ -1,6 +1,6 @@
-# Clip stats 2026-12-31 07:37 Brussels (last 21 days; YouTube Data API, Instagram API, Facebook Graph API)
+# Clip stats 2026-12-31 09:20 Brussels (last 21 days; YouTube Data API, Instagram API, Facebook Graph API)
 
-Accounts: facebook/dailystreamdosehq page Daily Stream Dose, followers 1, likes 1, reels 7; instagram/dailystreamdosehq followers 7, media_count 18; instagram/leonidadashcam123 followers 0, media_count 47; youtube/Vice City Clips DE HQ subscribers 1, total_views 20127, videos 18; youtube/dailystreamdosehq subscribers 8, total_views 53342, videos 32; youtube/leonidadashcam123 subscribers 7, total_views 40145, videos 52
+Accounts: facebook/dailystreamdosehq page Daily Stream Dose, followers 1, likes 1, reels 7; instagram/dailystreamdosehq followers 7, media_count 18; instagram/leonidadashcam123 followers 0, media_count 47; youtube/Vice City Clips DE HQ subscribers 1, total_views 20127, videos 18; youtube/dailystreamdosehq subscribers 8, total_views 53567, videos 32; youtube/leonidadashcam123 subscribers 7, total_views 40419, videos 52
 
 ## facebook dailystreamdosehq: 7 posts, 14-day median views 1, total views 9
 - median avg watch 0.0 s
@@ -22,39 +22,39 @@ Accounts: facebook/dailystreamdosehq page Daily Stream Dose, followers 1, likes 
 - repost candidates (3-10 d old, >=2x median and >=500): none
 - top 3: 171 views: Dom says this GTA 6 car turns like a bike, the best handling car in GT | 143 views: Dom finds out you can clear a GTA 6 nightclub with a sticky bomb deer  | 126 views: Boeshi is nearly dead in GTA 6 and has to swap to Jason just to grab a
 
-## youtube Vice City Clips DE HQ: 14 posts, 14-day median views 1206, total views 17591
+## youtube Vice City Clips DE HQ: 14 posts, 14-day median views 1206, total views 17595
 - engagement (likes+comments+shares / views) 0.24% (campaigns want 0.8%+)
 - repost candidates (3-10 d old, >=2x median and >=500): https://youtube.com/shorts/D_dDmSQ8ulE (3832)
 - by slot (median views of live posts, n): 18:00 1206 (n=9)
 - by streamer (median views of live posts, n): Dom 3832 (n=1); xQc 1206 (n=3); other 1183 (n=5)
-- top 3: 3832 views: Dom: Bestes Fahrverhalten in GTA 6, klar! 😭 #shorts #Dom | 2814 views: xQcs KI baut Brad Pitt: „Jetzt werden wir verklagt“ 💀 xqc ki #shorts # | 1238 views: Neskanell: GTA 6 Bankraub, aber keiner hört zu 😭 #shorts #Neskanell
+- top 3: 3832 views: Dom: Bestes Fahrverhalten in GTA 6, klar! 😭 #shorts #Dom | 2814 views: xQcs KI baut Brad Pitt: „Jetzt werden wir verklagt“ 💀 xqc ki #shorts # | 1239 views: Neskanell: GTA 6 Bankraub, aber keiner hört zu 😭 #shorts #Neskanell
 
-## youtube dailystreamdosehq: 21 posts, 14-day median views 1643, total views 40753
+## youtube dailystreamdosehq: 21 posts, 14-day median views 1643, total views 40811
 - engagement (likes+comments+shares / views) 0.57% (campaigns want 0.8%+)
 - repost candidates (3-10 d old, >=2x median and >=500): https://youtube.com/shorts/m_7jMFPt9Qg (3412)
-- by slot (median views of live posts, n): 02:00 1654 (n=12); 19:00 287 (n=1)
-- by streamer (median views of live posts, n): xQc 2564 (n=4); CaseOh 1643 (n=7); Jynxzi 1588 (n=2)
+- by slot (median views of live posts, n): 02:00 1656 (n=12); 19:00 287 (n=1)
+- by streamer (median views of live posts, n): xQc 2576 (n=4); CaseOh 1643 (n=7); Jynxzi 1588 (n=2)
 - top 3: 5160 views: xQc tells his AI to hallucinate, then says it's fired 💀 #xQc #kickclip | 4572 views: CaseOh can't believe chat picked smelly feet over bad breath 😭 #CaseOh | 4275 views: xQc's AI just made Brad Pitt and he says we're cooked 😭 #xQc #kickclip
 
-## youtube leonidadashcam123: 16 posts, 14-day median views 1258, total views 28699
+## youtube leonidadashcam123: 16 posts, 14-day median views 1262, total views 29090
 - engagement (likes+comments+shares / views) 0.66% (campaigns want 0.8%+)
 - repost candidates (3-10 d old, >=2x median and >=500): https://youtube.com/shorts/2ZkDzzuPBVU (7172)
-- by slot (median views of live posts, n): 21:00 1258 (n=10)
-- by streamer (median views of live posts, n): other 1393 (n=5); Dom 1218 (n=5)
-- top 3: 7172 views: GTA 6 actress spots herself in the game 😭 @kellysvillage #gta6 #shorts | 4714 views: Dom finds the best handling car in GTA 6, says it turns like a bike 😭  | 1894 views: Kelly tried to say sorry to a GTA 6 NPC 😭 @kellysvillage #gta6 #shorts
+- by slot (median views of live posts, n): 21:00 1262 (n=10)
+- by streamer (median views of live posts, n): other 1395 (n=5); Dom 1218 (n=5)
+- top 3: 7172 views: GTA 6 actress spots herself in the game 😭 @kellysvillage #gta6 #shorts | 4714 views: Dom finds the best handling car in GTA 6, says it turns like a bike 😭  | 1897 views: Kelly tried to say sorry to a GTA 6 NPC 😭 @kellysvillage #gta6 #shorts
 
 Posts (newest first): date Brussels | platform | account | views | skip | watch s | likes/comm | line 1
-12-31 02:00 | yo | dailystreamd | 1245 | - | - | 4/0 | xQc's 'super advanced' AI technique: hyper zerg swarm 💀 #xQc #shorts
-12-30 21:00 | yo | leonidadashc | 1271 | - | - | 12/0 | Dom just learned GTA 6 has a clown killer easter egg 🤡 gta 6 easter eggs #gta6 #
-12-30 18:00 | yo | Vice City Cl | 986 | - | - | 0/0 | Neskanell liest den Chat und crasht in GTA 6 das Flugzeug 💀 #shorts #Neskanell
-12-30 02:00 | yo | dailystreamd | 1664 | - | - | 25/0 | CaseOh's microwave pizza hack… then he passes out 😭 #CaseOh #shorts
-12-29 21:00 | yo | leonidadashc | 1894 | - | - | 11/2 | Kelly tried to say sorry to a GTA 6 NPC 😭 @kellysvillage #gta6 #shorts
-12-29 18:00 | yo | Vice City Cl | 1238 | - | - | 5/0 | Neskanell: GTA 6 Bankraub, aber keiner hört zu 😭 #shorts #Neskanell
+12-31 02:00 | yo | dailystreamd | 1274 | - | - | 4/0 | xQc's 'super advanced' AI technique: hyper zerg swarm 💀 #xQc #shorts
+12-30 21:00 | yo | leonidadashc | 1649 | - | - | 12/0 | Dom just learned GTA 6 has a clown killer easter egg 🤡 gta 6 easter eggs #gta6 #
+12-30 18:00 | yo | Vice City Cl | 989 | - | - | 0/0 | Neskanell liest den Chat und crasht in GTA 6 das Flugzeug 💀 #shorts #Neskanell
+12-30 02:00 | yo | dailystreamd | 1670 | - | - | 25/0 | CaseOh's microwave pizza hack… then he passes out 😭 #CaseOh #shorts
+12-29 21:00 | yo | leonidadashc | 1897 | - | - | 12/2 | Kelly tried to say sorry to a GTA 6 NPC 😭 @kellysvillage #gta6 #shorts
+12-29 18:00 | yo | Vice City Cl | 1239 | - | - | 5/0 | Neskanell: GTA 6 Bankraub, aber keiner hört zu 😭 #shorts #Neskanell
 12-29 02:00 | yo | dailystreamd | 24 | - | - | 0/0 | CaseOh's dump irradiated a whole bathroom ☢️😭 #CaseOh #shorts
-12-28 21:00 | yo | leonidadashc | 1263 | - | - | 7/0 | DougDoug can't shake the GTA 6 cops driving only straight 😭 @DougDoug #gta6 #sho
+12-28 21:00 | yo | leonidadashc | 1270 | - | - | 7/0 | DougDoug can't shake the GTA 6 cops driving only straight 😭 @DougDoug #gta6 #sho
 12-28 18:00 | yo | Vice City Cl | 2814 | - | - | 5/0 | xQcs KI baut Brad Pitt: „Jetzt werden wir verklagt“ 💀 xqc ki #shorts #xQc
-12-28 02:00 | yo | dailystreamd | 2265 | - | - | 5/1 | xQc says his AI game is the game of the year 😭 #shorts #xQc
-12-27 21:00 | yo | leonidadashc | 1393 | - | - | 11/1 | Her GTA 6 getaway ended in the river 😭 @cupahnoodle #gta6 #shorts
+12-28 02:00 | yo | dailystreamd | 2288 | - | - | 5/1 | xQc says his AI game is the game of the year 😭 #shorts #xQc
+12-27 21:00 | yo | leonidadashc | 1395 | - | - | 11/1 | Her GTA 6 getaway ended in the river 😭 @cupahnoodle #gta6 #shorts
 12-27 19:01 | yo | dailystreamd | 287 | - | - | 1/0 | xQc Fights His AI, CaseOh's Hot Takes: Wildest Stream Moments
 12-27 18:40 | yo | Vice City Cl | 16 | - | - | 0/0 | Neskanell: GTA 6 hat sogar Baustellen 🚧 gta 6 baustellen #shorts #Neskanell
 12-27 02:00 | yo | dailystreamd | 1610 | - | - | 12/0 | Jynxzi: viewer asked for ANTI-JYNXZI glasses for Christmas 😭 #Jynxzi #shorts
@@ -64,7 +64,7 @@ Posts (newest first): date Brussels | platform | account | views | skip | watch 
 12-25 21:00 | yo | leonidadashc | 7172 | - | - | 64/7 | GTA 6 actress spots herself in the game 😭 @kellysvillage #gta6 #shorts
 12-25 18:00 | yo | Vice City Cl | 1183 | - | - | 2/0 | Neskanell: „Klasse, Jason. Danke für nichts.“ 💀 gta 6 kapitel 5 #shorts #Neskane
 12-25 02:00 | yo | dailystreamd | 1565 | - | - | 10/0 | Jynxzi: "controller is stronger than mouse" 😭 #jynxzi #shorts
-12-24 21:00 | yo | leonidadashc | 1252 | - | - | 8/0 | Dom just learned you can only grab one gold gun in GTA 6 😭 gta 6 gold guns #gta6
+12-24 21:00 | yo | leonidadashc | 1253 | - | - | 8/0 | Dom just learned you can only grab one gold gun in GTA 6 😭 gta 6 gold guns #gta6
 12-24 18:00 | yo | Vice City Cl | 1214 | - | - | 1/0 | Neskanell: Wir kämpfen ums Überleben, Jason pennt am Pool 😭 #shorts #Neskanell
 12-24 02:00 | yo | dailystreamd | 2863 | - | - | 3/0 | xQc yells at his AI game tool: "this tool is trash" 😭 #xQc #shorts
 12-23 18:00 | yo | Vice City Cl | 718 | - | - | 1/0 | xQc zu seiner KI: „Halluzinier… dann bist du gefeuert“ 💀 #xqc #shorts
