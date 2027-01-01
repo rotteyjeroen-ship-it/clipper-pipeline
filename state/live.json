@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2972074006",
-  "checked_at": "2027-01-01T15:43:59+00:00"
+  "checked_at": "2027-01-01T22:05:54+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2973745947",
-  "checked_at": "2027-01-01T15:44:00+00:00"
+  "checked_at": "2027-01-01T22:05:55+00:00"
  },
  "Jynxzi": {
-  "live": false,
+  "live": true,
   "title": "[730/730] 🚨 2 YEARS OF DAILY STREAMS 🚨 JYNXZI vs HIKARU NAKAMURA @ 3PM ET 🚨",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
+  "live_since": "2027-01-01T22:05:07+00:00",
   "last_vod": "2974260911",
-  "checked_at": "2027-01-01T15:44:02+00:00"
+  "checked_at": "2027-01-01T22:05:56+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2cd8e-d660-74e2-87f7-d42802bb2978",
-  "checked_at": "2027-01-01T15:44:02+00:00"
+  "checked_at": "2027-01-01T22:05:57+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,7 +42,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2967878539",
-  "checked_at": "2027-01-01T15:44:04+00:00"
+  "checked_at": "2027-01-01T22:05:58+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,16 +51,16 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a2ca40-43b8-71d1-b198-91da4c560f1d",
-  "checked_at": "2027-01-01T15:44:07+00:00"
+  "checked_at": "2027-01-01T22:06:01+00:00"
  },
  "Neskanell": {
-  "live": false,
-  "title": "GEMEINSAM INS JAHR 2027 🥂✨ Silvester in GTA6 hehe ✨ !dc !ig !tt !yt !socials",
+  "live": true,
+  "title": "DAS FINALE?! 🔴 92% Kapitel 5 🔴 !dc !ig !tt !yt !socials 2027-01-01 22:06",
   "lane": "lang_de",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "2974228661",
-  "checked_at": "2027-01-01T15:44:09+00:00"
+  "live_since": "2027-01-01T22:05:14+00:00",
+  "last_vod": "2975132300",
+  "checked_at": "2027-01-01T22:06:04+00:00"
  },
  "TheBurntPeanut": {
   "live": false,
@@ -69,6 +69,6 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2974292069",
-  "checked_at": "2027-01-01T15:44:07+00:00"
+  "checked_at": "2027-01-01T22:06:00+00:00"
  }
 }
