@@ -823,50 +823,5 @@
   "processing_s": 2899,
   "transcribed_last_hours": 4,
   "path": "vods/Jynxzi/2962373907"
- },
- {
-  "vod_id": "01a28769-f188-7f91-b0a5-5970dbad773e",
-  "streamer": "dasgasd3m",
-  "platform": "kick",
-  "lane": "gta",
-  "campaign": "dasgasd3m-ruckus",
-  "url": "https://kick.com/dasgasd3m/videos/01a28769-f188-7f91-b0a5-5970dbad773e",
-  "title": "litterally only live because of bills",
-  "duration_s": 21132,
-  "stream_start_utc": "2026-12-18T04:29:57+00:00",
-  "processed_at": "2026-12-18T12:17:59+00:00",
-  "processing_s": 5753,
-  "transcribed_last_hours": null,
-  "path": "vods/dasgasd3m/01a28769-f188-7f91-b0a5-5970dbad773e"
- },
- {
-  "vod_id": "01a2860c-f5b0-7acd-9379-5dc46be9efbe",
-  "streamer": "xQc",
-  "platform": "kick",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://kick.com/xqc/videos/01a2860c-f5b0-7acd-9379-5dc46be9efbe",
-  "title": "🦺LIVE🦺DRAMA🦺NEWS🦺VIDEOS🦺REACTS🦺VIBE DEV🦺HANK FINALE🦺TRYING TO GET THIS GAME FINISHED🦺AND OTHER PROJECTS🦺",
-  "duration_s": 36737,
-  "stream_start_utc": "2026-12-17T22:08:46+00:00",
-  "processed_at": "2026-12-18T09:23:38+00:00",
-  "processing_s": 2117,
-  "transcribed_last_hours": 4,
-  "path": "vods/xQc/01a2860c-f5b0-7acd-9379-5dc46be9efbe"
- },
- {
-  "vod_id": "2961812377",
-  "streamer": "CaseOh",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2961812377",
-  "title": "🟨LOSING MY MIND🟨",
-  "duration_s": 14673,
-  "stream_start_utc": "2026-12-18T03:03:09+00:00",
-  "processed_at": "2026-12-18T08:23:12+00:00",
-  "processing_s": 1421,
-  "transcribed_last_hours": 4,
-  "path": "vods/CaseOh/2961812377"
  }
 ]
