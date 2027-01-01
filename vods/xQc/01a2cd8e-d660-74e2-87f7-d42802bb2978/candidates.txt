@@ -1,0 +1,361 @@
+# 20 candidates from 10:07:27 of VOD, lane streamer_irl (window 45s, context +-15s). Pick from these; open transcript.txt only around a time if you need more.
+
+## C1 4:26:00-4:26:45 score 13.4 [game1 react3 opinion2 disc3 q3]
+ 4:25:40 hello, yeah, I don't want to ambush you with some questions but I have a question for you,
+ 4:25:47 Okay. Okay. I've noticed that the newer models have been a little bit slower, but gather better results.
+ 4:25:56 How do you feel about that? And is that true? Yeah, I think especially on the higher settings,
+>4:26:03 they definitely do a lot more work. They're more rigorous. So yeah, they'll go off and
+>4:26:09 and like, you know, photos for you, write code, verify the work.
+>4:26:15 I think if you want to have faster results,
+>4:26:17 you can try medium.
+>4:26:19 Yep, that's what I was trying to do earlier,
+>4:26:20 but I wanted to just kind of like make a goal,
+>4:26:23 like just full send it for the first prompts, right?
+>4:26:30 See what's up.
+>4:26:30 That makes sense.
+>4:26:31 But then the computer was having a little bit of a-
+>4:26:33 I have one tip actually.
+>4:26:34 It's like you tell the project,
+>4:26:35 like your project, the fireworks one.
+>4:26:38 Yeah.
+>4:26:39 to spawn the models at different levels you can tell it like oh both models should be
+ 4:26:45 medium but only the modelers should be max or something so you can customize you
+ 4:26:51 can also yeah but oh yeah spawn the models other models of lower for different
+ 4:26:59 tasks and you could keep the one on high for the modeling and all that but for
+
+## C2 4:26:45-4:27:30 score 17.1 [disc9 q1]
+ 4:26:30 See what's up.
+ 4:26:30 That makes sense.
+ 4:26:31 But then the computer was having a little bit of a-
+ 4:26:33 I have one tip actually.
+ 4:26:34 It's like you tell the project,
+ 4:26:35 like your project, the fireworks one.
+ 4:26:38 Yeah.
+ 4:26:39 to spawn the models at different levels you can tell it like oh both models should be
+>4:26:45 medium but only the modelers should be max or something so you can customize you
+>4:26:51 can also yeah but oh yeah spawn the models other models of lower for different
+>4:26:59 tasks and you could keep the one on high for the modeling and all that but for
+>4:27:07 the other tasks, you can use some lore models to increase speed and reduce load, yeah, okay, convenient, please
+>4:27:14 nice, another thing you can try is, if you want to compare results, you can always tell it to spawn like Opus and Astra as well, and just say compare with Grog
+>4:27:25 but you can do it all in one project, so like you can use all the models
+>4:27:28 Oh yeah, Opn, some Opus, and some Astra or whatever models, right? So that we can compare. Not Azure, but Astra. Sorry.
+
+## C3 4:28:30-4:29:15 score 15.7 [react2 opinion1 disc6 q2]
+ 4:28:13 Oh, make me a guy or a game of a guy jumping around like like
+ 4:28:17 They will have usually the same type of sounds, if not most of the exact same, across all models
+ 4:28:22 You know what I mean?
+ 4:28:23 Yeah, yeah, I think that's just the agents, they tend to come up with the most average thing
+>4:28:30 if you don't specify, so actually kind of what you do with your rage prompting, you spam all
+>4:28:36 the words, that's actually really good, it helps them think more creatively, and then
+>4:28:42 if you really want to, you can also use all the plugins that you've been using before,
+>4:28:46 yep, 11 lamps, whatever, you can use it here too
+>4:28:50 oh, I see
+>4:28:52 um, oh yeah, for all the, for all the
+>4:28:54 oh, and then, if you want to say, uh, you should definitely tell the, your project to swarm it hard, cause, uh, gave you a lot of GPUs, so you can, you can literally, uh, don't, uh, maybe don't try this, but, you can literally spawn up to 10,000 agents
+>4:29:08 swarm heavy, swarm heavy, alert swarm heavy, and
+>4:29:11 maybe you can do 10,000, maybe try like 500 first or something
+>4:29:14 Hekla's just saying the swarm and heavy on the virtual environment GPU thing, right? Is that what it is?
+ 4:29:23 The cloud agents, yeah, the cloud agents, the GPUs. I'll tell the other guys.
+
+## C4 4:38:00-4:38:45 score 16.6 [irl1 react7 opinion1 disc4 q3]
+ 4:37:27 Okay, I think this just worked out. Settings, yeah, I'll do the Ultra, yeah, boom. Okay, that should be maxed out. Would you look at that? It actually is doing some research. That's not too bad at all.
+ 4:37:58 Yeah, it's really good. I do this all the time, so when I'm working, I just mostly scroll x and post links to my project. That's what the job is like now. Be a software engineer, scroll x.
+>4:38:13 Wait, really? Okay. Roll an X, find interesting links, and give it to your project.
+>4:38:19 Okay, now I have a question for you, I have a question for you.
+>4:38:22 You don't have to make a trade secret, I'm not gonna do all that.
+>4:38:28 Like, just in general, I'm sure some people ask the same question, like, how do you go about improving AI in general?
+>4:38:37 Like, what is left to improve, and how can you improve that?
+>4:38:44 First of all, I'm not an expert on the training side, but I think the way it works is, there's like two sides to it, like one is the architecture of the model, so the models have layers, so there's a lot of ways to kind of arrange the layers and how they talk to each other, so you can kind of really innovate there and squeeze out, like the analogy is like you're making a virtual brain, right, and how you put the brain together,
+
+## C5 4:39:00-4:39:45 score 15.9 [react4 opinion2 disc4 q5]
+ 4:38:44 First of all, I'm not an expert on the training side, but I think the way it works is, there's like two sides to it, like one is the architecture of the model, so the models have layers, so there's a lot of ways to kind of arrange the layers and how they talk to each other, so you can kind of really innovate there and squeeze out, like the analogy is like you're making a virtual brain, right, and how you put the brain together,
+>4:39:15 It sort of helps, like, you know, gives it a good foundation.
+>4:39:20 Then of course, you need a lot of data, right?
+>4:39:23 We need very, very high quality data.
+>4:39:26 So the more data you have, the better you can train the model.
+>4:39:29 And then the better the brain of the model,
+>4:39:31 the more these raw intelligence it has, you know?
+>4:39:35 So if you do those two parts, and I'm really simplifying,
+>4:39:38 super oversimplifying here, you can get,
+>4:39:41 I think that's roughly how the training works.
+>4:39:44 Interesting. No, I mean, it may make sense. I mean, is there, right now, I was looking at a thing earlier, shows all the thing improving rapidly, right? Like, is there any signs it's going to slow down a little bit on how much it improves, like, like, incrementally? Like, every model, it seems like it's going to get like, massively, like, is it getting close to a little bit of a slow down or is it just like, just just keep up, keep going up, like, massively?
+
+## C6 4:43:00-4:43:45 score 19.0 [irl1 react5 opinion6 disc2 q5]
+ 4:42:42 Okay, it's all good though. Some of this stuff has been going pretty well though.
+ 4:42:48 Yeah, that looks real good. Not to kind of turn the knob on the competition thing, but I was
+ 4:42:56 using Asteroom, I thought, oh wow, this is insane, whatever, right? Whenever they came
+>4:43:00 out with that, right? Compared to like Opus, but when 5.6 came out, that was like, brother,
+>4:43:07 I feel like we went like 100x on that, you know what I mean? It's why I'm kind of excited
+>4:43:12 to see the result on this, right? And how it kind of, how it kind of plays in between or ahead
+>4:43:19 or behind the other models. Because yeah, totally. Yeah, I think all the I think every every model
+>4:43:25 just gonna keep getting better. Like, that's the they're just gonna keep training and making
+>4:43:31 it better. But one of the best things, okay, add one of the best things about graph build
+>4:43:38 is you can use all the models. So no matter who has the latest best model, you can use
+>4:43:42 If you're trying to make a game, you want to use all the best stuff, right?
+ 4:43:45 That makes sense.
+ 4:43:46 Is it, um, did it need to have like, let's say you use Claude, you need like, Claude code,
+ 4:43:51 stuff like that?
+ 4:43:52 Yeah, I don't know, like, maybe, maybe like, the models that Claude makes you like, more
+ 4:43:58 like the style, then you can say, okay, use Claude for this, uh, if you like, Grok for this
+
+## C7 4:49:15-4:50:00 score 14.5 [irl3 react1 opinion2 disc4 q1]
+ 4:48:56 I forgot to mention, I don't know if you have it, but if you go to your project, if you can invite someone to it, yeah, if you click on invite top right corner, you can actually invite someone here
+ 4:49:07 Oh wow, that is busted, okay, that's actually good
+ 4:49:09 Yeah, we will need to set you up for team, so I don't think we can do it now, later we can help you, and then you can both actually chat on the same project
+>4:49:17 Okay, well, that's a game changer. Hold on now. Okay. Okay, then, okay, then since I got you on here,
+>4:49:22 it's all good. It's like the product. Can you tell us about some of the functionalities that are kind of,
+>4:49:26 you think, unique or, uh, happy to rock that it does that's kind of, uh, like ahead of the curve?
+>4:49:33 You flex your arms, we're all good. Okay, add time. Uh, yeah, definitely the, honestly,
+>4:49:40 I think the cloud, the cloud agents are super good. You can spawn a lot of them,
+>4:49:44 and the coordinator is just really good at managing all of them for you and then we care a lot about like
+>4:49:50 the experience of using it so that you that's why we have like multiplayer built in nobody else has
+>4:49:54 multiplayer the only ones who you can chat with multiple people in the same project you can use
+ 4:50:01 any model you want obviously you can use grok in here and the i don't know if you've seen this
+ 4:50:10 if you click on the button on the top right corner on the far right of invite yeah so
+
+## C8 4:51:00-4:51:45 score 16.1 [irl2 react1 opinion2 disc5 q3]
+ 4:50:42 this, oh!
+ 4:50:45 yeah, then it becomes like a clown blind board, like, it will drag to another column
+ 4:50:52 it's easier to manage the work, especially when, like, if you tell this agent to really swarm harder
+ 4:50:57 uh, then you will have maybe, you don't have to worry about your PC because it's all in the cloud
+>4:51:03 yeah, okay, yeah, most of it is on the cloud now at this point, right?
+>4:51:07 Yeah. Oh, yeah, you can actually cook really hard. You can actually swarm on Rock. You can't
+>4:51:14 swarm on the others. Yeah, this is your PC limited, for sure. You can make a zerg. Is there a world
+>4:51:22 at one point, you think that the machines at distance are going to have all the whatever,
+>4:51:28 whatever, I don't know what it's called, the MCP link to all the third party, like Blender,
+>4:51:36 like whatever, right? And it can like actually fully cook at a distance. I mean, I think that's
+>4:51:40 like that will like drain the pond, no? Yeah, definitely. I think so the we are working
+ 4:51:47 on this right now. We're gonna set up some special environments for game development. So
+ 4:51:51 for any of users of Grog who want to make games, you'll be able to eventually soon have
+ 4:51:57 I have a cloud computer that has all the dev tools on it, and then you can just work really hard
+
+## C9 4:51:45-4:52:30 score 14.1 [irl2 react7 opinion2 disc1 q4]
+ 4:51:28 whatever, I don't know what it's called, the MCP link to all the third party, like Blender,
+ 4:51:36 like whatever, right? And it can like actually fully cook at a distance. I mean, I think that's
+ 4:51:40 like that will like drain the pond, no? Yeah, definitely. I think so the we are working
+>4:51:47 on this right now. We're gonna set up some special environments for game development. So
+>4:51:51 for any of users of Grog who want to make games, you'll be able to eventually soon have
+>4:51:57 I have a cloud computer that has all the dev tools on it, and then you can just work really hard
+>4:52:05 Even if your computer doesn't have a GPU, right?
+>4:52:09 Wait, wait, wait, it has that?
+>4:52:11 Wait, it has that?
+>4:52:13 Wait, wait, wait, it's an old time, I think I just, my head just kinda exploded
+>4:52:20 The cloud computers that the agents use, they have their own GPU
+>4:52:26 and...
+>4:52:27 They can install stuff, so they will come in the future in game dev software
+ 4:52:34 Yeah, okay
+ 4:52:36 And then that's really good for people who don't have a very powerful computer, right?
+ 4:52:39 Because they don't need a GPU of their own
+ 4:52:42 Ooh, I like that, now you're cooking, yeah
+ 4:52:44 See, if I had a product, well, I mean, the company would be broke at this point
+
+## C10 4:56:30-4:57:15 score 15.6 [game1 react2 opinion3 disc4 q3]
+ 4:56:10 pretty, pretty good, some progress, but that model, yeah, that model's face was kind of
+ 4:56:18 kind of scuffed it, but it usually kind of builds and builds, you know what I mean?
+ 4:56:24 I'm sure you know that, yeah, it's something I noticed.
+ 4:56:28 Yeah, it definitely is very relentless, because it's trying its best to your prompt.
+>4:56:34 You can also tell it if you wanted to give you a prototype first, you can do that.
+>4:56:40 I think because right now you made me, your prompt was quite well specified, so it was just like, okay, I'm just going to build the whole thing.
+>4:56:47 Yeah, yeah, they don't scratch it. I mean, I assume if you get every detail, and you get a specified task for the detail, and you optimize the prompt, then that was like an actual one-prompter.
+>4:57:00 Yeah.
+>4:57:01 I think that one-prompt, okay, how do you feel about this?
+>4:57:05 One prompt.
+>4:57:06 Yeah, yeah. How do you feel about one-promptors? Like, are they important, you think, to have a good-
+>4:57:11 Good prompt, man.
+>4:57:12 Well, because most of your users are, let's be honest, I mean, they're kind of like me, right?
+ 4:57:16 I mean, they come in, they come in and shit, they don't know much about AI, I'm sure,
+ 4:57:19 and then they buy the product, whatever, right?
+ 4:57:21 And then they just, they go, do me this, that, right?
+ 4:57:25 I feel like one prompt thing should garnish at least decent result, no?
+
+## C11 5:26:30-5:27:15 score 14.1 [game4 irl8 react1 disc3 q2]
+ 5:26:08 I want a 30 player Mario Kart-like game, okay, where the karts are eating a little blobs, okay,
+ 5:26:23 and then the karts become bigger, so the map, so the rotas become large, right, and it become
+>5:26:30 and bigger and bigger, and you can eat the other cards just like in agar.io. Now, the point of
+>5:26:41 the game isn't to do laps, it's to become the biggest car, so that you keep swallowing
+>5:26:46 everybody's car, but what you can do though, press spacebar and it sends the car forward,
+>5:26:52 you split into two smaller cars, it's just like agar.io, and then the cars eat the other
+>5:26:57 and you're eating their cars, right? So you're going around and you're eating their cars and
+>5:27:01 you're getting bigger and after a few moments, right, you can re-split into 2, 4, 8, maximum
+>5:27:08 of 16 and after a while you re-merge back into a big one. I want to leave the board with
+>5:27:13 who's the biggest in the server, right? But the overall gist of it is that the people need
+ 5:27:19 to eat the blobs to get bigger, right?
+ 5:27:23 So have some heights, some triangle up and down,
+ 5:27:28 some trees, obstacles, and also what I want
+
+## C12 6:20:00-6:20:45 score 14.5 [react8 disc4 q3]
+ 6:19:36 No, it's going to spawn a local agent. Because this, the coordinator doesn't do the work, it just spawns agents.
+ 6:19:48 But we have a local computer use agent, so that one can actually control your computer. Not like skydive, but not as fast. Yet.
+>6:20:00 Okay, it's gonna- Or, if you want, you can also bring a cursor off the screen, then ask skydive to do it as well, you can do it both ways
+>6:20:14 Okay
+>6:20:18 Oh, it needs- Oh, it needs to CLI
+>6:20:20 Yo, Vic, you need CLI, brother?
+>6:20:22 Yo, how do you CLI this?
+>6:20:24 Yo, yo, come in, how do you CLI that?
+>6:20:31 Oh, it's doing it, it's doing it!
+>6:20:35 It needs- It needs to CLI that
+>6:20:44 I don't know what the fuck that means
+ 6:20:47 CLI is like a connection
+ 6:20:49 Command line interface, yeah, command line interface, it's some shit, it can use all that without going into it, it can do it by coding, yeah, yeah, yeah, yeah, yeah, like it's integrated, approve access then, does it count? Bang!
+
+## C13 6:43:45-6:44:30 score 15.9 [irl7 react3 opinion2 disc2 q5]
+ 6:43:27 the noises for this, not the wrong game. Okay, change the noises for the game, make the squares
+ 6:43:36 more tight, right? Let's go back to exagons, not octagons, it's terrible. It's too flashy.
+ 6:43:44 Also, make it so that you can run around, like you're not lucky, forget about Qbert,
+>6:43:48 fuck Q-Birds, Q-Birds, is a shit game anyway? We don't care. We don't care about Q-Birds. Just
+>6:43:54 do the game without that specific reference thing, okay? Maybe you can walk around and jump
+>6:44:00 and you're not stuck to one cube. Yeah, do that. I think we can be on low, I think it's fine.
+>6:44:13 Low is still pretty strong. Can you give me a way to launch the game on my local PC?
+>6:44:21 It's how to open in your browser. Oh, publicly there's air. Um, they'll give the chat. I'm putting it in both chats, chat, kick chat, twitch chat, it's there, send it. Wow, that's sort of that. Sorry, I broke your ears. Oh my god, it's loading. It's got retracing. How can I grow this thing on the ground? I can sort of restarted it, perfectly rejoin it. Shall we smoke it heavy?
+
+## C14 7:16:00-7:16:45 score 15.4 [game1 irl5 react6 opinion2 disc1 q3]
+ 7:15:31 Oh, I like that you can see the event, like from way out. It's the time it's comfy, chat, I think that the faster the game is, the more you have problems with the netcode.
+>7:16:03 Oh, what do you think?
+>7:16:05 Yeah. Okay, so, oh, I think he's making a new version, that's why.
+>7:16:11 Whoa, over 2,000? Okay, okay, let's see, let's see. Oh, the new map is up.
+>7:16:21 Yeah, I'm just waiting for it to publish, let me check on game number three, oh, we got thanks, Storm, um, yo, Vic, yo, Vic, what's our website there? So that we can have all the games on the same spot, uh, give me one second, a three slither would be hard because it'd be hard to see it, like in 3d, it would have to be, oh my god, they have a good idea, so about the game, so about the game where you draw circles, and then
+
+## C15 8:04:30-8:05:15 score 14.7 [irl4 react4 opinion1 disc3 q2]
+ 8:04:10 the game and they were actually doing a raid together, that's cool, I like that, that's
+ 8:04:16 cool, yeah I feel like if you apologize more you could make this like the default game
+ 8:04:28 you come in on your website, yeah, wait, and you can join other games from here, this is like
+>8:04:37 the lobby, you know, oh yeah, Lenny Page, that makes sense actually, yeah, oh by the way,
+>8:04:43 Trium, uh, uh, Haberspeed, it's actually good, yeah, yeah, it's nice fun, oof, got em, I actually
+>8:05:01 think this is the best game, the most polished, Haberspeed, yeah, I mean it's a sound, yeah,
+>8:05:10 Hi, I mean, it's a copy, but I mean, so is everything, let's be honest, if you can, if you can make it look better and market it better, I mean, it's, it's just better, I mean, ask Apple, that's all they do, this guy, this guy is so bad, chat, what if we made it smaller, what's that, uh, need the JT? Let me, let me ask him, um, can he join my, uh, discord, no, no, I'll just invite him, chat, chat, what is his JT?
+
+## C16 8:06:45-8:07:30 score 13.4 [irl7 react5 disc2 q2]
+ 8:05:10 Hi, I mean, it's a copy, but I mean, so is everything, let's be honest, if you can, if you can make it look better and market it better, I mean, it's, it's just better, I mean, ask Apple, that's all they do, this guy, this guy is so bad, chat, what if we made it smaller, what's that, uh, need the JT? Let me, let me ask him, um, can he join my, uh, discord, no, no, I'll just invite him, chat, chat, what is his JT?
+>8:06:47 Paper, pause the word just for him, it's called xQcSum, and I do what, I do, I need his collaborator
+>8:07:00 name, chat, do we need it, we need more games, chat, what's the game where you're a fish,
+>8:07:18 you're a fish, okay, new game, this is actually too fun.
+ 8:07:33 Okay, new browser game, new browser game. You start on a little island. It's a
+ 8:07:40 30 player lobby and you go on your boat
+
+## C17 8:11:45-8:12:30 score 15.4 [game1 irl5 opinion1 disc4 q7]
+ 8:11:25 Do you think it's going to be kind of crazy to add Grok into this big project or whatever?
+ 8:11:31 Or do you think they kind of fit in one another easy?
+ 8:11:33 Wait, sorry, are you talking to me?
+ 8:11:40 No, no, you're good.
+ 8:11:43 If I add Grok into the big project that I already have for the main game that I'm working
+>8:11:46 and on it, right? Do you think that it'll fit in easy? Or?
+>8:11:50 Yeah, it can. We have this feature where you can basically
+>8:11:54 import the project from another, like from Codex or Claude, you
+>8:11:59 can carry on from there or you can just start a new chat and it
+>8:12:02 will look at the where did you store the code for that game?
+>8:12:07 Claude?
+>8:12:09 Is it on GitHub?
+>8:12:11 Is it on?
+>8:12:11 You tell Claude like push this to GitHub and then give you the
+>8:12:14 Link, then it will, you can give that to your croc and it will carry on from there. Easy. Push
+>8:12:28 this game to GitHub in my xQcSum repository. Sign in again. I think this is a correct email.
+
+## C18 8:26:15-8:27:00 score 14.5 [irl5 react6 opinion1 disc1 q5]
+ 8:25:53 Jrepo on project settings, is that what they're not already this? Chat, did they do it wrong?
+ 8:26:09 Um, get one minute, I'll get it out of there. I know what you mean, just tell me chat, I know what you mean by that.
+>8:26:20 Chat, what do I do on the, on the get up?
+>8:26:23 Chat is so annoying, I can't talk to chat anymore, I can't, I hate it, I can't, I can't,
+>8:26:27 chat, lock the fuck in, I'm gonna put this shit in fucking slow-mo then god damn it.
+>8:26:36 Okay, uh, account setting and do what? I would have to, there's a suppository.
+>8:26:51 The repository, sorry, Jesus Christ, what the fuck? Jesus. WTF is going on. Sorry, I was muted. No, no, no, you got it. You didn't, any help? Yeah, I think I'm gonna have to buy something, but I can't see anything to buy on GitHub, I just don't see it. Are you trying to sign up? I got it, somebody just leave me in check. Yeah, I got it. Pay yearly. Dude, I don't want to put all my addresses in this, it takes forever.
+
+## C19 8:43:45-8:44:30 score 13.7 [game2 react9 opinion4 q1]
+ 8:43:20 know, just flopping over and dying super quick. Shit, sorry, fucking clog started jamming
+ 8:43:30 in my ear and I forgot what I fucking, he ruined my train of thought. But yeah, we'll have to
+ 8:43:38 just come up with an idea on how the balance is between the guns and how many bullets are
+ 8:43:43 supposed to be in them, how fast a reload is, how much damage somebody takes, how fast an
+>8:43:48 you know, how fast armors slash HP slight type increases will take, you know, the whole
+>8:43:55 shebang, right?
+>8:43:56 Yeah, yeah, yeah, like how many, how many, like, plates can you carry, how long things
+>8:43:59 X to put him in, how long does it take to heal, how much it heals, probably even, yeah, I think
+>8:44:08 in general, I think low range fall off damage, it should be so bad that you don't even want
+>8:44:13 to do anything, like you don't want to shoot, I think low, low range is shit, like for again
+>8:44:18 like that, like across the map, like low range should be like 15 damage a pop, right, if
+>8:44:24 if you have like 100 HP, because otherwise, I think it's bad for you to have long range fights,
+ 8:44:33 but I mean, like I said, it's soft to you.
+ 8:44:39 We'll have like guns that do long range damage, but it won't be enough to just be like, hey,
+ 8:44:44 you're dead.
+
+## C20 8:57:15-8:58:00 score 15.0 [game3 irl1 react1 opinion4 disc2 q4]
+ 8:56:59 and basically it loads you into one of the, like, this will have smoke windows, and basically
+>8:57:15 you spawn into the map by train.
+>8:57:22 is there just gonna be stuff that are on the map that you grab or are you gonna have stuff like horse stable spawns?
+>8:57:30 I think I think we saw on foot. I think that you buy horses with the tier one stable. I think it
+>8:57:37 only makes sense that if you own a horse, I mean, you don't park in the grass. You probably need
+>8:57:41 to get a house and a stable and then you can get a horse so that you can like park the horse at
+>8:57:48 at home, so at least they're taking care of it, whatever, you know what I mean? Like, um, like
+>8:57:53 a garage, it's like a garage, right? Um, so your first, like, I don't know, maybe five
+>8:57:58 lobbies are horseless? Um, if it has tedious, we could just change it. Like, I, like, none
+ 8:58:07 of these mechanics I care about, I don't give a shit. Okay, zero. Yeah, we're on a thousand
+ 8:58:11 percent, said the stone, I don't think we can change whatever we want to, so. Hey, was
+
+# D-list: discovery moments ("you can / did you know") for the discovery series. Already above: C2, C3, C4, C5. New ones:
+
+## D1 4:43:30-4:44:15 score 11.2 [irl1 react1 opinion4 disc4 q2]
+ 4:43:12 to see the result on this, right? And how it kind of, how it kind of plays in between or ahead
+ 4:43:19 or behind the other models. Because yeah, totally. Yeah, I think all the I think every every model
+ 4:43:25 just gonna keep getting better. Like, that's the they're just gonna keep training and making
+>4:43:31 it better. But one of the best things, okay, add one of the best things about graph build
+>4:43:38 is you can use all the models. So no matter who has the latest best model, you can use
+>4:43:42 If you're trying to make a game, you want to use all the best stuff, right?
+>4:43:45 That makes sense.
+>4:43:46 Is it, um, did it need to have like, let's say you use Claude, you need like, Claude code,
+>4:43:51 stuff like that?
+>4:43:52 Yeah, I don't know, like, maybe, maybe like, the models that Claude makes you like, more
+>4:43:58 like the style, then you can say, okay, use Claude for this, uh, if you like, Grok for this
+>4:44:02 other model style, you can use that as well.
+>4:44:05 That makes sense.
+>4:44:06 No, that makes sense.
+>4:44:07 Yeah, absolutely.
+>4:44:08 Um, that's kind of why I enjoyed Fable at first, because Fable was orchestrating me
+>4:44:12 you need to use like other stuff or whatever, right, and it kind of just made sense to kind
+ 4:44:18 of like branch them out properly, but oh yeah, I've been working on a couple things, but I'm
+ 4:44:25 changing on Discord now, if you want to add it, it's more, no delay, you know what I mean?
+
+## D2 4:49:45-4:50:30 score 12.4 [irl1 react2 disc5]
+ 4:49:26 you think, unique or, uh, happy to rock that it does that's kind of, uh, like ahead of the curve?
+ 4:49:33 You flex your arms, we're all good. Okay, add time. Uh, yeah, definitely the, honestly,
+ 4:49:40 I think the cloud, the cloud agents are super good. You can spawn a lot of them,
+ 4:49:44 and the coordinator is just really good at managing all of them for you and then we care a lot about like
+>4:49:50 the experience of using it so that you that's why we have like multiplayer built in nobody else has
+>4:49:54 multiplayer the only ones who you can chat with multiple people in the same project you can use
+>4:50:01 any model you want obviously you can use grok in here and the i don't know if you've seen this
+>4:50:10 if you click on the button on the top right corner on the far right of invite yeah so
+>4:50:20 we also have this view where you can watch the tasks if you click on because
+>4:50:27 you know how you like to visualize your yeah oh yeah yeah yeah this one you can
+ 4:50:31 see it here there's also another view of this if you click on the the icon yeah
+ 4:50:38 yeah, that icon, one on the right, second row, the right one
+ 4:50:42 this, oh!
+
+## D3 4:50:30-4:51:15 score 14.9 [irl1 react2 disc6 q1]
+ 4:50:10 if you click on the button on the top right corner on the far right of invite yeah so
+ 4:50:20 we also have this view where you can watch the tasks if you click on because
+ 4:50:27 you know how you like to visualize your yeah oh yeah yeah yeah this one you can
+>4:50:31 see it here there's also another view of this if you click on the the icon yeah
+>4:50:38 yeah, that icon, one on the right, second row, the right one
+>4:50:42 this, oh!
+>4:50:45 yeah, then it becomes like a clown blind board, like, it will drag to another column
+>4:50:52 it's easier to manage the work, especially when, like, if you tell this agent to really swarm harder
+>4:50:57 uh, then you will have maybe, you don't have to worry about your PC because it's all in the cloud
+>4:51:03 yeah, okay, yeah, most of it is on the cloud now at this point, right?
+>4:51:07 Yeah. Oh, yeah, you can actually cook really hard. You can actually swarm on Rock. You can't
+>4:51:14 swarm on the others. Yeah, this is your PC limited, for sure. You can make a zerg. Is there a world
+ 4:51:22 at one point, you think that the machines at distance are going to have all the whatever,
+ 4:51:28 whatever, I don't know what it's called, the MCP link to all the third party, like Blender,
+
+## D4 5:23:30-5:24:15 score 12.6 [irl2 react1 disc5 q2]
+ 5:23:27 You can actually start like a true game studio, if you want.
+>5:23:30 Yeah, that was kind of my, the thing that I kind of envisioned at first, right,
+>5:23:34 Have, like, studios be projects, right? Like, say, like, uh, like, sound or mod links to do whatever, right?
+>5:23:42 And then you can do this, though, this is kind of interesting.
+>5:23:46 Yeah, you can actually do this in Grog.
+>5:23:48 I don't think you can do this anywhere, anywhere else.
+>5:23:51 Interesting, okay, see.
+>5:23:53 Easy, um, easy project, or easy, uh, product sale.
+>5:23:58 yeah more okay now you can get me on a spot now cuz now I don't have any ideas on what
+>5:24:05 we could work on because um let's just say we chat any any ideas I want something
+>5:24:12 isn't this thing that will come out kind of quickly that isn't gonna take too much
+ 5:24:17 time so that's not gonna overcook or uh sorry sorry my friend
+ 5:24:23 Okay, so am I interrupting, or you got a second?
+ 5:24:26 Um, no, no, you got what's up?
+ 5:24:28 Um, the server is like 50, 60% set up, like what we can do.

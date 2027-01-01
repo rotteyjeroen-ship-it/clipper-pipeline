@@ -1,0 +1,15 @@
+{
+ "vod_id": "2974260911",
+ "streamer": "Jynxzi",
+ "platform": "twitch",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2974260911",
+ "title": "[730/730] 🚨 2 YEARS OF DAILY STREAMS 🚨 JYNXZI vs HIKARU NAKAMURA @ 3PM ET 🚨",
+ "duration_s": 17983,
+ "stream_start_utc": "2026-12-31T18:55:34+00:00",
+ "processed_at": "2027-01-01T07:01:31+00:00",
+ "processing_s": 1909,
+ "transcribed_last_hours": 4,
+ "path": "vods/Jynxzi/2974260911"
+}

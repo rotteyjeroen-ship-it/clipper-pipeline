@@ -1,0 +1,88 @@
+{
+ "vod_id": "2974228661",
+ "streamer": "Neskanell",
+ "lane": "lang_de",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2974228661",
+ "backend": "gemini/gemini-flash-latest",
+ "notes": "Unterhaltsamer Silvester-Stream mit GTA Gameplay, vielen Interaktionen und humorvollen Antworten auf absurde Chat-Fragen.",
+ "made_at": "2027-01-01T08:06:45+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C2",
+   "start": "3:02:46",
+   "end": "3:03:30",
+   "start_s": 10966,
+   "end_s": 11010,
+   "dur_s": 44,
+   "score": 8,
+   "type": "funny",
+   "why": "Witzige Antwort auf die typische Frage, warum man in GTA kein legales Geld verdient.",
+   "hook_a": "Warum arbeitest du nicht legal in GTA",
+   "hook_b": "Die beste Antwort auf GTA Fragen",
+   "heuristic": 8.6,
+   "lines": [
+    "3:02:42 Darf ich dich was fragen, ne?",
+    "3:02:46 Fragen?",
+    "3:02:47 Sind eins schlimmer als Lieblingsfragen?",
+    "3:02:50 Was ist dein Lieblings?",
+    "3:02:51 Was ist dein Lieblings?",
+    "3:02:52 Habe kein Lieblings.",
+    "3:02:53 Ich hab kein Problem",
+    "3:03:15 Warum verdienst du dein Geld in GTA nicht mit legaler Arbeit?",
+    "3:03:18 Fel?",
+    "3:03:24 Weil es Grand Theft Auto ist und nicht Grand Theft Relymy,"
+   ]
+  },
+  {
+   "rank": 2,
+   "candidate": "C15",
+   "start": "5:19:50",
+   "end": "5:20:30",
+   "start_s": 19190,
+   "end_s": 19230,
+   "dur_s": 40,
+   "score": 7,
+   "type": "reaction",
+   "why": "Streamerin versucht Story-Zusammenhänge zu verstehen und flieht panisch vor Spoilern und fünf Fahndungssternen.",
+   "hook_a": "Wenn der Chat dich fast spoilert",
+   "hook_b": "Nonstop fünf Sterne in GTA",
+   "heuristic": 12.7,
+   "lines": [
+    "5:19:41 Karte, aber was ich jetzt nicht ganz verstanden hab, warum sind die jetzt alle hinter den beiden her?",
+    "5:19:50 Ich dachte, der hat doch nichts gesagt, Raul.",
+    "5:19:55 Oder haben die gecheckt, dass die Festplatte von uns ist, oder wie ist das?",
+    "5:20:00 Ach so, er schrieb nur lange her, okay, die letzte Nachricht.",
+    "5:20:05 Mordverdacht? An Raul?",
+    "5:20:08 Wegen Valentina, die hat euch ein Raul betrogen, ja, aber irgendwie fern, was hat die gemacht mit der Festplatte?",
+    "5:20:16 Ah, so, okay, alles klar, kommen Spiele noch, okay, weil ich habe es nicht, ich habe verstanden, Valentina hat sie verraten, okay, aber ich weiß noch nicht, irgendwie fern, oh, oh fuck, oh, ja okay, haha, teilweise spoilery hier, okay, dann, dann nicht, Leute, wenn, wenn das eine Sache ist, die ich im Nachhinein noch erfahre, dann sagst du mir nicht, dann lese ich nicht, Frohes Neues, Frohes Neues, ey, wir haben nonstop fünf Sterne, ist das krank,"
+   ]
+  },
+  {
+   "rank": 3,
+   "candidate": "C18",
+   "start": "6:17:07",
+   "end": "6:17:45",
+   "start_s": 22627,
+   "end_s": 22665,
+   "dur_s": 38,
+   "score": 6,
+   "type": "wild",
+   "why": "Spontane Begeisterung über Grafik und Gameplay wechselt schlagartig zu Panik vor Problemen.",
+   "hook_a": "Guck mal wie krass das aussieht",
+   "hook_b": "Von purer Freude direkt zu Panik",
+   "heuristic": 9.9,
+   "lines": [
+    "6:17:07 Alter, guck mal, wie nice",
+    "6:17:10 Yippie!",
+    "6:17:12 Oh, Jason hat gar kein Bock",
+    "6:17:21 Oh!",
+    "6:17:25 Sprang, Jason!",
+    "6:17:27 Wo ist das hier, da?",
+    "6:17:38 Oh mein Gott, wie geil",
+    "6:17:39 Fuck, Probleme? Fette Probleme?"
+   ]
+  }
+ ]
+}
