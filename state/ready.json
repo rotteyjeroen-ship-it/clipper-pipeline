@@ -1,5 +1,20 @@
 [
  {
+  "vod_id": "2975169735",
+  "streamer": "Jynxzi",
+  "platform": "twitch",
+  "lane": "streamer_irl",
+  "campaign": null,
+  "url": "https://www.twitch.tv/videos/2975169735",
+  "title": "[730/1095] ♟️ CHESS TO 800 ELO ♟️ R6 SOLO TO CHAMPION ♟️",
+  "duration_s": 20939,
+  "stream_start_utc": "2027-01-01T19:50:50+00:00",
+  "processed_at": "2027-01-02T03:21:02+00:00",
+  "processing_s": 2434,
+  "transcribed_last_hours": 4,
+  "path": "vods/Jynxzi/2975169735"
+ },
+ {
   "vod_id": "2974228661",
   "streamer": "Neskanell",
   "platform": "twitch",
@@ -793,35 +808,5 @@
   "processing_s": 1939,
   "transcribed_last_hours": 4,
   "path": "vods/CaseOh/2962715366"
- },
- {
-  "vod_id": "2962301983",
-  "streamer": "Kai Cenat",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2962301983",
-  "title": "🎄BUILDING A TREEHOUSE WITH AMP AGAIN🎄CLICK HERE🎄DAY 1/7🎄",
-  "duration_s": 25528,
-  "stream_start_utc": "2026-12-18T18:32:40+00:00",
-  "processed_at": "2026-12-19T02:48:10+00:00",
-  "processing_s": 3370,
-  "transcribed_last_hours": 4,
-  "path": "vods/Kai_Cenat/2962301983"
- },
- {
-  "vod_id": "2962373907",
-  "streamer": "Jynxzi",
-  "platform": "twitch",
-  "lane": "streamer_irl",
-  "campaign": null,
-  "url": "https://www.twitch.tv/videos/2962373907",
-  "title": "[717/730] ♟️ BIG ANNOUNCEMENT -> JYNXZI vs LUDWIG CHESS 1v1 @ 6PM ET ♟️",
-  "duration_s": 17331,
-  "stream_start_utc": "2026-12-18T19:56:21+00:00",
-  "processed_at": "2026-12-19T01:40:46+00:00",
-  "processing_s": 2899,
-  "transcribed_last_hours": 4,
-  "path": "vods/Jynxzi/2962373907"
  }
 ]

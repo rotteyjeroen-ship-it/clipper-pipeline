@@ -6,7 +6,7 @@
   "campaign": "boeshi-gta6",
   "live_since": null,
   "last_vod": "2972074006",
-  "checked_at": "2027-01-01T22:05:54+00:00"
+  "checked_at": "2027-01-02T02:40:20+00:00"
  },
  "CaseOh": {
   "live": false,
@@ -15,16 +15,16 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2973745947",
-  "checked_at": "2027-01-01T22:05:55+00:00"
+  "checked_at": "2027-01-02T02:40:21+00:00"
  },
  "Jynxzi": {
-  "live": true,
-  "title": "[730/730] 🚨 2 YEARS OF DAILY STREAMS 🚨 JYNXZI vs HIKARU NAKAMURA @ 3PM ET 🚨",
+  "live": false,
+  "title": "[730/1095] ♟️ CHESS TO 800 ELO ♟️ R6 SOLO TO CHAMPION ♟️",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": "2027-01-01T22:05:07+00:00",
-  "last_vod": "2974260911",
-  "checked_at": "2027-01-01T22:05:56+00:00"
+  "live_since": null,
+  "last_vod": "2975169735",
+  "checked_at": "2027-01-02T02:40:23+00:00"
  },
  "xQc": {
   "live": false,
@@ -33,7 +33,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "01a2cd8e-d660-74e2-87f7-d42802bb2978",
-  "checked_at": "2027-01-01T22:05:57+00:00"
+  "checked_at": "2027-01-02T02:40:23+00:00"
  },
  "Kai Cenat": {
   "live": false,
@@ -42,7 +42,7 @@
   "campaign": null,
   "live_since": null,
   "last_vod": "2967878539",
-  "checked_at": "2027-01-01T22:05:58+00:00"
+  "checked_at": "2027-01-02T02:40:24+00:00"
  },
  "dasgasd3m": {
   "live": false,
@@ -51,24 +51,24 @@
   "campaign": "dasgasd3m-ruckus",
   "live_since": null,
   "last_vod": "01a2ca40-43b8-71d1-b198-91da4c560f1d",
-  "checked_at": "2027-01-01T22:06:01+00:00"
+  "checked_at": "2027-01-02T02:40:27+00:00"
  },
  "Neskanell": {
-  "live": true,
-  "title": "DAS FINALE?! 🔴 92% Kapitel 5 🔴 !dc !ig !tt !yt !socials 2027-01-01 22:06",
+  "live": false,
+  "title": "DAS FINALE?! 🔴 92% Kapitel 5 🔴 !dc !ig !tt !yt !socials",
   "lane": "lang_de",
   "campaign": null,
-  "live_since": "2027-01-01T22:05:14+00:00",
+  "live_since": null,
   "last_vod": "2975132300",
-  "checked_at": "2027-01-01T22:06:04+00:00"
+  "checked_at": "2027-01-02T02:40:28+00:00"
  },
  "TheBurntPeanut": {
-  "live": false,
-  "title": "[NEW DROPS] [FREE + 5 Sub Loading Screen] NEW YEARS SPECIAL STREAM | HUTCHMF X NICKMERCS | 6 PEANUT x STARFORGE PC GIVEAWAY | #BUNGULATE",
+  "live": true,
+  "title": "ESCAPE FROM BUNGUS | CLOAKZY X JOHN | NEW MAP/NEW BOSS | NEW YEAR NEW PEANUT | #BUNGULATE 2027-01-02 02:40",
   "lane": "streamer_irl",
   "campaign": null,
-  "live_since": null,
-  "last_vod": "2974292069",
-  "checked_at": "2027-01-01T22:06:00+00:00"
+  "live_since": "2027-01-02T02:39:34+00:00",
+  "last_vod": "2975397396",
+  "checked_at": "2027-01-02T02:40:26+00:00"
  }
 }

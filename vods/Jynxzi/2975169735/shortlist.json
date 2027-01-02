@@ -1,0 +1,48 @@
+{
+ "vod_id": "2975169735",
+ "streamer": "Jynxzi",
+ "lane": "streamer_irl",
+ "campaign": null,
+ "url": "https://www.twitch.tv/videos/2975169735",
+ "backend": "gemini/gemini-flash-lite-latest",
+ "notes": "Jynxzi streams chess and Siege with peak chaotic energy and funny moments.",
+ "made_at": "2027-01-02T03:24:10+00:00",
+ "picks": [
+  {
+   "rank": 1,
+   "candidate": "C19",
+   "start": "5:34:49",
+   "end": "5:35:30",
+   "start_s": 20089,
+   "end_s": 20130,
+   "dur_s": 41,
+   "score": 9,
+   "type": "funny",
+   "why": "Teammate's mom interrupts his game to tell him to pick up the Christmas tree, leading to a hilarious rant.",
+   "hook_a": "Teammate interrupted by mom on stream",
+   "hook_b": "Worst possible time to do chores",
+   "heuristic": 14.8,
+   "lines": [
+    "5:34:44 Yo, can somebody impact this wall for me?",
+    "5:34:49 Secure the bomb.",
+    "5:34:51 Um, just impact the pro wall when there's like, zero seconds left.",
+    "5:34:55 Like this wall.",
+    "5:34:56 Do it in just like, zero seconds.",
+    "5:34:58 Good, impact?",
+    "5:34:59 Yeah, impact it when there's like, zero seconds left.",
+    "5:35:02 If you don't have a shotgun, lowkey, so you don't even have to.",
+    "5:35:06 Can you like tell my mama stuff like 808 crash-shadowing on me?",
+    "5:35:10 Dude, just punch her in the back, my neighbor did it, but for him.",
+    "5:35:13 Yeah, I can't see my game bro!",
+    "5:35:14 Can't be a picking up the Christmas tree right now.",
+    "5:35:17 Wait, your mom's telling you to pick up the Christmas tree?",
+    "5:35:21 Yes!",
+    "5:35:22 Aw, I need you bro!",
+    "5:35:23 She doesn't understand!",
+    "5:35:24 Ten seconds remaining.",
+    "5:35:25 The reason I play this game is like, telling me to play the game and she's like...",
+    "5:35:29 Put that woman in line, dude."
+   ]
+  }
+ ]
+}
