@@ -1,4 +1,4 @@
-# Trend radar, English Twitch, 2027-01-02 02:10Z
+# Trend radar, English Twitch, 2027-01-02 09:31Z
 
 GO: Escape from Tarkov, AION 2, Grand Theft Auto VI, Grand Theft Auto V
 GTA 6: RISING, 19,886 avg viewers, x1.6 vs the week before
